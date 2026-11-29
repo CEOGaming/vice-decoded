@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Dude, just let him talk."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Oh fuck."
+    }
+  ]
+}

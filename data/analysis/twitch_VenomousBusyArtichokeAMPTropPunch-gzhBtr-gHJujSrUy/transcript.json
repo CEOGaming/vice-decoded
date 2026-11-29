@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "No te lo sé, no me lo sé."
+    },
+    {
+      "start": 1.0,
+      "end": 7.9,
+      "text": "¡Púdate bien, puta madre!"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Pero no me sueltes la mano, güey."
+    },
+    {
+      "start": 9.9,
+      "end": 15.3,
+      "text": "Es que me la suelta el pendejo."
+    },
+    {
+      "start": 15.3,
+      "end": 20.6,
+      "text": "Él sabe a todos estos personas."
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "Oye, se los conozco, güey."
+    },
+    {
+      "start": 22.6,
+      "end": 23.6,
+      "text": "¿Estás bien?"
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 24.6,
+      "end": 28.9,
+      "text": "¡Oh!"
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "¡Tremenda! ¿Por qué me sueltas?"
+    }
+  ]
+}

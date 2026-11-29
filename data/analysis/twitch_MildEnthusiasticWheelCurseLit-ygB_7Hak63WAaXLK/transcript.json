@@ -1,0 +1,60 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "¿Esta bagna?"
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Dice que estaba en el burro."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "¿Esta bagna?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "¿No es broma?"
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "¡Susurro de ánibus!"
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Mi amor, es mucho."
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "¿Por qué te adorabas?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "¿No es tan delicioso?"
+    },
+    {
+      "start": 34.7,
+      "end": 38.7,
+      "text": "Ya suspendieron el live de Tik Tok."
+    },
+    {
+      "start": 38.7,
+      "end": 41.7,
+      "text": "¡No!"
+    },
+    {
+      "start": 41.7,
+      "end": 44.7,
+      "text": "Me suspendieron el live, amor."
+    }
+  ]
+}

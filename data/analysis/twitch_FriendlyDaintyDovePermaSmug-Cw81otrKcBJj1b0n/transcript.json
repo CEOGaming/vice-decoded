@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "OH SHIT!"
+    },
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "I SCORE IT!"
+    },
+    {
+      "start": 5.6,
+      "end": 10.5,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Fuck you, bitch!"
+    },
+    {
+      "start": 12.5,
+      "end": 26.6,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "I think that's..."
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "AHA!"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Euh... je sais pas... un truc..."
+    },
+    {
+      "start": 4.0,
+      "end": 5.8,
+      "text": "Ouais ouais, vraiment toutes les paroles."
+    },
+    {
+      "start": 8.9,
+      "end": 12.0,
+      "text": "Je connais un teson, ouf. Un truc inspirant..."
+    },
+    {
+      "start": 13.1,
+      "end": 14.9,
+      "text": "Ouais, signe la chaussure et ferme-la !"
+    },
+    {
+      "start": 19.1,
+      "end": 20.3,
+      "text": "Personne ne me voit, là."
+    },
+    {
+      "start": 23.4,
+      "end": 25.7,
+      "text": "Il y a qui en, ok. Il y a qui en."
+    },
+    {
+      "start": 26.7,
+      "end": 28.8,
+      "text": "Ga Ga Ga ! Je l'ai, je l'ai, je l'ai !"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Ah je pensais que j'allais faire des..."
+    }
+  ]
+}

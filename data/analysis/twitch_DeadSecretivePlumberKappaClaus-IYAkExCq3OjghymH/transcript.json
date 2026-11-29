@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Tengo una cosa para decir."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "¿Eso?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "¿Tienes algo?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Se escuchó a Harry en tu casa."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Ha, fue Harry todo el tiempo."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Es solo por eso que te gustó."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "¿Qué?"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "No sé qué es eso."
+    }
+  ]
+}

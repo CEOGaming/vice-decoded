@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Toi aussi tchala"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Toi aussi"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Toi aussi"
+    },
+    {
+      "start": 6.0,
+      "end": 9.8,
+      "text": "Toi aussi"
+    },
+    {
+      "start": 9.8,
+      "end": 11.8,
+      "text": "De ton scooter pétasse"
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "text": "Dégage frère"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Pétasse va"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Looser ta haie est un peu de scooter"
+    }
+  ]
+}

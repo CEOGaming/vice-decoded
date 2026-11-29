@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "I'm not even here"
+    },
+    {
+      "start": 2.3,
+      "end": 10.5,
+      "text": "Rowan! I didn't mean to throw it! I didn't mean to! I didn't mean to! I just wanted to take your money! I didn't mean to!"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Give me the hat"
+    }
+  ]
+}

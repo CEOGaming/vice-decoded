@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 7.5,
+      "text": "I should jump out of this car now cuz I'm sure they can track it"
+    },
+    {
+      "start": 8.4,
+      "end": 17.3,
+      "text": "That's fucking cabron"
+    },
+    {
+      "start": 17.5,
+      "end": 20.7,
+      "text": "All right"
+    },
+    {
+      "start": 20.7,
+      "end": 22.3,
+      "text": "jump out"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "ghost rider oh"
+    }
+  ]
+}

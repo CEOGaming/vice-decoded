@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "With a banana he's got a banana"
+    },
+    {
+      "start": 12.5,
+      "end": 15.6,
+      "text": "Since everyone's gone now, I can actually rob him"
+    },
+    {
+      "start": 22.9,
+      "end": 27.1,
+      "text": "Yo, hi grandma"
+    },
+    {
+      "start": 31.8,
+      "end": 33.8,
+      "text": "Hold on grab all we're busy"
+    },
+    {
+      "start": 34.9,
+      "end": 50.3,
+      "text": "Ready to get the money out the register sorry my guy you have more money than that liar"
+    },
+    {
+      "start": 52.7,
+      "end": 58.7,
+      "text": "Somebody clip that chat. That was a good one. That was a pretty funny engage me right there"
+    }
+  ]
+}

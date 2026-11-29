@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.1,
+      "text": "J'en comprends ça ?"
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Blabla, blabla, blabla"
+    }
+  ]
+}

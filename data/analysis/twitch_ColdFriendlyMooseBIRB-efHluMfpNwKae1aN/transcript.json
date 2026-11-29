@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 6.4,
+      "text": "Ok, il s'agit de l'entraînement. L'entraînement est un peu bruyant, mais on va trouver un autre plat qui va le mettre en bas pour qu'on aille le vivre."
+    },
+    {
+      "start": 6.4,
+      "end": 9.4,
+      "text": "Wouuuuh ! Il n'y a rien à faire pour moi !"
+    },
+    {
+      "start": 9.4,
+      "end": 13.1,
+      "text": "Juste, on me concentre."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Here we go, brace yourself,"
+    },
+    {
+      "start": 15.1,
+      "end": 22.7,
+      "text": "give us a break, touch down !"
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "Oh, c'est bien, tu es mort."
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Shit, je ne vais pas m'aider."
+    },
+    {
+      "start": 30.7,
+      "end": 33.7,
+      "text": "Come on."
+    },
+    {
+      "start": 33.7,
+      "end": 34.7,
+      "text": "Un pec ?"
+    }
+  ]
+}

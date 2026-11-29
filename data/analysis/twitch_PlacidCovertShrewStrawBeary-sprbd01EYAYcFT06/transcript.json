@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.7,
+      "text": "Ay, no puedo."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "¿Este debe ser un rojo de rojo?"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "¡Ah, sí!"
+    },
+    {
+      "start": 14.7,
+      "end": 20.7,
+      "text": "¡Tienes que bañarse, mandy, cocoteota con Rea's puesto todo eso, un mismo mensaje, pareces un mono!"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "¡Pareces literalmente un mono!"
+    }
+  ]
+}

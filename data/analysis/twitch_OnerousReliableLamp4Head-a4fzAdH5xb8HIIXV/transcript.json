@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 19.3,
+      "text": "What? Go? Get out of the way!"
+    },
+    {
+      "start": 21.3,
+      "end": 22.3,
+      "text": "No."
+    },
+    {
+      "start": 23.3,
+      "end": 24.3,
+      "text": "No."
+    },
+    {
+      "start": 24.3,
+      "end": 27.6,
+      "text": "No."
+    },
+    {
+      "start": 33.6,
+      "end": 34.6,
+      "text": "You kid."
+    },
+    {
+      "start": 34.6,
+      "end": 35.6,
+      "text": "Fuck back here."
+    }
+  ]
+}

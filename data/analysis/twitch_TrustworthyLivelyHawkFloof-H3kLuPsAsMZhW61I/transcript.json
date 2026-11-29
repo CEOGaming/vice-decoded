@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 10.2,
+      "text": "Um"
+    },
+    {
+      "start": 10.2,
+      "end": 13.2,
+      "text": "Is that a dog and a jet ski to come save me?"
+    },
+    {
+      "start": 13.2,
+      "end": 16.2,
+      "text": "What the hell?"
+    },
+    {
+      "start": 16.2,
+      "end": 19.2,
+      "text": "Hey man I needed a ride"
+    },
+    {
+      "start": 19.2,
+      "end": 22.2,
+      "text": "Hey, yo I needed a ride"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "Okay boy, what now?"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Hey thanks man"
+    }
+  ]
+}

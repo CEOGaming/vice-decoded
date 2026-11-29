@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "The hell"
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "There we go get him"
+    },
+    {
+      "start": 15.7,
+      "end": 19.2,
+      "text": "Okay, we're getting out of here. This is this is a wash"
+    },
+    {
+      "start": 21.4,
+      "end": 31.1,
+      "text": "Get in bro"
+    }
+  ]
+}

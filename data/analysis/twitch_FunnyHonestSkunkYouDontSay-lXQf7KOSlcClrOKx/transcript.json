@@ -3,48 +3,38 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 2.0,
-      "text": "¡Gente llegue a hacerme pleito!"
+      "end": 3.6,
+      "text": "¡Gente, llegue a hacerme pleito! ¡Qué pido!"
     },
     {
-      "start": 2.5,
-      "end": 3.5,
-      "text": "¡Que pido!"
+      "start": 3.6,
+      "end": 18.4,
+      "text": "¡Pinche puta vieja, cabrón, apendeja y absurra a la verga!"
     },
     {
-      "start": 13.6,
-      "end": 18.2,
-      "text": "¡Pinche puta vieja cabrona pendeja y absurra a la verga!"
-    },
-    {
-      "start": 22.5,
-      "end": 24.2,
+      "start": 22.4,
+      "end": 24.3,
       "text": "Porque me puse mi mascarita, gente."
     },
     {
-      "start": 24.5,
-      "end": 25.0,
+      "start": 24.3,
+      "end": 25.3,
       "text": "Sí sirvió."
     },
     {
-      "start": 25.7,
-      "end": 26.2,
+      "start": 25.3,
+      "end": 26.3,
       "text": "¡A huevo!"
     },
     {
-      "start": 26.6,
-      "end": 27.5,
+      "start": 26.3,
+      "end": 27.8,
       "text": "Sí sirvió, sí sirvió."
     },
     {
-      "start": 28.3,
-      "end": 29.5,
-      "text": "¡Ah, mira puto imbécil!"
-    },
-    {
-      "start": 29.5,
-      "end": 30.0,
-      "text": "¡Toy pasada!"
+      "start": 27.8,
+      "end": 29.8,
+      "text": "¡Ah, mira, puto imbécil!"
     }
   ]
 }

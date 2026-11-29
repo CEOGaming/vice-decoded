@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hey! Hey! Hey! Where are you going?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I don't know. You tell me, man."
+    },
+    {
+      "start": 4.0,
+      "end": 9.4,
+      "text": "What?"
+    }
+  ]
+}

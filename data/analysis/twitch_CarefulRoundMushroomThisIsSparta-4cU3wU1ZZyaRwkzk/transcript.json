@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "That was actually funny every time."
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Yeah, I bet it is."
+    },
+    {
+      "start": 5.1,
+      "end": 13.2,
+      "text": "You driving?"
+    },
+    {
+      "start": 13.2,
+      "end": 16.7,
+      "text": "Sure."
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "Damn it."
+    }
+  ]
+}

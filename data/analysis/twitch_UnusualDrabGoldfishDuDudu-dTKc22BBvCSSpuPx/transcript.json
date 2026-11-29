@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "I hate my life."
+    },
+    {
+      "start": 7.6,
+      "end": 23.0,
+      "text": "Such bullshit, man."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Oh my god!"
+    }
+  ]
+}

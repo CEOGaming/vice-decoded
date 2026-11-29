@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 19.8,
+      "text": "Oh shit, how's you?"
+    },
+    {
+      "start": 19.8,
+      "end": 20.8,
+      "text": "Oh, did I a bit late?"
+    },
+    {
+      "start": 20.8,
+      "end": 26.4,
+      "text": "I am fishing that shit on me baby."
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "GPS is set."
+    },
+    {
+      "start": 28.4,
+      "end": 29.4,
+      "text": "I need to talk to Billy."
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "Nah, we're doing-"
+    }
+  ]
+}

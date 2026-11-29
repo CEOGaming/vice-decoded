@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 39.7,
+      "end": 42.7,
+      "text": "Oh shit. I ain't even gonna do that."
+    },
+    {
+      "start": 42.7,
+      "end": 46.7,
+      "text": "Oh, you're sorry. Oh shit, we outed this."
+    },
+    {
+      "start": 46.7,
+      "end": 48.7,
+      "text": "We outed this."
+    },
+    {
+      "start": 48.7,
+      "end": 51.7,
+      "text": "Actually, we shot 12."
+    },
+    {
+      "start": 51.7,
+      "end": 56.7,
+      "text": "Nah, really 12. Nah, really 12 for the Polito. Nah."
+    }
+  ]
+}

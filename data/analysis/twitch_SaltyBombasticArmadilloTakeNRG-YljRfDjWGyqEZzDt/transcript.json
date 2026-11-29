@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 5.7,
+      "end": 10.3,
+      "text": "Meu Deus!"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Caralho!"
+    },
+    {
+      "start": 12.3,
+      "end": 16.5,
+      "text": "Caralho!"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "A mulher foi atropelada mano!"
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Na minha frente"
+    },
+    {
+      "start": 22.5,
+      "end": 27.5,
+      "text": "Vem!"
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "Ela tá na bike ainda!"
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "text": "Você tá bem?"
+    },
+    {
+      "start": 31.5,
+      "end": 33.5,
+      "text": "Caralho!"
+    }
+  ]
+}

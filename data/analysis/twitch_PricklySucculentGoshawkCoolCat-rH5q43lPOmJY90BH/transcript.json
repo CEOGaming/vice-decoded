@@ -1,0 +1,65 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "¿Está listo?"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "¡Para de tomar!"
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "¡Luchia!"
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "¡Va conmigo!"
+    },
+    {
+      "start": 9.4,
+      "end": 13.2,
+      "text": "¡Quiero mostrarles algo!"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "¡Streamers con su primera donación!"
+    },
+    {
+      "start": 15.2,
+      "end": 20.1,
+      "text": "Sí, güey."
+    },
+    {
+      "start": 20.1,
+      "end": 22.1,
+      "text": "Pues a mí no me pasó, güey."
+    },
+    {
+      "start": 22.1,
+      "end": 23.1,
+      "text": "Pues a mí no me pasó."
+    },
+    {
+      "start": 23.1,
+      "end": 28.1,
+      "text": "¡Oh!"
+    },
+    {
+      "start": 28.1,
+      "end": 29.1,
+      "text": "¡Déjale digo!"
+    },
+    {
+      "start": 29.1,
+      "end": 30.1,
+      "text": "¡Ah, qué me haga!"
+    }
+  ]
+}

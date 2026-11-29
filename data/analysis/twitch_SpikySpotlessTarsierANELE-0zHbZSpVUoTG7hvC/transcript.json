@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.2,
+      "text": "Well, I'm glad you're optimistic."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "You got a lot riding on this."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "I'm backing you all the way, baby."
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Thanks, Cal."
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "I hope we can see you again when this is over."
+    },
+    {
+      "start": 10.2,
+      "end": 13.2,
+      "text": "Yeah, girl. Me too. Good luck with it."
+    }
+  ]
+}

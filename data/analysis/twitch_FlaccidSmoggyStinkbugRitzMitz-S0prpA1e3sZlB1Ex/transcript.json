@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "hasta parece que es un delito chingado"
+    },
+    {
+      "start": 2.1,
+      "end": 8.1,
+      "text": "no sabemos a que lo manten, a que choco"
+    },
+    {
+      "start": 8.1,
+      "end": 28.4,
+      "text": "ah, lo arranca esta madre"
+    }
+  ]
+}

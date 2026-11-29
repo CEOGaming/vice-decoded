@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Nein, das kann ich jetzt nicht glauben."
+    },
+    {
+      "start": 4.7,
+      "end": 7.7,
+      "text": "Nein, nein, kleine Figars da."
+    },
+    {
+      "start": 7.7,
+      "end": 11.1,
+      "text": "Das schaffe ich jetzt wahrscheinlich nicht mehr."
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "Das wird schwer."
+    },
+    {
+      "start": 12.1,
+      "end": 17.9,
+      "text": "Weil das dritte Level muss man nie in Zeit schaffen, um es zu komplizieren."
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "100%"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "War da gerade Avatar?"
+    },
+    {
+      "start": 20.9,
+      "end": 24.4,
+      "text": "Da war gerade ein Avatar, blauer Mensch einfach."
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Hä? Was war das?"
+    }
+  ]
+}

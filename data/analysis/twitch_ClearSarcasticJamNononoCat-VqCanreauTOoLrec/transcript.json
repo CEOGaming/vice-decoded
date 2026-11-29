@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "It's fine."
+    },
+    {
+      "start": 5.0,
+      "end": 5.8,
+      "text": "I'm sorry."
+    },
+    {
+      "start": 8.1,
+      "end": 10.9,
+      "text": "Okay, sometimes it's nice to have her."
+    },
+    {
+      "start": 11.9,
+      "end": 13.3,
+      "text": "I'm honest with you guys."
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Sometimes she's good to have."
+    },
+    {
+      "start": 21.5,
+      "end": 22.7,
+      "text": "How does this work?"
+    },
+    {
+      "start": 23.5,
+      "end": 25.3,
+      "text": "I'm sorry, I'm sorry for your feet."
+    },
+    {
+      "start": 25.7,
+      "end": 31.2,
+      "text": "That's another kind of feet content."
+    }
+  ]
+}
