@@ -1,0 +1,82 @@
+{
+  "id": "clip_diana_freiflug",
+  "source": "https://www.twitch.tv/dianaxanton/clip/BenevolentMistyPeafowlMoreCowbell-rZobwOMO2fqsvuT5",
+  "layout": "fill",
+  "hook": "FREIFLUG INS WASSER",
+  "hook_full": true,
+  "title": "dianaxanton fliegt in GTA 6 vom Motorrad direkt ins Wasser #shorts",
+  "description": "dianaxanton findet das Motorrad in GTA 6 super – bis ein Auto auf ihre Spur fährt. Original-Clip: dianaxanton – https://www.twitch.tv/dianaxanton/clip/BenevolentMistyPeafowlMoreCowbell-rZobwOMO2fqsvuT5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dianaxanton #motorrad #freiflug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dianaxanton",
+    "motorrad",
+    "freiflug"
+  ],
+  "tiktok": "Freiflug 🏍️🌊 #gta6 #gtavi #fyp",
+  "instagram": "Freiflug 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.0,
+      "end": 47.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10,
+          "Ich finde die Dinger voll cool, da kommt man easy vorbei.",
+          "DIANA"
+        ],
+        [
+          11,
+          16,
+          "Die machen uns keinen Schaden.",
+          "DIANA"
+        ],
+        [
+          17,
+          21.5,
+          "Hä? Was war das denn?",
+          "DIANA"
+        ],
+        [
+          21.5,
+          28,
+          "Oh Mann, lol.",
+          "DIANA"
+        ],
+        [
+          37.4,
+          42.4,
+          "Chat, warum ist der auf meine Fahrbahn gefahren?",
+          "DIANA"
+        ],
+        [
+          44.4,
+          46.4,
+          "Nein, natürlich nicht.",
+          "DIANA"
+        ],
+        [
+          46.4,
+          47.7,
+          "Oh Mann.",
+          "DIANA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dianaxanton",
+  "credit": "Clip: dianaxanton (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

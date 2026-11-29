@@ -1,0 +1,76 @@
+{
+  "id": "clip_grb7esa_tut_mir_leid",
+  "source": "https://www.twitch.tv/grb7esa/clip/HardCrowdedAxeOneHand-CHWDSOrR4llY-RXb",
+  "layout": "fill",
+  "hook": "TUT MIR LEID!",
+  "hook_full": true,
+  "title": "grb7esa parkt in GTA 6 direkt im Café #shorts",
+  "description": "grb7esa will in GTA 6 nur kurz parken – mitten zwischen den Gästen. Tut ihm leid. Original-Clip: grb7esa – https://www.twitch.tv/grb7esa/clip/HardCrowdedAxeOneHand-CHWDSOrR4llY-RXb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #grb7esa #parken #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "grb7esa",
+    "parken",
+    "npc"
+  ],
+  "tiktok": "Tut mir leid 🥲 #gta6 #gtavi #fyp",
+  "instagram": "Tut mir leid 🥲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          5,
+          "So, tut mir leid, ihr müsst kurz weg.",
+          "GRB7ESA"
+        ],
+        [
+          5,
+          10.1,
+          "Ihr wart im Weg, nicht ich.",
+          "GRB7ESA"
+        ],
+        [
+          10.1,
+          16.1,
+          "Tut mir leid, ich wollte hier mit dem Auto sitzen.",
+          "GRB7ESA"
+        ],
+        [
+          18.1,
+          21.1,
+          "Nächstes Mal bitte woanders sitzen, okay?",
+          "GRB7ESA"
+        ],
+        [
+          21.1,
+          26.1,
+          "Ein bisschen eng, aber ich fahr gleich weg.",
+          "GRB7ESA"
+        ],
+        [
+          26.1,
+          28.1,
+          "Nicht schüchtern werden.",
+          "GRB7ESA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "grb7esa",
+  "credit": "Clip: grb7esa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

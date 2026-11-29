@@ -1,0 +1,64 @@
+{
+  "id": "clip_mikkaa_wheelie",
+  "source": "https://www.twitch.tv/missmikkaa/clip/GoldenVastFiddleheadsRedCoat-BUMlxP4i60zjgHIr",
+  "layout": "fill",
+  "hook": "DARUM KEINE WHEELIES",
+  "hook_full": true,
+  "title": "MissMikkaa zeigt in GTA 6, warum sie keine Wheelies macht #shorts",
+  "description": "Der Chat fragt MissMikkaa, warum sie in GTA 6 keine Wheelies macht. Sie zeigt es. Original-Clip: MissMikkaa – https://www.twitch.tv/missmikkaa/clip/GoldenVastFiddleheadsRedCoat-BUMlxP4i60zjgHIr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #missmikkaa #motorrad #wheelie",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "missmikkaa",
+    "motorrad",
+    "wheelie"
+  ],
+  "tiktok": "Darum keine Wheelies 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Keine Wheelies 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.0,
+      "end": 27.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.1,
+          5.1,
+          "Der ist schick, war wohl auf einer Party.",
+          "MIKKAA"
+        ],
+        [
+          6,
+          13.7,
+          "Warum keine Wheelies?",
+          "MIKKAA"
+        ],
+        [
+          14.3,
+          17.8,
+          "Darum!",
+          "MIKKAA"
+        ],
+        [
+          23.6,
+          27.9,
+          "Darum.",
+          "MIKKAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MissMikkaa",
+  "credit": "Clip: MissMikkaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

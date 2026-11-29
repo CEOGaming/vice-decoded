@@ -1,0 +1,44 @@
+{
+  "id": "clip_ohnepixel_uber",
+  "source": "https://www.twitch.tv/ohnepixel/clip/BrainyAmusedGrouseKappaClaus-7-xGUTcn1o-gyr8W",
+  "layout": "fill",
+  "hook": "WENN ICH CRASHE, NEHM ICH UBER",
+  "hook_full": true,
+  "title": "ohnePixel zeigt in GTA 6, wie man Motorrad fährt #shorts",
+  "description": "ohnePixel hat einen Plan: Wenn er crasht, bestellt er ein Uber. Wenn nicht, fährt er durch. Original-Clip: ohnePixel – https://www.twitch.tv/ohnepixel/clip/BrainyAmusedGrouseKappaClaus-7-xGUTcn1o-gyr8W\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohnepixel #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohnepixel",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Ich zeig euch, wie's geht 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Uber bestellen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Wenn ich crashe, bestell ich ein Uber.",
+          "OHNEPIXEL"
+        ],
+        [
+          3,
+          6,
+          "Wenn nicht, fahr ich durch. Ich zeig euch, wie's geht.",
+          "OHNEPIXEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohnePixel",
+  "credit": "Clip: ohnePixel (Twitch)"
+}

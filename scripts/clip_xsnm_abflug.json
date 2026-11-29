@@ -1,0 +1,58 @@
+{
+  "id": "clip_xsnm_abflug",
+  "source": "https://www.twitch.tv/xsnmxbaldhead85/clip/AssiduousOriginalKiwiHeyGuys-SSneq5ge-4FMu1LG",
+  "layout": "fill",
+  "hook": "ABFLUG GEHT SCHIEF",
+  "hook_full": true,
+  "title": "xsnmxbaldhead85 klaut in GTA 6 ein Flugzeug – der Start geht schief #shorts",
+  "description": "xsnmxbaldhead85 findet in GTA 6 ein Flugzeug im Hangar. Der Start endet in einer Explosion. Original-Clip: xsnmxbaldhead85 – https://www.twitch.tv/xsnmxbaldhead85/clip/AssiduousOriginalKiwiHeyGuys-SSneq5ge-4FMu1LG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #xsnmxbaldhead85 #flugzeug #explosion",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "xsnmxbaldhead85",
+    "flugzeug",
+    "explosion"
+  ],
+  "tiktok": "Takeoff gone wrong ✈️💥 #gta6 #gtavi #fyp",
+  "instagram": "Abflug ✈️💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10.2,
+          "Ich hab das schicke Flugzeug hier gar nicht gesehen.",
+          "XSNM"
+        ],
+        [
+          10.2,
+          18,
+          "Jetzt heb ich ab …",
+          "XSNM"
+        ],
+        [
+          18,
+          25.4,
+          "Ich weiß nicht, was da passiert ist.",
+          "XSNM"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xsnmxbaldhead85",
+  "credit": "Clip: xsnmxbaldhead85 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

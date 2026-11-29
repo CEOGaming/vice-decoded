@@ -1,0 +1,88 @@
+{
+  "id": "clip_baupenner_tanklaster",
+  "source": "https://www.twitch.tv/baupenner/clip/AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv",
+  "layout": "fill",
+  "hook": "WANN MACHT ES ENDLICH BOOM?",
+  "hook_full": true,
+  "title": "BauPenner rast in GTA 6 mit dem Tanklaster in die Militärbasis #shorts",
+  "description": "BauPenner macht in GTA 6 die Tanklaster-Challenge in der Militärbasis. Das Ding will einfach nicht explodieren. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/AltruisticFunWaffleKAPOW-tiLeAbS0LF-SJsxv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #tanklaster #explosion",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "tanklaster",
+    "explosion"
+  ],
+  "tiktok": "Wann macht es Boom? 💥 #gta6 #gtavi #fyp",
+  "instagram": "Tanklaster-Challenge 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Mach kein Boom, Alter!",
+          "BAUPENNER"
+        ],
+        [
+          2,
+          4,
+          "Noch kein Boom gemacht!",
+          "BAUPENNER"
+        ],
+        [
+          6,
+          9.9,
+          "Warum macht es kein Boom?",
+          "BAUPENNER"
+        ],
+        [
+          9.9,
+          11.9,
+          "Ah, Panzer, Alter!",
+          "BAUPENNER"
+        ],
+        [
+          11.9,
+          13.9,
+          "Boom!",
+          "BAUPENNER"
+        ],
+        [
+          13.9,
+          15.9,
+          "Wollt ihr mich blocken, oder?",
+          "BAUPENNER"
+        ],
+        [
+          19.9,
+          23.2,
+          "Oh, Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          23.2,
+          25.2,
+          "Hat aber lange gedauert, bis es Boom gemacht hat.",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

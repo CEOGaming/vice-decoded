@@ -1,0 +1,50 @@
+{
+  "id": "clip_kdrkitten_schramme",
+  "source": "https://www.twitch.tv/kdrkitten/clip/CallousBlindingCocoaTwitchRPG-vzg-uJ7mP87WkfYT",
+  "layout": "fill",
+  "hook": "NUR EINE SCHRAMME",
+  "hook_full": true,
+  "title": "KDRkitten fährt in GTA 6 – das Auto sieht danach anders aus #shorts",
+  "description": "KDRkitten rast in GTA 6 durch die Stadt. Ihr Fazit danach: nur eine Schramme. Original-Clip: KDRkitten – https://www.twitch.tv/kdrkitten/clip/CallousBlindingCocoaTwitchRPG-vzg-uJ7mP87WkfYT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kdrkitten #auto #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kdrkitten",
+    "auto",
+    "crash"
+  ],
+  "tiktok": "Autofahren kann sie 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Nur eine Schramme 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          1.7,
+          "Alles gut.",
+          "KDRKITTEN"
+        ],
+        [
+          18.6,
+          36.9,
+          "Ist nur eine Schramme, wie man sieht.",
+          "KDRKITTEN"
+        ],
+        [
+          45.9,
+          47.9,
+          "Meint ihr, das fährt noch?",
+          "KDRKITTEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KDRkitten",
+  "credit": "Clip: KDRkitten (Twitch)"
+}

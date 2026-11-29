@@ -1,0 +1,82 @@
+{
+  "id": "clip_merlin_aussteigen",
+  "source": "https://www.twitch.tv/merlinnoah/clip/BreakableOptimisticClamArsonNoSexy-rFmcgvg-g-nwZ8b3",
+  "layout": "fill",
+  "hook": "AUSSTEIGEN IST VIERECK!",
+  "hook_full": true,
+  "title": "merlinnoah erklärt in GTA 6 das Aussteigen – es läuft nicht #shorts",
+  "description": "merlinnoah hängt in GTA 6 im Auto fest. Aussteigen ist Viereck, nicht Dreieck. Original-Clip: merlinnoah – https://www.twitch.tv/merlinnoah/clip/BreakableOptimisticClamArsonNoSexy-rFmcgvg-g-nwZ8b3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #merlinnoah #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "merlinnoah",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Viereck, nicht Dreieck 🟥 #gta6 #gtavi #fyp",
+  "instagram": "Aussteigen 🟥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Rennfahrer.",
+          "MERLIN"
+        ],
+        [
+          2,
+          4,
+          "Komm, jetzt ist dir das Vorderrad abgefallen.",
+          "LEA"
+        ],
+        [
+          7,
+          9,
+          "Ich komm nicht raus!",
+          "LEA"
+        ],
+        [
+          11,
+          13,
+          "Du drückst Dreieck.",
+          "MERLIN"
+        ],
+        [
+          13,
+          15,
+          "Du drückst die ganze Zeit Viereck.",
+          "MERLIN"
+        ],
+        [
+          15,
+          17,
+          "Mit der Tür knallen?",
+          "LEA"
+        ],
+        [
+          19,
+          19.7,
+          "Ach so!",
+          "LEA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "merlinnoah",
+  "credit": "Clip: merlinnoah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

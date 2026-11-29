@@ -1,0 +1,62 @@
+{
+  "id": "clip_ohnepixel_fahrer",
+  "source": "https://www.twitch.tv/ohnepixel/clip/PiercingPrettiestStapleRiPepperonis-7d8hX7fFj32XH3rF",
+  "layout": "fill",
+  "hook": "BESTER FAHRER DER STADT",
+  "hook_full": true,
+  "title": "ohnePixel fährt in GTA 6 – und alle NPCs fliegen #shorts",
+  "description": "ohnePixel fährt in GTA 6 mit dem Motorrad. Fast hätte er es geschafft. Original-Clip: ohnePixel – https://www.twitch.tv/ohnepixel/clip/PiercingPrettiestStapleRiPepperonis-7d8hX7fFj32XH3rF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohnepixel #motorrad #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohnepixel",
+    "motorrad",
+    "npc"
+  ],
+  "tiktok": "Bester Fahrer der Stadt 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Bester Fahrer 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.2,
+          "Das ist im Weg.",
+          "OHNEPIXEL"
+        ],
+        [
+          1.2,
+          2.2,
+          "Ja, allerdings.",
+          "OHNEPIXEL"
+        ],
+        [
+          3.2,
+          5.2,
+          "Fast! Fast!",
+          "OHNEPIXEL"
+        ],
+        [
+          17.2,
+          20.7,
+          "Je schlimmer der Crash, desto mehr Sprüche haut er raus.",
+          "OHNEPIXEL"
+        ],
+        [
+          22.7,
+          23.7,
+          "Sie schien nett.",
+          "OHNEPIXEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohnePixel",
+  "credit": "Clip: ohnePixel (Twitch)"
+}

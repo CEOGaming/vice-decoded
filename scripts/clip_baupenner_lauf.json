@@ -1,0 +1,82 @@
+{
+  "id": "clip_baupenner_lauf",
+  "source": "https://www.twitch.tv/baupenner/clip/KnottyCleanPanHoneyBadger-r0DL6UHZpihLicjf",
+  "layout": "fill",
+  "hook": "LAUF! MACH ZICKZACK!",
+  "hook_full": true,
+  "title": "BauPenner kämpft in GTA 6 ums Überleben #shorts",
+  "description": "BauPenner wird in GTA 6 beschossen und gibt nur noch einen Tipp: Lauf und mach Zickzack! Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/KnottyCleanPanHoneyBadger-r0DL6UHZpihLicjf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #flucht #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "flucht",
+    "chaos"
+  ],
+  "tiktok": "Mach Zickzack! 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Lauf! 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Junge, Alter!",
+          "BAUPENNER"
+        ],
+        [
+          4,
+          6,
+          "Boah, nein!",
+          "BAUPENNER"
+        ],
+        [
+          6,
+          8,
+          "LAUF!",
+          "BAUPENNER"
+        ],
+        [
+          8,
+          11,
+          "Hol irgendwas! Egal was!",
+          "BAUPENNER"
+        ],
+        [
+          11,
+          13,
+          "Mach Zickzack!",
+          "BAUPENNER"
+        ],
+        [
+          18.6,
+          19.6,
+          "Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          19.6,
+          21.6,
+          "Kann man das Ding hier fahren?",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
