@@ -1,0 +1,76 @@
+{
+  "id": "clip_jojo_baer",
+  "source": "https://www.twitch.tv/jojothenoob12/clip/PunchyOptimisticOrangeTBTacoRight-cjgmAwziJTmoI3WA",
+  "layout": "fill",
+  "hook": "EIN EISBÄR IN VICE CITY?",
+  "hook_full": true,
+  "title": "jojothenoob12 trifft in GTA 6 einen Eisbären #shorts",
+  "description": "jojothenoob12 steht in GTA 6 an der Straße – und plötzlich ist da ein Eisbär. Original-Clip: jojothenoob12 – https://www.twitch.tv/jojothenoob12/clip/PunchyOptimisticOrangeTBTacoRight-cjgmAwziJTmoI3WA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jojothenoob12 #baer #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jojothenoob12",
+    "baer",
+    "tiere"
+  ],
+  "tiktok": "Warum ist da ein Bär?! 🐻‍❄️ #gta6 #gtavi #fyp",
+  "instagram": "Eisbär 🐻‍❄️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.4,
+          "Warte, warte, was zum …",
+          "JOJO"
+        ],
+        [
+          3.4,
+          8.3,
+          "Du lässt mich hier stehen?",
+          "JOJO"
+        ],
+        [
+          19.6,
+          21.6,
+          "Ah, schieß!",
+          "JOJO"
+        ],
+        [
+          21.6,
+          27.4,
+          "Hat er das gemacht?",
+          "JOJO"
+        ],
+        [
+          29.4,
+          31,
+          "Yo!",
+          "JOJO"
+        ],
+        [
+          33.3,
+          36,
+          "Wie soll ich den denn erschießen?",
+          "JOJO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jojothenoob12",
+  "credit": "Clip: jojothenoob12 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

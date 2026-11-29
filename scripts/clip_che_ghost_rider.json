@@ -1,0 +1,64 @@
+{
+  "id": "clip_che_ghost_rider",
+  "source": "https://www.twitch.tv/cheinfinity/clip/SpoopyColdEmuHassaanChop-2Jky4e1cYU2GgVHa",
+  "layout": "fill",
+  "hook": "GHOST RIDER",
+  "hook_full": true,
+  "title": "cheinfinity springt in GTA 6 aus dem fahrenden Auto #shorts",
+  "description": "cheinfinity hat einen Plan: in GTA 6 aus dem fahrenden Auto springen, damit die Cops es nicht orten. Original-Clip: cheinfinity – https://www.twitch.tv/cheinfinity/clip/SpoopyColdEmuHassaanChop-2Jky4e1cYU2GgVHa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cheinfinity #polizei #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cheinfinity",
+    "polizei",
+    "stunt"
+  ],
+  "tiktok": "Ghost Rider 👻 #gta6 #gtavi #fyp",
+  "instagram": "Ghost Rider 👻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          7.5,
+          "Ich spring jetzt raus, die können das Auto sicher orten.",
+          "CHE"
+        ],
+        [
+          17.5,
+          20.7,
+          "Okay.",
+          "CHE"
+        ],
+        [
+          20.7,
+          22.3,
+          "Raus!",
+          "CHE"
+        ],
+        [
+          22.3,
+          24.3,
+          "Ghost Rider! Oh …",
+          "CHE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cheinfinity",
+  "credit": "Clip: cheinfinity (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

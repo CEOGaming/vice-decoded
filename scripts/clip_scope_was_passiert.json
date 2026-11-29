@@ -1,0 +1,64 @@
+{
+  "id": "clip_scope_was_passiert",
+  "source": "https://www.twitch.tv/scope/clip/SassyTrappedTrayHoneyBadger-Y19jqNjQCizwt2Nt",
+  "layout": "fill",
+  "hook": "WAS IST GERADE PASSIERT?",
+  "hook_full": true,
+  "title": "Scope versteht in GTA 6 die Welt nicht mehr #shorts",
+  "description": "Scope fährt in GTA 6 durch die Nacht – und plötzlich liegt er auf der Straße. Original-Clip: Scope – https://www.twitch.tv/scope/clip/SassyTrappedTrayHoneyBadger-Y19jqNjQCizwt2Nt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scope #crash #wtf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scope",
+    "crash",
+    "wtf"
+  ],
+  "tiktok": "Kann das jemand clippen? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Was ist passiert? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.7,
+          8,
+          "Ach, verdammt.",
+          "SCOPE"
+        ],
+        [
+          20.5,
+          22.5,
+          "Was ist gerade passiert?",
+          "SCOPE"
+        ],
+        [
+          23.5,
+          25.5,
+          "Kann das jemand clippen?",
+          "SCOPE"
+        ],
+        [
+          25.5,
+          28.5,
+          "Was ist da gerade passiert?",
+          "SCOPE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Scope",
+  "credit": "Clip: Scope (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

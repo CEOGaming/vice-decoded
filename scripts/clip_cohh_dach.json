@@ -1,0 +1,52 @@
+{
+  "id": "clip_cohh_dach",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5",
+  "layout": "fill",
+  "hook": "SPRUNG VOM DACH, DIREKT TOT",
+  "hook_full": true,
+  "title": "CohhCarnage springt in GTA 6 vom Dach mitten in die Gang #shorts",
+  "description": "CohhCarnage will in GTA 6 elegant vom Dach angreifen – und landet mitten im Versteck der Gang. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/SmokyBusyPartridgeFrankerZ-Klg3a7W4IQiSRnr5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #dach #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "dach",
+    "wasted"
+  ],
+  "tiktok": "Der Plan war gut 💀 #gta6 #gtavi #fyp",
+  "instagram": "Vom Dach 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 10.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          36.5,
+          38.6,
+          "Ich hab ja gesagt: Ich bin so tot.",
+          "COHH"
+        ],
+        [
+          40.3,
+          43.7,
+          "Okay, so geht das definitiv nicht.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

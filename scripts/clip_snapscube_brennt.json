@@ -1,0 +1,52 @@
+{
+  "id": "clip_snapscube_brennt",
+  "source": "https://www.twitch.tv/snapscube/clip/ExpensivePrettiestFerretGrammarKing-wQVtLTPxME9kpfQ8",
+  "layout": "fill",
+  "hook": "ICH BRENNE!",
+  "hook_full": true,
+  "title": "Snapscube steht in GTA 6 plötzlich in Flammen #shorts",
+  "description": "Snapscube wird in GTA 6 von einem riesigen Kerl angegriffen – und brennt plötzlich lichterloh. Original-Clip: Snapscube – https://www.twitch.tv/snapscube/clip/ExpensivePrettiestFerretGrammarKing-wQVtLTPxME9kpfQ8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #snapscube #feuer #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "snapscube",
+    "feuer",
+    "chaos"
+  ],
+  "tiktok": "Spring, Kyle! 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Ich brenne 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 28.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          32,
+          45,
+          "Oh mein Gott. Ich brenne!",
+          "SNAPS"
+        ],
+        [
+          45,
+          59,
+          "Was zum … Spring, Kyle!",
+          "SNAPS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Snapscube",
+  "credit": "Clip: Snapscube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

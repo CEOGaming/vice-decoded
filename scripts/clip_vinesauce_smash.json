@@ -1,0 +1,62 @@
+{
+  "id": "clip_vinesauce_smash",
+  "source": "https://www.twitch.tv/vinesauce/clip/CarefulRoundMushroomThisIsSparta-4cU3wU1ZZyaRwkzk",
+  "layout": "fill",
+  "hook": "DU FÄHRST?",
+  "hook_full": true,
+  "title": "Vinesauce lässt in GTA 6 den Kumpel fahren – schlechte Idee #shorts",
+  "description": "Vinesauce steigt in GTA 6 ins Auto. Wer fährt? Leider nicht er. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/CarefulRoundMushroomThisIsSparta-4cU3wU1ZZyaRwkzk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Du fährst? Sicher 😅 #gta6 #gtavi #fyp",
+  "instagram": "Du fährst? 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.1,
+          3.1,
+          "Das war jedes Mal lustig.",
+          "NPC"
+        ],
+        [
+          3.1,
+          5.1,
+          "Ja, glaub ich dir.",
+          "VINNY"
+        ],
+        [
+          5.1,
+          8,
+          "Fährst du?",
+          "VINNY"
+        ],
+        [
+          13.2,
+          15,
+          "Klar.",
+          "NPC"
+        ],
+        [
+          16.2,
+          17.5,
+          "Verdammt.",
+          "VINNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)"
+}

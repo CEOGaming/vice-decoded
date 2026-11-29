@@ -1,0 +1,76 @@
+{
+  "id": "clip_zombey_pilot",
+  "source": "https://www.twitch.tv/zombey/clip/NaiveDeafGerbilTheRinger-sXj0ciRZM6eizq6k",
+  "layout": "fill",
+  "hook": "BESTER PILOT ALLER ZEITEN",
+  "hook_full": true,
+  "title": "Zombey klaut in GTA 6 einen Jet – komplett geplant #shorts",
+  "description": "Zombey schnappt sich in GTA 6 einen Jet und ist überzeugt: Niemand kann ihn stoppen. Original-Clip: Zombey – https://www.twitch.tv/zombey/clip/NaiveDeafGerbilTheRinger-sXj0ciRZM6eizq6k\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zombey #jet #flugzeug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zombey",
+    "jet",
+    "flugzeug"
+  ],
+  "tiktok": "Bester Pilot aller Zeiten ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Bester Pilot ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          2.6,
+          "Na ja …",
+          "ZOMBEY"
+        ],
+        [
+          2.6,
+          4.6,
+          "Hab den Jet!",
+          "ZOMBEY"
+        ],
+        [
+          6.6,
+          8.6,
+          "Der beste Pilot aller Zeiten!",
+          "ZOMBEY"
+        ],
+        [
+          8.6,
+          10.6,
+          "Komplett geplant.",
+          "ZOMBEY"
+        ],
+        [
+          12.6,
+          14.6,
+          "Niemand kann mich stoppen!",
+          "ZOMBEY"
+        ],
+        [
+          16.6,
+          18.6,
+          "Was sollen Jets schon gegen mich machen?",
+          "ZOMBEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Zombey",
+  "credit": "Clip: Zombey (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

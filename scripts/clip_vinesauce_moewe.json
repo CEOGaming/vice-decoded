@@ -1,0 +1,62 @@
+{
+  "id": "clip_vinesauce_moewe",
+  "source": "https://www.twitch.tv/vinesauce/clip/TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL",
+  "layout": "fill",
+  "hook": "HAB ICH DIE MÖWE GETROFFEN?",
+  "hook_full": true,
+  "title": "Vinesauce trifft in GTA 6 fast eine Möwe #shorts",
+  "description": "Vinesauce ist in GTA 6 in Eile – und plötzlich ist da eine Möwe. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/TolerantShortPartridgeUncleNox-0e5ebESLRMsftgzL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #moewe #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "moewe",
+    "tiere"
+  ],
+  "tiktok": "Die arme Möwe 🐦 #gta6 #gtavi #fyp",
+  "instagram": "Möwe 🐦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.6,
+          "Ach komm, wir müssen da schnell hin.",
+          "VINNY"
+        ],
+        [
+          15.8,
+          17.3,
+          "Warte, ich hab doch nicht die Möwe getroffen?",
+          "VINNY"
+        ],
+        [
+          18.1,
+          19.3,
+          "Komm schon, schnell!",
+          "VINNY"
+        ],
+        [
+          20.1,
+          20.9,
+          "Niemals!",
+          "VINNY"
+        ],
+        [
+          25.3,
+          26.8,
+          "Nein, nein, nein, nein!",
+          "VINNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)"
+}

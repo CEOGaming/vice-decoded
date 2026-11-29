@@ -1,0 +1,44 @@
+{
+  "id": "clip_nicari_lucia_crash",
+  "source": "https://www.twitch.tv/nicari/clip/JoyousIcyDuckPogChamp-K5zwcfzsvoIKXe2n",
+  "layout": "fill",
+  "hook": "LUCIA, NEIN!",
+  "hook_full": true,
+  "title": "Lucia baut in GTA 6 schon wieder einen Unfall #shorts",
+  "description": "Nicari lässt Lucia in GTA 6 fahren. Das hätte sie nicht tun sollen. Original-Clip: Nicari – https://www.twitch.tv/nicari/clip/JoyousIcyDuckPogChamp-K5zwcfzsvoIKXe2n\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nicari #lucia #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nicari",
+    "lucia",
+    "crash"
+  ],
+  "tiktok": "Lucia am Steuer 😭 #gta6 #gtavi #fyp",
+  "instagram": "Lucia, nein 😭\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          5.6,
+          "Lucia! Sie hat mein Auto geschrottet!",
+          "NICARI"
+        ],
+        [
+          5.6,
+          10,
+          "Lucia! Oh mein Gott!",
+          "NICARI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nicari",
+  "credit": "Clip: Nicari (Twitch)"
+}

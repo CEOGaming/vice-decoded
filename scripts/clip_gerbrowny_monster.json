@@ -1,0 +1,58 @@
+{
+  "id": "clip_gerbrowny_monster",
+  "source": "https://www.twitch.tv/gerbrowny/clip/BlueBigCoffeeRickroll-ZxsIReEuQHKMzthn",
+  "layout": "fill",
+  "hook": "DER VAN FÄHRT RÜCKWÄRTS?!",
+  "hook_full": true,
+  "title": "GerBrowny wird in GTA 6 von einem Van verfolgt – rückwärts #shorts",
+  "description": "GerBrowny läuft in GTA 6 durch eine Gasse, und ein Van verfolgt ihn. Rückwärts. Er glaubt kein Wort davon. Original-Clip: GerBrowny – https://www.twitch.tv/gerbrowny/clip/BlueBigCoffeeRickroll-ZxsIReEuQHKMzthn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gerbrowny #npc #van",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gerbrowny",
+    "npc",
+    "van"
+  ],
+  "tiktok": "Der Van ist ein Monster 🚐 #gta6 #gtavi #fyp",
+  "instagram": "Rückwärts-Monster 🚐\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          17.4,
+          21.4,
+          "Willst du mich verarschen, Alter?",
+          "GERBROWNY"
+        ],
+        [
+          21.4,
+          25.4,
+          "Das ist doch gescriptet, ohne Witz!",
+          "GERBROWNY"
+        ],
+        [
+          25.4,
+          27,
+          "Das ist doch …",
+          "GERBROWNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "GerBrowny",
+  "credit": "Clip: GerBrowny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

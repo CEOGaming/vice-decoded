@@ -1,0 +1,52 @@
+{
+  "id": "clip_twaimz_kratzer",
+  "source": "https://www.twitch.tv/twaimzzz/clip/InnocentBeautifulGoatLitty-YyNBK5LCrGx-hOuG",
+  "layout": "fill",
+  "hook": "NUR EIN KRATZER",
+  "hook_full": true,
+  "title": "twaimzzz rast in GTA 6 durch die Stadt – nur ein Kratzer #shorts",
+  "description": "twaimzzz fährt in GTA 6 jemanden um. Seine Diagnose: nur ein Kratzer. Original-Clip: twaimzzz – https://www.twitch.tv/twaimzzz/clip/InnocentBeautifulGoatLitty-YyNBK5LCrGx-hOuG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #twaimzzz #auto #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "twaimzzz",
+    "auto",
+    "crash"
+  ],
+  "tiktok": "Nur ein Kratzer 🩹 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein Kratzer 🩹\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.5,
+          8.1,
+          "Nur ein Kratzer.",
+          "TWAIMZ"
+        ],
+        [
+          8.1,
+          12,
+          "Steh verdammt nochmal auf!",
+          "TWAIMZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "twaimzzz",
+  "credit": "Clip: twaimzzz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
