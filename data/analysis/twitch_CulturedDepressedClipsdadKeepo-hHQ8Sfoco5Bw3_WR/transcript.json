@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 8.2,
+      "text": "Der Alien was Predator ist da ey!"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Ach du Scheiße, haben wir es endlich geschafft ey!"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Alien be like ey!"
+    },
+    {
+      "start": 12.2,
+      "end": 19.7,
+      "text": "Das müssen wir den auch noch, Alter!"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Das müssen wir den auch durch die Gegend tragen, oder was?"
+    }
+  ]
+}
