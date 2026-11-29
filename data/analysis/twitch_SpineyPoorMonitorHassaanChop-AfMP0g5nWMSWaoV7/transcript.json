@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "Wir werden uns nicht auf jede Liste bekommen, die wir schon haben."
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Schick, fuck!"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Schick, fuck!"
+    }
+  ]
+}
