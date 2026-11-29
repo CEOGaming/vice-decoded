@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 7.9,
+      "text": "Se mandar 300 pode jantar com o Dani?"
+    },
+    {
+      "start": 8.9,
+      "end": 13.3,
+      "text": "Pode!"
+    },
+    {
+      "start": 13.3,
+      "end": 19.4,
+      "text": "Mandar 300 mil!"
+    },
+    {
+      "start": 19.4,
+      "end": 22.4,
+      "text": "Acesse seu painel, procure a área weed..."
+    },
+    {
+      "start": 22.4,
+      "end": 26.9,
+      "text": "weedgads."
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "Wide garras alertas."
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "Configure som."
+    }
+  ]
+}

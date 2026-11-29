@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Mein! Mein! Mein!"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Was ist denn jetzt los, Bro?"
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Was ist denn jetzt los?"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Was ist denn jetzt los, Alter?"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Was will denn der Cracky von mir?"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Helf mir doch mal ihr Jungs!"
+    },
+    {
+      "start": 21.3,
+      "end": 25.5,
+      "text": "Was will der von mir?"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Alter! Alter, ich bin dein Tod!"
+    },
+    {
+      "start": 27.5,
+      "end": 38.5,
+      "text": "Leave the man alone, sagst du zu mir?"
+    }
+  ]
+}

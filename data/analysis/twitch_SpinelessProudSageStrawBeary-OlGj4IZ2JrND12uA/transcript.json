@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Whatever you do, don't curse."
+    },
+    {
+      "start": 4.0,
+      "end": 5.1,
+      "text": "Why you running?"
+    },
+    {
+      "start": 5.1,
+      "end": 7.6,
+      "text": "Why you running?"
+    },
+    {
+      "start": 9.1,
+      "end": 11.2,
+      "text": "We despise you, go away."
+    },
+    {
+      "start": 11.2,
+      "end": 12.7,
+      "text": "You deserve this."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Oh my God."
+    },
+    {
+      "start": 19.2,
+      "end": 22.1,
+      "text": "Oh my God, bro."
+    },
+    {
+      "start": 22.1,
+      "end": 24.4,
+      "text": "That's crazy."
+    },
+    {
+      "start": 24.4,
+      "end": 26.8,
+      "text": "I can't believe my character just did that in game."
+    },
+    {
+      "start": 28.4,
+      "end": 30.2,
+      "text": "I did not want to do that."
+    }
+  ]
+}

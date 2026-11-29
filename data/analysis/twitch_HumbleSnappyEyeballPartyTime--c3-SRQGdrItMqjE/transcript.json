@@ -1,0 +1,25 @@
+{
+  "language": "nl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Ja."
+    },
+    {
+      "start": 1.0,
+      "end": 4.7,
+      "text": "Ja."
+    },
+    {
+      "start": 4.7,
+      "end": 5.7,
+      "text": "Huh?"
+    },
+    {
+      "start": 5.7,
+      "end": 7.5,
+      "text": "Waarom verdweenhoud eens?"
+    }
+  ]
+}

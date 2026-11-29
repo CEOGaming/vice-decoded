@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 10.1,
+      "text": "Oh, yes. Lead us. Lead us through the darkness. Yes. I feel it."
+    },
+    {
+      "start": 10.1,
+      "end": 22.0,
+      "text": "I feel the war."
+    },
+    {
+      "start": 22.0,
+      "end": 58.3,
+      "text": "Why are you looking at me? Why are you looking at me?"
+    }
+  ]
+}

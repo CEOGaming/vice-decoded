@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Move! Hey, hey, hey!"
+    },
+    {
+      "start": 2.4,
+      "end": 5.4,
+      "text": "Am I gonna go and eat them, man? How do I do this? Do I eat?"
+    },
+    {
+      "start": 7.4,
+      "end": 11.4,
+      "text": "We live in Vicy. Yeah, but it doesn't mean your character shall have fucking brains."
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Makes no fucking sense."
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Be there, but I get what you're saying, though."
+    },
+    {
+      "start": 17.4,
+      "end": 21.4,
+      "text": "I kinda wish they had fucking wicks, though. I'll give them wicks. I think wicks make sense."
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "I think wicks make more sense than fucking brains."
+    }
+  ]
+}

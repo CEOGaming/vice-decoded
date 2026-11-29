@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "It's a fucking cat!"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "It's a fucking cat!"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "What the chili?"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Oh..."
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "I hope he gets back to his cat."
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Still taking the car at home!"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Ha ha ha ha!"
+    }
+  ]
+}

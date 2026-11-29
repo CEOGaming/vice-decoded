@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 15.9,
+      "end": 18.9,
+      "text": "Boah, GGs!"
+    },
+    {
+      "start": 18.9,
+      "end": 23.9,
+      "text": "Boah, sieht das geil aus, Degger!"
+    },
+    {
+      "start": 23.9,
+      "end": 30.4,
+      "text": "Alter, was ist das denn für ein geiles Teil?"
+    },
+    {
+      "start": 30.4,
+      "end": 32.9,
+      "text": "Wowie, wowie, wowie!"
+    },
+    {
+      "start": 33.9,
+      "end": 36.4,
+      "text": "Wie geil ist das denn, Degger?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Oh, you're the ass homie?"
+    },
+    {
+      "start": 3.8,
+      "end": 7.2,
+      "text": "Hey, I need a reason to try on my gun. I need a reason."
+    },
+    {
+      "start": 9.0,
+      "end": 19.7,
+      "text": "You're the ass homie?"
+    },
+    {
+      "start": 20.3,
+      "end": 25.8,
+      "text": "But you're still alive"
+    },
+    {
+      "start": 30.1,
+      "end": 38.7,
+      "text": "Could be worse"
+    },
+    {
+      "start": 52.0,
+      "end": 54.0,
+      "text": "Wait, I saw this on Niki 30's family friendly stream"
+    }
+  ]
+}

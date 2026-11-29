@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Hay uno acá"
+    },
+    {
+      "start": 3.1,
+      "end": 12.8,
+      "text": "No se jugar es que no voy a trapear no puedo más no puedo más no puedo más no puedo con los ayones tío me van a hacer"
+    },
+    {
+      "start": 12.8,
+      "end": 19.4,
+      "text": "Lo mismo con el anjate a 5 y no me lo voy a no me lo merezco tío cuando bien que voy andando por la calle con el coche tío no puedo más"
+    },
+    {
+      "start": 21.5,
+      "end": 29.3,
+      "text": "Por Dios una más y gromeo"
+    }
+  ]
+}
