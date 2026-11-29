@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Taking things?"
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Tommy?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "He's the only one who doesn't get tired."
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "He's always got a smile on his face."
+    },
+    {
+      "start": 7.0,
+      "end": 9.4,
+      "text": "Hi, I wish I could be there with you."
+    }
+  ]
+}

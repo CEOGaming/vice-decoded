@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "Ich finde die Dinger voll cool, diese Kölner da immer. Da kommt man voll easy vorbei."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Wie hier, das finde ich super."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Weil die machen uns keinen Schaden. Ist ja so."
+    },
+    {
+      "start": 17.0,
+      "end": 21.5,
+      "text": "Hä? Was war das denn?"
+    },
+    {
+      "start": 21.5,
+      "end": 37.4,
+      "text": "Oh man, Lol."
+    },
+    {
+      "start": 37.4,
+      "end": 42.4,
+      "text": "Aber Chat, warum ist der auf meine Strecke, also auf meine Fahrbahn gefahren?"
+    },
+    {
+      "start": 42.4,
+      "end": 44.4,
+      "text": "Um ich jetzt hier hoch?"
+    },
+    {
+      "start": 44.4,
+      "end": 46.4,
+      "text": "Nein, natürlich nicht."
+    },
+    {
+      "start": 46.4,
+      "end": 48.4,
+      "text": "Oh man."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 5.5,
+      "text": "Okay, I guess... I guess I gotta get you out of here."
+    },
+    {
+      "start": 5.5,
+      "end": 12.3,
+      "text": "That's not good."
+    }
+  ]
+}

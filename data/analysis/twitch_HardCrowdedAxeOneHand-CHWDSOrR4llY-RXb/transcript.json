@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 10.1,
+      "text": "So, tut mir leid, ihr musst kurz wenden, tut mir leid, ihr wartet im Weg, nicht ich."
+    },
+    {
+      "start": 10.1,
+      "end": 16.1,
+      "text": "Oh tut mir leid, ich wollte hier sitzen mit Auto, ich wollte hier sitzen mit Auto."
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Tut mir leid."
+    },
+    {
+      "start": 18.1,
+      "end": 21.1,
+      "text": "Nächste Masse bitte wandersitzen, wenn ich komme, okay?"
+    },
+    {
+      "start": 21.1,
+      "end": 26.1,
+      "text": "Tut mir leid. Deine Frau ist ein bisschen eng zwickt, aber ich fahre daneben, dann ist ihr frei wieder, okay?"
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "text": "Ich komme gleich, nicht schüchtern werden."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 7.7,
+      "text": "Und los jetzt."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "Oh mein Gott, Probleme!"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Ich will ein Backflip."
+    },
+    {
+      "start": 18.5,
+      "end": 22.2,
+      "text": "Ey, was soll das?"
+    },
+    {
+      "start": 22.2,
+      "end": 28.3,
+      "text": "Hat die sich gerade den Kopf an der Brücke kaputtgehauen?"
+    },
+    {
+      "start": 28.3,
+      "end": 37.5,
+      "text": "An diesem Pfeiler?"
+    },
+    {
+      "start": 37.5,
+      "end": 39.5,
+      "text": "Oder an einer Materne oder was das war?"
+    },
+    {
+      "start": 39.5,
+      "end": 42.5,
+      "text": "Junge, Junge, Junge, Junge, Junge."
+    }
+  ]
+}

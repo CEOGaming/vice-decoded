@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Mach kein Boom, Alter!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Noch grad kein Boom gemacht!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Boah, Junge!"
+    },
+    {
+      "start": 6.0,
+      "end": 9.9,
+      "text": "Warum mach kein Boom?"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Ah, Dankwagen, Alter!"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Boom!"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Wollt ihr mich blocken, oder?"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 19.9,
+      "end": 23.2,
+      "text": "Oh, Scheiße!"
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Hat aber lange gedauert, bis da Boom gemacht hat."
+    }
+  ]
+}

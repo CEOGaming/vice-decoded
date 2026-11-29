@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 33.5,
+      "end": 34.5,
+      "text": "What did I..."
+    },
+    {
+      "start": 34.5,
+      "end": 53.7,
+      "text": "Oh ho ho ho!"
+    },
+    {
+      "start": 54.7,
+      "end": 55.7,
+      "text": "I just blew myself up."
+    }
+  ]
+}

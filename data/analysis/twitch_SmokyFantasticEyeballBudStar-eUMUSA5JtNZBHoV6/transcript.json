@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Why the fuck does it spawn me in the front?"
+    },
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "Shite."
+    },
+    {
+      "start": 5.5,
+      "end": 9.5,
+      "text": "Might as well, or am I tweaken?"
+    },
+    {
+      "start": 9.5,
+      "end": 13.1,
+      "text": "Guys, shite."
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "Relationship?"
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "What?"
+    },
+    {
+      "start": 15.1,
+      "end": 18.4,
+      "text": "Fast, I swear I load it down."
+    }
+  ]
+}

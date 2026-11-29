@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "We got the frog, guys."
+    },
+    {
+      "start": 2.3,
+      "end": 5.4,
+      "text": "We're not, oh, we're not stuck."
+    },
+    {
+      "start": 5.4,
+      "end": 6.7,
+      "text": "We got the frog."
+    },
+    {
+      "start": 6.7,
+      "end": 14.7,
+      "text": "Oh, oh, oh, oh, oh, okay, guys."
+    },
+    {
+      "start": 18.4,
+      "end": 33.7,
+      "text": "This is what you guys wanted."
+    },
+    {
+      "start": 33.7,
+      "end": 38.1,
+      "text": "Okay, let me move that for you, sir."
+    },
+    {
+      "start": 38.1,
+      "end": 41.7,
+      "text": "Sorry, I didn't think the train would stop."
+    },
+    {
+      "start": 42.7,
+      "end": 43.5,
+      "text": "Yeah, you're right."
+    },
+    {
+      "start": 45.1,
+      "end": 47.7,
+      "text": "There you go, there you go."
+    }
+  ]
+}

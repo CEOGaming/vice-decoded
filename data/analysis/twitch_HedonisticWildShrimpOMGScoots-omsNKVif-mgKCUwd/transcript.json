@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Oh"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "He's okay"
+    },
+    {
+      "start": 6.5,
+      "end": 11.4,
+      "text": "You're all right. He's not okay"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "He's not okay"
+    },
+    {
+      "start": 18.9,
+      "end": 22.8,
+      "text": "Officer involved hit and run I love you new truck"
+    }
+  ]
+}

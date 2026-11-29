@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We're gonna do that, just..."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "That gets in the way."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Yeah, it sure does."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Almost, almost!"
+    }
+  ]
+}

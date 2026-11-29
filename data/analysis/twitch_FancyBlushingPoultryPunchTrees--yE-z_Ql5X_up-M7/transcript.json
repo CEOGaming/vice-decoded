@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Here goes nothing."
+    },
+    {
+      "start": 2.0,
+      "end": 10.4,
+      "text": "Cheer to all the fried guys out there."
+    },
+    {
+      "start": 10.4,
+      "end": 13.4,
+      "text": "Give it a little wiggle too, like."
+    },
+    {
+      "start": 13.4,
+      "end": 18.4,
+      "text": "Oh, oh, oh."
+    },
+    {
+      "start": 18.4,
+      "end": 25.4,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh."
+    },
+    {
+      "start": 25.4,
+      "end": 29.4,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh."
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "Oh, no."
+    },
+    {
+      "start": 31.4,
+      "end": 33.4,
+      "text": "Whoa."
+    },
+    {
+      "start": 33.4,
+      "end": 36.4,
+      "text": "Just gotta make sure we don't die."
+    },
+    {
+      "start": 36.4,
+      "end": 37.4,
+      "text": "Oh, no."
+    },
+    {
+      "start": 37.4,
+      "end": 39.4,
+      "text": "I'm going to be, I'm going to go to church on the game now."
+    },
+    {
+      "start": 39.4,
+      "end": 40.4,
+      "text": "Can you do that?"
+    }
+  ]
+}

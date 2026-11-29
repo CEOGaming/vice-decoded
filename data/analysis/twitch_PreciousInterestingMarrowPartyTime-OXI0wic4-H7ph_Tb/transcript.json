@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "¡Sí, que sí, pesado!"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "¿Dónde estás?"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "No me lo creo."
+    }
+  ]
+}

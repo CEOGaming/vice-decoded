@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yo nunca tuve plays"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Porque mis padres no se la podían permitir"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Osea tuve Nintendo si whiz"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Pero plays no"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Es mi primera play"
+    },
+    {
+      "start": 11.0,
+      "end": 14.5,
+      "text": "Me hace ilusión"
+    }
+  ]
+}

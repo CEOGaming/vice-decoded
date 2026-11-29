@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "That gets in the way."
+    },
+    {
+      "start": 1.2,
+      "end": 2.2,
+      "text": "Yeah, it sure does."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Almost! Almost!"
+    },
+    {
+      "start": 17.2,
+      "end": 20.7,
+      "text": "The more grievous the crash is, he just spams three different lines after another."
+    },
+    {
+      "start": 22.7,
+      "end": 23.7,
+      "text": "She seemed nice."
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "Okay."
+    },
+    {
+      "start": 29.5,
+      "end": 30.0,
+      "text": "Shit."
+    }
+  ]
+}

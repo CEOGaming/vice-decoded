@@ -3,13 +3,23 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 2.8,
-      "text": "Okay, wie sie das am Traum sagen."
+      "end": 1.0,
+      "text": "Okay."
     },
     {
-      "start": 2.8,
-      "end": 3.8,
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Komm, wir sind hier am Traum."
+    },
+    {
+      "start": 3.0,
+      "end": 6.4,
       "text": "Fuck!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "Haha."
     }
   ]
 }

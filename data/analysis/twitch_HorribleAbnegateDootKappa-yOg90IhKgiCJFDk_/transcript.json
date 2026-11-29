@@ -1,0 +1,65 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 6.0,
+      "text": "Ah, mega!"
+    },
+    {
+      "start": 6.0,
+      "end": 10.0,
+      "text": "Oh, wie cool ist diese Mission gemacht!"
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "Wie cool ist diese Mission gemacht, Ega!"
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "Kommt du's hier, gib Stoff!"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Du hast es!"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Du hast es!"
+    }
+  ]
+}

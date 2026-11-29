@@ -1,0 +1,20 @@
+{
+  "language": "sv",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 10.0,
+      "text": "OOJ!"
+    },
+    {
+      "start": 10.0,
+      "end": 17.7,
+      "text": "Det är väckliga!"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "PAPISTRAIG!"
+    }
+  ]
+}

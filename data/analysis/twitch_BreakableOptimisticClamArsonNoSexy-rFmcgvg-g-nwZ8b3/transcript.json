@@ -1,0 +1,60 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Rennfahrer."
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Rennfahrer."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Komm mal, jetzt ist dir das Fahrrad aufgefahren."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Komm, Musiker."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Ich komm nicht raus!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Dann muss er nicht in mich getausten drücken."
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Du Dreieck."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Du durchs die ganze Zeit Viehreck."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Mit der Tür knallt."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Ja, Leute, da kannst du Motorradfahrrad fahren."
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "Ach so!"
+    }
+  ]
+}

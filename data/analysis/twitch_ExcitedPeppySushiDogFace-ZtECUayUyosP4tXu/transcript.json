@@ -1,0 +1,85 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Komm! Warte doch hin!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Warum?"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Was ist hier los?"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Halt die Fresse!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Nein! Nein!"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Nein!"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 15.0,
+      "end": 18.0,
+      "text": "Wie sagen das irgendjemand in meiner Wohnung?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Nein bitte nicht! Nein!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Nein!"
+    },
+    {
+      "start": 25.2,
+      "end": 31.1,
+      "text": "Wie geht es dir?"
+    },
+    {
+      "start": 31.1,
+      "end": 33.1,
+      "text": "Hey!"
+    },
+    {
+      "start": 33.1,
+      "end": 35.1,
+      "text": "Du gehst zurück!"
+    },
+    {
+      "start": 35.1,
+      "end": 37.1,
+      "text": "Du gehst zurück, du gehst zurück!"
+    },
+    {
+      "start": 37.1,
+      "end": 58.2,
+      "text": "Ich gehe nach diesem Mann!"
+    },
+    {
+      "start": 58.2,
+      "end": 60.2,
+      "text": "Fuckin' Great!"
+    }
+  ]
+}

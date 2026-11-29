@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I don't know."
+    },
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "Green shot saved."
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Wait, hold on."
+    },
+    {
+      "start": 7.5,
+      "end": 11.0,
+      "text": "I'll put the dog first."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Studying. I'm studying."
+    },
+    {
+      "start": 13.0,
+      "end": 25.5,
+      "text": "Oh."
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Ah, good."
+    }
+  ]
+}

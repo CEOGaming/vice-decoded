@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "j'ai ça à l'entraînement"
+    },
+    {
+      "start": 6.0,
+      "end": 16.3,
+      "text": "mais j'ai ça"
+    },
+    {
+      "start": 16.3,
+      "end": 20.9,
+      "text": "il s'est ramassé la gueule quoi"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "il a"
+    }
+  ]
+}

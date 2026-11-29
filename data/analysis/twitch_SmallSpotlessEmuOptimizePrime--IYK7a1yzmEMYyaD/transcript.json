@@ -1,0 +1,20 @@
+{
+  "language": "ko",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 5.7,
+      "text": "와!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.9,
+      "text": "와!"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "와!"
+    }
+  ]
+}

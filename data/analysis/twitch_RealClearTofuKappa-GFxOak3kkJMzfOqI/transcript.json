@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "I like it, where Jason chooses the car"
+    },
+    {
+      "start": 7.2,
+      "end": 11.4,
+      "text": "He wants his car chat he wants this one he's standing here"
+    },
+    {
+      "start": 13.8,
+      "end": 16.4,
+      "text": "Can even he's six foot two is he gonna fit in that?"
+    },
+    {
+      "start": 16.9,
+      "end": 23.1,
+      "text": "Yo, we have to get Jason this car. No, he wants his car. I can't do that. He wants it. Yeah"
+    },
+    {
+      "start": 23.1,
+      "end": 35.9,
+      "text": "We got to let him have it red one get him that car. No, yeah, we're gonna get this guy he deserves it"
+    }
+  ]
+}

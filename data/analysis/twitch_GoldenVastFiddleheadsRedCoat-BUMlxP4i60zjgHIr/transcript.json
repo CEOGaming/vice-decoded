@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "And a shirt and some pants"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "He's kind of fancy went to a party before"
+    },
+    {
+      "start": 6.0,
+      "end": 13.7,
+      "text": "Why no wheelies?"
+    },
+    {
+      "start": 14.3,
+      "end": 17.8,
+      "text": "That's why"
+    },
+    {
+      "start": 23.6,
+      "end": 28.2,
+      "text": "That's why"
+    }
+  ]
+}

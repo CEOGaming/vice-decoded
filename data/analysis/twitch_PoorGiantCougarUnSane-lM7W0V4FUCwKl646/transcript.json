@@ -1,0 +1,20 @@
+{
+  "language": "hu",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 4.7,
+      "text": "Jó van, nyugodj be. Mi a fasz?"
+    },
+    {
+      "start": 15.7,
+      "end": 19.6,
+      "text": "Próbálom lerezni. Próbálok jubra barázni."
+    },
+    {
+      "start": 19.6,
+      "end": 21.6,
+      "text": "Ha, hülye gyere."
+    }
+  ]
+}

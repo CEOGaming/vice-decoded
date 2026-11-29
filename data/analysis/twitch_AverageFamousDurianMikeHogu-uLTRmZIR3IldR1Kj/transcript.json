@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.8,
+      "text": "Mais Jason, il est temps qu'on t'en a voit sur !"
+    },
+    {
+      "start": 6.8,
+      "end": 25.4,
+      "text": "C'est pour me dire que j'avais un gros sera à faire."
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Je devais déposer de l'argent."
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "Donc voilà, j'ai déposé de l'argent."
+    },
+    {
+      "start": 30.4,
+      "end": 32.8,
+      "text": "Ça va ?"
+    },
+    {
+      "start": 32.8,
+      "end": 36.7,
+      "text": "Ça va Jason ?"
+    },
+    {
+      "start": 36.7,
+      "end": 49.4,
+      "text": "Ça va Jason ? Tu vas à Besan ou..."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Was sind das hier? Ach, ein Back. Guck mal, das Schloss hängt hier in der Luft, Alter."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Guck mal, 13 Jahre gebraucht hat das Spiel, Alter."
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "Um sie mir ins Luftarten zu erfinden, oder was?"
+    }
+  ]
+}

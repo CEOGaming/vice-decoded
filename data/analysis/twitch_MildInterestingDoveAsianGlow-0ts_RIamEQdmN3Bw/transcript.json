@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¡Sacay! ¿Qué ha pasado?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "¡Sacay! ¿Qué ha pasado?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "¡En el guau de burlas de los pescadores!"
+    }
+  ]
+}

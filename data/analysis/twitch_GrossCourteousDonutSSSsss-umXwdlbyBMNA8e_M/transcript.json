@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 10.8,
+      "text": "A ver, lo único que te lo puedo comprar puede ser este y ni me gusta, esto es que mierda es, tío."
+    },
+    {
+      "start": 10.8,
+      "end": 24.8,
+      "text": "Ah, esto son las estandas que están todas las pelucarías, ¿sabes?"
+    },
+    {
+      "start": 24.8,
+      "end": 29.2,
+      "text": "Chavales, desde que ya aparezco ahora mismo."
+    },
+    {
+      "start": 29.2,
+      "end": 32.2,
+      "text": "Voy a poner este porque me recuerda a Fermin Trujillo, te lo juro, ¿eh?"
+    },
+    {
+      "start": 32.2,
+      "end": 38.6,
+      "text": "Me voy a poner este porque solo me recuerda a Fermin Trujillo, tío."
+    },
+    {
+      "start": 38.6,
+      "end": 46.5,
+      "text": "Por mi madre, te vaga Chocho, te toca a ti, venga."
+    }
+  ]
+}

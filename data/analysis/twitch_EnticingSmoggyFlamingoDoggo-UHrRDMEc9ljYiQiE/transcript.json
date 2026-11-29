@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.1,
+      "text": "one two three it's leaking alright ready I'm gonna shoot it while driving now"
+    },
+    {
+      "start": 11.1,
+      "end": 17.5,
+      "text": "ready okay now perfect that should light it up yeah it's lighted up alright"
+    },
+    {
+      "start": 17.5,
+      "end": 26.1,
+      "text": "ready we're gonna drive around this guy oh they know get inside the circle"
+    },
+    {
+      "start": 26.1,
+      "end": 46.3,
+      "text": "brother like that oh my god oh my god"
+    }
+  ]
+}

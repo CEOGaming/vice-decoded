@@ -1,0 +1,15 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "O 6 metrów do celu dojedziemy."
+    },
+    {
+      "start": 2.2,
+      "end": 12.8,
+      "text": "Trzeba też przejść też."
+    }
+  ]
+}

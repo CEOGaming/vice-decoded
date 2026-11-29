@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Das ist behindert."
+    },
+    {
+      "start": 3.7,
+      "end": 6.7,
+      "text": "Alter, ist die schnell! Alter, ist die schnell!"
+    },
+    {
+      "start": 6.7,
+      "end": 9.7,
+      "text": "Warum ist die so schnell, Alter?"
+    },
+    {
+      "start": 9.7,
+      "end": 12.7,
+      "text": "Warum brauchst du die nicht, wenn die so schnell damit ist?"
+    },
+    {
+      "start": 12.7,
+      "end": 15.7,
+      "text": "Ey, wenn die selber so schnell laufen kann, was ist los mit dir?"
+    }
+  ]
+}

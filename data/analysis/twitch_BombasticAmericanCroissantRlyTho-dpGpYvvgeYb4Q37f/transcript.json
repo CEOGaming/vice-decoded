@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "I'm gonna sneak up on them. I love spying on people. I love spying on people. Having a good time."
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Do they see me?"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "They see me?"
+    },
+    {
+      "start": 34.7,
+      "end": 36.7,
+      "text": "Ah, we're just warming up."
+    },
+    {
+      "start": 36.7,
+      "end": 39.7,
+      "text": "Yeah, that's right. We're, uh, ecologists."
+    },
+    {
+      "start": 39.7,
+      "end": 41.7,
+      "text": "Wait, they have nice guns."
+    },
+    {
+      "start": 42.7,
+      "end": 44.7,
+      "text": "They have nice guns."
+    },
+    {
+      "start": 44.7,
+      "end": 46.7,
+      "text": "I know what an invasive species is."
+    },
+    {
+      "start": 46.7,
+      "end": 50.7,
+      "text": "Well, we're about to do our part for the ecosystem."
+    },
+    {
+      "start": 50.7,
+      "end": 52.7,
+      "text": "Oh!"
+    }
+  ]
+}

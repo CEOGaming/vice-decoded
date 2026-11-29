@@ -1,0 +1,60 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "na rewolucji"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "odwiedź to"
+    },
+    {
+      "start": 4.0,
+      "end": 11.2,
+      "text": "dobra, tu jest podleatarnia"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "pamiętaj"
+    },
+    {
+      "start": 13.2,
+      "end": 23.1,
+      "text": "najciemniej jest podleatarnią gościu"
+    },
+    {
+      "start": 23.1,
+      "end": 39.6,
+      "text": "czy żarówką"
+    },
+    {
+      "start": 39.6,
+      "end": 52.2,
+      "text": "tak"
+    },
+    {
+      "start": 52.2,
+      "end": 54.2,
+      "text": "tak"
+    },
+    {
+      "start": 54.2,
+      "end": 56.2,
+      "text": "tak"
+    },
+    {
+      "start": 56.2,
+      "end": 58.2,
+      "text": "tak"
+    },
+    {
+      "start": 58.2,
+      "end": 60.2,
+      "text": "żarówką"
+    }
+  ]
+}

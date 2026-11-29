@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "oye de verdad que esta pasando en la radio coño"
+    },
+    {
+      "start": 3.0,
+      "end": 8.0,
+      "text": "hola como pasa a traves de dos coches porque no cabe"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "esa animacion la has visto"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "joder parece que yo juan ya madre mía"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "estoy ya al punto de llegar a ello juan la verdad"
+    },
+    {
+      "start": 14.0,
+      "end": 25.5,
+      "text": "pero parece que he de robarle"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "pero es una señora invarida que no"
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "como le voy a robar eso"
+    }
+  ]
+}

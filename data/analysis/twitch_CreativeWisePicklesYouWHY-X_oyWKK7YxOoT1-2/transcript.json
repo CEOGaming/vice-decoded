@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Come on man, I'm gonna be there in like two seconds."
+    },
+    {
+      "start": 2.4,
+      "end": 4.2,
+      "text": "I should see what I'm seeing before the party,"
+    },
+    {
+      "start": 4.2,
+      "end": 5.0,
+      "text": "don't you worry about that."
+    },
+    {
+      "start": 5.0,
+      "end": 7.1,
+      "text": "Okay, you got my plus three, right?"
+    },
+    {
+      "start": 7.1,
+      "end": 8.8,
+      "text": "Yeah, bro, your boys are hooked up."
+    }
+  ]
+}

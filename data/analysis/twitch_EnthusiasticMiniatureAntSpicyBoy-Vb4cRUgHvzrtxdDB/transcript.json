@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.4,
+      "text": "They look at it. Autonomous security system activated. Please sit back and enjoy the ASS experience"
+    },
+    {
+      "start": 7.4,
+      "end": 9.7,
+      "text": "What law enforcement have been notified?"
+    },
+    {
+      "start": 10.0,
+      "end": 13.9,
+      "text": "Please fasten your seat belt. We proceed to the rendezvous. Whoa, whoa"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Bro, this isn't even a EV bra"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Lock the wheel. I can't get up"
+    }
+  ]
+}

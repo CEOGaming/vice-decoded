@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Come out now"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Yeah"
+    },
+    {
+      "start": 10.3,
+      "end": 11.9,
+      "text": "Okay"
+    },
+    {
+      "start": 11.9,
+      "end": 16.7,
+      "text": "No, no, no, no. Hey listen, you don't have to do that anymore Clive. Hey, it's over"
+    },
+    {
+      "start": 17.5,
+      "end": 24.4,
+      "text": "Stop that you"
+    },
+    {
+      "start": 25.9,
+      "end": 32.8,
+      "text": "Smart"
+    },
+    {
+      "start": 32.8,
+      "end": 37.0,
+      "text": "Dude, I told you. Haha. He's a genius. What's he doing?"
+    },
+    {
+      "start": 39.1,
+      "end": 40.7,
+      "text": "Oh"
+    },
+    {
+      "start": 40.9,
+      "end": 44.1,
+      "text": "Oh, no, he's probably having a little identity crisis"
+    },
+    {
+      "start": 46.0,
+      "end": 51.1,
+      "text": "I don't think I know being free is a big change, but you can do whatever you want now"
+    }
+  ]
+}

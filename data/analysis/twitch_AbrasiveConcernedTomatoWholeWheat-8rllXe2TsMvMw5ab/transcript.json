@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 7.9,
+      "text": "Wait, the make-up looks bad in the daylight."
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Shit, they go back in there."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "Fuck."
+    },
+    {
+      "start": 11.9,
+      "end": 19.1,
+      "text": "Please change it."
+    },
+    {
+      "start": 22.1,
+      "end": 23.1,
+      "text": "What?!"
+    },
+    {
+      "start": 23.1,
+      "end": 28.0,
+      "text": "Jason!"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "What the fuck did he do?!"
+    }
+  ]
+}

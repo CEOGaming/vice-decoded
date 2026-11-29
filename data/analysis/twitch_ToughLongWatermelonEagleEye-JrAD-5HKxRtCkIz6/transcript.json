@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "mais après bon c'est pas trop mon truc quoi"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "c'est pas trop mon truc là les trucs là-bas genre"
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "genre c'est les montagnes"
+    },
+    {
+      "start": 9.5,
+      "end": 14.8,
+      "text": "c'est le genre de truc qu'on va se faire chier dans la campagne et qu'il te fuit pas"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "à tes campagnes"
+    }
+  ]
+}
