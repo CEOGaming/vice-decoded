@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "se lo llevan"
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "que guapo"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "ah esta vivo"
+    },
+    {
+      "start": 7.2,
+      "end": 14.8,
+      "text": "que guapo"
+    }
+  ]
+}
