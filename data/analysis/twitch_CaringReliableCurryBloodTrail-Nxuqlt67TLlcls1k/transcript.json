@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Toma isso, pula pipoquinha, pula pipoquinho"
+    },
+    {
+      "start": 5.0,
+      "end": 11.0,
+      "text": "Pula, pula, pula, pula, vem pra cá, vem pra cá, vem pra cá"
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "Vai, troca logo essa arma, essa bosta, troca logo essa bosta"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Troca logo essa bosta"
+    },
+    {
+      "start": 18.0,
+      "end": 23.0,
+      "text": "Toma, toma, vai tomando, vai tomando"
+    },
+    {
+      "start": 23.0,
+      "end": 28.0,
+      "text": "Ai, que saco, vai tomando e vai se fudendo ao mesmo tempo de tomar uma água"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Toma, toma!"
+    }
+  ]
+}

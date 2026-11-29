@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.7,
+      "end": 17.7,
+      "text": "What was that? That was supposed to be so cool and then it just didn't work. What the hell was that?"
+    },
+    {
+      "start": 17.7,
+      "end": 25.7,
+      "text": "Wait, what? Wait, hold on a second. What just happened? What just happened? I switched to her."
+    },
+    {
+      "start": 25.7,
+      "end": 29.7,
+      "text": "He was supposed to dive into the car."
+    }
+  ]
+}

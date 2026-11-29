@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 20.5,
+      "text": "Ah, god damn it."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "What the fuck just happened?"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Can somebody clip that?"
+    },
+    {
+      "start": 25.5,
+      "end": 28.5,
+      "text": "What on- what just happened?"
+    }
+  ]
+}

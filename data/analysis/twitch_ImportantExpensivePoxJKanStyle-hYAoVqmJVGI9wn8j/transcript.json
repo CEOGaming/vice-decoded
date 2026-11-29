@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "¿Está bien? ¿Está bien ahí?"
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "¡Vuelve!"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "¡Vuelve!"
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "¡Vuelve!"
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "¡Vuelve!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "¡Vuelve!"
+    }
+  ]
+}

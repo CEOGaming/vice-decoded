@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Eu me desculpe, eu me desculpe!"
+    },
+    {
+      "start": 2.6,
+      "end": 9.3,
+      "text": "Eu me desculpe, eu me desculpe!"
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Você está bem?"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Sim, eu estou bem."
+    },
+    {
+      "start": 12.3,
+      "end": 23.7,
+      "text": "Vamos pegar a sua bagaça, vamos pegar o futebol."
+    },
+    {
+      "start": 23.7,
+      "end": 26.7,
+      "text": "Se for por aí, vamos lá, porque não vamos lá."
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "Ouvir, ganha de tudo!"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "É bom, é bom."
+    }
+  ]
+}
