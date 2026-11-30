@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Nice hot dog where"
+    },
+    {
+      "start": 4.4,
+      "end": 10.2,
+      "text": "Damn that was sick"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Both legs"
+    },
+    {
+      "start": 14.2,
+      "end": 16.9,
+      "text": "There's the cops you think they'll recognize me. Oh"
+    },
+    {
+      "start": 18.5,
+      "end": 24.4,
+      "text": "My clothes my clothes are still fucked up. Maybe I should go get a haircut or some shit"
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "Thank you"
+    }
+  ]
+}

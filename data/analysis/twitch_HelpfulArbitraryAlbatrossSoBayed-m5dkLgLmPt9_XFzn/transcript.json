@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Hey, so yeah, y'all chop it up, all right?"
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Hey, gimme condoms, gimme condoms."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "You already know I need a ex-"
+    }
+  ]
+}

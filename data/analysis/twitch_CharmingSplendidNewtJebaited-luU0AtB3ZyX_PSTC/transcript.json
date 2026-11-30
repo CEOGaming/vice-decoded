@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.7,
+      "text": "What the fuck with that cinnamon toast pop tart?"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "Let me take a bite."
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "I'll take that down too."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "I don't care."
+    },
+    {
+      "start": 9.7,
+      "end": 11.4,
+      "text": "I'm sorry."
+    },
+    {
+      "start": 11.4,
+      "end": 13.0,
+      "text": "Can I use this machine next?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.5,
+      "text": "Don't wipe it down when you're done."
+    }
+  ]
+}

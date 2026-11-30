@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Mama, you're not moving."
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "Hey girl!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "And no."
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "You?"
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "No."
+    },
+    {
+      "start": 10.4,
+      "end": 11.4,
+      "text": "What?"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Oops."
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "I thought you were somebody else."
+    },
+    {
+      "start": 13.4,
+      "end": 18.8,
+      "text": "Are you deaf or just stupid?"
+    },
+    {
+      "start": 18.8,
+      "end": 24.2,
+      "text": "What the fuck are you doing?"
+    }
+  ]
+}

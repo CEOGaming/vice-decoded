@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Did I miss the mission?"
+    },
+    {
+      "start": 2.8,
+      "end": 8.0,
+      "text": "Yes, so last time we did save Donnie after I let him get killed, I should say."
+    },
+    {
+      "start": 8.0,
+      "end": 10.1,
+      "text": "Excuse me guys, coming through, squeezing through."
+    },
+    {
+      "start": 10.1,
+      "end": 18.7,
+      "text": "Excuse me, coming through."
+    },
+    {
+      "start": 18.7,
+      "end": 20.1,
+      "text": "Is that plane crashing?"
+    }
+  ]
+}

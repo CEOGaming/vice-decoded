@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.8,
+      "text": "y salgo. Bueno, está bien. Ahora sí lo voy a hacer bien. Ahora sí lo voy a hacer bien."
+    },
+    {
+      "start": 7.8,
+      "end": 19.0,
+      "text": "No, no llama a la policía, no llama a la policía. No, no se lo alancé a Lucía."
+    },
+    {
+      "start": 19.0,
+      "end": 29.5,
+      "text": "Márcalo. Ya. ¿Ve? Ahora él ya no va a llamar a la policía. Ah, no, sigue vivo,"
+    },
+    {
+      "start": 29.5,
+      "end": 30.0,
+      "text": "pero no lo llama."
+    }
+  ]
+}

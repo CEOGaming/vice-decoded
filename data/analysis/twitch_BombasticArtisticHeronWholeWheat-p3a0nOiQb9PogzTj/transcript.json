@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 5.9,
+      "text": "Vamos, vamos a cambiar de carro, pero Jason que diablo hace para rodear la puerta."
+    },
+    {
+      "start": 12.2,
+      "end": 16.2,
+      "text": "No, perdóname, perdón, perdón."
+    },
+    {
+      "start": 16.2,
+      "end": 20.2,
+      "text": "¿Qué piensas que ya te había montado y iba a salir como en verdiza?"
+    },
+    {
+      "start": 21.2,
+      "end": 26.2,
+      "text": "Perdón, perdón, perdón, perdón, perdón, perdón, perdóname, perdóname, perdóname, perdóname."
+    }
+  ]
+}

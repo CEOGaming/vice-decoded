@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.6,
+      "text": "You can you play the song"
+    },
+    {
+      "start": 2.6,
+      "end": 13.0,
+      "text": "What song I just posted it's the song from the video everyone. Oh, right. Yeah"
+    },
+    {
+      "start": 13.7,
+      "end": 34.2,
+      "text": "And it's Kevin McLeod so you know you're fine game of the year, dude"
+    },
+    {
+      "start": 34.7,
+      "end": 36.7,
+      "text": "Game of the year, baby"
+    }
+  ]
+}

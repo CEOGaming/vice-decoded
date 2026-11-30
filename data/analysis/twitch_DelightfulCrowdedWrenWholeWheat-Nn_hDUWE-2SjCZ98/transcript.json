@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 17.1,
+      "text": "I shot my mom. Oh my god. Oh my god. I want to hear about it. I want to hear about it"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Fuck dude. Do I get to reach?"
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "Wait, what?"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "How the fuck are you alive?"
+    },
+    {
+      "start": 26.3,
+      "end": 30.0,
+      "text": "Mommy are you okay? Yeah. No. Yeah. I should have forgot about this"
+    }
+  ]
+}

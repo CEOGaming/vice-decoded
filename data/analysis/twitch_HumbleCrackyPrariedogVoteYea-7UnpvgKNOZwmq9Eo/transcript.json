@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 10.3,
+      "end": 14.3,
+      "text": "Merci le coin, merci ton taux de diesel, merci tes copains, ouin, calmez-vous !"
+    },
+    {
+      "start": 15.3,
+      "end": 16.3,
+      "text": "Mais non !"
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Ah ouais ? On est à combien ?"
+    },
+    {
+      "start": 19.3,
+      "end": 21.8,
+      "text": "Putain..."
+    }
+  ]
+}

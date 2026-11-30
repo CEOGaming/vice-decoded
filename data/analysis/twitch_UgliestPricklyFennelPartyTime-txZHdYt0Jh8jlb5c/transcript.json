@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 8.1,
+      "text": "Also just a vibe of everything I tried to squeeze through we're dead"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "We're not dead, but we should be dead"
+    },
+    {
+      "start": 11.3,
+      "end": 26.3,
+      "text": "Try to squeeze through that"
+    },
+    {
+      "start": 26.3,
+      "end": 30.3,
+      "text": "I'll be okay. I'll be okay"
+    },
+    {
+      "start": 37.1,
+      "end": 39.1,
+      "text": "They'll be fine"
+    }
+  ]
+}

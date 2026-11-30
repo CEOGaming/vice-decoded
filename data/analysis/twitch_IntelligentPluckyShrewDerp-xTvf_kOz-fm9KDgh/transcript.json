@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.5,
+      "text": "Hey, drop it. Drop the..."
+    },
+    {
+      "start": 3.6,
+      "end": 4.3,
+      "text": "¡Otra!"
+    },
+    {
+      "start": 4.8,
+      "end": 8.7,
+      "text": "Ah, no. Oh, no. Suy de verdad."
+    },
+    {
+      "start": 8.7,
+      "end": 10.5,
+      "text": "Mano quería jugar polpo."
+    },
+    {
+      "start": 10.5,
+      "end": 15.8,
+      "text": "¡Otra!"
+    },
+    {
+      "start": 16.4,
+      "end": 29.3,
+      "text": "¡Otra, lo malo! ¡Otra, lo malo!"
+    },
+    {
+      "start": 29.3,
+      "end": 31.3,
+      "text": "¡Quedaaaaa!"
+    }
+  ]
+}

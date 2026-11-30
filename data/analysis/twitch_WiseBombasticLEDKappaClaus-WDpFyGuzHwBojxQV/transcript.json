@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "¡Ah!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Vale."
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "¿Por qué es cuesta tanto? Porque está mojado, está húmedo."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "¡Ah!"
+    }
+  ]
+}

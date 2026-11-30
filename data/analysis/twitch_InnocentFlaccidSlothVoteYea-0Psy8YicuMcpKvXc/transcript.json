@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.7,
+      "text": "right? Just look at all the natural light. You can always board up the windows if you want more privacy."
+    },
+    {
+      "start": 7.4,
+      "end": 10.4,
+      "text": "Wow, let's go see this. Bye. Exactly."
+    },
+    {
+      "start": 14.4,
+      "end": 16.8,
+      "text": "This is something I want to talk about."
+    },
+    {
+      "start": 16.8,
+      "end": 22.7,
+      "text": "You know, think of this after a busy day at work. You get the time of solitude, you know,"
+    },
+    {
+      "start": 22.7,
+      "end": 29.2,
+      "text": "a big man like yourself on demand, 27. You can close the door, run a bubble bath,"
+    }
+  ]
+}

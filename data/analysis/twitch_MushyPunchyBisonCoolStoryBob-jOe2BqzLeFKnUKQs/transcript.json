@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "My casualties were pretty bad"
+    },
+    {
+      "start": 4.4,
+      "end": 7.4,
+      "text": "Actually, no, it's that hard it which is good"
+    },
+    {
+      "start": 14.8,
+      "end": 28.6,
+      "text": "No"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Okay, wait wait wait wait wait"
+    }
+  ]
+}

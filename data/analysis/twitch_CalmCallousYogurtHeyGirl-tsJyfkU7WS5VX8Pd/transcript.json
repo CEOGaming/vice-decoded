@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "It has their own kind of alert that is overlapping."
+    },
+    {
+      "start": 4.8,
+      "end": 6.9,
+      "text": "Thank you, Dada."
+    },
+    {
+      "start": 6.9,
+      "end": 7.7,
+      "text": "Dada has scanned."
+    },
+    {
+      "start": 7.7,
+      "end": 9.0,
+      "text": "Oh my god, Dada from Star Trek."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "I love you on that show."
+    },
+    {
+      "start": 10.0,
+      "end": 13.2,
+      "text": "You're like my favorite character."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "That's amazing."
+    },
+    {
+      "start": 15.2,
+      "end": 16.6,
+      "text": "Yeah, yeah, it's a very fancy old-"
+    }
+  ]
+}

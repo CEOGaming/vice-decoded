@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.4,
+      "text": "I'm sorry Dominic Toretto. I have failed you. I"
+    },
+    {
+      "start": 5.9,
+      "end": 18.4,
+      "text": "Have failed you. I'm sorry. Are you okay? We got an evil point for that. I didn't kill him. I just kicked him"
+    },
+    {
+      "start": 18.4,
+      "end": 22.9,
+      "text": "Why are we getting evil points? That's kind of crazy. I just kicked him"
+    },
+    {
+      "start": 24.5,
+      "end": 27.8,
+      "text": "You guys don't ever just give your friends a friendly kick in the face like"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "That shouldn't be evil points"
+    }
+  ]
+}

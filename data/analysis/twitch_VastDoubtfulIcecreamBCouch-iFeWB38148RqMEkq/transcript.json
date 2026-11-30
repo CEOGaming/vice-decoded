@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Okay, I'm getting warm"
+    },
+    {
+      "start": 3.0,
+      "end": 14.5,
+      "text": "I'm getting warm. Is there an airplane attached to this? Is this a real door fucking shit? I need an airplane"
+    },
+    {
+      "start": 15.2,
+      "end": 34.0,
+      "text": "This better be attached to a plane"
+    },
+    {
+      "start": 34.7,
+      "end": 38.8,
+      "text": "it is"
+    },
+    {
+      "start": 39.8,
+      "end": 41.8,
+      "text": "Oh"
+    },
+    {
+      "start": 41.8,
+      "end": 43.8,
+      "text": "Crew only"
+    }
+  ]
+}

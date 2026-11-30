@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We're finding this group. Got it?"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "The dog, they got frickin..."
+    },
+    {
+      "start": 7.4,
+      "end": 12.7,
+      "text": "EMS are on their way back."
+    }
+  ]
+}

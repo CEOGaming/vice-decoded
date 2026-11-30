@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "su repartidora de amazon"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "hola que tal"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "ahi va eso"
+    },
+    {
+      "start": 31.0,
+      "end": 33.0,
+      "text": "venga ahi te queda el chaval"
+    },
+    {
+      "start": 34.0,
+      "end": 37.0,
+      "text": "y pues"
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "text": "eww, that was sick"
+    },
+    {
+      "start": 57.2,
+      "end": 59.2,
+      "text": "a de ver a de ver a de ver a de ver a de ver"
+    },
+    {
+      "start": 59.2,
+      "end": 60.2,
+      "text": "a de ver a de ver"
+    }
+  ]
+}

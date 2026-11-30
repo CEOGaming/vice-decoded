@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Mano, Matías está muerto, dice."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¿Ah? ¿Quién dijo?"
+    },
+    {
+      "start": 4.0,
+      "end": 9.3,
+      "text": "¿Dónde dijeron el sub-boopiter?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Así dijo Jason. ¿En qué momento?"
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "¿Ahorita?"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Habla, habla, no leí, mano puta madre."
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "¿Qué pasó? ¿Qué dijeron?"
+    },
+    {
+      "start": 26.3,
+      "end": 30.3,
+      "text": "Dijeron porque probablemente este muerto, pero no se sabe."
+    }
+  ]
+}

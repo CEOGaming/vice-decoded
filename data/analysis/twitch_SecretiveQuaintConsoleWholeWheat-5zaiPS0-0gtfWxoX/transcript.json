@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.3,
+      "text": "Oh, that's a cop!"
+    },
+    {
+      "start": 1.3,
+      "end": 6.9,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 6.9,
+      "end": 8.7,
+      "text": "The nitrous failed me."
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Oh, I've got a flat vehicle!"
+    }
+  ]
+}

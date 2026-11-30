@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "What is this?"
+    },
+    {
+      "start": 4.3,
+      "end": 7.3,
+      "text": "Oh fuck! Oh fuck! I'm gonna get carsick!"
+    },
+    {
+      "start": 7.3,
+      "end": 10.3,
+      "text": "Slow down! Slow down! I'm getting carsick!"
+    }
+  ]
+}

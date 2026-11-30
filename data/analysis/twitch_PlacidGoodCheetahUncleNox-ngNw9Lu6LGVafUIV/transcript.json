@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 30.5,
+      "end": 32.1,
+      "text": "Wow, what a bang, Billy."
+    },
+    {
+      "start": 32.1,
+      "end": 41.3,
+      "text": "Wow, what a bang, Billy."
+    },
+    {
+      "start": 41.3,
+      "end": 42.9,
+      "text": "I'll take all your fuckin' bullets."
+    }
+  ]
+}
