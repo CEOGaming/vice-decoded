@@ -20,7 +20,7 @@
     {
       "original": true,
       "start": 13.0,
-      "end": 30.0,
+      "end": 23,
       "focus": 0.5,
       "subs": [
         [
@@ -37,7 +37,7 @@
         ],
         [
           22.7,
-          29.7,
+          23,
           "Yo, die ist richtig geflogen!",
           "JEREMY"
         ]
