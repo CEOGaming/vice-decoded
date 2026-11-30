@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 8.2,
+      "text": "uh oh yes come hello is anyone in here"
+    },
+    {
+      "start": 8.2,
+      "end": 13.5,
+      "text": "hello who are you my name is calum"
+    },
+    {
+      "start": 13.9,
+      "end": 18.1,
+      "text": "my name is ekman i take your balls"
+    }
+  ]
+}

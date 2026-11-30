@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.8,
+      "text": "Let me check your phone. Let me check your phone. Let me check your phone"
+    },
+    {
+      "start": 6.7,
+      "end": 8.1,
+      "text": "Jason"
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "Jason give me your phone"
+    },
+    {
+      "start": 10.3,
+      "end": 15.7,
+      "text": "Jason give me your phone Jason. Okay. That's that's strike one that strike one"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "That strike one"
+    }
+  ]
+}

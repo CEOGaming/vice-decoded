@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.8,
+      "text": "Take photo for Brett, who the fuck is Brett?"
+    },
+    {
+      "start": 13.8,
+      "end": 15.4,
+      "text": "Are you gonna take a picture?"
+    },
+    {
+      "start": 15.4,
+      "end": 21.0,
+      "text": "Oh, is that my buddy, the hunting buddy?"
+    },
+    {
+      "start": 21.0,
+      "end": 24.3,
+      "text": "Oh shit, are you a girl?"
+    },
+    {
+      "start": 31.5,
+      "end": 41.0,
+      "text": "Are you fine? You're like so cutie pie."
+    },
+    {
+      "start": 41.0,
+      "end": 44.0,
+      "text": "Alright, Brett. Oh my god, let's see it."
+    }
+  ]
+}

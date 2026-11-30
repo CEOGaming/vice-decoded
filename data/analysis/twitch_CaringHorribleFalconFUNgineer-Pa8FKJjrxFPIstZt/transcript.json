@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "What?"
+    },
+    {
+      "start": 2.5,
+      "end": 6.5,
+      "text": "No, the fucking retard crashed into my car for no reason at all."
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Move. Oh!"
+    }
+  ]
+}

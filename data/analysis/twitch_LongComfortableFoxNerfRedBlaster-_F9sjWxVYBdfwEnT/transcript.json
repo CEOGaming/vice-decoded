@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "text": "beep beep beep"
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "alright please please thank you"
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "alright we might be good now"
+    },
+    {
+      "start": 16.8,
+      "end": 18.4,
+      "text": "I'm so sorry"
+    },
+    {
+      "start": 18.4,
+      "end": 29.9,
+      "text": "oh shit I've done so many times this scooter always comes down I'm so sorry back my"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "On est habitués. Oh mon dieu, si c'est à moi."
+    },
+    {
+      "start": 11.3,
+      "end": 17.0,
+      "text": "Putain, on s'éclate."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Ah ouais, elle est bien la voiture en fait."
+    },
+    {
+      "start": 19.0,
+      "end": 23.8,
+      "text": "Elle est très bien cette voiture."
+    },
+    {
+      "start": 23.8,
+      "end": 32.0,
+      "text": "Zone 30, bien sûr."
+    },
+    {
+      "start": 32.0,
+      "end": 46.7,
+      "text": "Pas mal cette vue."
+    },
+    {
+      "start": 46.7,
+      "end": 48.7,
+      "text": "Non mais là, c'est foutu."
+    }
+  ]
+}

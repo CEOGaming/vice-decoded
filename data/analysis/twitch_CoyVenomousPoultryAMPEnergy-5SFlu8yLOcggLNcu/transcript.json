@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "oh putain"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "oh ouais je suis prêt les gars"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "ça le bat t'en va"
+    },
+    {
+      "start": 16.1,
+      "end": 21.9,
+      "text": "sauvé tue tue tue tue tue"
+    },
+    {
+      "start": 21.9,
+      "end": 25.8,
+      "text": "qu'est ce qu'il fait ?"
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "tiens tiens tiens tiens"
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "espèce de chien va"
+    },
+    {
+      "start": 29.8,
+      "end": 31.8,
+      "text": "sauvé sauvé encore sauvé"
+    },
+    {
+      "start": 31.8,
+      "end": 35.7,
+      "text": "oh putain je m'apprends les gars"
+    },
+    {
+      "start": 35.7,
+      "end": 37.7,
+      "text": "ok ok ouais ouais"
+    },
+    {
+      "start": 37.7,
+      "end": 39.7,
+      "text": "c'est ou c'est ou"
+    }
+  ]
+}

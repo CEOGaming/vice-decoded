@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Ok ok"
+    },
+    {
+      "start": 2.4,
+      "end": 11.9,
+      "text": "Ok c'est bon les gars c'est bon c'est bon ok ok let's go let's go let's go les gars let's go"
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "GG mec"
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Merci les gars merci les gars merci merci"
+    },
+    {
+      "start": 18.8,
+      "end": 23.1,
+      "text": "C'est ciao le gars c'est ciao c'est ciao les queffes je les ai éteints les gars"
+    },
+    {
+      "start": 24.5,
+      "end": 27.0,
+      "text": "Je les ai éteints je les ai éteints les mecs"
+    },
+    {
+      "start": 28.0,
+      "end": 34.0,
+      "text": "Bah alors vous entendons maintenant on vous entend moins dans le live on vous entend moins à noir ça y est"
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "text": "Merde faut que je dise"
+    },
+    {
+      "start": 39.0,
+      "end": 40.0,
+      "text": "Ok ok"
+    }
+  ]
+}

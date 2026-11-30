@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.8,
+      "text": "Well, I can't see my neck on that one."
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "text": "Wait."
+    },
+    {
+      "start": 4.8,
+      "end": 22.9,
+      "text": "I don't see the road there."
+    },
+    {
+      "start": 22.9,
+      "end": 25.4,
+      "text": "The eggs are celebrating."
+    },
+    {
+      "start": 25.4,
+      "end": 29.4,
+      "text": "They can't afford to put snacks now."
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "I'm sorry!"
+    },
+    {
+      "start": 30.4,
+      "end": 31.4,
+      "text": "Having fun?"
+    },
+    {
+      "start": 31.4,
+      "end": 32.4,
+      "text": "Having fun?"
+    },
+    {
+      "start": 32.4,
+      "end": 34.4,
+      "text": "I'm trying to understand what should I..."
+    },
+    {
+      "start": 34.4,
+      "end": 35.4,
+      "text": "Fuck!"
+    }
+  ]
+}

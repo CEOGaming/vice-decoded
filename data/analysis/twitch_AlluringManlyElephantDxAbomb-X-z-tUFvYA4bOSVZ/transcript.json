@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Look at me! I'm a NET!"
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "That's a good pair of them."
+    }
+  ]
+}

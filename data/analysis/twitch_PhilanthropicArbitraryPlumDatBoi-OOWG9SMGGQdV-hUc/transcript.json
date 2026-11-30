@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 5.6,
+      "text": "OH PUTAIN SISSE DEPUTAIN"
+    },
+    {
+      "start": 7.0,
+      "end": 8.6,
+      "text": "Oh il m'a fait tellement peur"
+    },
+    {
+      "start": 12.5,
+      "end": 15.4,
+      "text": "Oh putain il m'a fait tellement peur"
+    },
+    {
+      "start": 18.4,
+      "end": 20.7,
+      "text": "Oh putain je l'avais tellement pas vu"
+    },
+    {
+      "start": 22.5,
+      "end": 23.7,
+      "text": "Je l'ai fa..."
+    }
+  ]
+}

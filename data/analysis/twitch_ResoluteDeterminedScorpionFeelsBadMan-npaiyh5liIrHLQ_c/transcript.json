@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "My darling, it is too much"
+    },
+    {
+      "start": 4.0,
+      "end": 11.0,
+      "text": "Are you admiring it? Isn't that delicious my god? I was actually hammering it"
+    },
+    {
+      "start": 11.5,
+      "end": 15.6,
+      "text": "Wait, oh my god. Can we have a sir? Yes? I'll"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "One moment my dear"
+    }
+  ]
+}

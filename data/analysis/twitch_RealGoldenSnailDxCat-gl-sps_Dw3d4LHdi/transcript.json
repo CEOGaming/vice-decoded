@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 19.3,
+      "text": "Ah, das Ding!"
+    },
+    {
+      "start": 19.3,
+      "end": 20.3,
+      "text": "Jason, bitte!"
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "Hey!"
+    }
+  ]
+}

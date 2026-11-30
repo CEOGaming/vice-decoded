@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Je vais pas la lâcher, merde."
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Étreindre ? Vas-y j'ai envie de t'étreindre !"
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Oh putain, oh putain j'ai peur, j'ai peur."
+    },
+    {
+      "start": 12.9,
+      "end": 22.8,
+      "text": "Ah yes, c'est passé."
+    }
+  ]
+}

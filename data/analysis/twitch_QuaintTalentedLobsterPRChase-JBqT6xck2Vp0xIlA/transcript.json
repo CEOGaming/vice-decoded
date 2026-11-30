@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Wait, someone walking there?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh, what the heck?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "This is a walking trail!"
+    },
+    {
+      "start": 6.0,
+      "end": 15.1,
+      "text": "I lost control."
+    },
+    {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "You want-"
+    }
+  ]
+}

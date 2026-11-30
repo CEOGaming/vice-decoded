@@ -1,0 +1,65 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Tää oli ihan hyvä oloinen prätkä."
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Can we sell itse?"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "Tästä me käy rekisterevästä tää prätkä meille."
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "Onko hän meillä vielä paikkaa?"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Käy vain rekisterevästä tää meidän nimiinissa."
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Oi, mittu!"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Heppa!"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Oh, kaikki on vielä hyvin!"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Kaikki on vielä hyvin!"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Ei käynyt pahastikkaa."
+    },
+    {
+      "start": 20.4,
+      "end": 25.9,
+      "text": "Pikkusen vaan lennettiin tota äkijä alas,"
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "mutta sehän ei ollut ongelmaa."
+    }
+  ]
+}

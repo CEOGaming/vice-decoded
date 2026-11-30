@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "What are you doing here?"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "For real, you need to go!"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "That's a bunny!"
+    },
+    {
+      "start": 11.9,
+      "end": 15.8,
+      "text": "That's a dog!"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "No! It's a bunny!"
+    },
+    {
+      "start": 19.8,
+      "end": 34.3,
+      "text": "Fuck!"
+    },
+    {
+      "start": 34.3,
+      "end": 37.3,
+      "text": "Okay, well you enjoy the cop, cause I'm out of here."
+    },
+    {
+      "start": 37.3,
+      "end": 39.3,
+      "text": "Don't do this!"
+    },
+    {
+      "start": 39.3,
+      "end": 41.3,
+      "text": "Oh, what the hell?"
+    },
+    {
+      "start": 41.3,
+      "end": 51.4,
+      "text": "God damn it!"
+    },
+    {
+      "start": 51.4,
+      "end": 56.4,
+      "text": "Part of the family I am!"
+    },
+    {
+      "start": 56.4,
+      "end": 58.4,
+      "text": "Oh fuck!"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 4.0,
+      "text": "No kai, siitä voi hyvätä, joo, siitä vaan!"
+    },
+    {
+      "start": 4.0,
+      "end": 20.0,
+      "text": "Hittuanko se sinne paljuun tippu?"
+    },
+    {
+      "start": 20.0,
+      "end": 28.9,
+      "text": "Ei jumaa, lavii, eheheheheh, hiih, hiih, hiih, hiih, hiih, hiih, hiih, hiih, hiih, hiih, hiih!"
+    },
+    {
+      "start": 28.9,
+      "end": 37.9,
+      "text": "Mikää, mikä tuuri taas, että se tippuu tolle?"
+    },
+    {
+      "start": 37.9,
+      "end": 39.9,
+      "text": "Ei, helekkarii!"
+    }
+  ]
+}

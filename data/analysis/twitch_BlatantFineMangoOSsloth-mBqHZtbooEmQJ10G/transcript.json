@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.1,
+      "text": "I have to get out of here!"
+    },
+    {
+      "start": 9.1,
+      "end": 33.6,
+      "text": "Who put that car there?"
+    }
+  ]
+}

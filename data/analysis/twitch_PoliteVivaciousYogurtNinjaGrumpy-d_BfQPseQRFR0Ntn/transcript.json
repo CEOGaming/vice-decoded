@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.5,
+      "text": "I'll take care of you, man."
+    },
+    {
+      "start": 2.5,
+      "end": 3.0,
+      "text": "No!"
+    },
+    {
+      "start": 3.0,
+      "end": 3.5,
+      "text": "That's an option."
+    },
+    {
+      "start": 3.5,
+      "end": 4.0,
+      "text": "Sorry, honey."
+    },
+    {
+      "start": 4.0,
+      "end": 4.5,
+      "text": "Good."
+    },
+    {
+      "start": 4.5,
+      "end": 5.2,
+      "text": "They'll respect that."
+    },
+    {
+      "start": 5.2,
+      "end": 7.0,
+      "text": "I said no!"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "I said no!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.5,
+      "text": "Let's try!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "That's a goddamn shamro."
+    },
+    {
+      "start": 2.3,
+      "end": 8.5,
+      "text": "Lock-in, perfect driving activated."
+    },
+    {
+      "start": 8.5,
+      "end": 10.0,
+      "text": "Oh, almost, almost."
+    }
+  ]
+}

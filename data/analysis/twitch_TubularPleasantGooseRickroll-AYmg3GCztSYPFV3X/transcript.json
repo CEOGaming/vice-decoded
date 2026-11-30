@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.0,
+      "end": 14.2,
+      "text": "Ah, I think we're going to pick her up."
+    },
+    {
+      "start": 14.2,
+      "end": 35.9,
+      "text": "I really thought she was going to come swimming."
+    },
+    {
+      "start": 35.9,
+      "end": 38.1,
+      "text": "Yo, there's crocs in there, man."
+    },
+    {
+      "start": 38.1,
+      "end": 39.5,
+      "text": "There's crocs in there."
+    },
+    {
+      "start": 39.5,
+      "end": 43.4,
+      "text": "Holy, holy, girl."
+    },
+    {
+      "start": 43.4,
+      "end": 46.8,
+      "text": "And people say she don't treat you so nice."
+    },
+    {
+      "start": 46.8,
+      "end": 50.1,
+      "text": "They think she should."
+    },
+    {
+      "start": 50.1,
+      "end": 53.4,
+      "text": "Oh my God, it's like the worst outfit, too."
+    },
+    {
+      "start": 53.4,
+      "end": 59.2,
+      "text": "That is the widest fit I've got for her."
+    },
+    {
+      "start": 59.2,
+      "end": 60.2,
+      "text": "That's your time."
+    }
+  ]
+}

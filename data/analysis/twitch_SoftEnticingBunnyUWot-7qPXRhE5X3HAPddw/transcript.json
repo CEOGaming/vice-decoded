@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Oh, you better wrap this shit up, bro."
+    },
+    {
+      "start": 3.0,
+      "end": 8.0,
+      "text": "Hurry up! It's almost my turn. I want it!"
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "That's great. Sell the anticipation, Samantha."
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "Okay, camera one, can you push in tighter, please?"
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "text": "Thanks, yeah, I'm ready."
+    },
+    {
+      "start": 19.0,
+      "end": 27.0,
+      "text": "Brother, I just bring you food and you dump trucks in the sky."
+    },
+    {
+      "start": 27.0,
+      "end": 31.0,
+      "text": "Just enjoy your food."
+    },
+    {
+      "start": 31.0,
+      "end": 37.0,
+      "text": "I promise it's part of the storyline."
+    }
+  ]
+}

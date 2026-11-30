@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "I saw this on a family-friendly stream recently."
+    },
+    {
+      "start": 6.4,
+      "end": 23.4,
+      "text": "Starts for what?"
+    }
+  ]
+}

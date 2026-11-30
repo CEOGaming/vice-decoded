@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.2,
+      "text": "Mais Jason il est trop nul à la bagarre qu'on paraît à Lucian."
+    },
+    {
+      "start": 3.9,
+      "end": 5.5,
+      "text": "Je le dis."
+    },
+    {
+      "start": 5.5,
+      "end": 8.3,
+      "text": "Lucian est mille fois mieux à la bagarre que Jason."
+    },
+    {
+      "start": 9.0,
+      "end": 11.7,
+      "text": "Mais attends, mais c'est une cinématique, je peux rien faire là."
+    },
+    {
+      "start": 12.0,
+      "end": 17.9,
+      "text": "Il se prend pour Hulk ou quoi, ne pas bouger quand je lui mets des cons."
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Mais Jason est trop nul à la bagarre, je suis choqué."
+    },
+    {
+      "start": 21.6,
+      "end": 33.9,
+      "text": "Mais regarde, mais attends, mais je peux rien faire ou quoi ?"
+    },
+    {
+      "start": 34.7,
+      "end": 36.7,
+      "text": "Mais Jason est trop nul à la bagarre."
+    },
+    {
+      "start": 40.3,
+      "end": 43.2,
+      "text": "Jason est trop nul, j'ai jamais vu quelqu'un aussi nul à la bagarre."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.9,
+      "text": "C'est une cramée d'ouvre !"
+    },
+    {
+      "start": 4.9,
+      "end": 12.2,
+      "text": "C'est clair, il sera pas juste du bord d'ouvre !"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Ah putain !"
+    },
+    {
+      "start": 23.1,
+      "end": 25.1,
+      "text": "Oh Jason !"
+    },
+    {
+      "start": 25.1,
+      "end": 26.1,
+      "text": "Oh !"
+    },
+    {
+      "start": 26.1,
+      "end": 39.0,
+      "text": "Oh ! Tu es si fort Jason !"
+    }
+  ]
+}

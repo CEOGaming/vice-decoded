@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "This is the Tower of the Streets!"
+    },
+    {
+      "start": 2.7,
+      "end": 12.6,
+      "text": "Are you dead?"
+    },
+    {
+      "start": 12.6,
+      "end": 17.3,
+      "text": "Save her!"
+    },
+    {
+      "start": 17.3,
+      "end": 18.3,
+      "text": "Cigarettes!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "And then I would take this."
+    }
+  ]
+}

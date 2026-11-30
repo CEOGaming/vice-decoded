@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Are you good?"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Uh..."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "It's a bug!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Oh my god, she ate a bug!"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Fucking bug went down my throat!"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "I hate this!"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "I'm gonna close my mouth!"
+    },
+    {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Oh thanks!"
+    },
+    {
+      "start": 20.6,
+      "end": 21.6,
+      "text": "Dick..."
+    },
+    {
+      "start": 22.6,
+      "end": 23.6,
+      "text": "Wait, they're so cute!"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "What the fuck is the cutest she ever-"
+    }
+  ]
+}

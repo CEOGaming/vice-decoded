@@ -1,0 +1,85 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Qu'est-ce qui s'est passé ?"
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Elle est pas loin."
+    },
+    {
+      "start": 11.3,
+      "end": 12.8,
+      "text": "Tu vas être là-bas dans une minute."
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "Hey !"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Ok, tu dois arrêter le train. Tu m'as entendu ?"
+    },
+    {
+      "start": 15.8,
+      "end": 16.9,
+      "text": "Arrête le train ?"
+    },
+    {
+      "start": 16.9,
+      "end": 17.9,
+      "text": "J'ai entendu."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "C'est à l'endroit du carrage."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "On tournerait d'urgence."
+    },
+    {
+      "start": 21.9,
+      "end": 29.5,
+      "text": "Lampé !"
+    },
+    {
+      "start": 29.5,
+      "end": 33.4,
+      "text": "Hey Lou !"
+    },
+    {
+      "start": 33.4,
+      "end": 34.4,
+      "text": "C'est toi ?"
+    },
+    {
+      "start": 34.4,
+      "end": 36.4,
+      "text": "T'as besoin d'un ride ?"
+    },
+    {
+      "start": 37.4,
+      "end": 38.4,
+      "text": "Hey, c'est quoi ?"
+    },
+    {
+      "start": 38.4,
+      "end": 39.4,
+      "text": "Attends."
+    },
+    {
+      "start": 39.4,
+      "end": 43.9,
+      "text": "On est en train."
+    }
+  ]
+}

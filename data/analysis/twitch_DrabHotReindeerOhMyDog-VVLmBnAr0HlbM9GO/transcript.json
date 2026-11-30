@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Bah il est déjà bien entamé mais bon"
+    },
+    {
+      "start": 4.2,
+      "end": 6.7,
+      "text": "Ah attend 2 secondes tu peux être pause toi, attends"
+    },
+    {
+      "start": 7.0,
+      "end": 16.9,
+      "text": "Ouais, bah alors là je suis triste"
+    },
+    {
+      "start": 17.6,
+      "end": 24.3,
+      "text": "mais euh"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Faut que je fasse tout le reste sans zombics"
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "Fierce"
+    }
+  ]
+}

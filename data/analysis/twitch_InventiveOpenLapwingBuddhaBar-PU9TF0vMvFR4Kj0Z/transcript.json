@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.3,
+      "text": "Bye, city M now."
+    },
+    {
+      "start": 4.3,
+      "end": 6.7,
+      "text": "With this KLP one injection, you'll"
+    },
+    {
+      "start": 6.7,
+      "end": 8.9,
+      "text": "be able to look at your reflection"
+    },
+    {
+      "start": 8.9,
+      "end": 11.2,
+      "text": "and get your own reflection."
+    }
+  ]
+}
