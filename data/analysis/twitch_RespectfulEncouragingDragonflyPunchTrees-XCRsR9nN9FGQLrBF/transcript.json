@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "al agua"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "es lo que estoy intentando"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "te estoy forzando hacia la izquierda"
+    }
+  ]
+}

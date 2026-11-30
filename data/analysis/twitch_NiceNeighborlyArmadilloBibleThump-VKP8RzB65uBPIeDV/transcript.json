@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 7.0,
+      "end": 11.0,
+      "text": "Hä?"
+    },
+    {
+      "start": 11.1,
+      "end": 14.0,
+      "text": "Nee, ich dachte, das ist gerade für ein Vogel, aber warum stüpft er einfach?"
+    },
+    {
+      "start": 15.6,
+      "end": 17.1,
+      "text": "Weiß Kopf See, Adler."
+    },
+    {
+      "start": 17.3,
+      "end": 22.5,
+      "text": "Das passiert großartig."
+    },
+    {
+      "start": 24.4,
+      "end": 27.4,
+      "text": "Lern zu fliegen, du treusstück!"
+    }
+  ]
+}

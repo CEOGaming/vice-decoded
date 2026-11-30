@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "the fuck out of here"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "what the fuck"
+    },
+    {
+      "start": 8.2,
+      "end": 15.4,
+      "text": "I'm in a hurry here"
+    },
+    {
+      "start": 15.4,
+      "end": 19.4,
+      "text": "I just shot him in the back"
+    },
+    {
+      "start": 25.4,
+      "end": 29.4,
+      "text": "oh shit that was fucking funny dude"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "cinema"
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "text": "I guess my car"
+    }
+  ]
+}
