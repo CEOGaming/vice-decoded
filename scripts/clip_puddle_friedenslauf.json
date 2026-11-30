@@ -1,0 +1,76 @@
+{
+  "id": "clip_puddle_friedenslauf",
+  "source": "https://www.twitch.tv/avoidingthepuddle/clip/CrowdedHedonisticThymePeteZaroll-7snDtOoSWeuTq8oG",
+  "layout": "fill",
+  "hook": "FRIEDENSLAUF GEHT SCHIEF",
+  "hook_full": true,
+  "title": "avoidingthepuddles friedlicher Lauf in GTA 6 geht schief #shorts",
+  "description": "avoidingthepuddle will in GTA 6 ohne Geld und ohne Gewalt spielen. Ein Hotdog später ist alles anders. Original-Clip: avoidingthepuddle – https://www.twitch.tv/avoidingthepuddle/clip/CrowdedHedonisticThymePeteZaroll-7snDtOoSWeuTq8oG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #avoidingthepuddle #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "avoidingthepuddle",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Friedlich bleiben? Klappt nicht 😅 #gta6 #gtavi #fyp",
+  "instagram": "Friedenslauf 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          2.6,
+          "Schöner Hotdog, wo …",
+          "PUDDLE"
+        ],
+        [
+          4.4,
+          10.2,
+          "Verdammt, das war krass.",
+          "PUDDLE"
+        ],
+        [
+          11.3,
+          13.3,
+          "Beide Beine!",
+          "PUDDLE"
+        ],
+        [
+          14.2,
+          16.9,
+          "Da sind die Cops. Erkennen die mich?",
+          "PUDDLE"
+        ],
+        [
+          18.5,
+          24.4,
+          "Meine Klamotten sind noch kaputt. Vielleicht geh ich zum Friseur.",
+          "PUDDLE"
+        ],
+        [
+          25.4,
+          27.4,
+          "Danke.",
+          "PUDDLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "avoidingthepuddle",
+  "credit": "Clip: avoidingthepuddle (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

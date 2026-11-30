@@ -1,0 +1,38 @@
+{
+  "id": "clip_wildcat_flug",
+  "source": "https://www.twitch.tv/wildcat/clip/SmoothIronicSpindleBloodTrail-8wj-_dI3TVdhOd0N",
+  "layout": "fill",
+  "hook": "DR. BILL FLIEGT",
+  "hook_full": true,
+  "title": "Wildcat schickt in GTA 6 einen NPC fliegen #shorts",
+  "description": "Wildcat steigt in GTA 6 aus dem Auto auf der Brücke – und Dr. Bill geht in die Luft. Original-Clip: Wildcat – https://www.twitch.tv/wildcat/clip/SmoothIronicSpindleBloodTrail-8wj-_dI3TVdhOd0N\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wildcat #npc #fliegen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wildcat",
+    "npc",
+    "fliegen"
+  ],
+  "tiktok": "Dr. Bill fliegt ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Dr. Bill fliegt\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Schick mir deinen verdammten Standort.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Wildcat",
+  "credit": "Clip: Wildcat (Twitch)"
+}

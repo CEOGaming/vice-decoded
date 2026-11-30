@@ -1,0 +1,44 @@
+{
+  "id": "clip_kruzadar_npc_sprung",
+  "source": "https://www.twitch.tv/kruzadar/clip/DoubtfulTrappedLobsterSwiftRage-4LJu2a1WhkF43DQD",
+  "layout": "fill",
+  "hook": "DER NPC VERPASST DEN SPRUNG",
+  "hook_full": true,
+  "title": "Ein NPC springt in GTA 6 vom Propellerboot – daneben #shorts",
+  "description": "Kruzadar verabschiedet in GTA 6 seine Mitfahrer vom Propellerboot. Einer verpasst den Absprung. Original-Clip: Kruzadar – https://www.twitch.tv/kruzadar/clip/DoubtfulTrappedLobsterSwiftRage-4LJu2a1WhkF43DQD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kruzadar #npc #boot",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kruzadar",
+    "npc",
+    "boot"
+  ],
+  "tiktok": "Sprung verpasst 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Daneben 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Hey Leute, okay.",
+          "KRUZADAR"
+        ],
+        [
+          5,
+          10.3,
+          "Tschüss! Viel Spaß!",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kruzadar",
+  "credit": "Clip: Kruzadar (Twitch)"
+}

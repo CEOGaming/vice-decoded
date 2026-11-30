@@ -1,0 +1,64 @@
+{
+  "id": "clip_nutreo_lachgas",
+  "source": "https://www.twitch.tv/nutreo/clip/SecretiveQuaintConsoleWholeWheat-5zaiPS0-0gtfWxoX",
+  "layout": "fill",
+  "hook": "DAS LACHGAS HAT VERSAGT",
+  "hook_full": true,
+  "title": "Nutreo flieht in GTA 6 vor der Polizei – mit kaputtem Lachgas #shorts",
+  "description": "Nutreo will in GTA 6 der Polizei davonfahren. Dann versagt das Lachgas. Original-Clip: Nutreo – https://www.twitch.tv/nutreo/clip/SecretiveQuaintConsoleWholeWheat-5zaiPS0-0gtfWxoX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nutreo #polizei #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nutreo",
+    "polizei",
+    "flucht"
+  ],
+  "tiktok": "Lachgas hat versagt 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Lachgas 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.3,
+          "Oh, das ist ein Cop!",
+          "NUTREO"
+        ],
+        [
+          1.3,
+          6.9,
+          "Oh-oh.",
+          "NUTREO"
+        ],
+        [
+          6.9,
+          8.7,
+          "Das Lachgas hat versagt!",
+          "NUTREO"
+        ],
+        [
+          8.7,
+          10.7,
+          "Oh, ich hab einen Platten!",
+          "NUTREO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nutreo",
+  "credit": "Clip: Nutreo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

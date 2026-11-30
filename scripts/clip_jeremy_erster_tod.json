@@ -1,0 +1,58 @@
+{
+  "id": "clip_jeremy_erster_tod",
+  "source": "https://www.twitch.tv/brothajeremy/clip/ImpartialGracefulBurritoDerp-1UxeGIqzMR9Mnulu",
+  "layout": "fill",
+  "hook": "MEIN ERSTER TOD WAR EPISCH",
+  "hook_full": true,
+  "title": "BrothaJeremy stirbt in GTA 6 zum ersten Mal – spektakulär #shorts",
+  "description": "BrothaJeremy fährt in GTA 6 mit dem Rollstuhl über die Straße. Sein erster Tod ist ein Flug. Original-Clip: BrothaJeremy – https://www.twitch.tv/brothajeremy/clip/ImpartialGracefulBurritoDerp-1UxeGIqzMR9Mnulu\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #brothajeremy #wasted #fliegen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "brothajeremy",
+    "wasted",
+    "fliegen"
+  ],
+  "tiktok": "Erster Tod, direkt episch 💀 #gta6 #gtavi #fyp",
+  "instagram": "Erster Tod 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 13.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          17.2,
+          "Verdammt, fast!",
+          "JEREMY"
+        ],
+        [
+          17.2,
+          22.7,
+          "Yo, das ist mein erster Tod!",
+          "JEREMY"
+        ],
+        [
+          22.7,
+          29.7,
+          "Yo, die ist richtig geflogen!",
+          "JEREMY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BrothaJeremy",
+  "credit": "Clip: BrothaJeremy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

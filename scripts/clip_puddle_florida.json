@@ -1,0 +1,58 @@
+{
+  "id": "clip_puddle_florida",
+  "source": "https://www.twitch.tv/avoidingthepuddle/clip/SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG",
+  "layout": "fill",
+  "hook": "GANZ NORMALER TAG IN FLORIDA",
+  "hook_full": true,
+  "title": "avoidingthepuddle erlebt in GTA 6 einen typischen Florida-Moment #shorts",
+  "description": "Ein Unfall in GTA 6, eine Frau hebt avoidingthepuddles Waffe auf – und dann wird es chaotisch. Original-Clip: avoidingthepuddle – https://www.twitch.tv/avoidingthepuddle/clip/SolidTrappedOtterDoubleRainbow-PyZxLsgT3nfS2fFG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #avoidingthepuddle #florida #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "avoidingthepuddle",
+    "florida",
+    "npc"
+  ],
+  "tiktok": "Average Florida incident 🌴 #gta6 #gtavi #fyp",
+  "instagram": "Florida 🌴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.6,
+          8,
+          "Was? Sie hat meine Waffe aufgehoben!",
+          "PUDDLE"
+        ],
+        [
+          8,
+          16,
+          "Oh mein Gott, was zum …",
+          "PUDDLE"
+        ],
+        [
+          16,
+          26.9,
+          "Ist das etwa meine Schuld?",
+          "PUDDLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "avoidingthepuddle",
+  "credit": "Clip: avoidingthepuddle (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

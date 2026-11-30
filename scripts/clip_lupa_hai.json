@@ -1,0 +1,76 @@
+{
+  "id": "clip_lupa_hai",
+  "source": "https://www.twitch.tv/lupa__3/clip/AthleticCulturedCheeseTwitchRaid-BNYdU6yKmYClUadX",
+  "layout": "fill",
+  "hook": "HAIE! SO VIELE HAIE!",
+  "hook_full": true,
+  "title": "lupa__3 taucht in GTA 6 – und dann kommen die Haie #shorts",
+  "description": "lupa__3 taucht in GTA 6 durchs Meer. Plötzlich ist sie umzingelt. Original-Clip: lupa__3 – https://www.twitch.tv/lupa__3/clip/AthleticCulturedCheeseTwitchRaid-BNYdU6yKmYClUadX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lupa__3 #hai #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lupa__3",
+    "hai",
+    "tiere"
+  ],
+  "tiktok": "Haie überall 🦈 #gta6 #gtavi #fyp",
+  "instagram": "Haie 🦈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          2.6,
+          "Was sind das denn?",
+          "LUPA"
+        ],
+        [
+          2.6,
+          4.1,
+          "Sind das so viele?",
+          "LUPA"
+        ],
+        [
+          4.1,
+          9.1,
+          "Oh nein!",
+          "LUPA"
+        ],
+        [
+          10.1,
+          14.1,
+          "Oh Mist, ihr habt mich!",
+          "LUPA"
+        ],
+        [
+          14.1,
+          15.1,
+          "Oh Gott, nein!",
+          "LUPA"
+        ],
+        [
+          20.1,
+          21.6,
+          "Ich hab gar nix gemacht!",
+          "LUPA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lupa__3",
+  "credit": "Clip: lupa__3 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

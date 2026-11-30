@@ -1,0 +1,76 @@
+{
+  "id": "clip_party_verkehr",
+  "source": "https://www.twitch.tv/partyboiikai/clip/ObliqueOilyShallotNomNom-3UTJe8nZ12f6Ll9_",
+  "layout": "fill",
+  "hook": "VERKEHRS-NPCS SIND WILD",
+  "hook_full": true,
+  "title": "Ein NPC fordert partyboiikai in GTA 6 im Verkehr heraus #shorts",
+  "description": "partyboiikai wird in GTA 6 von einem Minivan geschnitten. Er nimmt die Herausforderung an. Original-Clip: partyboiikai – https://www.twitch.tv/partyboiikai/clip/ObliqueOilyShallotNomNom-3UTJe8nZ12f6Ll9_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #partyboiikai #verkehr #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "partyboiikai",
+    "verkehr",
+    "npc"
+  ],
+  "tiktok": "NPCs im Verkehr sind wild 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Verkehr 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Die ist ganz schön schnell!",
+          "PARTY"
+        ],
+        [
+          6,
+          10.7,
+          "Was machst du da? Willst du Probleme?",
+          "PARTY"
+        ],
+        [
+          16.8,
+          23.8,
+          "Den holen wir uns jetzt sofort.",
+          "PARTY"
+        ],
+        [
+          23.8,
+          28.1,
+          "Die NPCs hier sind echt wild.",
+          "PARTY"
+        ],
+        [
+          28.1,
+          34,
+          "Dreh den Minivan um!",
+          "PARTY"
+        ],
+        [
+          34,
+          40.7,
+          "Komplett verrückt. Clippt das!",
+          "PARTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "partyboiikai",
+  "credit": "Clip: partyboiikai (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

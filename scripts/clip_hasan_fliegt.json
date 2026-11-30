@@ -1,0 +1,64 @@
+{
+  "id": "clip_hasan_fliegt",
+  "source": "https://www.twitch.tv/hasanabi/clip/CuteSavoryWoodpeckerPlanking-pFkT57oeKk8fuRK8",
+  "layout": "fill",
+  "hook": "ICH FLIEGE! ICH STERBE!",
+  "hook_full": true,
+  "title": "HasanAbi fliegt in GTA 6 vom Motorrad #shorts",
+  "description": "HasanAbi flieht in GTA 6 mit vier Sternen auf dem Motorrad. Dann hebt er ab. Original-Clip: HasanAbi – https://www.twitch.tv/hasanabi/clip/CuteSavoryWoodpeckerPlanking-pFkT57oeKk8fuRK8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hasanabi #motorrad #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hasanabi",
+    "motorrad",
+    "wasted"
+  ],
+  "tiktok": "Ich fliege! 🏍️💀 #gta6 #gtavi #fyp",
+  "instagram": "Ich fliege 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 8.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          12.1,
+          14.1,
+          "Oh Mist, wir haben vier Sterne!",
+          "HASAN"
+        ],
+        [
+          29.9,
+          31.9,
+          "Das hätte ich nicht gedacht.",
+          "HASAN"
+        ],
+        [
+          32.8,
+          34.8,
+          "Oh mein Gott, ich fliege!",
+          "HASAN"
+        ],
+        [
+          35.2,
+          37.2,
+          "Oh mein Gott, ich sterbe!",
+          "HASAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HasanAbi",
+  "credit": "Clip: HasanAbi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

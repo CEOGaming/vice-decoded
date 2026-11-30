@@ -1,0 +1,52 @@
+{
+  "id": "clip_hasan_aura",
+  "source": "https://www.twitch.tv/hasanabi/clip/MoralKindChowderPlanking-EYz0N18MdSfNV0qf",
+  "layout": "fill",
+  "hook": "VON MAX AURA ZU MAX VERLUST",
+  "hook_full": true,
+  "title": "HasanAbi überschlägt sich in GTA 6 mit dem Pickup #shorts",
+  "description": "HasanAbi fährt in GTA 6 mit voller Aura auf dem Highway. Dann überschlägt sich der Pickup. Original-Clip: HasanAbi – https://www.twitch.tv/hasanabi/clip/MoralKindChowderPlanking-EYz0N18MdSfNV0qf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hasanabi #crash #pickup",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hasanabi",
+    "crash",
+    "pickup"
+  ],
+  "tiktok": "Max Aura → Max Verlust 📉 #gta6 #gtavi #fyp",
+  "instagram": "Max Aura 📉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          17.4,
+          "Warte, was?",
+          "HASAN"
+        ],
+        [
+          18.9,
+          21.7,
+          "Das ist irre, was ist gerade passiert?",
+          "HASAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HasanAbi",
+  "credit": "Clip: HasanAbi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

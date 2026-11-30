@@ -1,0 +1,50 @@
+{
+  "id": "clip_koragi_hund",
+  "source": "https://www.twitch.tv/koragi_ch/clip/ProtectiveSmoggyMallardHeyGirl-xM_IYsH8Bjyqi6Bw",
+  "layout": "fill",
+  "hook": "KLÜGSTER HUND DER WELT",
+  "hook_full": true,
+  "title": "Ein Hund in GTA 6 ist schlauer als alle anderen #shorts",
+  "description": "koragi_ch beobachtet in GTA 6 einen Hund, der genau weiß, was er tut. Original-Clip: koragi_ch – https://www.twitch.tv/koragi_ch/clip/ProtectiveSmoggyMallardHeyGirl-xM_IYsH8Bjyqi6Bw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #koragi_ch #hund #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "koragi_ch",
+    "hund",
+    "tiere"
+  ],
+  "tiktok": "Klügster Hund der Welt 🐶 #gta6 #gtavi #fyp",
+  "instagram": "Schlauer Hund 🐶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Wir finden diese Gruppe. Verstanden?",
+          "NPC"
+        ],
+        [
+          5.4,
+          7.4,
+          "Der Hund, der hat …",
+          "KORAGI"
+        ],
+        [
+          7.4,
+          12.7,
+          "Der Rettungsdienst ist unterwegs.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "koragi_ch",
+  "credit": "Clip: koragi_ch (Twitch)"
+}

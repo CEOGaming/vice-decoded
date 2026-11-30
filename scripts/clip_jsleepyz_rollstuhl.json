@@ -1,0 +1,76 @@
+{
+  "id": "clip_jsleepyz_rollstuhl",
+  "source": "https://www.twitch.tv/jsleepyz/clip/HealthyWrongFinchTheRinger-4xEcu6e_s87151IA",
+  "layout": "fill",
+  "hook": "RAUB IM ROLLSTUHL?",
+  "hook_full": true,
+  "title": "Ein NPC im Rollstuhl wird in GTA 6 ausgeraubt – und dreht den Spieß um #shorts",
+  "description": "jsleepyz erlebt in GTA 6 einen Überfall auf einen Mann im Rollstuhl. Der lässt sich das nicht gefallen. Original-Clip: jsleepyz – https://www.twitch.tv/jsleepyz/clip/HealthyWrongFinchTheRinger-4xEcu6e_s87151IA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jsleepyz #npc #raub",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jsleepyz",
+    "npc",
+    "raub"
+  ],
+  "tiktok": "Raub im Rollstuhl 😂 #gta6 #gtavi #fyp",
+  "instagram": "Rollstuhl-Raub 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Warte, du raubst mich aus?",
+          "NPC"
+        ],
+        [
+          6,
+          12,
+          "Nimm einfach das Geld. Du brauchst die Waffe nicht.",
+          "NPC"
+        ],
+        [
+          12,
+          24.8,
+          "Was? Okay … und jetzt gibst du mir Geld?",
+          "NPC"
+        ],
+        [
+          24.8,
+          32.5,
+          "Danke. Die war total verrückt, ich muss hier weg.",
+          "NPC"
+        ],
+        [
+          32.5,
+          40,
+          "Dieser Ort ist irre. Ich hol nur meine Brieftasche.",
+          "NPC"
+        ],
+        [
+          40,
+          50,
+          "Gott sei Dank, meine Frau hätte mich das nie vergessen lassen.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jsleepyz",
+  "credit": "Clip: jsleepyz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

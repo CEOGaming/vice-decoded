@@ -1,0 +1,70 @@
+{
+  "id": "clip_wangs_zu_selbstsicher",
+  "source": "https://www.twitch.tv/wangs/clip/LachrymoseNaiveEyeballSaltBae-PsyQxyayXIrEqVqt",
+  "layout": "fill",
+  "hook": "ZU SELBSTSICHER",
+  "hook_full": true,
+  "title": "Wangs fährt in GTA 6 Motorrad durch den Verkehr – zu selbstsicher #shorts",
+  "description": "Wangs schlängelt sich in GTA 6 durch den Verkehr, als wäre es nichts. Dann verliert er die Kontrolle. Original-Clip: Wangs – https://www.twitch.tv/wangs/clip/LachrymoseNaiveEyeballSaltBae-PsyQxyayXIrEqVqt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wangs #motorrad #verkehr",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wangs",
+    "motorrad",
+    "verkehr"
+  ],
+  "tiktok": "Zu selbstsicher 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Zu selbstsicher 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          2.7,
+          "Rein und raus aus dem Verkehr, als wär's nichts.",
+          "WANGS"
+        ],
+        [
+          2.7,
+          8,
+          "Ich hab die Kontrolle verloren!",
+          "WANGS"
+        ],
+        [
+          8,
+          11.3,
+          "Okay, alles gut, alles gut.",
+          "WANGS"
+        ],
+        [
+          11.3,
+          13.3,
+          "Heilige …!",
+          "WANGS"
+        ],
+        [
+          13.3,
+          16.3,
+          "Ich hab kurz die Kontrolle verloren, ich schwör's.",
+          "WANGS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Wangs",
+  "credit": "Clip: Wangs (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
