@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "Penner, Alter!"
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Steh auf!"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Ich hab aus Versehen dich von deinem Roller gekickt."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "Was guckst du denn also?"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Penner!"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Boah, boah!"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Kriegt den Reifen vor die Fresse, ey!"
+    }
+  ]
+}

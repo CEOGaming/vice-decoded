@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Boah, die hier liegt den geil aus, ey."
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Uh oh! Uh oh!"
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Ein Amiga Bandide!"
+    },
+    {
+      "start": 7.5,
+      "end": 9.9,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Oh Gott, ey."
+    }
+  ]
+}
