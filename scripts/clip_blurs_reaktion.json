@@ -1,0 +1,64 @@
+{
+  "id": "clip_blurs_reaktion",
+  "source": "https://www.twitch.tv/seriesofblurs/clip/IronicEnergeticDootJKanStyle-221YrxnRz226ijJ6",
+  "layout": "fill",
+  "hook": "REALISTISCHE CRASH-REAKTION",
+  "hook_full": true,
+  "title": "SeriesOfBlurs crasht in GTA 6 – die Reaktion ist zu echt #shorts",
+  "description": "Nach einem Fahrradunfall in GTA 6 reagiert der NPC ganz realistisch. Original-Clip: SeriesOfBlurs – https://www.twitch.tv/seriesofblurs/clip/IronicEnergeticDootJKanStyle-221YrxnRz226ijJ6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #seriesofblurs #crash #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "seriesofblurs",
+    "crash",
+    "npc"
+  ],
+  "tiktok": "Zu realistisch 😂 #gta6 #gtavi #fyp",
+  "instagram": "Crash-Reaktion 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.8,
+          13.9,
+          "Ich liebe es.",
+          "BLURS"
+        ],
+        [
+          13.9,
+          15.9,
+          "Ah! Heilige …",
+          "NPC"
+        ],
+        [
+          15.9,
+          18.3,
+          "Das ist gefährlich.",
+          "NPC"
+        ],
+        [
+          18.3,
+          20.1,
+          "Okay. Hat keiner gesehen.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SeriesOfBlurs",
+  "credit": "Clip: SeriesOfBlurs (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

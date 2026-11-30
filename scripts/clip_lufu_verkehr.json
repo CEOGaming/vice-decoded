@@ -1,0 +1,62 @@
+{
+  "id": "clip_lufu_verkehr",
+  "source": "https://www.twitch.tv/loserfruit/clip/LongComfortableFoxNerfRedBlaster-_F9sjWxVYBdfwEnT",
+  "layout": "fill",
+  "hook": "GANZ ENTSPANNT IM VERKEHR",
+  "hook_full": true,
+  "title": "Loserfruit fährt in GTA 6 ganz entspannt durch die Stadt #shorts",
+  "description": "Loserfruit hupt sich in GTA 6 durch den Verkehr. Ganz entspannt. Fast. Original-Clip: Loserfruit – https://www.twitch.tv/loserfruit/clip/LongComfortableFoxNerfRedBlaster-_F9sjWxVYBdfwEnT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loserfruit #verkehr #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loserfruit",
+    "verkehr",
+    "auto"
+  ],
+  "tiktok": "Beep beep 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Entspannt 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.9,
+          "Beep beep beep!",
+          "LOSERFRUIT"
+        ],
+        [
+          8.8,
+          10.8,
+          "Okay, bitte, bitte, danke.",
+          "LOSERFRUIT"
+        ],
+        [
+          12.1,
+          14.1,
+          "Okay, jetzt passt's vielleicht.",
+          "LOSERFRUIT"
+        ],
+        [
+          16.8,
+          18.4,
+          "Tut mir so leid!",
+          "LOSERFRUIT"
+        ],
+        [
+          18.4,
+          29.9,
+          "Oh Mist, das ist mir schon so oft passiert. Tut mir so leid!",
+          "LOSERFRUIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Loserfruit",
+  "credit": "Clip: Loserfruit (Twitch)"
+}

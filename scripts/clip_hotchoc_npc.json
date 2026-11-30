@@ -1,0 +1,70 @@
+{
+  "id": "clip_hotchoc_npc",
+  "source": "https://www.twitch.tv/hotchocolatecord/clip/AbnegateBlightedPoultryKeepo-L5kRcHlvSia0geMQ",
+  "layout": "fill",
+  "hook": "DER NPC IST VERRÜCKT",
+  "hook_full": true,
+  "title": "Ein NPC bittet in GTA 6 um Hilfe – dann wird es seltsam #shorts",
+  "description": "hotchocolatecord hilft in GTA 6 einem NPC beim Einladen. Was dann passiert, ist verrückt. Original-Clip: hotchocolatecord – https://www.twitch.tv/hotchocolatecord/clip/AbnegateBlightedPoultryKeepo-L5kRcHlvSia0geMQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hotchocolatecord #npc #wtf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hotchocolatecord",
+    "npc",
+    "wtf"
+  ],
+  "tiktok": "NPC ist verrückt 😳 #gta6 #gtavi #fyp",
+  "instagram": "NPC 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          2.4,
+          "Klar, mach ich.",
+          "NPC"
+        ],
+        [
+          2.6,
+          5,
+          "Danke dir! Du bist ein Lebensretter.",
+          "NPC"
+        ],
+        [
+          7.7,
+          15,
+          "Vorsicht, ist schwer. Leg's einfach da rein.",
+          "NPC"
+        ],
+        [
+          25.9,
+          27.9,
+          "Ja, das machst du gut.",
+          "NPC"
+        ],
+        [
+          28.5,
+          30,
+          "Was zum …",
+          "HOTCHOC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hotchocolatecord",
+  "credit": "Clip: hotchocolatecord (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

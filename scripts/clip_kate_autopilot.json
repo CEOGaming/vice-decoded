@@ -1,0 +1,58 @@
+{
+  "id": "clip_kate_autopilot",
+  "source": "https://www.twitch.tv/katebionic/clip/FuriousOutstandingBatKevinTurtle-_z3XSEnr_uJjuvhe",
+  "layout": "fill",
+  "hook": "DER AUTOPILOT FÄHRT SCHLECHTER",
+  "hook_full": true,
+  "title": "katebionic lässt in GTA 6 den Autopiloten fahren – Fehler #shorts",
+  "description": "katebionic lässt in GTA 6 den Autopiloten fahren. Der fährt schlechter als sie selbst. Original-Clip: katebionic – https://www.twitch.tv/katebionic/clip/FuriousOutstandingBatKevinTurtle-_z3XSEnr_uJjuvhe\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #katebionic #autopilot #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "katebionic",
+    "autopilot",
+    "auto"
+  ],
+  "tiktok": "Autopilot fährt schlechter als ich 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Autopilot 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 10.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          12,
+          16.4,
+          "Nee, du scheiß dummes Auto …",
+          "KATE"
+        ],
+        [
+          16.4,
+          23,
+          "Wieso lass ich den Autopiloten fahren? Der fährt schlechter als ich!",
+          "KATE"
+        ],
+        [
+          28,
+          30,
+          "Komm weg, komm weg!",
+          "KATE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "katebionic",
+  "credit": "Clip: katebionic (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

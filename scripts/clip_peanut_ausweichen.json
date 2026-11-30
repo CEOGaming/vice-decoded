@@ -1,0 +1,52 @@
+{
+  "id": "clip_peanut_ausweichen",
+  "source": "https://www.twitch.tv/theburntpeanut/clip/BlatantFineMangoOSsloth-mBqHZtbooEmQJ10G",
+  "layout": "fill",
+  "hook": "WER HAT DA DAS AUTO HINGESTELLT?",
+  "hook_full": true,
+  "title": "TheBurntPeanut flieht in GTA 6 – und weicht mit dem ganzen Körper aus #shorts",
+  "description": "TheBurntPeanut flieht in GTA 6 auf dem Motorrad. Plötzlich steht da ein Auto. Original-Clip: TheBurntPeanut – https://www.twitch.tv/theburntpeanut/clip/BlatantFineMangoOSsloth-mBqHZtbooEmQJ10G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #theburntpeanut #motorrad #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "theburntpeanut",
+    "motorrad",
+    "flucht"
+  ],
+  "tiktok": "Wer hat das Auto da hingestellt? 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Ausweichen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          9.1,
+          "Ich muss hier weg!",
+          "PEANUT"
+        ],
+        [
+          28,
+          33.6,
+          "Wer hat da das Auto hingestellt?",
+          "PEANUT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TheBurntPeanut",
+  "credit": "Clip: TheBurntPeanut (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

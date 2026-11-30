@@ -1,0 +1,56 @@
+{
+  "id": "clip_elton_reden",
+  "source": "https://www.twitch.tv/elton_zockt/clip/TenuousFitRutabagaTheRinger-iAwqZumYCYghRpfJ",
+  "layout": "fill",
+  "hook": "ICH WOLLTE NUR REDEN",
+  "hook_full": true,
+  "title": "Elton will in GTA 6 nur reden – und drückt die falsche Taste #shorts",
+  "description": "Elton will in GTA 6 mit zwei NPCs reden. Er drückt die falsche Taste. Original-Clip: Elton – https://www.twitch.tv/elton_zockt/clip/TenuousFitRutabagaTheRinger-iAwqZumYCYghRpfJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #elton #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "elton",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Ich wollte nur reden 😅 #gta6 #gtavi #fyp",
+  "instagram": "Nur reden 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Kann ich mit euch reden? Geht mal nach Hause.",
+          "ELTON"
+        ],
+        [
+          5,
+          7,
+          "Oh nein, nein, nein, nein!",
+          "ELTON"
+        ],
+        [
+          11.8,
+          18.7,
+          "Scheiße, ich drück immer die falsche Taste.",
+          "ELTON"
+        ],
+        [
+          21.7,
+          23.7,
+          "Ich wollte einfach nur mit euch reden.",
+          "ELTON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Elton",
+  "credit": "Clip: Elton (Twitch)"
+}

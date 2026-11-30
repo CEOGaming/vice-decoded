@@ -1,0 +1,82 @@
+{
+  "id": "clip_marci_ufo",
+  "source": "https://www.twitch.tv/mmarcitv/clip/EphemeralReliableDeerImGlitch-3H4yOXcG1duD2j66",
+  "layout": "fill",
+  "hook": "UFO ÜBER DEM DACH?!",
+  "hook_full": true,
+  "title": "mmarciTV findet in GTA 6 ein UFO-Easter-Egg #shorts",
+  "description": "mmarciTV sitzt in GTA 6 nachts am Lagerfeuer auf dem Dach. Dann gehen alle Lichter aus. Original-Clip: mmarciTV – https://www.twitch.tv/mmarcitv/clip/EphemeralReliableDeerImGlitch-3H4yOXcG1duD2j66\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mmarcitv #ufo #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mmarcitv",
+    "ufo",
+    "easteregg"
+  ],
+  "tiktok": "Gänsehaut 👽 #gta6 #gtavi #fyp",
+  "instagram": "UFO 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 2.0,
+      "end": 42.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.8,
+          4.8,
+          "So, ich mach mal die Musik aus.",
+          "MARCI"
+        ],
+        [
+          4.8,
+          12,
+          "Wir gehen mal in die Außenperspektive.",
+          "MARCI"
+        ],
+        [
+          20.6,
+          22.6,
+          "Oha, jetzt …",
+          "MARCI"
+        ],
+        [
+          22.6,
+          25.6,
+          "Die Lichter gehen alle aus. Oh mein Gott.",
+          "MARCI"
+        ],
+        [
+          25.6,
+          31.1,
+          "Oh mein Gott. Oh mein Gott.",
+          "MARCI"
+        ],
+        [
+          31.1,
+          39.8,
+          "Ich hab Gänsehaut. Ich hab Gänsehaut.",
+          "MARCI"
+        ],
+        [
+          39.8,
+          41.8,
+          "Und es gab sogar eine Trophäe dafür.",
+          "MARCI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mmarciTV",
+  "credit": "Clip: mmarciTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

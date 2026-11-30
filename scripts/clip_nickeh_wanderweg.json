@@ -1,0 +1,56 @@
+{
+  "id": "clip_nickeh_wanderweg",
+  "source": "https://www.twitch.tv/nickeh30/clip/QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA",
+  "layout": "fill",
+  "hook": "DAS IST EIN WANDERWEG!",
+  "hook_full": true,
+  "title": "NickEh30 rast in GTA 6 über einen Wanderweg #shorts",
+  "description": "NickEh30 fährt in GTA 6 offroad und landet auf einem Wanderweg voller Leute. Original-Clip: NickEh30 – https://www.twitch.tv/nickeh30/clip/QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nickeh30 #offroad #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nickeh30",
+    "offroad",
+    "npc"
+  ],
+  "tiktok": "Das ist ein Wanderweg! 🥾 #gta6 #gtavi #fyp",
+  "instagram": "Wanderweg 🥾\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Warte, läuft da jemand?",
+          "NICK"
+        ],
+        [
+          2,
+          4,
+          "Oh, was zum …?",
+          "NICK"
+        ],
+        [
+          4,
+          6,
+          "Das ist ein Wanderweg!",
+          "NICK"
+        ],
+        [
+          6,
+          12,
+          "Ich hab die Kontrolle verloren.",
+          "NICK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "NickEh30",
+  "credit": "Clip: NickEh30 (Twitch)"
+}

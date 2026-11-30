@@ -1,0 +1,56 @@
+{
+  "id": "clip_lufu_krokodile",
+  "source": "https://www.twitch.tv/loserfruit/clip/TubularPleasantGooseRickroll-AYmg3GCztSYPFV3X",
+  "layout": "fill",
+  "hook": "DA SIND KROKODILE DRIN!",
+  "hook_full": true,
+  "title": "Loserfruit wartet in GTA 6 auf Lucia – die schwimmt zwischen Krokodilen #shorts",
+  "description": "Loserfruit wartet in GTA 6 mit dem Boot auf Lucia. Die kommt geschwommen – durch Krokodil-Gebiet. Original-Clip: Loserfruit – https://www.twitch.tv/loserfruit/clip/TubularPleasantGooseRickroll-AYmg3GCztSYPFV3X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loserfruit #krokodil #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loserfruit",
+    "krokodil",
+    "lucia"
+  ],
+  "tiktok": "Da sind Krokodile drin! 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Krokodile 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 7.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          14.2,
+          "Ah, ich glaub, wir holen sie ab.",
+          "LOSERFRUIT"
+        ],
+        [
+          14.2,
+          25,
+          "Ich dachte echt, sie kommt geschwommen.",
+          "LOSERFRUIT"
+        ],
+        [
+          35.9,
+          39.5,
+          "Yo, da sind Krokodile drin, Mann!",
+          "LOSERFRUIT"
+        ],
+        [
+          39.5,
+          43.4,
+          "Heilige …, Mädel!",
+          "LOSERFRUIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Loserfruit",
+  "credit": "Clip: Loserfruit (Twitch)"
+}

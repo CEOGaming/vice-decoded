@@ -1,0 +1,86 @@
+{
+  "id": "clip_goldfish_auto",
+  "source": "https://www.twitch.tv/mildgoldfish467/clip/MildAntediluvianNostrilKeyboardCat-dLc259Pgl8WBFeM2",
+  "layout": "fill",
+  "hook": "WER SITZT IN MEINEM AUTO?",
+  "hook_full": true,
+  "title": "Ein NPC hat sich in GTA 6 in mildgoldfishs Auto gesetzt #shorts",
+  "description": "mildgoldfish467 will in GTA 6 losfahren – aber im Auto sitzt ein hungriger NPC, der nicht aussteigen will. Original-Clip: mildgoldfish467 – https://www.twitch.tv/mildgoldfish467/clip/MildAntediluvianNostrilKeyboardCat-dLc259Pgl8WBFeM2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mildgoldfish467 #npc #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mildgoldfish467",
+    "npc",
+    "auto"
+  ],
+  "tiktok": "Erschieß mich oder gib mir Essen 😂 #gta6 #gtavi #fyp",
+  "instagram": "NPC im Auto 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich hab so Hunger.",
+          "NPC"
+        ],
+        [
+          2,
+          6,
+          "Bro, raus aus meinem Auto! Was sitzt da in meinem Auto?",
+          "GOLDFISH"
+        ],
+        [
+          6,
+          10,
+          "Ich mach ein Nickerchen. Komm morgen wieder.",
+          "NPC"
+        ],
+        [
+          16,
+          21.9,
+          "Mein Kopf ist so laut. Dafür hab ich keine Zeit.",
+          "NPC"
+        ],
+        [
+          21.9,
+          25.9,
+          "Nein! Ich steig nicht aus!",
+          "NPC"
+        ],
+        [
+          32.6,
+          36.6,
+          "Bro, wenn du mich jetzt erschießt, wär das Gnade.",
+          "NPC"
+        ],
+        [
+          42.5,
+          46.5,
+          "Bist du sicher, du kannst mir nichts besorgen?",
+          "NPC"
+        ],
+        [
+          46.5,
+          48.5,
+          "Raus aus meinem Auto!",
+          "GOLDFISH"
+        ],
+        [
+          54.6,
+          60,
+          "Okay, Bro. Erschieß mich oder gib mir Essen.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mildgoldfish467",
+  "credit": "Clip: mildgoldfish467 (Twitch)"
+}

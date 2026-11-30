@@ -1,0 +1,56 @@
+{
+  "id": "clip_ohnepixel_kratzer",
+  "source": "https://www.twitch.tv/ohnepixel/clip/CogentTubularButterflyUWot-grvnfYVKR2zHAGXL",
+  "layout": "fill",
+  "hook": "NUR EIN KLEINER KRATZER",
+  "hook_full": true,
+  "title": "ohnePixel zahlt in GTA 6 keine 6.000 für die Reparatur #shorts",
+  "description": "ohnePixels Bugatti ist in GTA 6 ein Wrack. Reparatur? 6.000. Er fährt lieber so weiter. Original-Clip: ohnePixel – https://www.twitch.tv/ohnepixel/clip/CogentTubularButterflyUWot-grvnfYVKR2zHAGXL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohnepixel #bugatti #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohnepixel",
+    "bugatti",
+    "auto"
+  ],
+  "tiktok": "Ich zahl keine 6k 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Kleiner Kratzer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Mein Gott, wir haben es geschafft.",
+          "OHNEPIXEL"
+        ],
+        [
+          3.6,
+          7.1,
+          "Das ist nicht mal mehr ein Auto.",
+          "OHNEPIXEL"
+        ],
+        [
+          7.6,
+          11.9,
+          "Nein, ich zahl keine 6k. Ich fahr einfach so weiter.",
+          "OHNEPIXEL"
+        ],
+        [
+          12.5,
+          17.1,
+          "Ich kann mir die Reparatur nicht leisten. Aber Bugatti ist Bugatti.",
+          "OHNEPIXEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohnePixel",
+  "credit": "Clip: ohnePixel (Twitch)"
+}
