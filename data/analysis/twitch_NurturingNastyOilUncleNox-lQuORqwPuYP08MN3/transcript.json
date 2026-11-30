@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 12.2,
+      "text": "Uh, oh my god, what the fuck?"
+    },
+    {
+      "start": 12.2,
+      "end": 23.5,
+      "text": "Am I inside a hill?"
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "text": "Well..."
+    }
+  ]
+}
