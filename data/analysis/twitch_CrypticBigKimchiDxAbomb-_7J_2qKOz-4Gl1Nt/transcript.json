@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "It's a little statue."
+    },
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "It's a naked lady."
+    },
+    {
+      "start": 4.7,
+      "end": 5.7,
+      "text": "Looks old."
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Yeah."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "It's heavy."
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Must be an antique or something."
+    },
+    {
+      "start": 11.7,
+      "end": 15.9,
+      "text": "Oh, there's a note on the bottom."
+    },
+    {
+      "start": 15.9,
+      "end": 20.5,
+      "text": "Oh, sorry. Whoa, sorry."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "From my collection."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "She reminded me of someone."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "text": "Nein, Hondi! Hondi, lass mich zuhören!"
+    },
+    {
+      "start": 6.1,
+      "end": 20.2,
+      "text": "Ich bin der Hottisch da!"
+    },
+    {
+      "start": 20.2,
+      "end": 24.2,
+      "text": "Nein, ich bin die Polizei! Ich bin beim Essen!"
+    }
+  ]
+}

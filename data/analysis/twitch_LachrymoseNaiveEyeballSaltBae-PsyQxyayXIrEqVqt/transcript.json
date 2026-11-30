@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "In and out of traffic, like it's nothing."
+    },
+    {
+      "start": 2.7,
+      "end": 11.3,
+      "text": "I lost fucking control! Okay, we're good, we're good."
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Holy shit!"
+    },
+    {
+      "start": 13.3,
+      "end": 16.3,
+      "text": "I lost control for a minute, I swear to God."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 5.5,
+      "text": "The camera wants to stop from the background."
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Bro, Bro, please clip the other one."
+    }
+  ]
+}

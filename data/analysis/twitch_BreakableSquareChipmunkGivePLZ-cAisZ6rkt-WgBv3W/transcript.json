@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 8.6,
+      "text": "The face of a billboard."
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Oh! Oh!"
+    },
+    {
+      "start": 10.6,
+      "end": 16.4,
+      "text": "Oh my god, why does he do that?"
+    },
+    {
+      "start": 16.4,
+      "end": 20.4,
+      "text": "Why does he mantle- he just jumped off. I'm telling you."
+    }
+  ]
+}

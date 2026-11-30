@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh, it's fucking over."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Puss! Puss! Puss!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Cross it, bro! What are you doing?"
+    },
+    {
+      "start": 6.0,
+      "end": 9.5,
+      "text": "Puss! Puss!"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Green bean chicken wing!"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Oh, fuck. It looks worse."
+    }
+  ]
+}

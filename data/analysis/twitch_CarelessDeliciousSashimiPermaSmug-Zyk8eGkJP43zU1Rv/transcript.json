@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Vai para revoada"
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "Rio claro?"
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "Vai para rio claro?"
+    },
+    {
+      "start": 14.4,
+      "end": 16.0,
+      "text": "Que água eu vou fazer em rio claro?"
+    },
+    {
+      "start": 17.4,
+      "end": 18.4,
+      "text": "Que rio claro, velho?"
+    },
+    {
+      "start": 24.8,
+      "end": 28.1,
+      "text": "Eu falei revoada, vai para revoada"
+    }
+  ]
+}
