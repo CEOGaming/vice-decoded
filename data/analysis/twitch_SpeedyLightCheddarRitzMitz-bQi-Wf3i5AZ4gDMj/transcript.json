@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 5.8,
+      "text": "I don't know about all this"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "WHAT THE FUCK"
+    },
+    {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "WHAT"
+    },
+    {
+      "start": 20.6,
+      "end": 23.9,
+      "text": "WHAT"
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "An earth is going on"
+    }
+  ]
+}

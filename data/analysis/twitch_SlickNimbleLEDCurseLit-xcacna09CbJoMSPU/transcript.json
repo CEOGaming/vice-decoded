@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.5,
+      "text": "What's wrong with you?"
+    },
+    {
+      "start": 1.5,
+      "end": 2.5,
+      "text": "What's up?"
+    },
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "text": "You wanna go?"
+    },
+    {
+      "start": 3.5,
+      "end": 4.5,
+      "text": "Stand tall."
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 5.5,
+      "end": 12.4,
+      "text": "Let's go."
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Let's go."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "Beat your ass."
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "No, don't do that."
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "No, don't do that."
+    },
+    {
+      "start": 16.4,
+      "end": 17.4,
+      "text": "Stay focused."
+    },
+    {
+      "start": 17.4,
+      "end": 18.4,
+      "text": "I'm weak as hell."
+    },
+    {
+      "start": 18.4,
+      "end": 21.2,
+      "text": "Those niggas should have been running."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Warum ist dieser Wagen hier so random?"
+    },
+    {
+      "start": 3.6,
+      "end": 15.1,
+      "text": "Offen Alarmanlage aus. Verkauft seit 850 Dollar."
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Geh in Richtung Licht."
+    },
+    {
+      "start": 17.1,
+      "end": 25.6,
+      "text": "Und dann?"
+    },
+    {
+      "start": 25.6,
+      "end": 42.1,
+      "text": "Und BH?"
+    },
+    {
+      "start": 42.1,
+      "end": 43.1,
+      "text": "Plamotten?"
+    },
+    {
+      "start": 43.1,
+      "end": 49.5,
+      "text": "Ey, dankeschön an dein Giftzau."
+    },
+    {
+      "start": 49.5,
+      "end": 51.5,
+      "text": "Vielen, vielen Dank."
+    },
+    {
+      "start": 52.5,
+      "end": 53.5,
+      "text": "Was ist das?"
+    }
+  ]
+}

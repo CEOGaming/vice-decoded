@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Sure, I got it. Oh"
+    },
+    {
+      "start": 2.6,
+      "end": 5.0,
+      "text": "Thank you so much. You're a life saver"
+    },
+    {
+      "start": 7.7,
+      "end": 24.1,
+      "text": "Careful, it's heavy. Oh, let's just put it in there. I'm down. Oh, okay. Well"
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "Yep, you do nicely"
+    },
+    {
+      "start": 29.3,
+      "end": 31.3,
+      "text": "What the"
+    }
+  ]
+}
