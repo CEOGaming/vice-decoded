@@ -36,9 +36,11 @@
   "streamer": "TheBurntPeanut",
   "credit": "Clip: TheBurntPeanut (Twitch)",
   "mask": [
-    0.3,
-    0.86,
-    0.4,
-    0.12
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
   ]
 }

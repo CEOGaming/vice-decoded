@@ -42,9 +42,11 @@
   "streamer": "julien",
   "credit": "Clip: julien (Twitch)",
   "mask": [
-    0.3,
-    0.86,
-    0.4,
-    0.12
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
   ]
 }

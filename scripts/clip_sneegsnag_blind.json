@@ -42,9 +42,11 @@
   "streamer": "Sneegsnag",
   "credit": "Clip: Sneegsnag (Twitch)",
   "mask": [
-    0.3,
-    0.86,
-    0.4,
-    0.12
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
   ]
 }
