@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.0,
+      "text": "C'est un gentil curieté qui l'unit avec sa meuf."
+    },
+    {
+      "start": 35.0,
+      "end": 44.0,
+      "text": "Chaque qui l'unit avec sa même."
+    },
+    {
+      "start": 44.0,
+      "end": 45.0,
+      "text": "Fuck that shot !"
+    }
+  ]
+}

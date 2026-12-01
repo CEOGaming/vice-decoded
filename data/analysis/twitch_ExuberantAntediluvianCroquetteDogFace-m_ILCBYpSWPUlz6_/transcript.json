@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Come here!"
+    },
+    {
+      "start": 2.6,
+      "end": 3.6,
+      "text": "We're behind you!"
+    },
+    {
+      "start": 4.6,
+      "end": 5.6,
+      "text": "Here they come!"
+    }
+  ]
+}

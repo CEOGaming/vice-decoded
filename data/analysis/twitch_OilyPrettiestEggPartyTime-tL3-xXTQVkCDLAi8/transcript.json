@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.0,
+      "text": "Oh, you can boost in focus mode!"
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "I didn't know that."
+    }
+  ]
+}

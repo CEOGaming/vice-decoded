@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 4.6,
+      "text": "Dzięki bardzo za obserwację"
+    },
+    {
+      "start": 4.6,
+      "end": 23.9,
+      "text": "Dobra, mamy coś takiego teraz"
+    },
+    {
+      "start": 24.9,
+      "end": 25.9,
+      "text": "Zamawiamy"
+    },
+    {
+      "start": 26.9,
+      "end": 27.9,
+      "text": "Rhydmi"
+    },
+    {
+      "start": 27.9,
+      "end": 28.9,
+      "text": "Chyba"
+    }
+  ]
+}

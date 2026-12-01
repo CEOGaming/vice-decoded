@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "I don't want to kill anyone."
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Come on, come on, look ahead."
+    },
+    {
+      "start": 5.7,
+      "end": 8.7,
+      "text": "Look at the light."
+    },
+    {
+      "start": 13.7,
+      "end": 14.7,
+      "text": "What's wrong?"
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "This is so..."
+    },
+    {
+      "start": 15.7,
+      "end": 22.9,
+      "text": "Get the money!"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Are you guys okay?"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Do you want me to call 911?"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "What the fuck?"
+    }
+  ]
+}

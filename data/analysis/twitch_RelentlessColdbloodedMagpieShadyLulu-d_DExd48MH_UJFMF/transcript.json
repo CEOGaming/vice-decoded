@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Don't freak me out"
+    },
+    {
+      "start": 5.7,
+      "end": 12.1,
+      "text": "Don't freak me out. I'm already freaked out this game is scary. It's freaking me out again"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "It's the dog"
+    },
+    {
+      "start": 15.3,
+      "end": 18.8,
+      "text": "Yeah"
+    },
+    {
+      "start": 19.0,
+      "end": 23.4,
+      "text": "This is like my hands are sweating. This is really intense"
+    }
+  ]
+}

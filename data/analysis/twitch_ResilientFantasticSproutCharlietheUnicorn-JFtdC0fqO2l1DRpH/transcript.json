@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Dann halt scheiße bauen jetzt"
+    },
+    {
+      "start": 3.4,
+      "end": 6.7,
+      "text": "Was ist los da da, vorallem Flugschwinger, ja"
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "Uuuh"
+    },
+    {
+      "start": 10.8,
+      "end": 14.3,
+      "text": "Oh, Jason da oben, jaa, guck dir den"
+    },
+    {
+      "start": 14.3,
+      "end": 16.8,
+      "text": "Hans Wurst mal an, Alter"
+    }
+  ]
+}

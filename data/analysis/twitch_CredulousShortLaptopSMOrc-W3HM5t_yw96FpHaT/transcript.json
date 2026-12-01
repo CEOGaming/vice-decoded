@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Just would like to repair this"
+    },
+    {
+      "start": 17.6,
+      "end": 22.5,
+      "text": "Maybe not"
+    },
+    {
+      "start": 24.4,
+      "end": 26.5,
+      "text": "Dang it, okay, we gotta find another one hold on"
+    }
+  ]
+}

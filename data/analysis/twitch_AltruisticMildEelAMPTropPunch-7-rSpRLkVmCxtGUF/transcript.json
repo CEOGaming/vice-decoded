@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Uch..."
+    },
+    {
+      "start": 2.1,
+      "end": 4.0,
+      "text": "Wiesz co robisz?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.4,
+      "text": "Ziemia pizdy."
+    },
+    {
+      "start": 7.0,
+      "end": 9.5,
+      "text": "..."
+    }
+  ]
+}

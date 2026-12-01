@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.3,
+      "text": "Je crois que je te dis pas que ça marche."
+    },
+    {
+      "start": 1.3,
+      "end": 46.0,
+      "text": "Mais gars ils sont trop forts !"
+    },
+    {
+      "start": 48.0,
+      "end": 56.5,
+      "text": "Ils sont trop forts !"
+    },
+    {
+      "start": 56.5,
+      "end": 58.5,
+      "text": "Mecs ils sont trop forts !"
+    }
+  ]
+}

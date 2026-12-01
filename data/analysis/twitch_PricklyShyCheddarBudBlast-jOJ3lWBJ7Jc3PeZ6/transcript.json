@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "text": "Boah, was wird denn so da?"
+    },
+    {
+      "start": 4.8,
+      "end": 17.8,
+      "text": "Spitz in Helden oder was?"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Du bleibst hier."
+    },
+    {
+      "start": 19.8,
+      "end": 28.0,
+      "text": "Ja, sehr gut, Leute, beruhigt euch."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Shit."
+    },
+    {
+      "start": 30.0,
+      "end": 38.7,
+      "text": "Oh."
+    },
+    {
+      "start": 38.7,
+      "end": 40.7,
+      "text": "Boah, was ist mit dir los, Alter?"
+    }
+  ]
+}

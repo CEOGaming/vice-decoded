@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.6,
+      "text": "Oh, komm, da kann ich mich nicht entgehen lassen."
+    },
+    {
+      "start": 2.6,
+      "end": 5.1,
+      "text": "Das kann ich mir nicht entgehen lassen, Alter."
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Afghat, The Power!"
+    },
+    {
+      "start": 7.1,
+      "end": 9.6,
+      "text": "Bitte geh nicht kaputt!"
+    },
+    {
+      "start": 9.6,
+      "end": 11.1,
+      "text": "Oh!"
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "Scheiße!"
+    }
+  ]
+}

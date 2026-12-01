@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 9.7,
+      "text": "Hey, I have some practice with all this. You uh, mind if I borrow your gun and do it myself?"
+    },
+    {
+      "start": 9.7,
+      "end": 10.2,
+      "text": "What?"
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "Are you still paying?"
+    },
+    {
+      "start": 11.2,
+      "end": 12.7,
+      "text": "Yeah, duh."
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Then do what the fuck you want."
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Uh, you serious?"
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "Yeah, what you say?"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "I did it for some girls-"
+    }
+  ]
+}

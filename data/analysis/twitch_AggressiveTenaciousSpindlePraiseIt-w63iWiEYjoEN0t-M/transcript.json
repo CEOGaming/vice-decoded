@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "prawdziwą rzeź, bo może być problem."
+    },
+    {
+      "start": 2.0,
+      "end": 3.5,
+      "text": "To już nie są żarty."
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "To jest prawdopodobnie jeden z najtrudniejszych napadów w historii."
+    },
+    {
+      "start": 6.5,
+      "end": 8.0,
+      "text": "GTA VI."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "A sprawdźmy, czy przez wodę to przejedzie."
+    }
+  ]
+}

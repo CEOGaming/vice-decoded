@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Esta chica, esta chica perfectamente podrían ser Rubius si te acercas a mi escoteca y dices"
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "oye sabes que ahí está Will Smith y dice Rubius"
+    },
+    {
+      "start": 7.5,
+      "end": 9.4,
+      "text": "¡Oh, seguro que está Will Smith!"
+    },
+    {
+      "start": 9.4,
+      "end": 11.6,
+      "text": "Y va, y va, esto funciona así, ¿eh?"
+    },
+    {
+      "start": 12.5,
+      "end": 17.8,
+      "text": "A Rubius le gusta mucho Will Smith, entonces si tú alguna vez ves a Rubius por ahí en la escoteca"
+    },
+    {
+      "start": 17.8,
+      "end": 20.4,
+      "text": "simplemente te acercas oye sabes que ahí está Will Smith"
+    },
+    {
+      "start": 20.4,
+      "end": 23.5,
+      "text": "¡Ay, en serio! Y tú le conoces y dirá Rubius"
+    },
+    {
+      "start": 23.5,
+      "end": 26.6,
+      "text": "Yo también le conozco y dice vente conmigo y ya vais juntos"
+    },
+    {
+      "start": 26.6,
+      "end": 28.1,
+      "text": "Sí, es bastante sencillo"
+    }
+  ]
+}

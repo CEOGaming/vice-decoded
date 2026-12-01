@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.3,
+      "text": "As this is too real, I don't know if I can keep playing this game"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "This is this is getting too real"
+    },
+    {
+      "start": 14.2,
+      "end": 20.2,
+      "text": "No, like no, seriously, no, I actually can't I can't I could I can shoot people but I can't deal with this"
+    },
+    {
+      "start": 20.2,
+      "end": 23.7,
+      "text": "No, no, no, no, I need I need I need to put the baby down. This is"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "This is freaking me out"
+    },
+    {
+      "start": 26.2,
+      "end": 31.3,
+      "text": "I'm not sleepy at all"
+    },
+    {
+      "start": 40.2,
+      "end": 42.2,
+      "text": "Okay, baby"
+    },
+    {
+      "start": 42.6,
+      "end": 55.9,
+      "text": "No, right? Why is the baby kind of jacked?"
+    },
+    {
+      "start": 56.9,
+      "end": 58.9,
+      "text": "You're not going back to sleep, are you?"
+    }
+  ]
+}

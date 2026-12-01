@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "por el que es el día de hoy."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Por Alejandro, muchas gracias, mi hermano."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Por el que es el día de hoy."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "¿Qué coño ha sido eso tú?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "¿Qué coño ha sido eso?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "¿Por qué se ha escuchado así?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "¿Qué miedo, no?"
+    }
+  ]
+}

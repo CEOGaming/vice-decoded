@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Here Jason"
+    },
+    {
+      "start": 7.0,
+      "end": 11.4,
+      "text": "Bye"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "He's coming running"
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "He's coming running, Jason"
+    },
+    {
+      "start": 25.4,
+      "end": 29.1,
+      "text": "Come on baby, run"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 13.3,
+      "text": "I can't, I literally, fuck it, I'm sure this thing can float."
+    },
+    {
+      "start": 13.3,
+      "end": 19.0,
+      "text": "It's like a boat."
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "Like a boat."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Do you even know I'm here?"
+    }
+  ]
+}

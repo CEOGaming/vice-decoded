@@ -8,8 +8,13 @@
     },
     {
       "start": 2.5,
+      "end": 3.9,
+      "text": "Là je démarre, regarde !"
+    },
+    {
+      "start": 3.9,
       "end": 4.7,
-      "text": "Là je démarre, regarde, t'as vu là ?"
+      "text": "T'as vu là ?"
     },
     {
       "start": 4.7,
@@ -28,18 +33,28 @@
     },
     {
       "start": 11.7,
+      "end": 12.8,
+      "text": "J'en ai rien à foutre !"
+    },
+    {
+      "start": 12.8,
       "end": 14.2,
-      "text": "J'en ai rien à foutre ! J'en ai rien à foutre !"
+      "text": "J'en ai rien à foutre !"
     },
     {
       "start": 14.2,
-      "end": 15.7,
-      "text": "J'en ai rien à foutre, écoute-moi bien !"
+      "end": 15.8,
+      "text": "J'en ai rien à foutre ! Écoute-moi bien !"
     },
     {
-      "start": 15.7,
-      "end": 18.7,
-      "text": "Là je démarre un nouveau concept, les gars, le nouveau concept ça va être..."
+      "start": 15.8,
+      "end": 17.1,
+      "text": "Là je démarre un nouveau concept !"
+    },
+    {
+      "start": 17.1,
+      "end": 18.3,
+      "text": "Les gars, le nouveau concept ça va être..."
     }
   ]
 }

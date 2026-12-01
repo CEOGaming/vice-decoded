@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Da, Fergie, ich hab Fergie gesehen, guck mal, Fergie, Fergie, ganz viele Fergie, guck mal."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Bah, Fergie hat mich umgemäht, Alter."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Penner, Penner, Scheiß."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Bah, Alter!"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Fergie hat mich umgemäht."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Bah, jetzt verpiss das ich auch noch."
+    }
+  ]
+}

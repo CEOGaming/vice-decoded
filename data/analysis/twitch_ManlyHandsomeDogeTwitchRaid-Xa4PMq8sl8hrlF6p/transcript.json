@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 6.3,
+      "text": "Am I on drugs?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Whoa, whoa, whoa!"
+    },
+    {
+      "start": 12.5,
+      "end": 18.5,
+      "text": "Fucking golden corral back there, dude. God damn. What's going on back there?"
+    }
+  ]
+}

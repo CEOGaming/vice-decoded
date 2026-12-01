@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "I'm getting a lot of cants."
+    },
+    {
+      "start": 4.5,
+      "end": 9.1,
+      "text": "I found the real."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Sorry, sorry, bro."
+    },
+    {
+      "start": 11.1,
+      "end": 14.5,
+      "text": "Yo."
+    },
+    {
+      "start": 14.5,
+      "end": 17.7,
+      "text": "Let me try it on a shorter car."
+    },
+    {
+      "start": 17.7,
+      "end": 32.2,
+      "text": "Watch this."
+    },
+    {
+      "start": 32.2,
+      "end": 39.5,
+      "text": "Let's go!"
+    },
+    {
+      "start": 39.5,
+      "end": 48.4,
+      "text": "That was 50-50."
+    },
+    {
+      "start": 48.4,
+      "end": 50.4,
+      "text": "Okay, that was close."
+    },
+    {
+      "start": 50.4,
+      "end": 54.5,
+      "text": "Yo, asshole."
+    },
+    {
+      "start": 54.5,
+      "end": 56.5,
+      "text": "You're not doing this."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.4,
+      "text": "No estoy segura."
+    },
+    {
+      "start": 7.4,
+      "end": 12.5,
+      "text": "¿Tiene maquillaje a ver?"
+    },
+    {
+      "start": 12.5,
+      "end": 17.6,
+      "text": "¿Qué hacemos?"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Ah, sí, ya tiene más cosas, ¿no?"
+    },
+    {
+      "start": 19.6,
+      "end": 21.6,
+      "text": "Ay, mira, es eso bonito."
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "¡Ay, qué linda!"
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "¡Celestial!"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "Ok, clip no empeda, es mi lugar."
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "¿Va? Me encanta."
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Dete 10."
+    }
+  ]
+}

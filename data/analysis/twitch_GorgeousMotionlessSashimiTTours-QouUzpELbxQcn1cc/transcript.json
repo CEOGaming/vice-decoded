@@ -1,0 +1,85 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh non ! Ah ouais mais c'est beaucoup plus cher."
+    },
+    {
+      "start": 4.4,
+      "end": 5.9,
+      "text": "Oh, j'aurais dû faire avec les ombres."
+    },
+    {
+      "start": 8.1,
+      "end": 8.9,
+      "text": "Je regrette."
+    },
+    {
+      "start": 9.9,
+      "end": 10.9,
+      "text": "Je regrette tout."
+    },
+    {
+      "start": 15.0,
+      "end": 16.8,
+      "text": "Et la thune, attention à la thune, c'est vrai."
+    },
+    {
+      "start": 19.2,
+      "end": 20.6,
+      "text": "Non mais là tout est trop cher."
+    },
+    {
+      "start": 22.0,
+      "end": 22.9,
+      "text": "Tout est trop cher."
+    },
+    {
+      "start": 24.0,
+      "end": 25.1,
+      "text": "Ça serait une prochaine fois."
+    },
+    {
+      "start": 27.9,
+      "end": 28.6,
+      "text": "Bon bah voilà !"
+    },
+    {
+      "start": 29.3,
+      "end": 30.7,
+      "text": "Un petit tatouage en plus."
+    },
+    {
+      "start": 32.5,
+      "end": 33.1,
+      "text": "Nickel."
+    },
+    {
+      "start": 36.2,
+      "end": 37.7,
+      "text": "Ouais au pire j'en ferai un plus tard."
+    },
+    {
+      "start": 37.7,
+      "end": 39.5,
+      "text": "Hey le persigne ! Madame !"
+    },
+    {
+      "start": 40.5,
+      "end": 41.5,
+      "text": "Ah !"
+    },
+    {
+      "start": 42.5,
+      "end": 43.5,
+      "text": "Non, non, non !"
+    },
+    {
+      "start": 54.0,
+      "end": 55.0,
+      "text": "Je suis désolé."
+    }
+  ]
+}

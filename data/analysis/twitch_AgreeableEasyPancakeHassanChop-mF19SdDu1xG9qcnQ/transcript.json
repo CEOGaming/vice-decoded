@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 4.3,
+      "text": "Meine Tasche ist es, meine Mona, meine Tasche."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Ich habe ihm das Bein weggefetzt."
+    },
+    {
+      "start": 9.3,
+      "end": 12.3,
+      "text": "Ich habe ihm das Bein weggefetzt, Leute, mein Auto."
+    },
+    {
+      "start": 14.6,
+      "end": 17.6,
+      "text": "Ich habe ihm mit einem Burnout sein verficktes Bein weggefetzt."
+    }
+  ]
+}

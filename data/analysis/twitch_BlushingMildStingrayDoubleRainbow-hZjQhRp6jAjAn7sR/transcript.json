@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "Yeah, I got kicked off the team. I guess it's too too big"
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "So many puppies"
+    },
+    {
+      "start": 17.1,
+      "end": 20.8,
+      "text": "Oh the dog is coming with"
+    },
+    {
+      "start": 23.9,
+      "end": 37.3,
+      "text": "Wait guys, no, please come back come back. Oh shit. Oh my god, they need to go back home. No, this is bad"
+    },
+    {
+      "start": 38.3,
+      "end": 54.6,
+      "text": "I should have climbed over the fence. God damn it"
+    },
+    {
+      "start": 54.6,
+      "end": 59.6,
+      "text": "Surely they're gonna be okay"
+    }
+  ]
+}

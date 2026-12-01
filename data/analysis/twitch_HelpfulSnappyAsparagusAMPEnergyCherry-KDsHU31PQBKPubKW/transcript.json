@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.9,
+      "text": "Matching oh my god. Oh my god. Oh my god. Oh my god. Oh my god. Oh my god. Oh my god"
+    },
+    {
+      "start": 8.7,
+      "end": 9.8,
+      "text": "scrub"
+    },
+    {
+      "start": 20.9,
+      "end": 31.6,
+      "text": "Move hands L. Oh my oh my god. Let me see the front"
+    },
+    {
+      "start": 32.4,
+      "end": 34.2,
+      "text": "Hello"
+    },
+    {
+      "start": 34.2,
+      "end": 37.8,
+      "text": "Developers Rockstar. Are you there? Hello Rockstar?"
+    },
+    {
+      "start": 39.5,
+      "end": 41.5,
+      "text": "Rockstar"
+    }
+  ]
+}

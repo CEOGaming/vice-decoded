@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Ich helfe dich. Ich helfe dir."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Sichere den Bereich?"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Wie soll ich den Bereich sichern?"
+    },
+    {
+      "start": 8.2,
+      "end": 11.5,
+      "text": "Was für ein Bereich soll ich sichern?"
+    },
+    {
+      "start": 11.5,
+      "end": 14.5,
+      "text": "Soll ich so Hütchen rausholen oder was aus meinem Kofferraum?"
+    },
+    {
+      "start": 17.5,
+      "end": 25.0,
+      "text": "Ja, danke Rockstar für die Patches, danke."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Absolut keine Probleme."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Es gibt hier absolut keine Probleme."
+    }
+  ]
+}

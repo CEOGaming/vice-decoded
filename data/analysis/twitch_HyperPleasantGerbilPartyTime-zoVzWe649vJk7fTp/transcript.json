@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 4.8,
+      "text": "Vámonos, vamos a guardarlo."
+    },
+    {
+      "start": 5.8,
+      "end": 6.8,
+      "text": "Es cierto."
+    },
+    {
+      "start": 6.8,
+      "end": 17.1,
+      "text": "Later babe."
+    },
+    {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Entengo la red de zona de la máxima ciudad."
+    },
+    {
+      "start": 20.1,
+      "end": 22.1,
+      "text": "Al rojo vivo, dije."
+    },
+    {
+      "start": 22.1,
+      "end": 25.1,
+      "text": "Miren que bonitos y combinados se ven."
+    },
+    {
+      "start": 25.1,
+      "end": 29.1,
+      "text": "Que bellos, que bellos, me encantan."
+    }
+  ]
+}

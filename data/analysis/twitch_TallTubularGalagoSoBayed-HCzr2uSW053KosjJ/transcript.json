@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.7,
+      "text": "Seid ihr lieb zu mir? Hallo, was geht?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Ja"
+    },
+    {
+      "start": 24.7,
+      "end": 43.0,
+      "text": "Peinlich. Alter, sie war für brutal."
+    },
+    {
+      "start": 49.6,
+      "end": 51.6,
+      "text": "Peinlich, es ist einfach peinlich."
+    },
+    {
+      "start": 55.0,
+      "end": 56.6,
+      "text": "Keine Polizei!"
+    },
+    {
+      "start": 56.6,
+      "end": 58.6,
+      "text": "Ah, ok"
+    }
+  ]
+}

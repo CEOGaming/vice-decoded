@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "Ja, die sind okay. Na gut, besser wird's glaube ich nicht."
+    },
+    {
+      "start": 6.2,
+      "end": 17.3,
+      "text": "Und jetzt darf ich es nicht sagen?"
+    },
+    {
+      "start": 17.3,
+      "end": 21.4,
+      "text": "Ha! Schickes Auto! Hoffentlich ist es versichert!"
+    }
+  ]
+}

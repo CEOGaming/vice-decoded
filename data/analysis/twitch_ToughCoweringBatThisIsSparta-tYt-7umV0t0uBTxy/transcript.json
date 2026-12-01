@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.3,
+      "text": "No, no we should why do you stop? Why do you stop? Why don't you push dude? You're like halfway point?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Just continue pushing"
+    },
+    {
+      "start": 9.0,
+      "end": 17.9,
+      "text": "What are you doing? Why do you stop?"
+    }
+  ]
+}

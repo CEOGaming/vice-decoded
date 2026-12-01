@@ -4,17 +4,17 @@
     {
       "start": 3.3,
       "end": 4.3,
-      "text": "¡Hasta luego!"
+      "text": "Hasta luego."
     },
     {
       "start": 4.3,
       "end": 26.3,
-      "text": "¡Aquí sí que!"
+      "text": "Aquí sí que..."
     },
     {
-      "start": 26.3,
-      "end": 28.3,
-      "text": "¡Aquí sí que de reiniciar tú!"
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Aquí sí que de reiniciar tú."
     }
   ]
 }

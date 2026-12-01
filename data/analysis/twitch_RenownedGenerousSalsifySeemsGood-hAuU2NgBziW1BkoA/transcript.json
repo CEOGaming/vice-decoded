@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "This is not gonna work. This is not gonna work."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "You're in siren state."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Fuck. Let's just go. Let's just go."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "AHHHHHHHHHHH"
+    },
+    {
+      "start": 8.0,
+      "end": 44.7,
+      "text": "Let's just go. Let's just go."
+    },
+    {
+      "start": 44.7,
+      "end": 48.2,
+      "text": "We're going to jail."
+    },
+    {
+      "start": 48.2,
+      "end": 50.2,
+      "text": "Lucia, get in the fucking car, bitch."
+    }
+  ]
+}
