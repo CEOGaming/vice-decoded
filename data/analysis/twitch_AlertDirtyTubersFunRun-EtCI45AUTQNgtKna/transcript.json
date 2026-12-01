@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "What?"
+    },
+    {
+      "start": 3.9,
+      "end": 8.3,
+      "text": "Buzzing?"
+    },
+    {
+      "start": 8.3,
+      "end": 13.5,
+      "text": "Oh, Buzzing?"
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "B-b-"
+    },
+    {
+      "start": 15.5,
+      "end": 21.3,
+      "text": "Oh, f**king."
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "Yo, uh, as how was the stream?"
+    },
+    {
+      "start": 23.3,
+      "end": 27.7,
+      "text": "What do you play?"
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Did you play?"
+    }
+  ]
+}

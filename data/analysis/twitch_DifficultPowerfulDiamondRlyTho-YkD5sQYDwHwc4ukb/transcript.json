@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "Vite, yo se lo tijé, el string iba a subir cuando yo me paraba y se era el..."
+    },
+    {
+      "start": 8.4,
+      "end": 12.0,
+      "text": "¡Ah, no, no, no! No clipe en eso, no clipe en eso, no clipe..."
+    },
+    {
+      "start": 14.2,
+      "end": 14.7,
+      "text": "No..."
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "No clipe en eso, cabrones."
+    },
+    {
+      "start": 18.7,
+      "end": 21.2,
+      "text": "No clipe en eso, no clipe en eso, no..."
+    },
+    {
+      "start": 21.5,
+      "end": 25.3,
+      "text": "No, no inventen, no sacen clipe de eso, van poniendo un serio chat."
+    }
+  ]
+}

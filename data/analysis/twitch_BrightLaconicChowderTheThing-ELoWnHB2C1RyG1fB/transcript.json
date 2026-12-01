@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 8.5,
+      "text": "They were last seen here, and I saw them in New York."
+    },
+    {
+      "start": 8.5,
+      "end": 11.5,
+      "text": "I'm so sorry!"
+    },
+    {
+      "start": 11.5,
+      "end": 25.4,
+      "text": "Happy dispatch."
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "My first robbery."
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "They have your son back up."
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "What?"
+    }
+  ]
+}

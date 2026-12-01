@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "You gonna pick her up in there?"
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "I don't know what you're gonna do."
+    },
+    {
+      "start": 4.5,
+      "end": 8.8,
+      "text": "I don't know what you're gonna do."
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "You're gonna rock. You're gonna pick that one."
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "You're gonna pick that one."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Oh my god."
+    },
+    {
+      "start": 14.8,
+      "end": 18.7,
+      "text": "I'm not gonna be able to do what you say."
+    },
+    {
+      "start": 18.7,
+      "end": 28.1,
+      "text": "I was not expecting that."
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "F-bomb die baby. Fuck!"
+    }
+  ]
+}

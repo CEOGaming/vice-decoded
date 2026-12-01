@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "My god, please"
+    },
+    {
+      "start": 7.9,
+      "end": 14.9,
+      "text": "Geez, thank you NPC for once you guys do something good for once"
+    },
+    {
+      "start": 16.8,
+      "end": 26.0,
+      "text": "Holy shit, dude that we got lucky there. We got so lucky"
+    },
+    {
+      "start": 27.2,
+      "end": 29.5,
+      "text": "I'm not meaning to yell y'all, but I am like"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "It was shoving"
+    },
+    {
+      "start": 3.0,
+      "end": 7.5,
+      "text": "What the heck is going on? I'm just trying to shove the car. Okay, you know what?"
+    },
+    {
+      "start": 8.5,
+      "end": 15.4,
+      "text": "Gosh, that was scary. Oh my gosh. This game is freaky"
+    }
+  ]
+}

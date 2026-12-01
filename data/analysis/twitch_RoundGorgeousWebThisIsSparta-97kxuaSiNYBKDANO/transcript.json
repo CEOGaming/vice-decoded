@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "He's got to see the gator"
+    },
+    {
+      "start": 3.7,
+      "end": 7.8,
+      "text": "Tranquilo, he can't talk with this next time. Do you like that?"
+    },
+    {
+      "start": 10.6,
+      "end": 13.7,
+      "text": "Talk man. I don't hear a name"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Bring him up"
+    },
+    {
+      "start": 18.0,
+      "end": 20.9,
+      "text": "To your fucking name. See my number and I'll pull you up"
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "Listen about the pool Jay"
+    },
+    {
+      "start": 27.4,
+      "end": 30.1,
+      "text": "Gregory Collins"
+    }
+  ]
+}

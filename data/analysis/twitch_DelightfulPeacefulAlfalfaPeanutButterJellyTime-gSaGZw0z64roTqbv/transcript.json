@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Oh shit."
+    },
+    {
+      "start": 4.5,
+      "end": 11.9,
+      "text": "I'm trying to do a trick."
+    },
+    {
+      "start": 11.9,
+      "end": 18.5,
+      "text": "Oh, okay."
+    }
+  ]
+}
