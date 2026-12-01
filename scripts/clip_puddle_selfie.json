@@ -1,0 +1,68 @@
+{
+  "id": "clip_puddle_selfie",
+  "source": "https://www.twitch.tv/avoidingthepuddle/clip/EncouragingKindFalconPRChase-sIpR8QPEHxT-6e2M",
+  "layout": "fill",
+  "hook": "SELFIE MIT DER POLIZEI",
+  "hook_full": true,
+  "title": "AvoidingThePuddle macht in GTA 6 ein Selfie mitten im Einsatz #shorts",
+  "description": "AvoidingThePuddle will in GTA 6 mitten im Polizeieinsatz ein Erinnerungsfoto machen. Original-Clip: AvoidingThePuddle – https://www.twitch.tv/avoidingthepuddle/clip/EncouragingKindFalconPRChase-sIpR8QPEHxT-6e2M\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #avoidingthepuddle #selfie #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "avoidingthepuddle",
+    "selfie",
+    "polizei"
+  ],
+  "tiktok": "Polizei-Selfie 🤳 #gta6 #gtavi #fyp",
+  "instagram": "Polizei-Selfie 🤳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 18.0,
+      "end": 47.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          18,
+          27.2,
+          "Was ist hier los? Ich muss ein Foto machen!",
+          "PUDDLE"
+        ],
+        [
+          28.8,
+          33.8,
+          "Hey, du hast geblinzelt!",
+          "PUDDLE"
+        ],
+        [
+          34,
+          38.5,
+          "Was zum …? Hey!",
+          "PUDDLE"
+        ],
+        [
+          39.4,
+          41.4,
+          "Du hast kein Foto gekriegt!",
+          "PUDDLE"
+        ],
+        [
+          44,
+          46,
+          "Du schießt auf den Typen!",
+          "PUDDLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AvoidingThePuddle",
+  "credit": "Clip: AvoidingThePuddle (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

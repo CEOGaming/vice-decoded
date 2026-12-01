@@ -1,0 +1,50 @@
+{
+  "id": "clip_snapscube_armut",
+  "source": "https://www.twitch.tv/snapscube/clip/CreativeObservantNightingaleTebowing-9Ord4mIySwq5GgHS",
+  "layout": "fill",
+  "hook": "DAS IST ARMUT!",
+  "hook_full": true,
+  "title": "SnapsCube rastet in GTA 6 im Straßenverkehr aus #shorts",
+  "description": "SnapsCube steht in GTA 6 jemandem im Weg – und dann fällt der Satz des Tages. Original-Clip: SnapsCube – https://www.twitch.tv/snapscube/clip/CreativeObservantNightingaleTebowing-9Ord4mIySwq5GgHS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #snapscube #verkehr #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "snapscube",
+    "verkehr",
+    "jason"
+  ],
+  "tiktok": "Das ist Armut 😂 #gta6 #gtavi #fyp",
+  "instagram": "Das ist Armut 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          5,
+          "Was machst du da?",
+          "SNAPSCUBE"
+        ],
+        [
+          5,
+          8.8,
+          "Runter von der Straße!",
+          "SNAPSCUBE"
+        ],
+        [
+          8.8,
+          12.8,
+          "Das ist Armut! Das ist Armut!",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SnapsCube",
+  "credit": "Clip: SnapsCube (Twitch)"
+}

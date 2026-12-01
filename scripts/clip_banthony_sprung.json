@@ -1,0 +1,50 @@
+{
+  "id": "clip_banthony_sprung",
+  "source": "https://www.twitch.tv/banthony/clip/EasyRoughStarKeepo-sICldtmHMgO1bxm4",
+  "layout": "fill",
+  "hook": "SPRING!",
+  "hook_full": true,
+  "title": "banthony sieht in GTA 6 jemanden ins Wasser springen #shorts",
+  "description": "banthony staunt in GTA 6 nicht schlecht, als jemand anderes den Sprung wagt. Original-Clip: banthony – https://www.twitch.tv/banthony/clip/EasyRoughStarKeepo-sICldtmHMgO1bxm4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #banthony #sprung #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "banthony",
+    "sprung",
+    "wasser"
+  ],
+  "tiktok": "Spring! 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Spring! 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          6,
+          "Leute, Leute, Leute!",
+          "BANTHONY"
+        ],
+        [
+          6,
+          17.5,
+          "Da ist jemand anderes gesprungen!",
+          "BANTHONY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "banthony",
+  "credit": "Clip: banthony (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

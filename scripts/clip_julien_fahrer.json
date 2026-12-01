@@ -1,0 +1,50 @@
+{
+  "id": "clip_julien_fahrer",
+  "source": "https://www.twitch.tv/julien/clip/CheerfulFriendlyPheasantTheRinger-Jjc_ZR4UJfRT6dh5",
+  "layout": "fill",
+  "hook": "ICH BIN EIN GUTER FAHRER",
+  "hook_full": true,
+  "title": "julien sagt in GTA 6, er sei ein guter Fahrer #shorts",
+  "description": "julien behauptet in GTA 6, er sei ein guter Fahrer. Ein paar Sekunden später … Original-Clip: julien – https://www.twitch.tv/julien/clip/CheerfulFriendlyPheasantTheRinger-Jjc_ZR4UJfRT6dh5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #julien #fahren #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "julien",
+    "fahren",
+    "fail"
+  ],
+  "tiktok": "Guter Fahrer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Guter Fahrer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          3.9,
+          "Ich bin ein guter Fahrer.",
+          "JULIEN"
+        ],
+        [
+          17.1,
+          20.2,
+          "Clippt das nicht! Wer das clippt, ist tot!",
+          "JULIEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "julien",
+  "credit": "Clip: julien (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

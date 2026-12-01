@@ -1,0 +1,56 @@
+{
+  "id": "clip_whiskeyding_nie_wieder",
+  "source": "https://www.twitch.tv/whiskeyding0/clip/BoxyJazzyFriseeNinjaGrumpy-Z91g0LG5gJuV6IpS",
+  "layout": "fill",
+  "hook": "NIE WIEDER CRASHEN",
+  "hook_full": true,
+  "title": "WhiskeyDing0 schwört in GTA 6: nie wieder crashen #shorts",
+  "description": "WhiskeyDing0 verspricht in GTA 6, nie wieder zu crashen. Rate mal, was passiert. Original-Clip: WhiskeyDing0 – https://www.twitch.tv/whiskeyding0/clip/BoxyJazzyFriseeNinjaGrumpy-Z91g0LG5gJuV6IpS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #whiskeyding #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "whiskeyding",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Nie wieder crashen 💥 #gta6 #gtavi #fyp",
+  "instagram": "Nie wieder crashen 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.1,
+          12.1,
+          "Ich crashe nie wieder, Chat!",
+          "WHISKEYDING"
+        ],
+        [
+          12.9,
+          18,
+          "Wenn jemand ein Wort sagt, bist du raus!",
+          "WHISKEYDING"
+        ],
+        [
+          18,
+          23.9,
+          "Ich mein's ernst!",
+          "WHISKEYDING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "WhiskeyDing0",
+  "credit": "Clip: WhiskeyDing0 (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "clip_dansgaming_polizei",
+  "source": "https://www.twitch.tv/dansgaming/clip/ConcernedGenerousBasenjiRitzMitz-tGJt96F50NbP0vUZ",
+  "layout": "fill",
+  "hook": "GANZ UNSCHULDIG …",
+  "hook_full": true,
+  "title": "DansGaming spielt in GTA 6 den Unschuldigen vor der Polizei #shorts",
+  "description": "DansGaming läuft in GTA 6 nach dem Überfall direkt an der Polizei vorbei. Ganz unschuldig natürlich. Original-Clip: DansGaming – https://www.twitch.tv/dansgaming/clip/ConcernedGenerousBasenjiRitzMitz-tGJt96F50NbP0vUZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dansgaming #polizei #ueberfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dansgaming",
+    "polizei",
+    "ueberfall"
+  ],
+  "tiktok": "Ganz unschuldig 😇 #gta6 #gtavi #fyp",
+  "instagram": "Ganz unschuldig 😇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          3.2,
+          "Hoffentlich findet ihr die Verbrecher!",
+          "DANSGAMING"
+        ],
+        [
+          4.7,
+          10.9,
+          "Jemand hat das Pfandhaus ausgeraubt? Wahnsinn!",
+          "DANSGAMING"
+        ],
+        [
+          12.8,
+          15.9,
+          "Klingt ja schrecklich.",
+          "DANSGAMING"
+        ],
+        [
+          17,
+          19.8,
+          "Was für Verbrecher es heute gibt …",
+          "DANSGAMING"
+        ],
+        [
+          21,
+          23,
+          "Tss, tss.",
+          "DANSGAMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DansGaming",
+  "credit": "Clip: DansGaming (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

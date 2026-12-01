@@ -1,0 +1,74 @@
+{
+  "id": "clip_puddle_helme",
+  "source": "https://www.twitch.tv/avoidingthepuddle/clip/MoldyCredulousSheepJonCarnage-aRl11OK4Lowmp0MP",
+  "layout": "fill",
+  "hook": "OHNE HELM AUFS MOTORRAD",
+  "hook_full": true,
+  "title": "AvoidingThePuddle fährt in GTA 6 ohne Helm Motorrad #shorts",
+  "description": "Bei AvoidingThePuddle steigt in GTA 6 jemand ohne Helm hinten aufs Motorrad. Er kennt das Video schon. Original-Clip: AvoidingThePuddle – https://www.twitch.tv/avoidingthepuddle/clip/MoldyCredulousSheepJonCarnage-aRl11OK4Lowmp0MP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #avoidingthepuddle #motorrad #helm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "avoidingthepuddle",
+    "motorrad",
+    "helm"
+  ],
+  "tiktok": "Ohne Helm 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Ohne Helm 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.9,
+          "Sie steigt ohne Helm hinten auf?",
+          "PUDDLE"
+        ],
+        [
+          3.9,
+          7.1,
+          "Oh Gott, ich bau gleich einen Unfall.",
+          "PUDDLE"
+        ],
+        [
+          7.1,
+          11.3,
+          "Kennt ihr die Videos mit Mädels hinten auf dem Bike?",
+          "PUDDLE"
+        ],
+        [
+          11.3,
+          17.7,
+          "Genau dieses Video!",
+          "PUDDLE"
+        ],
+        [
+          17.7,
+          25.1,
+          "Das hier. Das kenn ich!",
+          "PUDDLE"
+        ],
+        [
+          27.8,
+          29.2,
+          "Verrückt.",
+          "PUDDLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AvoidingThePuddle",
+  "credit": "Clip: AvoidingThePuddle (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

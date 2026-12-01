@@ -1,0 +1,62 @@
+{
+  "id": "clip_puddle_gabelstapler",
+  "source": "https://www.twitch.tv/avoidingthepuddle/clip/StylishAuspiciousMonitorTBTacoLeft-je5mXE10r1AD14O3",
+  "layout": "fill",
+  "hook": "DIE KI IST GENIAL",
+  "hook_full": true,
+  "title": "AvoidingThePuddle staunt in GTA 6 über einen Gabelstapler #shorts",
+  "description": "AvoidingThePuddle sieht in GTA 6 einen Gabelstapler in Aktion – und ist begeistert. Original-Clip: AvoidingThePuddle – https://www.twitch.tv/avoidingthepuddle/clip/StylishAuspiciousMonitorTBTacoLeft-je5mXE10r1AD14O3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #avoidingthepuddle #gabelstapler #ki",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "avoidingthepuddle",
+    "gabelstapler",
+    "ki"
+  ],
+  "tiktok": "Gabelstapler 🤯 #gta6 #gtavi #fyp",
+  "instagram": "Gabelstapler 🤯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          15.9,
+          "Warte, was? Das ist abgebrochen! Kein Weg!",
+          "PUDDLE"
+        ],
+        [
+          15.9,
+          20,
+          "Die KI ist genial!",
+          "PUDDLE"
+        ],
+        [
+          20,
+          25.9,
+          "Willst du mich verarschen? Automatisch!",
+          "PUDDLE"
+        ],
+        [
+          25.9,
+          33.5,
+          "Das ist so krass!",
+          "PUDDLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AvoidingThePuddle",
+  "credit": "Clip: AvoidingThePuddle (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

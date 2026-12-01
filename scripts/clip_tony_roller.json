@@ -1,0 +1,68 @@
+{
+  "id": "clip_tony_roller",
+  "source": "https://www.twitch.tv/tonytmpokemon/clip/ClumsyProtectiveWaspNononoCat-yoV9bi_-lJOm9ZUf",
+  "layout": "fill",
+  "hook": "THOMAS FÄHRT BESSER",
+  "hook_full": true,
+  "title": "tonytmpokemon: Thomas sorgt in GTA 6 auf dem Roller für Chaos #shorts",
+  "description": "Bei tonytmpokemon fährt Thomas in GTA 6 Roller – und der Chat ist sich einig. Original-Clip: tonytmpokemon – https://www.twitch.tv/tonytmpokemon/clip/ClumsyProtectiveWaspNononoCat-yoV9bi_-lJOm9ZUf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tonytmpokemon #roller #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tonytmpokemon",
+    "roller",
+    "chaos"
+  ],
+  "tiktok": "Thomas fährt 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Thomas fährt 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 4.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.7,
+          6.7,
+          "Ich hab's verloren.",
+          "TONY"
+        ],
+        [
+          10.7,
+          12.7,
+          "Wieso ist der nicht umgefallen?",
+          "TONY"
+        ],
+        [
+          14.7,
+          18.7,
+          "Thomas ist besser. Bestätigt.",
+          "TONY"
+        ],
+        [
+          18.7,
+          20.7,
+          "Thomas fährt vielleicht besser.",
+          "TONY"
+        ],
+        [
+          24.7,
+          28.9,
+          "Oh mein Gott, der geht echt auf dich los!",
+          "TONY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tonytmpokemon",
+  "credit": "Clip: tonytmpokemon (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

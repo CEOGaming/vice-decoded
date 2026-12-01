@@ -1,0 +1,44 @@
+{
+  "id": "clip_peanut_flucht",
+  "source": "https://www.twitch.tv/theburntpeanut/clip/EsteemedTalentedGalagoTwitchRaid-jKHK9__5HZemWdD3",
+  "layout": "fill",
+  "hook": "DIE PERFEKTE FLUCHT",
+  "hook_full": true,
+  "title": "TheBurntPeanut versucht in GTA 6 die perfekte Flucht #shorts",
+  "description": "TheBurntPeanut fleht in GTA 6 bei der Flucht um sein Leben. Original-Clip: TheBurntPeanut – https://www.twitch.tv/theburntpeanut/clip/EsteemedTalentedGalagoTwitchRaid-jKHK9__5HZemWdD3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #theburntpeanut #flucht #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "theburntpeanut",
+    "flucht",
+    "polizei"
+  ],
+  "tiktok": "Perfekte Flucht 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Flucht 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7.6,
+          "Bitte, bitte, ich flehe dich an!",
+          "PEANUT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TheBurntPeanut",
+  "credit": "Clip: TheBurntPeanut (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

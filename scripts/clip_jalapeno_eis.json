@@ -1,0 +1,68 @@
+{
+  "id": "clip_jalapeno_eis",
+  "source": "https://www.twitch.tv/thablazingjalapeno/clip/AbnegateArbitraryBeefCeilingCat-y7fUVRx25Tc4Z76K",
+  "layout": "fill",
+  "hook": "MEIN EIS IST WEG!",
+  "hook_full": true,
+  "title": "ThaBlazingJalapeno wirft in GTA 6 aus Versehen sein Eis weg #shorts",
+  "description": "ThaBlazingJalapeno will in GTA 6 nur Händchen halten – und wirft dabei das Eis weg. Original-Clip: ThaBlazingJalapeno – https://www.twitch.tv/thablazingjalapeno/clip/AbnegateArbitraryBeefCeilingCat-y7fUVRx25Tc4Z76K\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jalapeno #eis #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jalapeno",
+    "eis",
+    "fail"
+  ],
+  "tiktok": "Mein Eis 🍦 #gta6 #gtavi #fyp",
+  "instagram": "Mein Eis 🍦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Hier, nimm einen Kaffee.",
+          "JALAPENO"
+        ],
+        [
+          3,
+          8.5,
+          "Hab ich gerade mein Eis weggeworfen?",
+          "JALAPENO"
+        ],
+        [
+          8.5,
+          16.6,
+          "Ich wollte Händchen halten! Ich hab mein Eis weggeworfen!",
+          "JALAPENO"
+        ],
+        [
+          16.6,
+          21,
+          "Das ist nicht lustig!",
+          "JALAPENO"
+        ],
+        [
+          21,
+          25.8,
+          "Die beißen echt in das Eis!",
+          "JALAPENO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ThaBlazingJalapeno",
+  "credit": "Clip: ThaBlazingJalapeno (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}

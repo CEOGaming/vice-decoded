@@ -1,0 +1,68 @@
+{
+  "id": "clip_kyr_himmel",
+  "source": "https://www.twitch.tv/kyr_sp33dy/clip/SpeedyBillowingJayThunBeast-fKBaqmiXYA535H65",
+  "layout": "fill",
+  "hook": "JASON TELEPORTIERT SICH",
+  "hook_full": true,
+  "title": "KYR_SP33DY: Jason teleportiert sich in GTA 6 in die Luft #shorts",
+  "description": "KYR_SP33DY sieht in GTA 6, wie Jason plötzlich mitten in der Luft auftaucht – und stirbt. Original-Clip: KYR_SP33DY – https://www.twitch.tv/kyr_sp33dy/clip/SpeedyBillowingJayThunBeast-fKBaqmiXYA535H65\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kyr #jason #bug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kyr",
+    "jason",
+    "bug"
+  ],
+  "tiktok": "Jason im Himmel 😂 #gta6 #gtavi #fyp",
+  "instagram": "Jason im Himmel 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 43.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          2.9,
+          "Du warst wohl nicht allein.",
+          "KYR"
+        ],
+        [
+          3.9,
+          5.9,
+          "Ist dein Jason gestorben?",
+          "KYR"
+        ],
+        [
+          6.3,
+          10,
+          "Was ist das für ein Geräusch?",
+          "KYR"
+        ],
+        [
+          24.2,
+          31.8,
+          "Hat er sich zu mir in die Luft teleportiert und ist gestorben?",
+          "KYR"
+        ],
+        [
+          36.6,
+          43.2,
+          "Bruder, das muss ich mir nochmal ansehen!",
+          "KYR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KYR_SP33DY",
+  "credit": "Clip: KYR_SP33DY (Twitch)",
+  "mask": [
+    0.3,
+    0.86,
+    0.4,
+    0.12
+  ]
+}
