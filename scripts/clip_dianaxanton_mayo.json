@@ -1,0 +1,82 @@
+{
+  "id": "clip_dianaxanton_mayo",
+  "source": "https://www.twitch.tv/dianaxanton/clip/InventiveTolerantMageCoolStoryBob-8qmoUlA8zWIfKmYz",
+  "layout": "fill",
+  "hook": "MAYO-TSUNAMI",
+  "hook_full": true,
+  "title": "dianaxanton erlebt in GTA 6 einen Affen mit Mayo #shorts",
+  "description": "dianaxanton trifft in GTA 6 auf einen Affen. Was dann passiert, kann sie selbst nicht erklären. Original-Clip: dianaxanton – https://www.twitch.tv/dianaxanton/clip/InventiveTolerantMageCoolStoryBob-8qmoUlA8zWIfKmYz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dianaxanton #affe #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dianaxanton",
+    "affe",
+    "tiere"
+  ],
+  "tiktok": "Mayo-Tsunami 🐒 #gta6 #gtavi #fyp",
+  "instagram": "Mayo-Tsunami 🐒\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Können wir jetzt weitermachen, mein Freund?",
+          "DIANA"
+        ],
+        [
+          2,
+          3,
+          "Keinen Bock?",
+          "DIANA"
+        ],
+        [
+          3,
+          5,
+          "Oh Gott, ey!",
+          "DIANA"
+        ],
+        [
+          6,
+          7,
+          "Nein.",
+          "DIANA"
+        ],
+        [
+          14,
+          17,
+          "Die Ähnlichkeit zum Menschen ist schon krass.",
+          "DIANA"
+        ],
+        [
+          23,
+          25,
+          "Er hat es ihm ins Gesicht geworfen!",
+          "DIANA"
+        ],
+        [
+          25,
+          27,
+          "Was passiert hier eigentlich gerade?",
+          "DIANA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dianaxanton",
+  "credit": "Clip: dianaxanton (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

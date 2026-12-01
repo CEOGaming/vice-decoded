@@ -1,0 +1,70 @@
+{
+  "id": "clip_baupenner_panzer",
+  "source": "https://www.twitch.tv/baupenner/clip/ResilientFantasticSproutCharlietheUnicorn-JFtdC0fqO2l1DRpH",
+  "layout": "fill",
+  "hook": "DANN HALT SCHEISSE BAUEN",
+  "hook_full": true,
+  "title": "BauPenner baut in GTA 6 Mist – mit einem Panzer #shorts",
+  "description": "BauPenner hat in GTA 6 keine Lust mehr auf Regeln. Dann halt Mist bauen. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/ResilientFantasticSproutCharlietheUnicorn-JFtdC0fqO2l1DRpH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #panzer #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "panzer",
+    "chaos"
+  ],
+  "tiktok": "Mist bauen 💥 #gta6 #gtavi #fyp",
+  "instagram": "Mist bauen 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Dann halt Scheiße bauen jetzt.",
+          "BAUPENNER"
+        ],
+        [
+          3.4,
+          6.7,
+          "Was ist da los?",
+          "BAUPENNER"
+        ],
+        [
+          6.7,
+          7.7,
+          "Uuuh!",
+          "BAUPENNER"
+        ],
+        [
+          10.8,
+          14.3,
+          "Oh, Jason da oben!",
+          "BAUPENNER"
+        ],
+        [
+          14.3,
+          16.8,
+          "Guck dir den Hanswurst mal an, Alter.",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

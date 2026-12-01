@@ -1,0 +1,64 @@
+{
+  "id": "clip_practice_spring",
+  "source": "https://www.twitch.tv/practice/clip/ExpensiveNimbleSrirachaTooSpicy-NCdDmQR88n9__iu7",
+  "layout": "fill",
+  "hook": "WIE SPRINGT MAN HIER?",
+  "hook_full": true,
+  "title": "pRactiCe will in GTA 6 mit dem Fallschirm vom Hochhaus springen #shorts",
+  "description": "pRactiCe steht in GTA 6 auf dem Dach und weiß nicht, wie springen geht. Der Chat sagt: Spring! Original-Clip: pRactiCe – https://www.twitch.tv/practice/clip/ExpensiveNimbleSrirachaTooSpicy-NCdDmQR88n9__iu7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #practice #fallschirm #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "practice",
+    "fallschirm",
+    "sprung"
+  ],
+  "tiktok": "Spring! 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Spring! 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          3,
+          "Kann ich den Fallschirm hier nehmen?",
+          "PRACTICE"
+        ],
+        [
+          3,
+          5.8,
+          "Wie funktioniert das? Hat das schon mal jemand gemacht?",
+          "PRACTICE"
+        ],
+        [
+          6.2,
+          13,
+          "Springen? Wie springen?",
+          "PRACTICE"
+        ],
+        [
+          13,
+          19.8,
+          "Alter. Ernsthaft?",
+          "PRACTICE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pRactiCe",
+  "credit": "Clip: pRactiCe (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

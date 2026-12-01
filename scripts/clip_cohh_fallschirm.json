@@ -1,0 +1,58 @@
+{
+  "id": "clip_cohh_fallschirm",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/FantasticBashfulParrotWTRuck-sOCf4uL2ZXcI9rqC",
+  "layout": "fill",
+  "hook": "EIN FALLSCHIRM! WIRD LUSTIG",
+  "hook_full": true,
+  "title": "CohhCarnage findet in GTA 6 einen Fallschirm – oder doch nicht? #shorts",
+  "description": "CohhCarnage will in GTA 6 mit dem Fallschirm vom Turm springen. Er fühlt sich ein bisschen reingelegt. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/FantasticBashfulParrotWTRuck-sOCf4uL2ZXcI9rqC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #fallschirm #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "fallschirm",
+    "fail"
+  ],
+  "tiktok": "Fallschirm? 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Fallschirm? 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          8,
+          "Ein Fallschirm! Kann ich einfach springen?",
+          "COHH"
+        ],
+        [
+          8,
+          16,
+          "Wie benutz ich den Fallschirm?",
+          "COHH"
+        ],
+        [
+          16,
+          22,
+          "Ich glaub, ich wurde reingelegt.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

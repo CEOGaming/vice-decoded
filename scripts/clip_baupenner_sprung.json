@@ -1,0 +1,76 @@
+{
+  "id": "clip_baupenner_sprung",
+  "source": "https://www.twitch.tv/baupenner/clip/GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si",
+  "layout": "fill",
+  "hook": "KEIN SPRUNG KLAPPT",
+  "hook_full": true,
+  "title": "BauPenner versucht in GTA 6 einen Sprung über den Highway #shorts",
+  "description": "BauPenner sieht in GTA 6 eine perfekte Sprungschanze. Das kann er sich nicht entgehen lassen. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/GleamingObliviousMonkeyTheThing-fdUiWSxpVxNNK3Si\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #sprung #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "sprung",
+    "stunt"
+  ],
+  "tiktok": "Kein Sprung klappt 😅 #gta6 #gtavi #fyp",
+  "instagram": "Kein Sprung klappt 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2.6,
+          "Oh komm, das kann ich mir nicht entgehen lassen.",
+          "BAUPENNER"
+        ],
+        [
+          2.6,
+          5.1,
+          "Das kann ich mir nicht entgehen lassen, Alter.",
+          "BAUPENNER"
+        ],
+        [
+          5.1,
+          7.1,
+          "The Power!",
+          "BAUPENNER"
+        ],
+        [
+          7.1,
+          9.6,
+          "Bitte geh nicht kaputt!",
+          "BAUPENNER"
+        ],
+        [
+          9.6,
+          11.1,
+          "Oh!",
+          "BAUPENNER"
+        ],
+        [
+          11.1,
+          12.1,
+          "Scheiße!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

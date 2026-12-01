@@ -1,0 +1,52 @@
+{
+  "id": "clip_joe_ueberfahren",
+  "source": "https://www.twitch.tv/joe_bartolozzi/clip/CrispyTemperedArtichokeBlargNaut-18aOFZ3js0HjXSGJ",
+  "layout": "fill",
+  "hook": "FAHR ÜBER MEINEN KOPF",
+  "hook_full": true,
+  "title": "Joe_Bartolozzi bettelt in GTA 6 darum, überfahren zu werden #shorts",
+  "description": "Joe_Bartolozzi liegt in GTA 6 auf der Straße und hat nur einen Wunsch. Original-Clip: Joe_Bartolozzi – https://www.twitch.tv/joe_bartolozzi/clip/CrispyTemperedArtichokeBlargNaut-18aOFZ3js0HjXSGJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #joe #ueberfahren #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "joe",
+    "ueberfahren",
+    "chaos"
+  ],
+  "tiktok": "Bro chill 😭 #gta6 #gtavi #fyp",
+  "instagram": "Bro chill 😭\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 14.5,
+      "end": 35.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          16,
+          24,
+          "Fahr über meinen Kopf!",
+          "JOE"
+        ],
+        [
+          24,
+          31.5,
+          "Fahr über meinen Kopf! Fahr über meinen Kopf!",
+          "JOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Joe_Bartolozzi",
+  "credit": "Clip: Joe_Bartolozzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

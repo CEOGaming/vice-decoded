@@ -1,0 +1,76 @@
+{
+  "id": "clip_holly_patches",
+  "source": "https://www.twitch.tv/h0llylp/clip/NeighborlyMotionlessTurtlePicoMause-jCt730CnJnT86thm",
+  "layout": "fill",
+  "hook": "DANKE FÜR DIE PATCHES",
+  "hook_full": true,
+  "title": "H0llyLP bedankt sich in GTA 6 bei Rockstar für die Patches #shorts",
+  "description": "H0llyLP soll in GTA 6 den Bereich sichern. Das Spiel macht es ihr nicht leicht. Original-Clip: H0llyLP – https://www.twitch.tv/h0llylp/clip/NeighborlyMotionlessTurtlePicoMause-jCt730CnJnT86thm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #h0llylp #bug #patch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "h0llylp",
+    "bug",
+    "patch"
+  ],
+  "tiktok": "Danke Rockstar 🙃 #gta6 #gtavi #fyp",
+  "instagram": "Danke Rockstar 🙃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Ich helfe dir.",
+          "H0LLYLP"
+        ],
+        [
+          3.2,
+          7.2,
+          "Den Bereich sichern? Wie denn?",
+          "H0LLYLP"
+        ],
+        [
+          8.2,
+          11.5,
+          "Welchen Bereich soll ich sichern?",
+          "H0LLYLP"
+        ],
+        [
+          11.5,
+          14.5,
+          "Soll ich Hütchen aus dem Kofferraum holen?",
+          "H0LLYLP"
+        ],
+        [
+          17.5,
+          25,
+          "Ja, danke Rockstar für die Patches.",
+          "H0LLYLP"
+        ],
+        [
+          26,
+          30,
+          "Hier gibt's absolut keine Probleme.",
+          "H0LLYLP"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "H0llyLP",
+  "credit": "Clip: H0llyLP (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

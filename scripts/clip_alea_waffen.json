@@ -1,0 +1,64 @@
+{
+  "id": "clip_alea_waffen",
+  "source": "https://www.twitch.tv/alea_saltatio/clip/RelatedFaithfulPangolinCopyThis-43Vzq-dlxpKSbNyc",
+  "layout": "fill",
+  "hook": "WAFFE ZU OFFEN GETRAGEN",
+  "hook_full": true,
+  "title": "alea_saltatio lernt in GTA 6: keine Waffen offen tragen #shorts",
+  "description": "alea_saltatio läuft in GTA 6 mit Schrotflinte in den Laden. Keine gute Idee. Original-Clip: alea_saltatio – https://www.twitch.tv/alea_saltatio/clip/RelatedFaithfulPangolinCopyThis-43Vzq-dlxpKSbNyc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alea #waffe #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alea",
+    "waffe",
+    "polizei"
+  ],
+  "tiktok": "Waffe weg! 🔫 #gta6 #gtavi #fyp",
+  "instagram": "Waffe weg! 🔫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.6,
+          "Eine Waffe offen tragen kann schlecht sein.",
+          "ALEA"
+        ],
+        [
+          3.6,
+          7.3,
+          "Du hast halt nur noch 20 Dollar.",
+          "ALEA"
+        ],
+        [
+          7.3,
+          16.4,
+          "Die Schrotflinte kriegen die versteckt, glaub ich.",
+          "ALEA"
+        ],
+        [
+          16.4,
+          23,
+          "Du kannst die Waffe auch ins Auto packen.",
+          "ALEA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alea_saltatio",
+  "credit": "Clip: alea_saltatio (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

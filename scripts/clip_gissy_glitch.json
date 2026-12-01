@@ -1,0 +1,64 @@
+{
+  "id": "clip_gissy_glitch",
+  "source": "https://www.twitch.tv/gissy07/clip/SpookyGrotesqueSangTriHard-OIbvUDHCZU804TCX",
+  "layout": "fill",
+  "hook": "SORRY, KUMPEL",
+  "hook_full": true,
+  "title": "gissy07 erlebt in GTA 6 einen Glitch mit dem Auto #shorts",
+  "description": "gissy07 parkt in GTA 6 etwas ungünstig. Dann geht alles schief. Original-Clip: gissy07 – https://www.twitch.tv/gissy07/clip/SpookyGrotesqueSangTriHard-OIbvUDHCZU804TCX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gissy07 #glitch #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gissy07",
+    "glitch",
+    "auto"
+  ],
+  "tiktok": "Sorry Kumpel 😬 #gta6 #gtavi #fyp",
+  "instagram": "Sorry Kumpel 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ah, mein Auto!",
+          "GISSY07"
+        ],
+        [
+          3.4,
+          5.4,
+          "Oh nein, oh nein!",
+          "GISSY07"
+        ],
+        [
+          7.1,
+          9.1,
+          "Sorry, Kumpel.",
+          "GISSY07"
+        ],
+        [
+          9.5,
+          11.5,
+          "Mist.",
+          "GISSY07"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gissy07",
+  "credit": "Clip: gissy07 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

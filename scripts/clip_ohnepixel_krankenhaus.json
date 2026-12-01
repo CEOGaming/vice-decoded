@@ -1,0 +1,50 @@
+{
+  "id": "clip_ohnepixel_krankenhaus",
+  "source": "https://www.twitch.tv/ohnepixel/clip/BitterSpookyMageSoonerLater-K28c7S-W2bMC8NMP",
+  "layout": "fill",
+  "hook": "NEIN, NEIN, LUCIA!",
+  "hook_full": true,
+  "title": "ohnePixel schickt Lucia in GTA 6 fast ins Krankenhaus #shorts",
+  "description": "ohnePixel fährt in GTA 6 Motorrad. Lucia hat dabei leider weniger Glück. Original-Clip: ohnePixel – https://www.twitch.tv/ohnepixel/clip/BitterSpookyMageSoonerLater-K28c7S-W2bMC8NMP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohnepixel #lucia #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohnepixel",
+    "lucia",
+    "motorrad"
+  ],
+  "tiktok": "Nein, Lucia! 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Nein, Lucia! 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          10.2,
+          14.4,
+          "Nein, nein, nein, Lucia!",
+          "OHNEPIXEL"
+        ],
+        [
+          14.4,
+          22.4,
+          "Oh mein Gott!",
+          "OHNEPIXEL"
+        ],
+        [
+          22.4,
+          24.4,
+          "Mein Gott!",
+          "OHNEPIXEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohnePixel",
+  "credit": "Clip: ohnePixel (Twitch)"
+}
