@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Taco Bell yo"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "All right, let's just go in"
+    },
+    {
+      "start": 6.8,
+      "end": 11.9,
+      "text": "We drove a drive-thru. Can I go through a drive-thru? Oh my god. No way. I can actually go through a drive-thru"
+    },
+    {
+      "start": 11.9,
+      "end": 17.2,
+      "text": "I can actually go through a drive-thru on gda6. No fucking way. Are you kidding me, dude?"
+    },
+    {
+      "start": 17.8,
+      "end": 23.9,
+      "text": "No way select my order"
+    }
+  ]
+}

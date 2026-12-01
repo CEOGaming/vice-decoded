@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "¡Hasta luego!"
+    },
+    {
+      "start": 4.3,
+      "end": 26.3,
+      "text": "¡Aquí sí que!"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "¡Aquí sí que de reiniciar tú!"
+    }
+  ]
+}

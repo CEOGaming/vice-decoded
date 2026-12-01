@@ -1,0 +1,40 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "A do che alzo sto? Andrò qua."
+    },
+    {
+      "start": 3.3,
+      "end": 7.3,
+      "text": "Annaggia la troia."
+    },
+    {
+      "start": 8.3,
+      "end": 11.3,
+      "text": "Chi sei Grados?"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Ma che ho fatto?"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Mariana, quello non è la cosa della mia."
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Dai, regia!"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Quello è buono!"
+    }
+  ]
+}

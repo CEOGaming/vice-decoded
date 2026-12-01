@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.3,
+      "text": "It's cute. You see I'm having to kill one NPC, but I'm on the back."
+    },
+    {
+      "start": 9.0,
+      "end": 12.8,
+      "text": "See that?"
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "He's not well, cold and wet."
+    },
+    {
+      "start": 19.3,
+      "end": 21.5,
+      "text": "Do we have a weapon here? Can I take him in?"
+    },
+    {
+      "start": 23.2,
+      "end": 31.7,
+      "text": "Excuse. Yeah, I mean right now he's just lying down and looking for like..."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.0,
+      "text": "Ein bisschen halten, ein bisschen halten und dann werfen."
+    },
+    {
+      "start": 3.0,
+      "end": 8.3,
+      "text": "Ey, what the fuck, was das denn?"
+    },
+    {
+      "start": 8.3,
+      "end": 14.3,
+      "text": "Von dem Schulen aus dem Äften immer aussieht, als wenn man den Schwanz gerade frisch rauszieht."
+    }
+  ]
+}

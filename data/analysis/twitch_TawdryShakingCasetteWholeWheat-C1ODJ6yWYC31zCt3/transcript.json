@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Esto no es serio, esto no es serio"
+    },
+    {
+      "start": 5.5,
+      "end": 9.9,
+      "text": "Esto no es serio, tío"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Esto no es serio, tío"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Esto no es serio"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Es que esto no es serio, chico"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "¿Qué hace? Se me va a meter debajo"
+    },
+    {
+      "start": 17.9,
+      "end": 24.6,
+      "text": "Puta madre"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "¿Qué hace? Si un poco más se me lleva"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "a la meta"
+    }
+  ]
+}

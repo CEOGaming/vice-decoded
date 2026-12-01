@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.2,
+      "text": "Ah, demora-me disso."
+    },
+    {
+      "start": 3.2,
+      "end": 7.2,
+      "text": "Esquidado, não é que eu estou vindo para cá, homem."
+    },
+    {
+      "start": 7.2,
+      "end": 11.2,
+      "text": "Por ser mentira, homem."
+    }
+  ]
+}

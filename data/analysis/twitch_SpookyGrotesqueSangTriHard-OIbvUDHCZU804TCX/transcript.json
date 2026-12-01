@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ah, fuck my car here."
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Oh fuck. Oh fuck."
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Sorry bud."
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "Shit."
+    }
+  ]
+}
