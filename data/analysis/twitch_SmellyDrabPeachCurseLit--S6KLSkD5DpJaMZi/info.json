@@ -1,0 +1,23 @@
+{
+  "id": "twitch_SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/ohnepixel/clip/SmellyDrabPeachCurseLit--S6KLSkD5DpJaMZi",
+  "title": "arrow",
+  "creator": "ohnePixel",
+  "creator_login": "ohnepixel",
+  "creator_url": "https://twitch.tv/ohnePixel",
+  "views": 872,
+  "duration": 41.3,
+  "language": "en",
+  "created_at": "2026-11-30T13:58:20Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a28c8621-b4fe-4b74-a7df-c1790d24a0e6/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 17.0,
+  "facecam": [
+    0.103,
+    0.5087,
+    0.3132,
+    0.4913
+  ]
+}

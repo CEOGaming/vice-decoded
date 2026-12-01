@@ -1,0 +1,23 @@
+{
+  "id": "twitch_SoftHomelyLardTinyFace-a1lc14C_A8wjqadX",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/donatchottv/clip/SoftHomelyLardTinyFace-a1lc14C_A8wjqadX",
+  "title": "MDR",
+  "creator": "donatchottv",
+  "creator_login": "donatchottv",
+  "creator_url": "https://twitch.tv/donatchottv",
+  "views": 1581,
+  "duration": 30,
+  "language": "fr",
+  "created_at": "2026-11-30T14:49:07Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8daed0be-fdc7-4770-9840-9bf4f54dba1d/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 19.76,
+  "facecam": [
+    0.8147,
+    0.4219,
+    0.1853,
+    0.2907
+  ]
+}
