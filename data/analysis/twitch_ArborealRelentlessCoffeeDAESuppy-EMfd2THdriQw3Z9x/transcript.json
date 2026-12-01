@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Todos invocando al giro"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Yo estuvo"
+    },
+    {
+      "start": 9.5,
+      "end": 12.5,
+      "text": "14 veces preguntando a qué hora qué hora"
+    },
+    {
+      "start": 13.3,
+      "end": 19.6,
+      "text": "Ya llegó wey ya vamos a bailar mujer bailando"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Ya llegó ya llegó lo invocaron"
+    },
+    {
+      "start": 23.8,
+      "end": 37.5,
+      "text": "Lo invocaron una dos una hora y media más wey una hora y media"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.1,
+      "text": "Yeah, well things have gotten real messed up and"
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "Once we get paid"
+    },
+    {
+      "start": 9.8,
+      "end": 15.1,
+      "text": "We want to get out and find a way to start again new lives new identities"
+    },
+    {
+      "start": 15.6,
+      "end": 27.5,
+      "text": "All of that you guys need a lot. Can you help us?"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Of course I"
+    }
+  ]
+}

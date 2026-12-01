@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Eu vou pra casa, eu vou dormir, e eu vou voltar."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Cara, vocês têm noção que eu já gastei 3 mil dólares de volta nessa porra?"
+    },
+    {
+      "start": 9.0,
+      "end": 17.0,
+      "text": "Ele apareceu?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Não, não, me tira, para, para, para, ele nem apareceu."
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "Não, para, para, manda o clipe, eu vou me matar."
+    }
+  ]
+}

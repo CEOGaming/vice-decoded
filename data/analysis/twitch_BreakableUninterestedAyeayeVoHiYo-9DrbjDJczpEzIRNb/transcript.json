@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.6,
+      "end": 10.6,
+      "text": "I want to drive there. I know it's far, and I'm probably going to crash a billion times and die."
+    },
+    {
+      "start": 14.6,
+      "end": 21.1,
+      "text": "Oh my god, listen to it. Watch me not crash the whole way."
+    }
+  ]
+}

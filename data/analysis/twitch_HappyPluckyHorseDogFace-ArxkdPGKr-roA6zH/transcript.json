@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "You know what? You want to be that nasty attitude?"
+    },
+    {
+      "start": 3.8,
+      "end": 4.9,
+      "text": "Come on in, bitch!"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "That's right. Good fucking luck."
+    },
+    {
+      "start": 13.2,
+      "end": 15.4,
+      "text": "Have a good fucking time driving that car now."
+    },
+    {
+      "start": 17.8,
+      "end": 20.4,
+      "text": "Wait, I swear to God, I thought your car was busted."
+    },
+    {
+      "start": 20.4,
+      "end": 21.8,
+      "text": "HOW ARE YOU DRIVING?!"
+    }
+  ]
+}

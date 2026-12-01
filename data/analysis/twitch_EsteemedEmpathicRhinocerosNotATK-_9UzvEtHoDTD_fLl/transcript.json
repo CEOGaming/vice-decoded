@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¡Toda me queda plata! ¡Toda me queda plata!"
+    },
+    {
+      "start": 5.6,
+      "end": 8.3,
+      "text": "Yo la miro a ella para que no se moleste."
+    },
+    {
+      "start": 12.8,
+      "end": 15.3,
+      "text": "¿Así? ¡Pelé de dinero! ¡Pelé de dinero!"
+    },
+    {
+      "start": 15.3,
+      "end": 16.3,
+      "text": "¿Quién tiene más? ¿Quién tiene más?"
+    },
+    {
+      "start": 24.2,
+      "end": 25.7,
+      "text": "¡Ay, la bierda!"
+    },
+    {
+      "start": 29.2,
+      "end": 30.2,
+      "text": "¡Ay, me gustaron!"
+    }
+  ]
+}

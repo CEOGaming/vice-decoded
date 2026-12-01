@@ -4,37 +4,32 @@
     {
       "start": 0.0,
       "end": 6.1,
-      "text": "We're bringing in an armored car. Pick up your feet. Let's go. All right. I don't know nothing about that room though"
+      "text": "We're bringing in an armored car pick up your feet. Let's go. All right. I don't know nothing about that room, though"
     },
     {
-      "start": 7.3,
-      "end": 10.1,
+      "start": 7.2,
+      "end": 10.0,
       "text": "Just get him to log in and accept remote control"
     },
     {
-      "start": 16.2,
+      "start": 16.6,
       "end": 19.0,
-      "text": "Whoa, I'm quick let's go people there"
+      "text": "I'm quick. Let's go people there"
     },
     {
-      "start": 21.0,
-      "end": 23.0,
+      "start": 20.6,
+      "end": 22.6,
       "text": "The basement"
     },
     {
-      "start": 25.0,
-      "end": 26.6,
-      "text": "Shit uh"
+      "start": 24.8,
+      "end": 26.5,
+      "text": "Shit"
     },
     {
-      "start": 26.6,
-      "end": 28.6,
-      "text": "Jason Andrea. We got a problem"
-    },
-    {
-      "start": 28.6,
-      "end": 31.5,
-      "text": "I got a"
+      "start": 26.5,
+      "end": 30.0,
+      "text": "Jason Andrea we got a problem. I got a"
     }
   ]
 }

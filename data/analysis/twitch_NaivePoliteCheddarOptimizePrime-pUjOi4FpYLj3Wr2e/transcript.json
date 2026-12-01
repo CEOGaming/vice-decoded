@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 13.4,
+      "text": "wait what's wrong with this car this car was fine already thank you so much for"
+    },
+    {
+      "start": 13.4,
+      "end": 24.9,
+      "text": "the tier 1 thanks for 11 months this car was fine oh my god oh my god oh my god"
+    },
+    {
+      "start": 24.9,
+      "end": 39.2,
+      "text": "oh my god oh my god and now I have to do a U-turn okay it's fine this is fine"
+    },
+    {
+      "start": 39.2,
+      "end": 58.4,
+      "text": "we just need to make a U-turn why am I in a tunnel we're still going we"
+    },
+    {
+      "start": 58.4,
+      "end": 59.9,
+      "text": "don't make it"
+    }
+  ]
+}

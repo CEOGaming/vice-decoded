@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "ahora si co..."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "AHHHHH"
+    },
+    {
+      "start": 3.0,
+      "end": 14.8,
+      "text": "que merga señor no mame"
+    },
+    {
+      "start": 14.8,
+      "end": 23.1,
+      "text": "como les decía gente vamos más lento no"
+    },
+    {
+      "start": 23.1,
+      "end": 27.2,
+      "text": "amigos no prende"
+    },
+    {
+      "start": 27.2,
+      "end": 30.7,
+      "text": "amigos no prende"
+    }
+  ]
+}

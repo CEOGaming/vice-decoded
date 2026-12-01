@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "This is fine. We just need to make a U-turn. Why am I in a tunnel?"
+    },
+    {
+      "start": 9.6,
+      "end": 21.4,
+      "text": "We're still we're still going. We can still make it"
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "We can still make it don't"
+    },
+    {
+      "start": 27.1,
+      "end": 38.6,
+      "text": "Give me out of gas I we're still moving. Oh the truck is seeing us. I think the truck is driving us"
+    },
+    {
+      "start": 39.3,
+      "end": 49.5,
+      "text": "Wait, what's the cinematic mode? How do I activate cinematic mode? Oh God?"
+    },
+    {
+      "start": 50.2,
+      "end": 52.2,
+      "text": "How do I?"
+    },
+    {
+      "start": 52.2,
+      "end": 59.8,
+      "text": "Where are we going good hold down on the top"
+    }
+  ]
+}

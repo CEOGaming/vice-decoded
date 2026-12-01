@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "Sorry, the packages are..."
+    },
+    {
+      "start": 1.7,
+      "end": 3.1,
+      "text": "Ooh, I got bucked."
+    },
+    {
+      "start": 4.3,
+      "end": 6.0,
+      "text": "Buck me, buck me!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.3,
+      "text": "Okay, sorry, I'm done."
+    }
+  ]
+}

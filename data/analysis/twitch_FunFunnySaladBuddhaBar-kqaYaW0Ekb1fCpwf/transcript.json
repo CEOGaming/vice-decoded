@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "estupideces"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "yo basta de estupideces"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "tiene hambre que se coma"
+    },
+    {
+      "start": 8.0,
+      "end": 14.1,
+      "text": "una moca pirueta"
+    },
+    {
+      "start": 14.1,
+      "end": 19.4,
+      "text": "voy a perder la policía"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "pero no así, no perderla para siempre"
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "a la mierda"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "me hice mierda"
+    }
+  ]
+}

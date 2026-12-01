@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Jason"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Actually, I'm comfortable right here"
+    },
+    {
+      "start": 9.1,
+      "end": 14.4,
+      "text": "Jason dude. Hey nice morning. Have a good time"
+    },
+    {
+      "start": 15.7,
+      "end": 18.3,
+      "text": "Are you mad at me? What is come on? Oh"
+    },
+    {
+      "start": 28.6,
+      "end": 33.1,
+      "text": "He's like a sim. Oh, no, I see what's happening. Oh"
+    },
+    {
+      "start": 33.9,
+      "end": 58.4,
+      "text": "No"
+    }
+  ]
+}

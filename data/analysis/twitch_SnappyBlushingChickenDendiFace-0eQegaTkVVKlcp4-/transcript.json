@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "eu vou me matar"
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "text": "não, vocês estão brincando"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "ela brinca coisa séria não galera"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "uma hora dez"
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "passando por um momento desse"
+    },
+    {
+      "start": 9.8,
+      "end": 14.1,
+      "text": "um dos momentos mais difíceis dessa live"
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "cadê, manda clipe a gente ver"
+    }
+  ]
+}

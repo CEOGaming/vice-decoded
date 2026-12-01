@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Every one of you in your gut damn knees."
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "And then I will kick this dog and not stop."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "I don't want to kill you."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Stop."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Stop it."
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Stop it."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "I don't want to kill you."
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Stop."
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Come on."
+    }
+  ]
+}

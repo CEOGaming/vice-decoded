@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 11.4,
+      "text": "Oh, je vais pas à une jambe."
+    },
+    {
+      "start": 11.4,
+      "end": 21.2,
+      "text": "Quoi ?"
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "Mais quoi ? Mais quoi ?! Mais quoi ?!"
+    }
+  ]
+}

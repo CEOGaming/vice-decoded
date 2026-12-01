@@ -1,0 +1,35 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "No co za debil?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Czy to idiota jest?"
+    },
+    {
+      "start": 4.0,
+      "end": 13.2,
+      "text": "A, no w sumie skoro on się zabił, to czekaj, ja pomyślałem, że ja się nie zabijam."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Co to jest?"
+    },
+    {
+      "start": 15.2,
+      "end": 22.7,
+      "text": "Dwój debil!"
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Jego opiegu!"
+    }
+  ]
+}

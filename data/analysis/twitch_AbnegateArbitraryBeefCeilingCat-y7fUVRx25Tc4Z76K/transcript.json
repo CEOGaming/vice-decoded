@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.5,
+      "text": "have some coffee did I just throw away my ice cream why I was trying to hold"
+    },
+    {
+      "start": 8.5,
+      "end": 16.6,
+      "text": "their hands I threw away my ice cream right trigger I threw away my ice cream"
+    },
+    {
+      "start": 16.6,
+      "end": 23.7,
+      "text": "that's not funny damn it they're actually biting out of the freaking ice"
+    },
+    {
+      "start": 23.7,
+      "end": 25.8,
+      "text": "cream"
+    }
+  ]
+}

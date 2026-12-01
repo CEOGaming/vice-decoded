@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "¿Por qué se están peleando?"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "¡Eh! ¡Pérate, pendejo! ¿Qué no es que estoy viendo el chisme?"
+    },
+    {
+      "start": 12.3,
+      "end": 13.8,
+      "text": "Che, gente imprudente."
+    }
+  ]
+}

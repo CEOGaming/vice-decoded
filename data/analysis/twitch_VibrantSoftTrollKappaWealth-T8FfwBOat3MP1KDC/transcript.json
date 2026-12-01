@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Je veux juste jouer au bowling comme tout le monde ?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ah, on n'a pas le droit, ok."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Oh non, qu'est ce que tu fais là ?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Mais là, non, non, non."
+    },
+    {
+      "start": 8.0,
+      "end": 23.0,
+      "text": "Qu'est ce qui se passe quoi ? Pourquoi je suis mort ?"
+    },
+    {
+      "start": 23.0,
+      "end": 27.3,
+      "text": "Je veux juste aller au bowling, j'ai pas le droit."
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Cliquez-moi ça, et voilà, ça commence."
+    },
+    {
+      "start": 29.3,
+      "end": 31.3,
+      "text": "Frérot !"
+    }
+  ]
+}

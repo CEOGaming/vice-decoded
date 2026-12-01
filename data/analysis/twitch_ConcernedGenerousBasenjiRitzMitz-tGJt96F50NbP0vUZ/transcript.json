@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.2,
+      "text": "Hope you officers find those criminals wherever they are"
+    },
+    {
+      "start": 4.7,
+      "end": 10.9,
+      "text": "Someone robbed the pawn shop. Oh my god, that's crazy"
+    },
+    {
+      "start": 12.8,
+      "end": 15.9,
+      "text": "Hope you find River did that that's it. That sounds horrible"
+    },
+    {
+      "start": 17.0,
+      "end": 19.8,
+      "text": "Man what criminals are out there nowadays?"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Tisk-tisk"
+    }
+  ]
+}

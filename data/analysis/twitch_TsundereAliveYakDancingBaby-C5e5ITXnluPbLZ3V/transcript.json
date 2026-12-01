@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.2,
+      "text": "Este, pero también está, también está mi juego, vean que hermoso traserito, mientras"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "no me van en, porque..."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "No puedes enseñar nada de eso."
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "Que lindo, que lindo."
+    },
+    {
+      "start": 10.2,
+      "end": 12.9,
+      "text": "Ay, que boquita, tan cojable, el de verdad."
+    }
+  ]
+}

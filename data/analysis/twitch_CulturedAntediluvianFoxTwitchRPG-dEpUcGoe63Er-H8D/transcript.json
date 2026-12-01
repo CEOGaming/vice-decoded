@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 10.4,
+      "text": "Oh shit, I don't sound good anymore."
+    },
+    {
+      "start": 11.4,
+      "end": 14.8,
+      "text": "I can repair it."
+    },
+    {
+      "start": 14.8,
+      "end": 22.9,
+      "text": "What am I doing?"
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "How do you do a little sorry? Can you do like um..."
+    },
+    {
+      "start": 30.9,
+      "end": 32.9,
+      "text": "Yeah!"
+    },
+    {
+      "start": 32.9,
+      "end": 36.9,
+      "text": "I got my new..."
+    },
+    {
+      "start": 37.9,
+      "end": 39.9,
+      "text": "This is a bit fucked right now."
+    },
+    {
+      "start": 41.9,
+      "end": 49.5,
+      "text": "Oh no! My tire..."
+    },
+    {
+      "start": 49.5,
+      "end": 59.5,
+      "text": "I'm enjoying my new car too much."
+    }
+  ]
+}

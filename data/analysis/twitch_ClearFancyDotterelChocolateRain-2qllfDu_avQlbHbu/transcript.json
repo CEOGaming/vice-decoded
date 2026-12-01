@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "I ran over two chickens?"
+    },
+    {
+      "start": 5.0,
+      "end": 18.5,
+      "text": "Okay, okay, to be fair. They're both just in the road. I'm so sorry, please"
+    },
+    {
+      "start": 19.3,
+      "end": 25.4,
+      "text": "Don't snitch. Okay, just take them back. I'm so sorry. Oh fuck. I missed"
+    },
+    {
+      "start": 26.6,
+      "end": 31.0,
+      "text": "No, no, no, I'm just trying to get no. I'm trying to put it back in the yard. Oh"
+    },
+    {
+      "start": 32.6,
+      "end": 39.4,
+      "text": "My god put it back put it back put it back, okay"
+    },
+    {
+      "start": 41.4,
+      "end": 43.4,
+      "text": "Why am I getting evil points for that?"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "No, no, don't come here. I'll call you."
+    },
+    {
+      "start": 2.6,
+      "end": 4.4,
+      "text": "I'm just stressed. I'm stressed."
+    },
+    {
+      "start": 6.6,
+      "end": 9.4,
+      "text": "Oh, fuck. That was... this is really stressful."
+    },
+    {
+      "start": 9.5,
+      "end": 10.4,
+      "text": "Am I free now?"
+    },
+    {
+      "start": 10.8,
+      "end": 18.1,
+      "text": "Oh, wait."
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "I got... do I have to abandon this house?"
+    },
+    {
+      "start": 22.0,
+      "end": 31.2,
+      "text": "I... I... I... I have to go pee."
+    },
+    {
+      "start": 31.2,
+      "end": 33.0,
+      "text": "I think I almost pissed myself. Sorry."
+    },
+    {
+      "start": 33.0,
+      "end": 33.8,
+      "text": "I'll be right back."
+    }
+  ]
+}

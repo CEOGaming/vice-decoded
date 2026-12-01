@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 10.0,
+      "text": "Why am I faced backwards? Why am I backwards? I hate this"
+    },
+    {
+      "start": 13.9,
+      "end": 15.5,
+      "text": "God damn"
+    },
+    {
+      "start": 15.5,
+      "end": 22.8,
+      "text": "This is my last try and then I"
+    }
+  ]
+}

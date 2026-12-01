@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 27.2,
+      "text": "Fuck what the hell's going on here? I gotta take a photo so I remember this"
+    },
+    {
+      "start": 28.8,
+      "end": 33.8,
+      "text": "Hey, you blinked"
+    },
+    {
+      "start": 34.0,
+      "end": 38.5,
+      "text": "What what the fuck? Hey, ah"
+    },
+    {
+      "start": 39.4,
+      "end": 41.4,
+      "text": "You didn't get a picture"
+    },
+    {
+      "start": 42.2,
+      "end": 44.0,
+      "text": "Ah"
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "text": "You're shooting the guy"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "J'ai envie de démolir un vidéo, même si j'ai pas reçu ça."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Est-ce qu'on va..."
+    }
+  ]
+}

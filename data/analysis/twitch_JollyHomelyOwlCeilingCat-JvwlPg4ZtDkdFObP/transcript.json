@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.1,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "Really what?"
+    },
+    {
+      "start": 4.1,
+      "end": 5.1,
+      "text": "Hi, man!"
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "text": "Where's the deal?"
+    },
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "Check him out!"
+    },
+    {
+      "start": 7.1,
+      "end": 8.1,
+      "text": "Oh, fuck, fuck, fuck, fuck, fuck."
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "Okay, okay, I can do this."
+    },
+    {
+      "start": 10.1,
+      "end": 16.9,
+      "text": "Okay, how do I shoot?"
+    },
+    {
+      "start": 16.9,
+      "end": 24.9,
+      "text": "Oh, I'm sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, you guys,"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "you guys gotta die, you guys gotta die."
+    },
+    {
+      "start": 26.9,
+      "end": 30.9,
+      "text": "I don't, just, I'm sorry."
+    },
+    {
+      "start": 30.9,
+      "end": 31.9,
+      "text": "Dead yet?"
+    },
+    {
+      "start": 31.9,
+      "end": 34.3,
+      "text": "Sorry."
+    },
+    {
+      "start": 34.3,
+      "end": 36.9,
+      "text": "Sorry."
+    },
+    {
+      "start": 36.9,
+      "end": 37.9,
+      "text": "Coming to work."
+    },
+    {
+      "start": 37.9,
+      "end": 38.9,
+      "text": "I'm coming to work."
+    }
+  ]
+}
