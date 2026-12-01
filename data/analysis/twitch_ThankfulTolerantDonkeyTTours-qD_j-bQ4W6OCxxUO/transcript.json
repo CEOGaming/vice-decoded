@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Das könnte zum Problem werden, hier gerade."
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Könnte zum Problem werden, eventuell."
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Je nachdem, nee."
+    },
+    {
+      "start": 8.5,
+      "end": 11.4,
+      "text": "Hat jemand noch eine Frage? Also ich frage nur noch mal kurz für einen Freund."
+    },
+    {
+      "start": 23.1,
+      "end": 26.5,
+      "text": "Nein, da war ein Baum im Weg, da kann ich nichts für."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Das war kein... Nein, das war..."
+    }
+  ]
+}

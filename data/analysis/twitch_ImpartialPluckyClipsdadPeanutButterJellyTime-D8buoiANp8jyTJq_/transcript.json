@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 4.1,
+      "text": "Hä? Schickes Auto, hoffentlich ist es versichert."
+    },
+    {
+      "start": 4.1,
+      "end": 35.5,
+      "text": "Gott, hab ich mich erschrocken."
+    },
+    {
+      "start": 37.0,
+      "end": 39.0,
+      "text": "Ach du Scheiße."
+    },
+    {
+      "start": 39.0,
+      "end": 42.5,
+      "text": "Ich hatte noch nie so einen Herzinfarkt in dem Spiel, glaube ich, wie jetzt gerade."
+    },
+    {
+      "start": 42.5,
+      "end": 47.2,
+      "text": "Oh mein Gott, was?"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "Oh no, it's turning left, possibly."
+    },
+    {
+      "start": 4.1,
+      "end": 7.6,
+      "text": "Help, help, help help."
+    },
+    {
+      "start": 8.1,
+      "end": 10.2,
+      "text": "A- help help help help!"
+    },
+    {
+      "start": 14.5,
+      "end": 15.9,
+      "text": "It's not stuck yet."
+    },
+    {
+      "start": 21.2,
+      "end": 23.0,
+      "text": "Uh, uh uh."
+    },
+    {
+      "start": 28.3,
+      "end": 32.2,
+      "text": "Good luck, Lizzie."
+    },
+    {
+      "start": 45.5,
+      "end": 53.5,
+      "text": "Godstemm, why did that just have, couldn't it have gone down?"
+    },
+    {
+      "start": 53.5,
+      "end": 56.1,
+      "text": "Geez, not more muddy."
+    },
+    {
+      "start": 57.4,
+      "end": 58.9,
+      "text": "Oh."
+    }
+  ]
+}

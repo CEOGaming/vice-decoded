@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Oh my god, we made it"
+    },
+    {
+      "start": 5.0,
+      "end": 8.5,
+      "text": "That ain't even a car no more"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "No, I'm not paying 6k"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "6k, I'm just gonna drive it like this guys"
+    },
+    {
+      "start": 14.0,
+      "end": 18.5,
+      "text": "Like I can't afford the repairs bro. We have the bugari though. We have the bugari a bugari is a bugari"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "A gari is a gari"
+    },
+    {
+      "start": 21.3,
+      "end": 25.3,
+      "text": "You film me"
+    }
+  ]
+}
