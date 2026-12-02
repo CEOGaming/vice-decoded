@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.8,
+      "text": "When did you learn to type? Well, before a computer is a thing called a typewriter."
+    },
+    {
+      "start": 4.7,
+      "end": 10.1,
+      "text": "Before, not before a computer, also before computers. Before everybody owned a computer,"
+    },
+    {
+      "start": 12.4,
+      "end": 18.9,
+      "text": "there's a thing called typewriters. And my mom used one. And my dad used one."
+    },
+    {
+      "start": 20.4,
+      "end": 23.9,
+      "text": "So I would play with it as a kid."
+    }
+  ]
+}

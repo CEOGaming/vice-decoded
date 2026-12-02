@@ -1,0 +1,80 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Sonst läuft hier gerade keiner rum."
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "Oh, warte mal."
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "Oh, das ist er! Das ist er!"
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 22.8,
+      "end": 26.4,
+      "text": "Wie machen wir es?"
+    },
+    {
+      "start": 26.4,
+      "end": 30.2,
+      "text": "Er kommt jetzt zu uns. Nein!"
+    },
+    {
+      "start": 30.2,
+      "end": 31.2,
+      "text": "Und jetzt?"
+    },
+    {
+      "start": 31.2,
+      "end": 32.2,
+      "text": "Warte."
+    },
+    {
+      "start": 32.2,
+      "end": 36.6,
+      "text": "Wir können ihn nicht töten."
+    },
+    {
+      "start": 36.6,
+      "end": 38.6,
+      "text": "Wir können ihn nicht töten."
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "text": "Oh, Scheiße, er will mich killen."
+    },
+    {
+      "start": 42.0,
+      "end": 44.0,
+      "text": "Er will mich killen. Er kommt jetzt hier hoch, glaube ich."
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "text": "Ich glaube, er kommt jetzt hier hoch."
+    },
+    {
+      "start": 46.0,
+      "end": 50.0,
+      "text": "Wir können ihn nicht töten."
+    },
+    {
+      "start": 50.0,
+      "end": 52.0,
+      "text": "Das funktioniert nicht."
+    }
+  ]
+}
