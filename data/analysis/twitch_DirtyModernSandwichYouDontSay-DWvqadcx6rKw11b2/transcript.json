@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Ich kenne die Zähne noch gar nicht."
+    },
+    {
+      "start": 5.0,
+      "end": 15.7,
+      "text": "Ich schur, ich kenne die Zähne noch nicht."
+    },
+    {
+      "start": 15.7,
+      "end": 18.7,
+      "text": "Was hab ich denn in diesen Zähnen?"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "Ich koche wirklich an meiner Beziehung."
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Ich krieg das auch, wie sie am Morgen aufsteht."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Ich will sie geändern."
+    },
+    {
+      "start": 24.7,
+      "end": 29.7,
+      "text": "Man hat einfach gesehen, wie sie die schönste Zeit ihres Lebens hat."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.1,
+      "text": "Out of the shoulder!"
+    },
+    {
+      "start": 3.1,
+      "end": 7.0,
+      "text": "The key belt is left at the center!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.5,
+      "text": "Closing in!"
+    },
+    {
+      "start": 8.5,
+      "end": 11.6,
+      "text": "Okay, move it in!"
+    },
+    {
+      "start": 11.6,
+      "end": 15.8,
+      "text": "Also here."
+    },
+    {
+      "start": 15.8,
+      "end": 44.6,
+      "text": "Look at the sandwiches. Two of the best sandwich cities in the world."
+    },
+    {
+      "start": 44.6,
+      "end": 46.6,
+      "text": "Sandwich? What kind of sandwich?"
+    },
+    {
+      "start": 46.6,
+      "end": 48.6,
+      "text": "Like a Benini."
+    }
+  ]
+}

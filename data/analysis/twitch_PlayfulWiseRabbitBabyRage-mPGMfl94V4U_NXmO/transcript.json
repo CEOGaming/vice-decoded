@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "OH SHIT!"
+    },
+    {
+      "start": 5.1,
+      "end": 21.6,
+      "text": "Can you open it?"
+    }
+  ]
+}

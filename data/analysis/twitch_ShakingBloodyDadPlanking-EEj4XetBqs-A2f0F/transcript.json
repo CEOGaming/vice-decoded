@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "é uma empinada"
+    },
+    {
+      "start": 3.9,
+      "end": 14.4,
+      "text": "empinei isso"
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "empinei de novo"
+    },
+    {
+      "start": 15.4,
+      "end": 19.8,
+      "text": "ai se eu gostei de mim"
+    },
+    {
+      "start": 19.8,
+      "end": 23.3,
+      "text": "ai deu mais trabalho do que eu imaginava"
+    }
+  ]
+}

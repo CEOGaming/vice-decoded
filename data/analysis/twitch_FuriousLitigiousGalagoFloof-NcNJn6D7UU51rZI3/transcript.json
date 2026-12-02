@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "So what is going on?"
+    },
+    {
+      "start": 16.1,
+      "end": 22.1,
+      "text": "What is going on? Are they about to shoot a movie?"
+    },
+    {
+      "start": 22.1,
+      "end": 25.1,
+      "text": "Are we about to watch a movie?"
+    },
+    {
+      "start": 25.1,
+      "end": 29.7,
+      "text": "What is going on?"
+    }
+  ]
+}
