@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.2,
+      "text": "Watch this!"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Woo!"
+    },
+    {
+      "start": 6.2,
+      "end": 14.2,
+      "text": "Woo!"
+    },
+    {
+      "start": 14.2,
+      "end": 19.1,
+      "text": "Time, baby!"
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "You got it!"
+    }
+  ]
+}

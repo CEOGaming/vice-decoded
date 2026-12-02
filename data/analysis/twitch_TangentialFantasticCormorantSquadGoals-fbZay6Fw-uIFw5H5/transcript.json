@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.9,
+      "text": "Fuck getroffen"
+    },
+    {
+      "start": 4.3,
+      "end": 9.0,
+      "text": "Hä?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Er kommt hoch. Oh"
+    },
+    {
+      "start": 11.0,
+      "end": 12.4,
+      "text": "Mein Gott"
+    },
+    {
+      "start": 12.4,
+      "end": 25.7,
+      "text": "Oh mein wie ist er so schnell nach oben gekommen das war ja komplett was anderes als zuvor"
+    },
+    {
+      "start": 27.5,
+      "end": 29.9,
+      "text": "Er ist hoch geflogen mit einem düsen"
+    }
+  ]
+}

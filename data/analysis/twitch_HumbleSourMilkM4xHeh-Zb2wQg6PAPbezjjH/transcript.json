@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.4,
+      "text": "You want to shoot him?"
+    },
+    {
+      "start": 1.7,
+      "end": 4.7,
+      "text": "Andiamo! Blow the head off of this miserable fuck!"
+    },
+    {
+      "start": 4.7,
+      "end": 6.2,
+      "text": "Who really stood on your feet!"
+    },
+    {
+      "start": 6.2,
+      "end": 9.5,
+      "text": "No, no, no, no, no, no, no! Bro, bro, bro, bro, bro!"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Bro, he put me through a lie, I ain't gonna lie."
+    },
+    {
+      "start": 15.2,
+      "end": 26.9,
+      "text": "So crazy, eh?"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "I need to keep my eye on you, bitch."
+    }
+  ]
+}

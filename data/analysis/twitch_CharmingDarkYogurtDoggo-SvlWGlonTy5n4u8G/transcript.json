@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.1,
+      "text": "Okay, I'm in."
+    },
+    {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "And a boy! Do it out!"
+    },
+    {
+      "start": 8.6,
+      "end": 14.0,
+      "text": "You have to stay."
+    },
+    {
+      "start": 14.0,
+      "end": 14.8,
+      "text": "Hell yeah!"
+    },
+    {
+      "start": 15.4,
+      "end": 17.6,
+      "text": "Alright! We're done here! Let's move!"
+    },
+    {
+      "start": 17.9,
+      "end": 19.7,
+      "text": "Thanks! See ya!"
+    },
+    {
+      "start": 19.7,
+      "end": 21.2,
+      "text": "Let's get out of here! Let's go!"
+    },
+    {
+      "start": 21.2,
+      "end": 23.7,
+      "text": "Alright, get down the stairs and throw the food court!"
+    }
+  ]
+}

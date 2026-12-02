@@ -1,0 +1,75 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Er ist es!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ja, er ist es!"
+    },
+    {
+      "start": 4.0,
+      "end": 7.3,
+      "text": "Okay, jetzt habe ich Angst!"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Jetzt habe ich Angst!"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Ich vertraue mich welchen diesmal aber bezwingen!"
+    },
+    {
+      "start": 11.3,
+      "end": 14.6,
+      "text": "Diesmal werde ich ihn zerstören!"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Loki?"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "Ich ziele einfach hierhin."
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "text": "Dann warte ich auf die Schritte hinter mir."
+    },
+    {
+      "start": 20.6,
+      "end": 24.1,
+      "text": "Okay."
+    },
+    {
+      "start": 24.1,
+      "end": 26.1,
+      "text": "Okay."
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "text": "Okay."
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Okay."
+    },
+    {
+      "start": 30.1,
+      "end": 32.1,
+      "text": "Okay."
+    }
+  ]
+}

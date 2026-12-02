@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Poxi!"
+    },
+    {
+      "start": 4.4,
+      "end": 7.1,
+      "text": "Ah!"
+    },
+    {
+      "start": 7.1,
+      "end": 8.1,
+      "text": "Irmão!"
+    },
+    {
+      "start": 8.1,
+      "end": 14.2,
+      "text": "Clipe essa porra, véi!"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Clipe essa porra aí!"
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Olha o jogo de 400 contas aí, rapaz!"
+    }
+  ]
+}

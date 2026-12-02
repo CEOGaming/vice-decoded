@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Clean this up right here, you hear me?"
+    },
+    {
+      "start": 3.1,
+      "end": 5.7,
+      "text": "I know you hear me too, clean this up."
+    },
+    {
+      "start": 5.7,
+      "end": 8.2,
+      "text": "And how about you, you clean this up too."
+    },
+    {
+      "start": 8.2,
+      "end": 9.9,
+      "text": "Clean this shit too."
+    },
+    {
+      "start": 9.9,
+      "end": 12.3,
+      "text": "Fuck you, tell him I said you don't want to answer."
+    },
+    {
+      "start": 12.3,
+      "end": 14.8,
+      "text": "What y'all up and doing, what?"
+    },
+    {
+      "start": 14.8,
+      "end": 15.7,
+      "text": "By what?"
+    }
+  ]
+}

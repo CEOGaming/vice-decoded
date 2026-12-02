@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.3,
+      "end": 15.3,
+      "text": "This- NO!"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "That was all my fucking beer!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "That was all the fucking beer."
+    },
+    {
+      "start": 20.3,
+      "end": 31.7,
+      "text": "Fucking hell."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "C'est probablement d'aller dans mon lab à l'arrivée."
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Je sais pas, je sais pas."
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Mais qu'est-ce que tu penses ?"
+    },
+    {
+      "start": 36.1,
+      "end": 38.1,
+      "text": "Oui, arrête-tu pas."
+    },
+    {
+      "start": 38.1,
+      "end": 41.5,
+      "text": "Viens là-bas, t'en retras les oeufs."
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "Je t'en mets les gars à la rigoler, les gars, voilà."
+    },
+    {
+      "start": 49.5,
+      "end": 51.5,
+      "text": "Voilà, la rigoler, c'est mort. J'aime trop qu'un rigole."
+    },
+    {
+      "start": 51.5,
+      "end": 53.5,
+      "text": "Voilà, j'aime trop qu'un rigole, c'est mort."
+    },
+    {
+      "start": 53.5,
+      "end": 55.5,
+      "text": "Voilà, c'est mort, les gars."
+    },
+    {
+      "start": 55.5,
+      "end": 58.9,
+      "text": "Oui, je suis les gars, voilà, c'est mort."
+    },
+    {
+      "start": 58.9,
+      "end": 60.9,
+      "text": "Voilà, restez avec moi, on fait tout."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "elle est en plus d'un"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "p'tain de gueule"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "p'tain voilà"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "p'tain"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "j'ai du raccrocher à sa mère"
+    },
+    {
+      "start": 7.0,
+      "end": 21.0,
+      "text": "ah tu a vu le taper ma caisse"
+    },
+    {
+      "start": 21.0,
+      "end": 34.5,
+      "text": "regardes"
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "text": "ah oui p'tit haut au passage"
+    },
+    {
+      "start": 36.5,
+      "end": 37.5,
+      "text": "voilà"
+    },
+    {
+      "start": 38.5,
+      "end": 43.2,
+      "text": "ça ce tu veux toi"
+    },
+    {
+      "start": 43.2,
+      "end": 50.6,
+      "text": "p'tain"
+    }
+  ]
+}

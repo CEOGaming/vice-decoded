@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 3.6,
+      "text": "All right, let me see."
+    },
+    {
+      "start": 3.6,
+      "end": 6.5,
+      "text": "Excuse me?"
+    },
+    {
+      "start": 6.5,
+      "end": 9.4,
+      "text": "She's like, cherry blossom."
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Cherry blossom, oh my God."
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Cherry blossom."
+    },
+    {
+      "start": 12.4,
+      "end": 13.9,
+      "text": "You like that she's blue, don't you?"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "You like that she's blue, don't you?"
+    }
+  ]
+}

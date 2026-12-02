@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay, der unbesiegbare NPC!"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Komm her!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Komm her!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "So!"
+    },
+    {
+      "start": 7.0,
+      "end": 11.0,
+      "text": "Er ist wirklich unbesiegbar jetzt."
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "Getroffen?"
+    },
+    {
+      "start": 15.7,
+      "end": 20.1,
+      "text": "Hä?"
+    },
+    {
+      "start": 21.1,
+      "end": 22.1,
+      "text": "Er kommt hoch?"
+    },
+    {
+      "start": 22.1,
+      "end": 23.1,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 24.1,
+      "end": 25.1,
+      "text": "Oh mein..."
+    }
+  ]
+}

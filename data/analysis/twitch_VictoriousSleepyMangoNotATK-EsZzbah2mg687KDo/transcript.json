@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Okay, Mr. NPC, wo bist du?"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Ich suche dich."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Männliche Person, nichts in..."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Oh, das ist er schon."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Okay, und runter, und runter."
+    }
+  ]
+}
