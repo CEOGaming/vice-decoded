@@ -1,0 +1,76 @@
+{
+  "id": "clip_baupenner_kleben",
+  "source": "https://www.twitch.tv/baupenner/clip/PrettiestIcyMeerkatFreakinStinkin-IUtkE39lLQ02OGlV",
+  "layout": "fill",
+  "hook": "I BELIEVE I CAN FLY",
+  "hook_full": true,
+  "title": "BauPenner fliegt in GTA 6 von der Motorhaube #shorts",
+  "description": "BauPenner springt in GTA 6 auf ein fahrendes Auto. Kleben bleibt er nicht lange. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/PrettiestIcyMeerkatFreakinStinkin-IUtkE39lLQ02OGlV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #auto #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "auto",
+    "stunt"
+  ],
+  "tiktok": "I believe I can fly 🚗 #gta6 #gtavi #fyp",
+  "instagram": "I believe I can fly 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Todesstrahlen!",
+          "BAUPENNER"
+        ],
+        [
+          5,
+          7,
+          "Du Penner, Alter!",
+          "BAUPENNER"
+        ],
+        [
+          9,
+          10,
+          "Scheiß drauf!",
+          "BAUPENNER"
+        ],
+        [
+          10,
+          13,
+          "I believe I can fly!",
+          "BAUPENNER"
+        ],
+        [
+          14,
+          16,
+          "Mist, tot.",
+          "BAUPENNER"
+        ],
+        [
+          17,
+          20.9,
+          "Dass ich sterbe, hätte ich jetzt nicht gedacht.",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

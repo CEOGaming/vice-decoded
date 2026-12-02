@@ -1,0 +1,70 @@
+{
+  "id": "clip_peanut_zweimal",
+  "source": "https://www.twitch.tv/theburntpeanut/clip/ResourcefulBlindingPorpoisePicoMause-rtU33hMtfuL6KCLC",
+  "layout": "fill",
+  "hook": "ICH HAB'S ZWEIMAL GESAGT",
+  "hook_full": true,
+  "title": "TheBurntPeanut wirft in GTA 6 einen Mitfahrer raus #shorts",
+  "description": "TheBurntPeanut bittet in GTA 6 einen Mitfahrer höflich auszusteigen. Zweimal. Original-Clip: TheBurntPeanut – https://www.twitch.tv/theburntpeanut/clip/ResourcefulBlindingPorpoisePicoMause-rtU33hMtfuL6KCLC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #theburntpeanut #auto #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "theburntpeanut",
+    "auto",
+    "npc"
+  ],
+  "tiktok": "Zweimal gesagt 😤 #gta6 #gtavi #fyp",
+  "instagram": "Zweimal gesagt 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          7.2,
+          "Raus aus meinem Auto! Ich brauch meinen Wagen.",
+          "PEANUT"
+        ],
+        [
+          10.1,
+          14.8,
+          "Ich geh nicht, bevor ich fertig bin!",
+          "PEANUT"
+        ],
+        [
+          17,
+          24.3,
+          "Ich hab's zweimal gesagt. Zweimal!",
+          "PEANUT"
+        ],
+        [
+          25.9,
+          29.5,
+          "Zweimal hab ich nett gefragt.",
+          "PEANUT"
+        ],
+        [
+          31.6,
+          34,
+          "Problem gelöst.",
+          "PEANUT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TheBurntPeanut",
+  "credit": "Clip: TheBurntPeanut (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

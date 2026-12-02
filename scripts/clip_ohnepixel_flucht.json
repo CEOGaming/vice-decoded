@@ -1,0 +1,70 @@
+{
+  "id": "clip_ohnepixel_flucht",
+  "source": "https://www.twitch.tv/ohnepixel/clip/OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h",
+  "layout": "fill",
+  "hook": "DIE PERFEKTE FLUCHT",
+  "hook_full": true,
+  "title": "ohnePixel plant in GTA 6 die perfekte Flucht #shorts",
+  "description": "ohnePixel hat in GTA 6 den perfekten Fluchtplan. Er hat die Spiele schließlich schon gespielt. Original-Clip: ohnePixel – https://www.twitch.tv/ohnepixel/clip/OnerousAssiduousVanillaDendiFace-4RzGMLSNSsQEzO_h\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohnepixel #flucht #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohnepixel",
+    "flucht",
+    "motorrad"
+  ],
+  "tiktok": "Perfekte Flucht 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Flucht 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          5.3,
+          "Da drüben ein Motorrad. Das wird sauber.",
+          "OHNEPIXEL"
+        ],
+        [
+          5.3,
+          9.3,
+          "Sofort aufs Motorrad, Jason lenkt ab.",
+          "OHNEPIXEL"
+        ],
+        [
+          9.3,
+          11.3,
+          "Passt.",
+          "OHNEPIXEL"
+        ],
+        [
+          13.3,
+          15.3,
+          "Ich hab diese Spiele schon gespielt!",
+          "OHNEPIXEL"
+        ],
+        [
+          15.3,
+          17.3,
+          "Sieht aus wie im Film, oder?",
+          "OHNEPIXEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohnePixel",
+  "credit": "Clip: ohnePixel (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_baupenner_zuviele",
+  "source": "https://www.twitch.tv/baupenner/clip/GiftedSmellyKittenDxAbomb-SEKkVZQm4vU4Ll0f",
+  "layout": "fill",
+  "hook": "DAS WAREN ZU VIELE",
+  "hook_full": true,
+  "title": "BauPenner legt sich in GTA 6 mit einer ganzen Gruppe an #shorts",
+  "description": "BauPenner prügelt sich in GTA 6 mit einem NPC. Dann kommen immer mehr. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/GiftedSmellyKittenDxAbomb-SEKkVZQm4vU4Ll0f\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #schlaegerei #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "schlaegerei",
+    "npc"
+  ],
+  "tiktok": "Zu viele 😂 #gta6 #gtavi #fyp",
+  "instagram": "Zu viele 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Hä? Du heilige Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          3,
+          8,
+          "Beiß dich! Beiß dich!",
+          "BAUPENNER"
+        ],
+        [
+          9,
+          11,
+          "Guck mal, wie viele hier kommen!",
+          "BAUPENNER"
+        ],
+        [
+          11,
+          13,
+          "Alter, ich hab auch einen!",
+          "BAUPENNER"
+        ],
+        [
+          24,
+          26,
+          "Oh, oh, oh!",
+          "BAUPENNER"
+        ],
+        [
+          26,
+          28,
+          "Die haben mich kaputtgeschlagen.",
+          "BAUPENNER"
+        ],
+        [
+          28,
+          30,
+          "Oh nein!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_vivi_tuer",
+  "source": "https://www.twitch.tv/demonqueenvivi/clip/ElegantGracefulBeaverPeteZarollTie-AJm8e13_GqBMc6vI",
+  "layout": "fill",
+  "hook": "BOOP MIT DER TÜR",
+  "hook_full": true,
+  "title": "DemonQueenVivi öffnet in GTA 6 die Autotür im falschen Moment #shorts",
+  "description": "DemonQueenVivi merkt in GTA 6, dass man die Tür während der Fahrt öffnen kann. Original-Clip: DemonQueenVivi – https://www.twitch.tv/demonqueenvivi/clip/ElegantGracefulBeaverPeteZarollTie-AJm8e13_GqBMc6vI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #demonqueenvivi #tuer #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "demonqueenvivi",
+    "tuer",
+    "npc"
+  ],
+  "tiktok": "Boop 🚪 #gta6 #gtavi #fyp",
+  "instagram": "Boop 🚪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          5,
+          "Warte, ich kann meine Tür aufmachen?",
+          "VIVI"
+        ],
+        [
+          5,
+          10.7,
+          "Ich hab jemanden damit getroffen. Ich bin nur neugierig …",
+          "VIVI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DemonQueenVivi",
+  "credit": "Clip: DemonQueenVivi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

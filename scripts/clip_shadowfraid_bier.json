@@ -1,0 +1,56 @@
+{
+  "id": "clip_shadowfraid_bier",
+  "source": "https://www.twitch.tv/shadowfraid01/clip/BenevolentTubularCoffeeDancingBanana-ruFaW6xNnC51iS1j",
+  "layout": "fill",
+  "hook": "MEIN GANZES BIER!",
+  "hook_full": true,
+  "title": "shadowfraid01 verliert in GTA 6 sein ganzes Bier #shorts",
+  "description": "Bei shadowfraid01 verschüttet in GTA 6 jemand das ganze Bier. Das tut weh. Original-Clip: shadowfraid01 – https://www.twitch.tv/shadowfraid01/clip/BenevolentTubularCoffeeDancingBanana-ruFaW6xNnC51iS1j\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #shadowfraid #bier #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "shadowfraid",
+    "bier",
+    "fail"
+  ],
+  "tiktok": "Mein Bier 🍺 #gta6 #gtavi #fyp",
+  "instagram": "Mein Bier 🍺\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 6.0,
+      "end": 33.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          8.3,
+          15.3,
+          "Nein!",
+          "SHADOWFRAID"
+        ],
+        [
+          15.3,
+          17.3,
+          "Das war mein ganzes Bier!",
+          "SHADOWFRAID"
+        ],
+        [
+          18.3,
+          20.3,
+          "Das ganze Bier!",
+          "SHADOWFRAID"
+        ],
+        [
+          20.3,
+          31.7,
+          "Verdammte Hölle.",
+          "SHADOWFRAID"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "shadowfraid01",
+  "credit": "Clip: shadowfraid01 (Twitch)"
+}

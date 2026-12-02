@@ -1,0 +1,76 @@
+{
+  "id": "clip_montana_lea",
+  "source": "https://www.twitch.tv/montanablack88/clip/QuaintSullenCheetahWoofer-AtXhaMSR7ohygpns",
+  "layout": "fill",
+  "hook": "WO IST DIE BREMSE?",
+  "hook_full": true,
+  "title": "Lea baut bei MontanaBlack in GTA 6 mehrere Unfälle #shorts",
+  "description": "Lea fährt bei MontanaBlack in GTA 6 einen Sportwagen. Die Mauern freuen sich. Original-Clip: MontanaBlack88 – https://www.twitch.tv/montanablack88/clip/QuaintSullenCheetahWoofer-AtXhaMSR7ohygpns\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #montanablack #sportwagen #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "montanablack",
+    "sportwagen",
+    "unfall"
+  ],
+  "tiktok": "Wo ist die Bremse? 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Wo ist die Bremse? 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 52.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.3,
+          4.3,
+          "So fahr ich auch im echten Leben.",
+          "LEA"
+        ],
+        [
+          7,
+          9.9,
+          "Ehrlich, das war theoretisch nicht schlecht.",
+          "LEA"
+        ],
+        [
+          15.9,
+          17.9,
+          "Braucht mehr Pflege.",
+          "LEA"
+        ],
+        [
+          17.9,
+          24.5,
+          "Schade.",
+          "LEA"
+        ],
+        [
+          40.4,
+          42.4,
+          "Wo ist denn die Bremse, Chat?",
+          "LEA"
+        ],
+        [
+          42.4,
+          51.6,
+          "Eine oder zwei Mauern, okay?",
+          "LEA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MontanaBlack",
+  "credit": "Clip: MontanaBlack88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

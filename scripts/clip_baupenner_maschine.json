@@ -1,0 +1,70 @@
+{
+  "id": "clip_baupenner_maschine",
+  "source": "https://www.twitch.tv/baupenner/clip/FrozenRespectfulCrocodileOneHand-qYe7A5ndbcGeK1H8",
+  "layout": "fill",
+  "hook": "BAUPENNER VS. MASCHINE",
+  "hook_full": true,
+  "title": "BauPenner gegen eine Maschine in GTA 6 – wer gewinnt? #shorts",
+  "description": "BauPenner legt sich in GTA 6 mit einer Maschine an. Rate mal, wer gewinnt. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/FrozenRespectfulCrocodileOneHand-qYe7A5ndbcGeK1H8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #maschine #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "maschine",
+    "fail"
+  ],
+  "tiktok": "Wer gewinnt? 🤖 #gta6 #gtavi #fyp",
+  "instagram": "Wer gewinnt? 🤖\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.2,
+          5.3,
+          "Da ist sowieso alles vorbei.",
+          "BAUPENNER"
+        ],
+        [
+          5.3,
+          13,
+          "Nein!",
+          "BAUPENNER"
+        ],
+        [
+          13,
+          15,
+          "Ey!",
+          "BAUPENNER"
+        ],
+        [
+          15,
+          19.9,
+          "Was macht das denn jetzt?",
+          "BAUPENNER"
+        ],
+        [
+          19.9,
+          21.7,
+          "Woher? Woher?",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

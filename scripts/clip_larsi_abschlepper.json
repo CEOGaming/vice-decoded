@@ -1,0 +1,52 @@
+{
+  "id": "clip_larsi_abschlepper",
+  "source": "https://www.twitch.tv/larsi/clip/UglyWonderfulGarbageDxAbomb-FMpQa_biuVX1m9Wa",
+  "layout": "fill",
+  "hook": "KEIN HAPPY END",
+  "hook_full": true,
+  "title": "Larsi kippt in GTA 6 mit dem Abschleppwagen um #shorts",
+  "description": "Larsi soll in GTA 6 ein Auto abschleppen. Das wird kein Happy End. Original-Clip: Larsi – https://www.twitch.tv/larsi/clip/UglyWonderfulGarbageDxAbomb-FMpQa_biuVX1m9Wa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #larsi #abschleppwagen #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "larsi",
+    "abschleppwagen",
+    "fail"
+  ],
+  "tiktok": "Kein Happy End 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Kein Happy End 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.6,
+          12.9,
+          "Das wird hier kein Happy End geben, oder?",
+          "LARSI"
+        ],
+        [
+          12.9,
+          15.9,
+          "Ich glaub, das wird kein Happy End geben.",
+          "LARSI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Larsi",
+  "credit": "Clip: Larsi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

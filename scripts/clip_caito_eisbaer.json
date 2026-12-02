@@ -1,0 +1,46 @@
+{
+  "id": "clip_caito_eisbaer",
+  "source": "https://www.twitch.tv/caito/clip/BovineAmazonianMarjoramMrDestructoid-mGll-h-m-f7LtJZ2",
+  "layout": "fill",
+  "hook": "MIAU? MIAU!",
+  "hook_full": true,
+  "title": "Caito trifft in GTA 6 auf einen entlaufenen Eisbären #shorts",
+  "description": "Caito steht in GTA 6 am Straßenrand. Dann läuft ein Eisbär aus dem Laster. Original-Clip: Caito – https://www.twitch.tv/caito/clip/BovineAmazonianMarjoramMrDestructoid-mGll-h-m-f7LtJZ2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #caito #eisbaer #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "caito",
+    "eisbaer",
+    "tiere"
+  ],
+  "tiktok": "Eisbär 🐻‍❄️ #gta6 #gtavi #fyp",
+  "instagram": "Eisbär 🐻‍❄️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5.7,
+          "Miau? Miau!",
+          "CAITO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Caito",
+  "credit": "Clip: Caito (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

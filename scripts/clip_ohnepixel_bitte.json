@@ -1,0 +1,46 @@
+{
+  "id": "clip_ohnepixel_bitte",
+  "source": "https://www.twitch.tv/ohnepixel/clip/FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U",
+  "layout": "fill",
+  "hook": "BITTE NICHT STERBEN",
+  "hook_full": true,
+  "title": "ohnePixel fleht in GTA 6 beim Motorradfahren #shorts",
+  "description": "ohnePixel fährt in GTA 6 Motorrad und bittet nur um eines. Original-Clip: ohnePixel – https://www.twitch.tv/ohnepixel/clip/FrozenAwkwardJalapenoPJSalt-EEJpc47k5cCond6U\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohnepixel #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohnepixel",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Bitte nicht 🙏 #gta6 #gtavi #fyp",
+  "instagram": "Bitte nicht 🙏\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          9,
+          "Bitte nicht sterben!",
+          "OHNEPIXEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohnePixel",
+  "credit": "Clip: ohnePixel (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

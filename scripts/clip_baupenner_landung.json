@@ -1,0 +1,58 @@
+{
+  "id": "clip_baupenner_landung",
+  "source": "https://www.twitch.tv/baupenner/clip/AssiduousSquareDogeResidentSleeper-5k3RTDzLvCc2-lMM",
+  "layout": "fill",
+  "hook": "LANDEVERSUCH",
+  "hook_full": true,
+  "title": "BauPenner versucht in GTA 6 eine Landung #shorts",
+  "description": "BauPenner will in GTA 6 landen. Es ist eher ein Aufprall. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/AssiduousSquareDogeResidentSleeper-5k3RTDzLvCc2-lMM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #landung #flugzeug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "landung",
+    "flugzeug"
+  ],
+  "tiktok": "Landeversuch ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Landeversuch ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          2.3,
+          "Penner, lande!",
+          "BAUPENNER"
+        ],
+        [
+          2.3,
+          4.3,
+          "Ah, du Penner!",
+          "BAUPENNER"
+        ],
+        [
+          4.3,
+          8.3,
+          "Den hab ich ja gar nicht gesehen!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

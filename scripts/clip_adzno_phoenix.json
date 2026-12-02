@@ -1,0 +1,52 @@
+{
+  "id": "clip_adzno_phoenix",
+  "source": "https://www.twitch.tv/adznogame/clip/ScrumptiousSecretiveSushiCorgiDerp-I84SlUUHOGXxnotZ",
+  "layout": "fill",
+  "hook": "VON DER BRÜCKE? KEIN PROBLEM",
+  "hook_full": true,
+  "title": "adznogame fliegt in GTA 6 mit dem Auto von der Brücke #shorts",
+  "description": "adznogame fliegt in GTA 6 von der Brücke – und landet perfekt. Original-Clip: adznogame – https://www.twitch.tv/adznogame/clip/ScrumptiousSecretiveSushiCorgiDerp-I84SlUUHOGXxnotZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #adznogame #bruecke #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "adznogame",
+    "bruecke",
+    "stunt"
+  ],
+  "tiktok": "Kein Problem 😎 #gta6 #gtavi #fyp",
+  "instagram": "Kein Problem 😎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.2,
+          13.5,
+          "Kein Weg, Bro! Willst du mich verarschen?",
+          "ADZNOGAME"
+        ],
+        [
+          13.5,
+          26.4,
+          "Das ist lächerlich! Niemals!",
+          "ADZNOGAME"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "adznogame",
+  "credit": "Clip: adznogame (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

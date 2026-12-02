@@ -1,0 +1,70 @@
+{
+  "id": "clip_twoangry_bruecke",
+  "source": "https://www.twitch.tv/twoangrygamerstv/clip/FrozenOutstandingLEDCorgiDerp-LpM8yS0ixQjdK8AN",
+  "layout": "fill",
+  "hook": "JASON, NICHT DIE BRÜCKE!",
+  "hook_full": true,
+  "title": "TwoAngryGamersTV: Jason will in GTA 6 nicht über die Brücke #shorts",
+  "description": "Bei TwoAngryGamersTV soll Jason in GTA 6 nur über die Brücke fahren. Er hat andere Pläne. Original-Clip: TwoAngryGamersTV – https://www.twitch.tv/twoangrygamerstv/clip/FrozenOutstandingLEDCorgiDerp-LpM8yS0ixQjdK8AN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #twoangrygamers #bruecke #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "twoangrygamers",
+    "bruecke",
+    "jason"
+  ],
+  "tiktok": "Jason!!! 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Jason!!! 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 36.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.4,
+          13,
+          "Ich trau Jason nicht. Warum fährt er nicht?",
+          "TWOANGRY"
+        ],
+        [
+          13.6,
+          23.5,
+          "Um Himmels willen!",
+          "TWOANGRY"
+        ],
+        [
+          23.5,
+          25.5,
+          "Du hast jemanden umgebracht!",
+          "TWOANGRY"
+        ],
+        [
+          26.4,
+          28.4,
+          "Ach, verdammt!",
+          "TWOANGRY"
+        ],
+        [
+          29.2,
+          35.1,
+          "Er soll doch nur kurz über die Brücke!",
+          "TWOANGRY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TwoAngryGamersTV",
+  "credit": "Clip: TwoAngryGamersTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_montana_millionen_hp",
+  "source": "https://www.twitch.tv/montanablack88/clip/AlertPhilanthropicSaladGivePLZ-bZRLvIDYXTapscm5",
+  "layout": "fill",
+  "hook": "DIESER NPC HAT 1 MIO. HP",
+  "hook_full": true,
+  "title": "MontanaBlack sprengt in GTA 6 einen NPC – der steht wieder auf #shorts",
+  "description": "MontanaBlack zündet in GTA 6 das C4. Der NPC ist unbeeindruckt. Original-Clip: MontanaBlack88 – https://www.twitch.tv/montanablack88/clip/AlertPhilanthropicSaladGivePLZ-bZRLvIDYXTapscm5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #montanablack #c4 #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "montanablack",
+    "c4",
+    "npc"
+  ],
+  "tiktok": "1 Mio. HP 💥 #gta6 #gtavi #fyp",
+  "instagram": "1 Mio. HP 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.3,
+          4.3,
+          "Oh, Scheiße!",
+          "MONTANABLACK"
+        ],
+        [
+          4.3,
+          8.3,
+          "C4, C4, C4! Ich bin aufgeregt!",
+          "MONTANABLACK"
+        ],
+        [
+          8.3,
+          20,
+          "Mein Gott, er ist schon hier!",
+          "MONTANABLACK"
+        ],
+        [
+          28.7,
+          30,
+          "Er steht auf!",
+          "MONTANABLACK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MontanaBlack",
+  "credit": "Clip: MontanaBlack88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
