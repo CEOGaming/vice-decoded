@@ -1,0 +1,50 @@
+{
+  "id": "clip_vinesauce_karma",
+  "source": "https://www.twitch.tv/vinesauce/clip/ConsiderateAlluringPlumberKAPOW-BILiL4G4aiLcn0ed",
+  "layout": "fill",
+  "hook": "SOFORTIGES KARMA",
+  "hook_full": true,
+  "title": "Vinesauce bekommt in GTA 6 sofort die Quittung #shorts",
+  "description": "Vinesauce hat in GTA 6 einen Plan. Das Karma hat einen besseren. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/ConsiderateAlluringPlumberKAPOW-BILiL4G4aiLcn0ed\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #karma #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "karma",
+    "fail"
+  ],
+  "tiktok": "Sofort-Karma 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Sofort-Karma 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          10,
+          "Jason, das ist Tootsie.",
+          "VINESAUCE"
+        ],
+        [
+          10,
+          26.9,
+          "Deine neue Mitbewohnerin, während du dich erholst.",
+          "VINESAUCE"
+        ],
+        [
+          26.9,
+          35,
+          "Alter!",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)"
+}

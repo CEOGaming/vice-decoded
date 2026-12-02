@@ -1,0 +1,70 @@
+{
+  "id": "clip_swearin_heli",
+  "source": "https://www.twitch.tv/swearin/clip/InterestingVastIguanaDendiFace-elsYoG0a6FNxp8BN",
+  "layout": "fill",
+  "hook": "ÜBER DAS ZIEL HINAUS",
+  "hook_full": true,
+  "title": "Swearin fliegt in GTA 6 mit dem Heli übers Ziel hinaus #shorts",
+  "description": "Swearin will in GTA 6 mit dem Helikopter landen. Knapp daneben ist auch vorbei. Original-Clip: Swearin – https://www.twitch.tv/swearin/clip/InterestingVastIguanaDendiFace-elsYoG0a6FNxp8BN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #swearin #helikopter #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "swearin",
+    "helikopter",
+    "fail"
+  ],
+  "tiktok": "Übers Ziel 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Übers Ziel 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8.7,
+          "Mal sehen, wie's läuft.",
+          "SWEARIN"
+        ],
+        [
+          8.7,
+          9.7,
+          "Oh mein Gott.",
+          "SWEARIN"
+        ],
+        [
+          9.7,
+          14.1,
+          "Zu weit, zu weit!",
+          "SWEARIN"
+        ],
+        [
+          14.1,
+          18.1,
+          "Oh mein Gott.",
+          "SWEARIN"
+        ],
+        [
+          20.1,
+          27,
+          "Okay, ich geh. Ich geh auch.",
+          "SWEARIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Swearin",
+  "credit": "Clip: Swearin (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

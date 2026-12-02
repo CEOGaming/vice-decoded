@@ -1,0 +1,76 @@
+{
+  "id": "clip_adzno_bug",
+  "source": "https://www.twitch.tv/adznogame/clip/BoredExpensiveSoymilkYouWHY--99F3v1QMfp7r4gA",
+  "layout": "fill",
+  "hook": "BRIAN STECKT FEST",
+  "hook_full": true,
+  "title": "adznogame findet in GTA 6 einen Bug mit Brian #shorts",
+  "description": "adznogame sieht in GTA 6, wie Brian feststeckt – und plötzlich verschwindet. Original-Clip: adznogame – https://www.twitch.tv/adznogame/clip/BoredExpensiveSoymilkYouWHY--99F3v1QMfp7r4gA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #adznogame #bug #brian",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "adznogame",
+    "bug",
+    "brian"
+  ],
+  "tiktok": "Brian-Bug 🐞 #gta6 #gtavi #fyp",
+  "instagram": "Brian-Bug 🐞\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Da drüben ist jemand.",
+          "ADZNOGAME"
+        ],
+        [
+          3.3,
+          7.2,
+          "Warum macht Brian das? Ist das ein Bug?",
+          "ADZNOGAME"
+        ],
+        [
+          9.3,
+          13.6,
+          "Das ist ein Bug, Brian steckt fest!",
+          "ADZNOGAME"
+        ],
+        [
+          15.4,
+          17.4,
+          "Mein Gott.",
+          "ADZNOGAME"
+        ],
+        [
+          19.7,
+          23.8,
+          "Rockstar, ein Bug! Wo ist er hin?",
+          "ADZNOGAME"
+        ],
+        [
+          24.9,
+          28,
+          "Ist er jetzt magisch im Truck?",
+          "ADZNOGAME"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "adznogame",
+  "credit": "Clip: adznogame (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

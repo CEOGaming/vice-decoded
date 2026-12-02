@@ -1,0 +1,64 @@
+{
+  "id": "clip_lilypichu_karma",
+  "source": "https://www.twitch.tv/lilypichu/clip/AntediluvianBeautifulShingleItsBoshyTime-U4nR6xpARBAec2GR",
+  "layout": "fill",
+  "hook": "DU HAST EINE WAFFE?!",
+  "hook_full": true,
+  "title": "lilypichu bekommt in GTA 6 sofort die Quittung #shorts",
+  "description": "lilypichu fährt in GTA 6 jemanden an. Der hat leider eine Waffe. Original-Clip: lilypichu – https://www.twitch.tv/lilypichu/clip/AntediluvianBeautifulShingleItsBoshyTime-U4nR6xpARBAec2GR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lilypichu #karma #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lilypichu",
+    "karma",
+    "unfall"
+  ],
+  "tiktok": "Sofortiges Karma 😬 #gta6 #gtavi #fyp",
+  "instagram": "Sofortiges Karma 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          1.7,
+          "Tut mir leid!",
+          "LILYPICHU"
+        ],
+        [
+          7.1,
+          8.3,
+          "Du hast eine Waffe?!",
+          "LILYPICHU"
+        ],
+        [
+          8.3,
+          12.7,
+          "Oh mein Gott!",
+          "LILYPICHU"
+        ],
+        [
+          12.7,
+          14.2,
+          "Oh nein, nein, nein!",
+          "LILYPICHU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lilypichu",
+  "credit": "Clip: lilypichu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

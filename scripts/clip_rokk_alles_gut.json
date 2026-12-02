@@ -1,0 +1,52 @@
+{
+  "id": "clip_rokk_alles_gut",
+  "source": "https://www.twitch.tv/rokkstartoni/clip/ConcernedWimpySalamanderBigBrother-A4KGsbP6N8gEYwCj",
+  "layout": "fill",
+  "hook": "ALLES GUT BEI DIR?",
+  "hook_full": true,
+  "title": "Rokkstartoni fährt in GTA 6 Passanten an #shorts",
+  "description": "Rokkstartoni fährt in GTA 6 in eine Gruppe. Und fragt dann höflich nach. Original-Clip: Rokkstartoni – https://www.twitch.tv/rokkstartoni/clip/ConcernedWimpySalamanderBigBrother-A4KGsbP6N8gEYwCj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rokkstartoni #unfall #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rokkstartoni",
+    "unfall",
+    "npc"
+  ],
+  "tiktok": "Alles gut? 😅 #gta6 #gtavi #fyp",
+  "instagram": "Alles gut? 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.9,
+          4.9,
+          "Uff. Uff.",
+          "ROKKSTARTONI"
+        ],
+        [
+          4.9,
+          5.9,
+          "Hey, alles gut bei dir?",
+          "ROKKSTARTONI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Rokkstartoni",
+  "credit": "Clip: Rokkstartoni (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_ernesto_fallschirm",
+  "source": "https://www.twitch.tv/ernesto/clip/AggressiveTenderDiamondTinyFace-SQTbzxPoR3GKo6ye",
+  "layout": "fill",
+  "hook": "LUCIA, WAS MACHST DU?",
+  "hook_full": true,
+  "title": "Ernesto schaut in GTA 6 Lucia beim Fallschirmsprung zu #shorts",
+  "description": "Ernesto lässt Lucia in GTA 6 vom Dach springen. Was dann passiert, hätte er nicht gedacht. Original-Clip: Ernesto – https://www.twitch.tv/ernesto/clip/AggressiveTenderDiamondTinyFace-SQTbzxPoR3GKo6ye\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ernesto #fallschirm #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ernesto",
+    "fallschirm",
+    "lucia"
+  ],
+  "tiktok": "Lucia nein! 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Lucia nein! 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Lucia!",
+          "ERNESTO"
+        ],
+        [
+          5,
+          10.6,
+          "Boah, ist die dumm, Alter, wirklich.",
+          "ERNESTO"
+        ],
+        [
+          12.2,
+          14.2,
+          "Mein Gott, vorsicht, Lucia!",
+          "ERNESTO"
+        ],
+        [
+          14.2,
+          16.2,
+          "Was macht die?!",
+          "ERNESTO"
+        ],
+        [
+          16.2,
+          21,
+          "Das kann doch nicht sein.",
+          "ERNESTO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ernesto",
+  "credit": "Clip: Ernesto (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

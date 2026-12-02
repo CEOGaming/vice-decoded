@@ -1,0 +1,58 @@
+{
+  "id": "clip_deinmou_minigolf",
+  "source": "https://www.twitch.tv/deinmou/clip/PopularBumblingYamCoolCat-GMjuaIj0HBrl2mtz",
+  "layout": "fill",
+  "hook": "DER BALL TELEPORTIERT SICH",
+  "hook_full": true,
+  "title": "deinmou erlebt in GTA 6 ein magisches Minigolf-Loch #shorts",
+  "description": "deinmou spielt in GTA 6 Minigolf. Der Ball nimmt eine Abkürzung. Original-Clip: deinmou – https://www.twitch.tv/deinmou/clip/PopularBumblingYamCoolCat-GMjuaIj0HBrl2mtz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #deinmou #minigolf #bug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "deinmou",
+    "minigolf",
+    "bug"
+  ],
+  "tiktok": "Minigolf-Magie ⛳ #gta6 #gtavi #fyp",
+  "instagram": "Minigolf-Magie ⛳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.1,
+          9.3,
+          "Jason, hast du ein Problem mit dieser Wand?",
+          "DEINMOU"
+        ],
+        [
+          10.3,
+          13.5,
+          "Was hast du gerade gemacht?",
+          "DEINMOU"
+        ],
+        [
+          13.5,
+          17,
+          "Er hat ihn reingemacht – sah aber nicht so aus!",
+          "DEINMOU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "deinmou",
+  "credit": "Clip: deinmou (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

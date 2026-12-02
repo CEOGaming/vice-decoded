@@ -1,0 +1,52 @@
+{
+  "id": "clip_criken_stuntman",
+  "source": "https://www.twitch.tv/criken/clip/SpeedyRelievedBaconPogChamp-HNUAkIt4wSDDCBg6",
+  "layout": "fill",
+  "hook": "DER STUNTMAN",
+  "hook_full": true,
+  "title": "Criken springt in GTA 6 als Stuntman vom Motorrad #shorts",
+  "description": "Criken nimmt in GTA 6 Anlauf für den großen Stunt. Here we go! Original-Clip: Criken – https://www.twitch.tv/criken/clip/SpeedyRelievedBaconPogChamp-HNUAkIt4wSDDCBg6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #criken #stunt #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "criken",
+    "stunt",
+    "motorrad"
+  ],
+  "tiktok": "Der Stuntman 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Der Stuntman 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          9.1,
+          "Los geht's! Los geht's!",
+          "CRIKEN"
+        ],
+        [
+          9.1,
+          18.7,
+          "Yeah! Auf geht's, Baby!",
+          "CRIKEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Criken",
+  "credit": "Clip: Criken (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

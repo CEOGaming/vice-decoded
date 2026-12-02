@@ -1,0 +1,52 @@
+{
+  "id": "clip_middleditch_weiter",
+  "source": "https://www.twitch.tv/middleditch/clip/AverageTenuousNeanderthalLeeroyJenkins-q_fBgPoqg5pm4Y5a",
+  "layout": "fill",
+  "hook": "EINFACH WEITERLAUFEN",
+  "hook_full": true,
+  "title": "Middleditch fährt in GTA 6 einen Passanten an #shorts",
+  "description": "Middleditch fährt in GTA 6 jemanden an. Halb so wild. Original-Clip: Middleditch – https://www.twitch.tv/middleditch/clip/AverageTenuousNeanderthalLeeroyJenkins-q_fBgPoqg5pm4Y5a\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #middleditch #auto #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "middleditch",
+    "auto",
+    "npc"
+  ],
+  "tiktok": "Weiterlaufen 🚶 #gta6 #gtavi #fyp",
+  "instagram": "Weiterlaufen 🚶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.4,
+          6.4,
+          "Oh, alles gut, einfach weiterlaufen.",
+          "MIDDLEDITCH"
+        ],
+        [
+          6.4,
+          8.4,
+          "Ganz nett, oder?",
+          "MIDDLEDITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Middleditch",
+  "credit": "Clip: Middleditch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

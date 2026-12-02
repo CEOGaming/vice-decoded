@@ -1,0 +1,64 @@
+{
+  "id": "clip_pauliegon_au",
+  "source": "https://www.twitch.tv/pauliegon_gaymer/clip/HandsomeBrainyHareFutureMan-quVXlMTpq9ZXVn5B",
+  "layout": "fill",
+  "hook": "AU. VORSICHT. ALLES GUT.",
+  "hook_full": true,
+  "title": "pauliegon_gaymer nimmt in GTA 6 die Abkürzung übers Dach #shorts",
+  "description": "pauliegon_gaymer springt in GTA 6 vom Dach. Ganz entspannt. Original-Clip: pauliegon_gaymer – https://www.twitch.tv/pauliegon_gaymer/clip/HandsomeBrainyHareFutureMan-quVXlMTpq9ZXVn5B\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pauliegon #sprung #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pauliegon",
+    "sprung",
+    "fail"
+  ],
+  "tiktok": "Alles gut 🙃 #gta6 #gtavi #fyp",
+  "instagram": "Alles gut 🙃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.5,
+          3.5,
+          "Au.",
+          "PAULIEGON"
+        ],
+        [
+          3.5,
+          5.5,
+          "Wollte ich hier hin?",
+          "PAULIEGON"
+        ],
+        [
+          5.5,
+          10.9,
+          "Oh Gott, ich hab den langen Weg genommen.",
+          "PAULIEGON"
+        ],
+        [
+          10.9,
+          17.5,
+          "Vorsicht. Alles gut.",
+          "PAULIEGON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pauliegon_gaymer",
+  "credit": "Clip: pauliegon_gaymer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_hasan_hund",
+  "source": "https://www.twitch.tv/hasanabi/clip/ArtisticSingleApeCopyThis-NnuqcFF23iuHiXRj",
+  "layout": "fill",
+  "hook": "SCHIESS NICHT AUF DEN HUND!",
+  "hook_full": true,
+  "title": "HasanAbi muss in GTA 6 einen Hund stoppen #shorts",
+  "description": "HasanAbi soll in GTA 6 einen Hund einfangen. Der Chat ist entsetzt – zum Glück ist es nur Betäubungsmunition. Original-Clip: HasanAbi – https://www.twitch.tv/hasanabi/clip/ArtisticSingleApeCopyThis-NnuqcFF23iuHiXRj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hasanabi #hund #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hasanabi",
+    "hund",
+    "tiere"
+  ],
+  "tiktok": "Nicht der Hund! 🐕 #gta6 #gtavi #fyp",
+  "instagram": "Nicht der Hund! 🐕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          2.8,
+          "Der frisst das Leckerli eh nicht.",
+          "HASAN"
+        ],
+        [
+          4.8,
+          11.5,
+          "Ich muss ihn treffen. Neeein!",
+          "HASAN"
+        ],
+        [
+          15.6,
+          19.8,
+          "Du schießt auf den Hund! Tu's nicht!",
+          "HASAN"
+        ],
+        [
+          33.9,
+          36.4,
+          "Das ist nur Betäubungsmunition, chill!",
+          "HASAN"
+        ],
+        [
+          40.2,
+          45,
+          "Das wird mir das Internet nie verzeihen.",
+          "HASAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HasanAbi",
+  "credit": "Clip: HasanAbi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

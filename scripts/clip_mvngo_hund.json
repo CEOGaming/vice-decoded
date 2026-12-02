@@ -1,0 +1,64 @@
+{
+  "id": "clip_mvngo_hund",
+  "source": "https://www.twitch.tv/mvngokitty/clip/CooperativeSpoopyHorseradishDansGame-JxOjhtQ7slS-9seM",
+  "layout": "fill",
+  "hook": "LASS DAS FALLEN!",
+  "hook_full": true,
+  "title": "mvngokitty findet in GTA 6 einen Hund mit Beute #shorts",
+  "description": "mvngokitty trifft in GTA 6 einen süßen Hund. Dann hat der etwas im Maul. Original-Clip: mvngokitty – https://www.twitch.tv/mvngokitty/clip/CooperativeSpoopyHorseradishDansGame-JxOjhtQ7slS-9seM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mvngokitty #hund #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mvngokitty",
+    "hund",
+    "tiere"
+  ],
+  "tiktok": "Lass fallen! 🐶 #gta6 #gtavi #fyp",
+  "instagram": "Lass fallen! 🐶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.4,
+          4.4,
+          "Oh, wie süß.",
+          "MVNGOKITTY"
+        ],
+        [
+          4.4,
+          11.8,
+          "Wie bring ich ihn dazu, das fallen zu lassen?",
+          "MVNGOKITTY"
+        ],
+        [
+          11.8,
+          13.8,
+          "Oh mein Gott! Oh mein Gott!",
+          "MVNGOKITTY"
+        ],
+        [
+          13.8,
+          15.8,
+          "Ich hab gesagt: Aus! Aus!",
+          "MVNGOKITTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mvngokitty",
+  "credit": "Clip: mvngokitty (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

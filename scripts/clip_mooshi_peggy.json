@@ -1,0 +1,70 @@
+{
+  "id": "clip_mooshi_peggy",
+  "source": "https://www.twitch.tv/mooshimeu/clip/SpineyPunchyNikudonFeelsBadMan-Li4zQYt_ZHR81JCW",
+  "layout": "fill",
+  "hook": "PEGGY WILL IHREN ROLLER",
+  "hook_full": true,
+  "title": "MooshiMeu klaut in GTA 6 Peggys Elektromobil #shorts",
+  "description": "MooshiMeu fährt in GTA 6 mit Peggys Elektromobil davon. Peggy gibt nicht auf. Original-Clip: MooshiMeu – https://www.twitch.tv/mooshimeu/clip/SpineyPunchyNikudonFeelsBadMan-Li4zQYt_ZHR81JCW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mooshimeu #peggy #roller",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mooshimeu",
+    "peggy",
+    "roller"
+  ],
+  "tiktok": "Hol ihn dir, Peggy 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Hol ihn dir, Peggy 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 32.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.1,
+          "Hol ihn dir, Peggy! Komm schon!",
+          "MOOSHIMEU"
+        ],
+        [
+          4.2,
+          8.6,
+          "Hahaha!",
+          "MOOSHIMEU"
+        ],
+        [
+          11.8,
+          14.2,
+          "Peggy, Peggy!",
+          "MOOSHIMEU"
+        ],
+        [
+          20.5,
+          25.1,
+          "Das ist so lustig!",
+          "MOOSHIMEU"
+        ],
+        [
+          27.4,
+          30.5,
+          "Tschüss, Peggy! Tschüss!",
+          "MOOSHIMEU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MooshiMeu",
+  "credit": "Clip: MooshiMeu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_greenbay_blinker",
+  "source": "https://www.twitch.tv/greenbaykill/clip/ThoughtfulColdbloodedTigerKappaRoss-B2gaA_zqNZmTy0_s",
+  "layout": "fill",
+  "hook": "SCHAU, DER BLINKER!",
+  "hook_full": true,
+  "title": "greenbaykill blinkt in GTA 6 vorbildlich #shorts",
+  "description": "greenbaykill fährt in GTA 6 wie ein Musterschüler. Mit Blinker. Original-Clip: greenbaykill – https://www.twitch.tv/greenbaykill/clip/ThoughtfulColdbloodedTigerKappaRoss-B2gaA_zqNZmTy0_s\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #greenbaykill #blinker #fahren",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "greenbaykill",
+    "blinker",
+    "fahren"
+  ],
+  "tiktok": "Blinker an 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Blinker an 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Schau, der Blinker! Schau, der Blinker!",
+          "GREENBAYKILL"
+        ],
+        [
+          5,
+          9.9,
+          "Ich bin ein guter Fahrer.",
+          "GREENBAYKILL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "greenbaykill",
+  "credit": "Clip: greenbaykill (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_gooffkings_brille",
+  "source": "https://www.twitch.tv/gooffkings/clip/LongConfidentOstrichDansGame-7BEbpk_HdygO6ZHF",
+  "layout": "fill",
+  "hook": "VOLLGAS QUER DURCH",
+  "hook_full": true,
+  "title": "GoOffKings fährt in GTA 6 mit Vollgas quer durch den Verkehr #shorts",
+  "description": "GoOffKings hat in GTA 6 einen Plan: einfach Vollgas quer durch. Original-Clip: GoOffKings – https://www.twitch.tv/gooffkings/clip/LongConfidentOstrichDansGame-7BEbpk_HdygO6ZHF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gooffkings #vollgas #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gooffkings",
+    "vollgas",
+    "auto"
+  ],
+  "tiktok": "Vollgas 🕶️ #gta6 #gtavi #fyp",
+  "instagram": "Vollgas 🕶️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.9,
+          "Einfach mit Vollgas quer durch, dann passt das.",
+          "GOOFFKINGS"
+        ],
+        [
+          5.2,
+          7.2,
+          "Yeah!",
+          "GOOFFKINGS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "GoOffKings",
+  "credit": "Clip: GoOffKings (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_elquaria_fallschirm",
+  "source": "https://www.twitch.tv/elquaria/clip/CrackyTolerantMuleRickroll-yL64qERflUqxKQn-",
+  "layout": "fill",
+  "hook": "ERSTER FALLSCHIRMSPRUNG",
+  "hook_full": true,
+  "title": "Elquaria wagt in GTA 6 den ersten Fallschirmsprung #shorts",
+  "description": "Elquaria springt in GTA 6 zum ersten Mal mit dem Fallschirm. Welche Taste war das nochmal? Original-Clip: Elquaria – https://www.twitch.tv/elquaria/clip/CrackyTolerantMuleRickroll-yL64qERflUqxKQn-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #elquaria #fallschirm #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "elquaria",
+    "fallschirm",
+    "sprung"
+  ],
+  "tiktok": "Erster Sprung 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Erster Sprung 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          6.4,
+          "Oh mein Gott! Das erste Mal Fallschirmspringen!",
+          "ELQUARIA"
+        ],
+        [
+          8.5,
+          10.5,
+          "Was muss ich drücken? Was muss ich drücken?",
+          "ELQUARIA"
+        ],
+        [
+          15.5,
+          20.9,
+          "Ich glaub, ich durfte hier nicht springen.",
+          "ELQUARIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Elquaria",
+  "credit": "Clip: Elquaria (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

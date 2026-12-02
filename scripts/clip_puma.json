@@ -1,0 +1,52 @@
+{
+  "id": "clip_puma",
+  "source": "https://www.twitch.tv/edenonline_/clip/NimbleWealthyCheetahKlappa-2vpyFv4ox2O_yfqx",
+  "layout": "fill",
+  "hook": "WAS WAR DAS?!",
+  "hook_full": true,
+  "title": "edenonline_ wird in GTA 6 von einem Puma überrascht #shorts",
+  "description": "edenonline_ beobachtet in GTA 6 Tiere. Dann kommt einer zu nah. Original-Clip: edenonline_ – https://www.twitch.tv/edenonline_/clip/NimbleWealthyCheetahKlappa-2vpyFv4ox2O_yfqx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #edenonline #puma #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "edenonline",
+    "puma",
+    "tiere"
+  ],
+  "tiktok": "Puma-Angriff 🐆 #gta6 #gtavi #fyp",
+  "instagram": "Puma-Angriff 🐆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6.4,
+          "Mit dem Fernglas wär's besser gewesen …",
+          "EDENONLINE"
+        ],
+        [
+          6.4,
+          10.6,
+          "Aber zu nah. Was zur Hölle war das?",
+          "EDENONLINE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "edenonline_",
+  "credit": "Clip: edenonline_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

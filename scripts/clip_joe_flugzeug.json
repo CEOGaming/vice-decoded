@@ -1,0 +1,58 @@
+{
+  "id": "clip_joe_flugzeug",
+  "source": "https://www.twitch.tv/joe_bartolozzi/clip/BoldBoredPepperPunchTrees-7x98mbgjYVrWjd9d",
+  "layout": "fill",
+  "hook": "DAS FLUGZEUG STÜRZT AB",
+  "hook_full": true,
+  "title": "Joe_Bartolozzi springt in GTA 6 aus dem abstürzenden Flugzeug #shorts",
+  "description": "Joe_Bartolozzi verlässt in GTA 6 das Flugzeug. Hinter ihm geht es abwärts. Original-Clip: Joe_Bartolozzi – https://www.twitch.tv/joe_bartolozzi/clip/BoldBoredPepperPunchTrees-7x98mbgjYVrWjd9d\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #joe #flugzeug #absturz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "joe",
+    "flugzeug",
+    "absturz"
+  ],
+  "tiktok": "Absturz ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Absturz ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich hab beim Rausgehen jemanden umgehauen.",
+          "JOE"
+        ],
+        [
+          6,
+          11.8,
+          "Oh mein Gott, das Flugzeug stürzt ab!",
+          "JOE"
+        ],
+        [
+          11.8,
+          13.5,
+          "Ich hab drauf gewartet.",
+          "JOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Joe_Bartolozzi",
+  "credit": "Clip: Joe_Bartolozzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
