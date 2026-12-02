@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "YouTube, wait, YouTube is out?"
+    },
+    {
+      "start": 6.3,
+      "end": 9.8,
+      "text": "Chad, should I show the one from my private account?"
+    },
+    {
+      "start": 9.8,
+      "end": 10.7,
+      "text": "Should I?"
+    }
+  ]
+}

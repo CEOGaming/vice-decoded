@@ -1,0 +1,23 @@
+{
+  "id": "twitch_DeliciousReliableIcecreamPeoplesChamp-86Lp2fwqBvFGUvjT",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/fibii/clip/DeliciousReliableIcecreamPeoplesChamp-86Lp2fwqBvFGUvjT",
+  "title": "fibi",
+  "creator": "Fibii",
+  "creator_login": "fibii",
+  "creator_url": "https://twitch.tv/Fibii",
+  "views": 211,
+  "duration": 30,
+  "language": "de",
+  "created_at": "2026-12-01T21:22:54Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4d047e38-e32b-4978-a074-008499d9768a/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": true,
+  "kind": "clip",
+  "score": 17.5,
+  "facecam": [
+    0.7645,
+    0.3135,
+    0.2355,
+    0.3694
+  ]
+}

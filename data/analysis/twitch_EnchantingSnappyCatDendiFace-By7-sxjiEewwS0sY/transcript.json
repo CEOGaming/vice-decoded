@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "What the fuck. Feet off."
+    },
+    {
+      "start": 5.0,
+      "end": 5.5,
+      "text": "¿Qué?"
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "Oh no."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Well, look who it is."
+    },
+    {
+      "start": 11.5,
+      "end": 12.0,
+      "text": "It's been a long time."
+    },
+    {
+      "start": 12.0,
+      "end": 13.5,
+      "text": "¡Por la canción y todo!"
+    },
+    {
+      "start": 14.5,
+      "end": 16.5,
+      "text": "George, you'll cover your balls."
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Nico Panic, my brother."
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Nico, my cousin."
+    }
+  ]
+}
