@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "like fuck it, I'm gonna go do those missions."
+    },
+    {
+      "start": 2.7,
+      "end": 5.0,
+      "text": "I don't even know where to get the bigger cars"
+    },
+    {
+      "start": 5.0,
+      "end": 6.9,
+      "text": "with the tow hitch thing."
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Do you love doing accents as well?"
+    },
+    {
+      "start": 25.3,
+      "end": 26.1,
+      "text": "Which way?"
+    }
+  ]
+}

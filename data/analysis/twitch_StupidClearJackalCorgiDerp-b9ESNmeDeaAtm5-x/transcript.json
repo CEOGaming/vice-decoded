@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.0,
+      "text": "Not being able to see it, I don't like."
+    },
+    {
+      "start": 4.0,
+      "end": 9.7,
+      "text": "I want to be able to see it so I know it's on my back."
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Alright, get up."
+    },
+    {
+      "start": 12.7,
+      "end": 30.6,
+      "text": "Ah! Ah, Jason!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.2,
+      "text": "Bro, I just killed my old bro."
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Bro, I just killed my old bro."
+    },
+    {
+      "start": 8.9,
+      "end": 19.3,
+      "text": "Yeah, I just smoked my old bro to eat. Like I just slapped my old bro belly dance for me."
+    }
+  ]
+}

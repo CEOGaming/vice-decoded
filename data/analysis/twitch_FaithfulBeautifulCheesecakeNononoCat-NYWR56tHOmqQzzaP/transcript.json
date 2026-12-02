@@ -9,7 +9,7 @@
     {
       "start": 1.8,
       "end": 3.8,
-      "text": "Haha, diesmal werde ich dich töten, Dinger."
+      "text": "Haha, diesmal werde ich dich töten, Digger."
     },
     {
       "start": 4.6,
@@ -23,7 +23,7 @@
     },
     {
       "start": 7.6,
-      "end": 9.1,
+      "end": 9.0,
       "text": "Er kommt, er kommt, er kommt, er kommt, er kommt."
     },
     {
@@ -64,7 +64,7 @@
     {
       "start": 21.5,
       "end": 26.8,
-      "text": "Mein Gott, er steht hier!"
+      "text": "Oh mein Gott, er steht hier!"
     },
     {
       "start": 27.4,
@@ -84,12 +84,12 @@
     {
       "start": 46.1,
       "end": 48.3,
-      "text": "Wir haben ihn runtergespitzt, aber er ist nicht gestorben."
+      "text": "Wir haben ihn runtergespissen, aber er ist nicht gestorben."
     },
     {
-      "start": 49.9,
+      "start": 49.8,
       "end": 50.7,
-      "text": "Mein Gott!"
+      "text": "Oh mein Gott."
     },
     {
       "start": 51.1,
@@ -99,12 +99,12 @@
     {
       "start": 56.1,
       "end": 58.1,
-      "text": "Wir konnten ihn im Grunde besiegen."
+      "text": "Wir konnten ihn im Grunde besiegen,"
     },
     {
-      "start": 59.0,
-      "end": 60.0,
-      "text": "Aber er ist wieder..."
+      "start": 58.9,
+      "end": 59.9,
+      "text": "aber er ist wieder..."
     }
   ]
 }

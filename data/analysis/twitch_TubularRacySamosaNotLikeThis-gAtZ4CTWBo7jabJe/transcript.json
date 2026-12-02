@@ -1,0 +1,75 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Vraiment je sais pas comment je m'en sors"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Mais si, mais si, mais bien sûr que si"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Hop !"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Euh... Attention !"
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Oh putain j'en ai été sûr ! J'en ai été sûr j'suis trop con !"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "J'en ai été sûr que j'allais être trop con !"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Ah putain ! Ah putain ! Ah non !"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Ah non ! Ah non !"
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "Hey !"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "Lance-le !"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Ah j'ai encore raté ! Ah putain !"
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Ah j'suis trop nul !"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "Ah je savais !"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Je savais !"
+    }
+  ]
+}

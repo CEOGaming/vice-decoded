@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Maybe he's downstairs"
+    },
+    {
+      "start": 2.6,
+      "end": 5.2,
+      "text": "You think there's like celebrities on here"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "He's got some interesting friends"
+    },
+    {
+      "start": 32.5,
+      "end": 39.5,
+      "text": "Come on, there you are guys"
+    }
+  ]
+}

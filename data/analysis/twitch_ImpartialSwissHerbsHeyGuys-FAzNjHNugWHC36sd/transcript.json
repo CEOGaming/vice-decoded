@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.2,
+      "text": "Motorcycle over there. What's this? What's this? What's this? It's gonna be clean. What's this?"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "The game's still on. The motorcycles suck."
+    },
+    {
+      "start": 7.2,
+      "end": 11.2,
+      "text": "Tell Jason to distract the line."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "I've played these games before, bitch."
+    },
+    {
+      "start": 15.2,
+      "end": 17.2,
+      "text": "Would I look like a fucking monkey?"
+    }
+  ]
+}

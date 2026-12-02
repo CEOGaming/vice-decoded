@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "So fahre ich auch im Wohler."
+    },
+    {
+      "start": 7.0,
+      "end": 9.9,
+      "text": "Ist auch ehrlich, das war theoretisch nicht schlecht."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Boah, schier."
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Ja, braucht mehr Pflege."
+    },
+    {
+      "start": 17.9,
+      "end": 24.5,
+      "text": "Schade."
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "Ja, ja, ich spiele noch ein bisschen."
+    },
+    {
+      "start": 40.4,
+      "end": 42.4,
+      "text": "Wo ist denn die Bremse-Chat?"
+    },
+    {
+      "start": 42.4,
+      "end": 51.6,
+      "text": "Mit diesen Mauer eins oder zwei, okay?"
+    }
+  ]
+}

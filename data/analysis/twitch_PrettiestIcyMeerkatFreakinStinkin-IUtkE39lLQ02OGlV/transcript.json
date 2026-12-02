@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Todes... Todesstrahlen hier hervor."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Ich gucke mal die andere wie Skarren an und die macht der!"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Du Penner alter!"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Scheiß drauf!"
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "I believe I can sunshine!"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Scheiße, Tod."
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "Scheiße, also dass ich sterbe hätte ich jetzt nicht gedacht."
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "Ohne Scheiß."
+    }
+  ]
+}

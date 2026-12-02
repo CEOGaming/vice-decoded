@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Le live est Genshin Impact, bien évidemment, pour ceux qui veulent qu'il sera à 13h normalement."
+    },
+    {
+      "start": 6.0,
+      "end": 11.5,
+      "text": "Donc voilà, je vous laisse là les amis, merci à vous pour le live, c'était très cool, merci à vous dans le chat d'avoir été là."
+    },
+    {
+      "start": 11.5,
+      "end": 17.0,
+      "text": "C'est toujours au top, merci beaucoup au leur coeur aussi, j'espère que la radio était bonne sur Twitch et YouTube."
+    },
+    {
+      "start": 17.0,
+      "end": 22.0,
+      "text": "Je vous pose ça là, et puis encore un grand merci, comme d'hab pour les subs et les réceptes, ça fait toujours trop plaisir."
+    },
+    {
+      "start": 22.0,
+      "end": 28.0,
+      "text": "Donc merci beaucoup du soutien, je vous souhaite à tous de passer une excellente soirée, profitez bien de votre soirée et de votre après-midi,"
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "text": "et on se retrouve demain."
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "Je fais des grands bisous !"
+    }
+  ]
+}

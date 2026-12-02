@@ -3,17 +3,17 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 3.0,
-      "text": "Why did that guy have to shoot?"
+      "end": 2.6,
+      "text": "Why did that guy have to...shoot?"
     },
     {
-      "start": 5.0,
-      "end": 6.0,
+      "start": 5.1,
+      "end": 5.9,
       "text": "Ma'am?"
     },
     {
-      "start": 12.0,
-      "end": 16.0,
+      "start": 11.9,
+      "end": 15.9,
       "text": "Sorry! Sorry! I meant to knock you out, not slap you!"
     }
   ]

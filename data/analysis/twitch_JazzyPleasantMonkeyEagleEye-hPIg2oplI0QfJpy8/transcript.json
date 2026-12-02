@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.9,
+      "text": "What the engineers are doing you want me to do the stunts?"
+    },
+    {
+      "start": 3.9,
+      "end": 6.1,
+      "text": "I don't know how clear I need to make this for you"
+    },
+    {
+      "start": 6.1,
+      "end": 10.5,
+      "text": "But if you do this for me, I will make you a billionaire and a story"
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "That's fine. Fuck it"
+    },
+    {
+      "start": 15.3,
+      "end": 29.9,
+      "text": "I'll be watching goodbye. You could at least use your hands to cover your"
+    }
+  ]
+}

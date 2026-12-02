@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "What I"
+    },
+    {
+      "start": 3.4,
+      "end": 13.0,
+      "text": "Don't really trust Jason to go over it. I don't get it. Why is he not going? Why is it not going down?"
+    },
+    {
+      "start": 13.6,
+      "end": 23.5,
+      "text": "For God's sake"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "You've killed someone"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Oh for fuck's sake"
+    },
+    {
+      "start": 29.2,
+      "end": 35.1,
+      "text": "Okay, let's go. I just want him to go slightly over the bridge"
+    }
+  ]
+}

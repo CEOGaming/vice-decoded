@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.6,
+      "text": "Oh putain, y'a rien vraiment ?"
+    },
+    {
+      "start": 16.6,
+      "end": 20.6,
+      "text": "Ah non, ça c'est..."
+    },
+    {
+      "start": 20.6,
+      "end": 24.9,
+      "text": "Non, non, non."
+    },
+    {
+      "start": 24.9,
+      "end": 28.9,
+      "text": "Putain mais tu l'as vu la mouette là ?"
+    },
+    {
+      "start": 28.9,
+      "end": 35.6,
+      "text": "Oh je suis obligé d'essayer."
+    },
+    {
+      "start": 35.6,
+      "end": 38.7,
+      "text": "Ah ça marche."
+    },
+    {
+      "start": 38.7,
+      "end": 45.5,
+      "text": "Non mais attends, mais y'a un sub."
+    },
+    {
+      "start": 45.5,
+      "end": 47.5,
+      "text": "Non c'est pas ça que je voulais faire."
+    },
+    {
+      "start": 47.5,
+      "end": 49.5,
+      "text": "Bon bah ça a raté hein."
+    }
+  ]
+}

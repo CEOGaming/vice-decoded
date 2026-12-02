@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.2,
+      "text": "Okay, let's go. Okay, I didn't even go through the sign."
+    },
+    {
+      "start": 7.6,
+      "end": 13.0,
+      "text": "Shit. Why is it so wiggly? I keep left."
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "text": "I know I'm gonna get driving nightmares after this. Oh fuck, fuck, stop, stop, stop."
+    },
+    {
+      "start": 19.1,
+      "end": 30.4,
+      "text": "Oh, no, it just keeps going. You back up and it back me up all the way back into the main road."
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": "Is this still the turning lane?"
+    },
+    {
+      "start": 37.1,
+      "end": 42.5,
+      "text": "I don't think so. I think I have to get back into that lane now. This is fucked."
+    },
+    {
+      "start": 44.2,
+      "end": 46.2,
+      "text": "How careful do you have to be here?"
+    },
+    {
+      "start": 47.1,
+      "end": 52.6,
+      "text": "Okay, anyone coming? Is there a way to quickly check behind you in the mirror? Okay, thank God it's a red light."
+    },
+    {
+      "start": 54.0,
+      "end": 58.9,
+      "text": "Okay, good, because I need a breather."
+    }
+  ]
+}

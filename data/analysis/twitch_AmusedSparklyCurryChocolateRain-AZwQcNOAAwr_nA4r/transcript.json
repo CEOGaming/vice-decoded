@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Don't come here. Come here. You got something to say"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Get the fuck away from me"
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Come on"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Jason you can't do that"
+    }
+  ]
+}

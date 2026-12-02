@@ -3,18 +3,28 @@
   "segments": [
     {
       "start": 2.3,
-      "end": 5.6,
-      "text": "Oh, Scheiße. C4, C4, C4."
+      "end": 4.3,
+      "text": "Oh, Scheiße!"
     },
     {
-      "start": 6.5,
-      "end": 8.5,
-      "text": "Ja, ich bin aufgeregt."
+      "start": 4.3,
+      "end": 6.3,
+      "text": "C4, C4, C4!"
     },
     {
-      "start": 8.5,
-      "end": 29.1,
-      "text": "Mein Gott, er ist schon hier! Er steht auf!"
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Ja, ich bin aufgeregt!"
+    },
+    {
+      "start": 8.3,
+      "end": 28.7,
+      "text": "Mein Gott, er ist schon hier!"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "Er steht auf!"
     }
   ]
 }

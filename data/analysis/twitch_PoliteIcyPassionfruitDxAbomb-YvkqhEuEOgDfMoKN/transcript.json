@@ -1,0 +1,55 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.3,
+      "text": "Idź!"
+    },
+    {
+      "start": 5.3,
+      "end": 13.2,
+      "text": "Co to?"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Co to jest?"
+    },
+    {
+      "start": 15.2,
+      "end": 18.9,
+      "text": "Czekaj, co to jest?"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Co to się stało?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Co to się stało?"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Paj debil!"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Paj mamu debil!"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "Proszę, niech w niego wdupij teraz auto."
+    },
+    {
+      "start": 28.9,
+      "end": 37.8,
+      "text": "Dawaj, idę szybko."
+    }
+  ]
+}

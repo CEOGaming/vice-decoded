@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eu definitivamente não sou bem-vindo aqui."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Eu sou Toto Toto, hein?"
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Não, senhora, senhora!"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Senhora, não faz isso, senhora!"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Senhora, senhora!"
+    },
+    {
+      "start": 12.7,
+      "end": 16.7,
+      "text": "Senhora, que papelão que a senhora tá passando, senhora!"
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "Não faz isso, senhora!"
+    }
+  ]
+}

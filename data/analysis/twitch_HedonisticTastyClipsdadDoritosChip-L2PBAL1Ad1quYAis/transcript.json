@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.6,
+      "text": "Oh je suis obligé d'essayer"
+    },
+    {
+      "start": 6.6,
+      "end": 14.4,
+      "text": "Ah ça marche"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Non mais attends, mais y'a un sub"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Non c'est pas ça que je voulais faire"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Bon bah ça a raté hein"
+    }
+  ]
+}

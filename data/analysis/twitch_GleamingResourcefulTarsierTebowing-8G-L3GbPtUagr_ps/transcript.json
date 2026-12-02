@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Bro, I got a grenade in there."
+    },
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "Heads up!"
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "We made our point today."
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Like, what was the expected?"
+    },
+    {
+      "start": 19.4,
+      "end": 20.4,
+      "text": "Psycho."
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Live and let live, guys."
+    },
+    {
+      "start": 22.4,
+      "end": 23.4,
+      "text": "Yeah."
+    },
+    {
+      "start": 23.4,
+      "end": 24.4,
+      "text": "I dunno."
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Yeah."
+    },
+    {
+      "start": 26.4,
+      "end": 29.4,
+      "text": "They tried to run up on me though, am I wrong?"
+    }
+  ]
+}

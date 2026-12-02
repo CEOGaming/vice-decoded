@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 5.5,
+      "end": 12.1,
+      "text": "This is liquid Wilson, we're in liquid"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Your aviator of"
+    },
+    {
+      "start": 21.4,
+      "end": 29.9,
+      "text": "Appreciation someone just messaged about our discussion at the start of the show regarding male alligating to having constant"
+    }
+  ]
+}

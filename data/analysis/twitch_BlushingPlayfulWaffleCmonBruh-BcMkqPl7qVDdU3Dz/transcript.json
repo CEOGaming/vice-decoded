@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich suche Dich."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Männliche Person."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Nichts in..."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Oh, das ist er schon."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Okay."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Und runter."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Und runter."
+    }
+  ]
+}

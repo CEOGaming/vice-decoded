@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 6.7,
+      "text": "Brown laid down."
+    },
+    {
+      "start": 6.7,
+      "end": 17.9,
+      "text": "Loll, wie ihn erst erschossen?"
+    },
+    {
+      "start": 17.9,
+      "end": 24.9,
+      "text": "Ich hab ihm den Handy gegeben und dann den Bären erschossen."
+    },
+    {
+      "start": 24.9,
+      "end": 27.9,
+      "text": "Scheiße, ich wollte..."
+    }
+  ]
+}
