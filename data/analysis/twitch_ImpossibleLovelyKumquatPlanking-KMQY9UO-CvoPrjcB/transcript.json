@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "I know what then happened."
+    },
+    {
+      "start": 2.4,
+      "end": 16.0,
+      "text": "He was all right."
+    },
+    {
+      "start": 16.0,
+      "end": 16.9,
+      "text": "Go home."
+    },
+    {
+      "start": 18.4,
+      "end": 19.2,
+      "text": "Oh."
+    }
+  ]
+}

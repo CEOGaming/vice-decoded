@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 6.3,
+      "text": "I'm trying my best."
+    },
+    {
+      "start": 6.3,
+      "end": 7.5,
+      "text": "Okay, is anyone coming?"
+    },
+    {
+      "start": 8.9,
+      "end": 14.6,
+      "text": "No."
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Guys, I'm literally trying my hardest."
+    }
+  ]
+}

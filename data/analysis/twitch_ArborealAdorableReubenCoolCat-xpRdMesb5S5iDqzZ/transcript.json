@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "and I don't think I have any,"
+    },
+    {
+      "start": 1.1,
+      "end": 4.1,
+      "text": "I don't think I actually have any on my phone."
+    },
+    {
+      "start": 4.1,
+      "end": 5.0,
+      "text": "Let me see."
+    },
+    {
+      "start": 6.3,
+      "end": 7.9,
+      "text": "Oh my God, chat."
+    },
+    {
+      "start": 9.6,
+      "end": 11.7,
+      "text": "November 30th of last year,"
+    },
+    {
+      "start": 13.0,
+      "end": 15.7,
+      "text": "this was me last year, look."
+    },
+    {
+      "start": 15.7,
+      "end": 16.8,
+      "text": "This was last year."
+    },
+    {
+      "start": 18.2,
+      "end": 19.0,
+      "text": "Look at this."
+    },
+    {
+      "start": 20.2,
+      "end": 23.1,
+      "text": "See that?"
+    },
+    {
+      "start": 23.1,
+      "end": 24.8,
+      "text": "Oh, what the heck?"
+    },
+    {
+      "start": 24.8,
+      "end": 26.1,
+      "text": "I don't know what that was."
+    },
+    {
+      "start": 26.1,
+      "end": 27.4,
+      "text": "I don't know why it just auto-played"
+    },
+    {
+      "start": 27.4,
+      "end": 29.0,
+      "text": "or what it was showing you guys."
+    }
+  ]
+}

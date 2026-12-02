@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "I'm going to die driving this damn bike."
+    },
+    {
+      "start": 5.7,
+      "end": 7.2,
+      "text": "I'm not going to make it to the mission."
+    },
+    {
+      "start": 11.6,
+      "end": 12.1,
+      "text": "Whoa!"
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "Oh ho ho ho ho!"
+    }
+  ]
+}

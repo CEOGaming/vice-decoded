@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yeah, you'll be back on your feet soon."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "I fucking say so."
+    },
+    {
+      "start": 5.0,
+      "end": 11.1,
+      "text": "Oh, look at me taking care of my man."
+    },
+    {
+      "start": 12.4,
+      "end": 15.4,
+      "text": "I bet you some of you don't have that because you weren't nice to her."
+    },
+    {
+      "start": 16.8,
+      "end": 19.8,
+      "text": "I bet you some of I bet you that for some of you,"
+    },
+    {
+      "start": 19.8,
+      "end": 22.2,
+      "text": "she's not taking care of you because you're an asshole to her."
+    }
+  ]
+}

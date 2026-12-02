@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Ow."
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Is this where I wanted to go?"
+    },
+    {
+      "start": 5.5,
+      "end": 10.9,
+      "text": "Am I going the right direction? Oh god, I took the long way."
+    },
+    {
+      "start": 10.9,
+      "end": 18.0,
+      "text": "Careful. I'm okay."
+    }
+  ]
+}

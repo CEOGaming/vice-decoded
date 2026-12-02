@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.0,
+      "text": "Eu estou tentando fazer carinho cachorro"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Eu fiz esse vídeo no final e eu vi um cachorro aqui"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Então agora eu estou procurando todos os mimos"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Então agora eu estou procurando todos os mimos"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Então agora eu estou procurando todos os mimos"
+    }
+  ]
+}

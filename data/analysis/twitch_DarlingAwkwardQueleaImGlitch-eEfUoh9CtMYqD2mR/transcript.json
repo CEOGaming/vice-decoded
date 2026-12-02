@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.9,
+      "end": 8.5,
+      "text": "My bitch is bad and bougie."
+    },
+    {
+      "start": 8.5,
+      "end": 16.6,
+      "text": "Mack and she's on pizza."
+    },
+    {
+      "start": 16.6,
+      "end": 19.1,
+      "text": "Girl, that sounds good as fuck."
+    },
+    {
+      "start": 19.1,
+      "end": 20.6,
+      "text": "I'd eat it."
+    },
+    {
+      "start": 20.6,
+      "end": 22.1,
+      "text": "I would eat it."
+    }
+  ]
+}

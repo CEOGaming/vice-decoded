@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Non ! Non ! Non !"
+    },
+    {
+      "start": 15.9,
+      "end": 28.2,
+      "text": "Ouais merci !"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Je regarde ça aussi !"
+    },
+    {
+      "start": 30.2,
+      "end": 32.2,
+      "text": "On a fait des victimes !"
+    }
+  ]
+}

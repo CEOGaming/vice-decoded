@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm gonna tear your whole face off!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "You're a big fucking cat."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 6.0,
+      "end": 9.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 9.7,
+      "end": 19.1,
+      "text": "Bro."
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "There is no, um..."
+    },
+    {
+      "start": 21.1,
+      "end": 24.5,
+      "text": "I think I'm, you know what, okay."
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "So let's just go straight for it."
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Can I have two?"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "No."
+    }
+  ]
+}

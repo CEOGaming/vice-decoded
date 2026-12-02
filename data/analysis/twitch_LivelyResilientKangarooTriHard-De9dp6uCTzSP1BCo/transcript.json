@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hey, there's a lot to move from here to work."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "That's what we're gonna do!"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Run now!"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "Agora é a vez de Salsicha meditar, mano."
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "Cara, agora que eu vou fazer, tá parecendo Salsicha, mano."
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "text": "Ai, escuta, meu filho, cara, é você!"
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "Ah!"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Aqui, Salsicha!"
+    },
+    {
+      "start": 17.8,
+      "end": 23.5,
+      "text": "Cara, mas pô, o Salsicha se veste bem, pô, não tem o que falar."
+    },
+    {
+      "start": 23.5,
+      "end": 26.5,
+      "text": "Ele sabe montar as cores que ele usa no look dele, né?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Losia"
+    },
+    {
+      "start": 5.0,
+      "end": 10.6,
+      "text": "Boah, boah, da ist die dumm, Alter, wirklich. Okay"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Mein Gott, vorsicht, Losia."
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Ah, ah, ah, ah, ah, oh, was macht die, mach, f..."
+    },
+    {
+      "start": 16.2,
+      "end": 27.8,
+      "text": "Denk ja, das kann doch nicht."
+    },
+    {
+      "start": 27.8,
+      "end": 30.8,
+      "text": "Ey, Boah, wo knallt die denn da, aber auch gegen..."
+    }
+  ]
+}

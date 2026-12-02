@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Me... la..."
+    },
+    {
+      "start": 2.8,
+      "end": 33.1,
+      "text": "¡PELA!"
+    },
+    {
+      "start": 33.1,
+      "end": 43.7,
+      "text": "Jason?"
+    },
+    {
+      "start": 43.7,
+      "end": 44.7,
+      "text": "¿Estás bien?"
+    },
+    {
+      "start": 44.7,
+      "end": 46.7,
+      "text": "¡Está bien!"
+    },
+    {
+      "start": 46.7,
+      "end": 51.4,
+      "text": "¡Vamos, vamos!"
+    },
+    {
+      "start": 51.4,
+      "end": 52.4,
+      "text": "¡Y de total..."
+    },
+    {
+      "start": 52.4,
+      "end": 56.4,
+      "text": "¡Y de totalmente reventado!"
+    },
+    {
+      "start": 56.4,
+      "end": 59.4,
+      "text": "Jason, eres la definición de si yo me tiro por un puente"
+    },
+    {
+      "start": 59.4,
+      "end": 60.4,
+      "text": "tú haces lo mismo."
+    }
+  ]
+}

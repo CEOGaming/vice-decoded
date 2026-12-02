@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Dead ass, good sir. Dead ass."
+    },
+    {
+      "start": 4.8,
+      "end": 7.2,
+      "text": "Can I just- wait, can I throw this?"
+    },
+    {
+      "start": 8.3,
+      "end": 9.4,
+      "text": "Can I throw this at a person?"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "Hey, homeless guy!"
+    },
+    {
+      "start": 13.8,
+      "end": 16.2,
+      "text": "I'll pay you 20 bucks to be my photography practice."
+    },
+    {
+      "start": 20.3,
+      "end": 23.8,
+      "text": "Hahaha!"
+    },
+    {
+      "start": 23.8,
+      "end": 26.0,
+      "text": "Oh my god."
+    }
+  ]
+}

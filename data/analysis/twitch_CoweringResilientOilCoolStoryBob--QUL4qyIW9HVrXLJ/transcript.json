@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Je n'y..."
+    },
+    {
+      "start": 10.3,
+      "end": 17.5,
+      "text": "COMAAAAN !"
+    },
+    {
+      "start": 17.5,
+      "end": 23.1,
+      "text": "Regarde le..."
+    },
+    {
+      "start": 23.1,
+      "end": 27.5,
+      "text": "Ah vas-y..."
+    },
+    {
+      "start": 27.5,
+      "end": 28.5,
+      "text": "C'est trop..."
+    }
+  ]
+}

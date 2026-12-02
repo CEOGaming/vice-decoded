@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 4.4,
+      "text": "Aww. That's kinda cute."
+    },
+    {
+      "start": 4.4,
+      "end": 11.8,
+      "text": "How do I drop it?"
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "text": "Oh my god! Oh my god! Oh my god! Oh my god!"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "I said drop! I said drop!"
+    }
+  ]
+}

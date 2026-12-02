@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Someone's trapped in the well"
+    },
+    {
+      "start": 28.4,
+      "end": 37.7,
+      "text": "They got him I got him"
+    },
+    {
+      "start": 43.1,
+      "end": 46.2,
+      "text": "No, oh man"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "There's somebody over here"
+    },
+    {
+      "start": 3.3,
+      "end": 7.2,
+      "text": "Why is why is Brian doing this is this a bug"
+    },
+    {
+      "start": 9.3,
+      "end": 13.6,
+      "text": "It's a bug bro Brian's like stuck oh"
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "My god"
+    },
+    {
+      "start": 19.7,
+      "end": 23.8,
+      "text": "It's a bug rock star. Hey, where'd he go? He just disappeared"
+    },
+    {
+      "start": 24.9,
+      "end": 28.0,
+      "text": "Is he in the truck? Maybe he magically in the truck now"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "You"
+    }
+  ]
+}

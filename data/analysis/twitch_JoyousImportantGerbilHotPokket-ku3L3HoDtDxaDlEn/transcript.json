@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 7.5,
+      "text": "Don't say that. Who cares if I die. No, I'm just some motorcycle guy. Oh, man. Are you gonna make the jump here? Yep. No"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Oh that killed him"
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "text": "Holy shit, that was so good"
+    },
+    {
+      "start": 21.3,
+      "end": 26.3,
+      "text": "God, that's so good, dude. Oh my god. That's so good. Oh"
+    },
+    {
+      "start": 26.3,
+      "end": 30.0,
+      "text": "I did that's so good. I didn't kill my"
+    }
+  ]
+}

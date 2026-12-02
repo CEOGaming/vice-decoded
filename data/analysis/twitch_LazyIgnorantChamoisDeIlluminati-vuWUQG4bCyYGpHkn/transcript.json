@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay, I see Vicky. Where's Lucia?"
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Found her."
+    },
+    {
+      "start": 9.6,
+      "end": 17.6,
+      "text": "Under Mario's crazy. I'll remove my hands in just a second."
+    },
+    {
+      "start": 23.2,
+      "end": 25.5,
+      "text": "Almost, almost. Okay, okay."
+    }
+  ]
+}

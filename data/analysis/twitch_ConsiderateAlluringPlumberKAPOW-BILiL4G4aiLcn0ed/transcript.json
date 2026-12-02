@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 26.9,
+      "text": "Jason, this is Tootsie. Your new roommate while you're recovering."
+    },
+    {
+      "start": 26.9,
+      "end": 56.2,
+      "text": "Dude!"
+    }
+  ]
+}

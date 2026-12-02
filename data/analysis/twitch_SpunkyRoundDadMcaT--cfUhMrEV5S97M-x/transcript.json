@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 5.9,
+      "end": 10.9,
+      "text": "Si lo has echado, es un trauma."
+    },
+    {
+      "start": 10.9,
+      "end": 16.5,
+      "text": "Si lo has echado, es un trauma."
+    },
+    {
+      "start": 16.5,
+      "end": 45.3,
+      "text": "Si el dipping se"
+    },
+    {
+      "start": 45.3,
+      "end": 49.8,
+      "text": "no"
+    }
+  ]
+}

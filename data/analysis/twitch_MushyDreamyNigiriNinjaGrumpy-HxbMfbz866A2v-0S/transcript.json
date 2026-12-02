@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "hold on give me a second hold on give me a second hold on give me a second"
+    },
+    {
+      "start": 6.0,
+      "end": 6.4,
+      "text": "okay"
+    },
+    {
+      "start": 8.0,
+      "end": 13.8,
+      "text": "yeah bro we gotta try this a different way bro there's gotta be another way"
+    },
+    {
+      "start": 26.9,
+      "end": 27.9,
+      "text": "hey we did it guys"
+    },
+    {
+      "start": 30.0,
+      "end": 30.5,
+      "text": "we did it"
+    },
+    {
+      "start": 31.5,
+      "end": 33.3,
+      "text": "damn that was close"
+    }
+  ]
+}

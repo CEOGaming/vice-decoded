@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Come get it! Come get it Peggy! Come get it!"
+    },
+    {
+      "start": 4.2,
+      "end": 6.5,
+      "text": "Ahh, ha ha ha ha ha."
+    },
+    {
+      "start": 7.1,
+      "end": 8.6,
+      "text": "Ahhh, ahhhh..."
+    },
+    {
+      "start": 11.8,
+      "end": 14.2,
+      "text": "Aah, Peggy Peggy."
+    },
+    {
+      "start": 15.7,
+      "end": 19.3,
+      "text": "Your show's still a money down like a man, Peggy."
+    },
+    {
+      "start": 20.5,
+      "end": 25.1,
+      "text": "Ahha, that's hilarious!"
+    },
+    {
+      "start": 27.4,
+      "end": 30.5,
+      "text": "Bye, Peggy! Bye, Peggy!"
+    }
+  ]
+}

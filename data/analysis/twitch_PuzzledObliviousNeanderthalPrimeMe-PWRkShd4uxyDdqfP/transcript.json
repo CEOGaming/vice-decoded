@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Cool, cool, you wanna come out here with me?"
+    },
+    {
+      "start": 8.5,
+      "end": 12.7,
+      "text": "Oh, yes, yes, yes, yes, yeah, come out, come out."
+    },
+    {
+      "start": 12.7,
+      "end": 13.6,
+      "text": "Hey, Lou."
+    },
+    {
+      "start": 14.6,
+      "end": 17.4,
+      "text": "Ooh, you smell, babe, huh?"
+    },
+    {
+      "start": 17.4,
+      "end": 22.4,
+      "text": "Oh, damn, wait, don't leave me outside like a dog."
+    },
+    {
+      "start": 24.6,
+      "end": 27.3,
+      "text": "Okay, I'll go show her, I'm sorry."
+    },
+    {
+      "start": 27.3,
+      "end": 29.9,
+      "text": "Oh, this is embarrassing."
+    }
+  ]
+}

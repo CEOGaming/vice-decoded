@@ -1,0 +1,40 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "non così"
+    },
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "au founding"
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "au founding"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "au founding"
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "e il ciclo è l'armbie"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "e il ciclo è l'armbie"
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "e il ciclo è l'armbie"
+    }
+  ]
+}

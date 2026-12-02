@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 6.6,
+      "text": "Teion, vieron como doble este auto mío."
+    },
+    {
+      "start": 6.6,
+      "end": 10.0,
+      "text": "A ver si puedo hacer otra vez."
+    }
+  ]
+}

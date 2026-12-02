@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 11.0,
+      "text": "Well played sir. Well played. I can't be mad at you that's how I would have played it"
+    },
+    {
+      "start": 11.0,
+      "end": 19.7,
+      "text": "How's your life though?"
+    },
+    {
+      "start": 19.7,
+      "end": 40.6,
+      "text": "How the fuck is Lucia?"
+    },
+    {
+      "start": 40.6,
+      "end": 42.6,
+      "text": "How the fuck is Lucia?"
+    },
+    {
+      "start": 42.6,
+      "end": 44.6,
+      "text": "Did you die?"
+    },
+    {
+      "start": 52.4,
+      "end": 54.4,
+      "text": "Lucia in the water?"
+    },
+    {
+      "start": 54.4,
+      "end": 56.4,
+      "text": "She's swimming!"
+    }
+  ]
+}

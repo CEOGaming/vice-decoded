@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Everybody don't fucking I'm not gonna move sir now move in no no no"
+    },
+    {
+      "start": 12.9,
+      "end": 27.3,
+      "text": "No"
+    },
+    {
+      "start": 39.2,
+      "end": 41.2,
+      "text": "Oh"
+    },
+    {
+      "start": 45.5,
+      "end": 49.3,
+      "text": "Hey, excuse me sir"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "She's not going well."
+    },
+    {
+      "start": 11.1,
+      "end": 11.9,
+      "text": "I'm gay."
+    },
+    {
+      "start": 16.0,
+      "end": 16.5,
+      "text": "Lucia."
+    },
+    {
+      "start": 19.7,
+      "end": 20.9,
+      "text": "I know there's someone else in there."
+    },
+    {
+      "start": 22.0,
+      "end": 24.3,
+      "text": "Pretty athletic from Lucia though, I'll give her that."
+    },
+    {
+      "start": 26.2,
+      "end": 27.6,
+      "text": "Oh, is this thing electric?"
+    },
+    {
+      "start": 28.4,
+      "end": 29.6,
+      "text": "Is this thing electric?"
+    }
+  ]
+}

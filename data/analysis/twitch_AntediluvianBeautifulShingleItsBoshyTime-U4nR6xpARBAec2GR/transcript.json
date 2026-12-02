@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.7,
+      "text": "I'm sorry."
+    },
+    {
+      "start": 7.1,
+      "end": 8.3,
+      "text": "You have a gun?!"
+    },
+    {
+      "start": 8.3,
+      "end": 9.1,
+      "text": "Oh my god, oh-"
+    },
+    {
+      "start": 9.1,
+      "end": 12.7,
+      "text": "AGH!"
+    },
+    {
+      "start": 12.7,
+      "end": 14.2,
+      "text": "Oh no no no no no."
+    }
+  ]
+}

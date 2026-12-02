@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 6.8,
+      "text": "Hang on a second. I'm getting I'm getting word from North's something special is happening something amazing"
+    },
+    {
+      "start": 7.5,
+      "end": 11.4,
+      "text": "What's that?"
+    },
+    {
+      "start": 11.4,
+      "end": 15.2,
+      "text": "Okay. Oh"
+    },
+    {
+      "start": 15.3,
+      "end": 16.5,
+      "text": "Really?"
+    },
+    {
+      "start": 16.5,
+      "end": 17.9,
+      "text": "Okay"
+    },
+    {
+      "start": 17.9,
+      "end": 26.8,
+      "text": "All right. Oh, okay. All right, just"
+    },
+    {
+      "start": 27.5,
+      "end": 33.6,
+      "text": "brace yourself"
+    },
+    {
+      "start": 33.6,
+      "end": 46.0,
+      "text": "Push it's a boy"
+    }
+  ]
+}

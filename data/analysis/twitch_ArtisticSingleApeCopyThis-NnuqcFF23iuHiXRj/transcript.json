@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.8,
+      "text": "He's not gonna eat the treat anyway. What am I doing?"
+    },
+    {
+      "start": 4.8,
+      "end": 11.5,
+      "text": "Alright, I gotta hit him. I gotta hit him. Nooo!"
+    },
+    {
+      "start": 15.6,
+      "end": 19.8,
+      "text": "Nooo! You're shooting the dog! Don't do it!"
+    },
+    {
+      "start": 33.9,
+      "end": 36.4,
+      "text": "It's less than lethal rounds, chill!"
+    },
+    {
+      "start": 40.2,
+      "end": 59.8,
+      "text": "To the internet's never gonna let these go."
+    }
+  ]
+}

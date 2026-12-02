@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Whoa, look at the sun, cool."
+    },
+    {
+      "start": 2.8,
+      "end": 6.8,
+      "text": "Look at the sun, look at my sun, check out my sun."
+    },
+    {
+      "start": 6.8,
+      "end": 10.3,
+      "text": "Dude, my sun actually handed me to the doctor."
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "You missed the exit."
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "What?"
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "It's back there."
+    },
+    {
+      "start": 13.3,
+      "end": 16.3,
+      "text": "Oh shit."
+    },
+    {
+      "start": 16.3,
+      "end": 21.5,
+      "text": "So you gotta turn around now, okay."
+    },
+    {
+      "start": 21.5,
+      "end": 25.5,
+      "text": "It's just tough to know where the gas stations are at."
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "Alright."
+    },
+    {
+      "start": 26.5,
+      "end": 30.0,
+      "text": "I think if you just drive across traffic at it full speed."
+    }
+  ]
+}

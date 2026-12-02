@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 5.7,
+      "text": "Okay, you guys why am I driving in circles? Oh, I drove past it"
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "No, I'm not real you guys"
+    },
+    {
+      "start": 10.2,
+      "end": 13.2,
+      "text": "Why did you say I passed? I drove past it"
+    },
+    {
+      "start": 14.0,
+      "end": 23.7,
+      "text": "You guys are so fake"
+    },
+    {
+      "start": 26.2,
+      "end": 29.9,
+      "text": "Wait, what happened a girl? I'll text you"
+    }
+  ]
+}

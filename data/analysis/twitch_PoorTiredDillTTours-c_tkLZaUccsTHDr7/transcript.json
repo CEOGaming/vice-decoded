@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "absurdo mano, porcentagem?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "deixa eu ver a porcentagem"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "vou salvar no novo"
+    }
+  ]
+}
