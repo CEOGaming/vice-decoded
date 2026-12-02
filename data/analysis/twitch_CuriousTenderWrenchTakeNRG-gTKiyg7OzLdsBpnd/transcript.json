@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Boah, Alter!"
+    },
+    {
+      "start": 3.9,
+      "end": 9.6,
+      "text": "Oh nein, schrei."
+    },
+    {
+      "start": 9.6,
+      "end": 15.5,
+      "text": "Etwas in mir sagt mir Mama."
+    },
+    {
+      "start": 16.5,
+      "end": 29.7,
+      "text": "Was sollte passieren?"
+    },
+    {
+      "start": 29.7,
+      "end": 30.7,
+      "text": "So fühlt sich das also an."
+    },
+    {
+      "start": 44.2,
+      "end": 49.7,
+      "text": "Ja, das ist gut, Mama. Ich bin doch da."
+    },
+    {
+      "start": 50.7,
+      "end": 51.7,
+      "text": "Keine Angst."
+    }
+  ]
+}

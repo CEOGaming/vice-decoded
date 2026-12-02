@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 6.0,
+      "text": "Was ist das denn?"
+    },
+    {
+      "start": 6.0,
+      "end": 10.0,
+      "text": "Bro, wollen die mich farschen oder was?"
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "Das kann ja jetzt aber nicht sein, oder?"
+    },
+    {
+      "start": 15.0,
+      "end": 21.4,
+      "text": "Also ich gehe hier ganz normal... Okay, dann muss er sterben."
+    },
+    {
+      "start": 21.4,
+      "end": 24.4,
+      "text": "Also dann kann ich... Ich komme hier nicht hoch."
+    },
+    {
+      "start": 24.4,
+      "end": 30.8,
+      "text": "Klipf fahren, bist du gescheuert oder was?"
+    },
+    {
+      "start": 30.8,
+      "end": 32.8,
+      "text": "Was für Klipf fahren?"
+    },
+    {
+      "start": 32.8,
+      "end": 36.8,
+      "text": "Ich kann doch nicht selber Stolpern in dem Spiel."
+    },
+    {
+      "start": 36.8,
+      "end": 38.8,
+      "text": "Wie machen wir es?"
+    },
+    {
+      "start": 38.8,
+      "end": 40.8,
+      "text": "Ich komme dann nicht hoch."
+    }
+  ]
+}

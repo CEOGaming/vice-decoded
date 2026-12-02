@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Hey, girl, you good?"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "So, you hangin' with me tonight, right?"
+    }
+  ]
+}

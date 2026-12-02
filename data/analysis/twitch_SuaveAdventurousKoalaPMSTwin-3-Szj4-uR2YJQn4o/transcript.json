@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 16.1,
+      "text": "Warte mal. Hier ist irgendein... irgendein Side-Quest. Wir machen die Side-Quest schnell."
+    },
+    {
+      "start": 16.1,
+      "end": 40.0,
+      "text": "Hey, Bro. Hoch mit dir. Digger, was machst du denn da? Du... Digger, ist er bescheuert oder was?"
+    },
+    {
+      "start": 40.0,
+      "end": 50.4,
+      "text": "Okay, also, gut. Wir kommen hier nicht hoch aus..."
+    },
+    {
+      "start": 50.4,
+      "end": 54.4,
+      "text": "Ja, ich werde versuchen zu helfen. Das Spiel lässt mich nicht."
+    },
+    {
+      "start": 54.4,
+      "end": 57.4,
+      "text": "Moment. Scheiße, das gibt's doch nicht."
+    }
+  ]
+}
