@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Vuelve a hacerlo"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Voy a agarrar, era igual"
+    },
+    {
+      "start": 6.2,
+      "end": 12.4,
+      "text": "Les estoy dando ventaja porque el coche este es como hacer trampa, si costen el coche"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Toda mierda"
+    },
+    {
+      "start": 13.4,
+      "end": 24.7,
+      "text": "Si, bien dicho Lucía"
+    },
+    {
+      "start": 24.7,
+      "end": 25.7,
+      "text": "En efecto mi estilo"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Boah"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Hallo"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Hey, wir hatten's doch"
+    },
+    {
+      "start": 28.1,
+      "end": 38.5,
+      "text": "Hä? Oh mein Gott, was?"
+    }
+  ]
+}

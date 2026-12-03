@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Also, wie machen wir's, Chat?"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Halt die Schnauze, Fettsau!"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Willst du ein Big Mac oder was und hättest dann das Maul?"
+    },
+    {
+      "start": 13.2,
+      "end": 17.0,
+      "text": "Na, Cracky."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Lassi, Lassi."
+    }
+  ]
+}

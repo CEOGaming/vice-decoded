@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.6,
+      "end": 7.6,
+      "text": "Der kommt jetzt hier hoch, doch, doch, doch, der müsste hier hoch kommen."
+    },
+    {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Aua!"
+    },
+    {
+      "start": 9.6,
+      "end": 13.3,
+      "text": "Ich höre ihn!"
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Ich höre ihn!"
+    },
+    {
+      "start": 15.3,
+      "end": 16.4,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 16.4,
+      "end": 27.6,
+      "text": "Hä?"
+    },
+    {
+      "start": 27.6,
+      "end": 36.0,
+      "text": "Meintet ihr es nicht, der ist unbesiegbar?"
+    },
+    {
+      "start": 36.0,
+      "end": 50.9,
+      "text": "Meintet, meintet ihr nicht, der ist unbesiegbar?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 3.6,
+      "text": "Y ahora abajo y vuelvo a la puerta, ¿verdad? Y pasa algo."
+    },
+    {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "Hostia, referenciaza, ¿eh?"
+    },
+    {
+      "start": 13.6,
+      "end": 19.4,
+      "text": "Scarface, literal. Mira el Tony Montana que han hecho, ¿eh?"
+    },
+    {
+      "start": 19.4,
+      "end": 26.4,
+      "text": "¡Guau, qué guapo! Y ahora, si subo, está abierta la habitación."
+    }
+  ]
+}
