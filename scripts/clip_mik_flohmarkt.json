@@ -1,0 +1,76 @@
+{
+  "id": "clip_mik_flohmarkt",
+  "source": "https://www.twitch.tv/mikfoolery/clip/EncouragingBlatantPlumageBabyRage-ik08mFeSA5vdP-c4",
+  "layout": "fill",
+  "hook": "FLOHMARKT DA LANG!",
+  "hook_full": true,
+  "title": "mikfoolery folgt in GTA 6 den Flohmarkt-Ballons #shorts",
+  "description": "mikfoolery entdeckt in GTA 6 Ballons und ein Schild. Ein Flohmarkt! Original-Clip: mikfoolery – https://www.twitch.tv/mikfoolery/clip/EncouragingBlatantPlumageBabyRage-ik08mFeSA5vdP-c4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mikfoolery #flohmarkt #ballons",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mikfoolery",
+    "flohmarkt",
+    "ballons"
+  ],
+  "tiktok": "Flohmarkt 🎈 #gta6 #gtavi #fyp",
+  "instagram": "Flohmarkt 🎈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.9,
+          4.9,
+          "Ballons! Warte, Ballons!",
+          "MIK"
+        ],
+        [
+          5.9,
+          12,
+          "Alle mal ruhig! Flohmarkt da lang!",
+          "MIK"
+        ],
+        [
+          16.2,
+          23,
+          "Flohmarkt da lang! Mehr Ballons!",
+          "MIK"
+        ],
+        [
+          37.9,
+          39.9,
+          "Flohmarkt da lang!",
+          "MIK"
+        ],
+        [
+          41.9,
+          43.9,
+          "Oh mein Gott, wir haben's geschafft!",
+          "MIK"
+        ],
+        [
+          45.5,
+          47.5,
+          "Flohmärkte gibt's wirklich!",
+          "MIK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mikfoolery",
+  "credit": "Clip: mikfoolery (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

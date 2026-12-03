@@ -1,0 +1,58 @@
+{
+  "id": "clip_deadlyslob_springer",
+  "source": "https://www.twitch.tv/deadlyslob/clip/AliveMoralAlbatrossBleedPurple-LroZAAj1PwQt2-Bf",
+  "layout": "fill",
+  "hook": "WAS MACHST DU DA OBEN?",
+  "hook_full": true,
+  "title": "Deadlyslob sieht in GTA 6 einen NPC springen #shorts",
+  "description": "Deadlyslob entdeckt in GTA 6 jemanden auf einem Dach. Dann springt er. Original-Clip: Deadlyslob – https://www.twitch.tv/deadlyslob/clip/AliveMoralAlbatrossBleedPurple-LroZAAj1PwQt2-Bf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #deadlyslob #npc #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "deadlyslob",
+    "npc",
+    "sprung"
+  ],
+  "tiktok": "Der Springer 😳 #gta6 #gtavi #fyp",
+  "instagram": "Der Springer 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Was machst du da oben?",
+          "DEADLYSLOB"
+        ],
+        [
+          2.2,
+          10,
+          "Whoa!",
+          "DEADLYSLOB"
+        ],
+        [
+          27.3,
+          29.3,
+          "Tja …",
+          "DEADLYSLOB"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Deadlyslob",
+  "credit": "Clip: Deadlyslob (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

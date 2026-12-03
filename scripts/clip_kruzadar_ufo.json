@@ -1,0 +1,52 @@
+{
+  "id": "clip_kruzadar_ufo",
+  "source": "https://www.twitch.tv/kruzadar/clip/ArborealSlipperyCoyoteDogFace-MS-Vnm2uunowx6rK",
+  "layout": "fill",
+  "hook": "WURDEN DIE GERADE ENTFÜHRT?",
+  "hook_full": true,
+  "title": "Kruzadar entdeckt in GTA 6 ein UFO im Wald #shorts",
+  "description": "Kruzadar fährt in GTA 6 nachts durch den Wald. Plötzlich ein Lichtstrahl. Original-Clip: Kruzadar – https://www.twitch.tv/kruzadar/clip/ArborealSlipperyCoyoteDogFace-MS-Vnm2uunowx6rK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kruzadar #ufo #alien",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kruzadar",
+    "ufo",
+    "alien"
+  ],
+  "tiktok": "UFO 👽 #gta6 #gtavi #fyp",
+  "instagram": "UFO 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.7,
+          9,
+          "Mach das Radio aus!",
+          "KRUZADAR"
+        ],
+        [
+          9,
+          15.7,
+          "Da liegen Klamotten! Wurde da gerade jemand entführt?",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kruzadar",
+  "credit": "Clip: Kruzadar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

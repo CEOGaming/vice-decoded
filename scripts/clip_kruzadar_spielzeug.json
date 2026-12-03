@@ -1,0 +1,58 @@
+{
+  "id": "clip_kruzadar_spielzeug",
+  "source": "https://www.twitch.tv/kruzadar/clip/ElegantRespectfulCroquetteKevinTurtle-3tTIvTSUWJJ1Va75",
+  "layout": "fill",
+  "hook": "HEB DEIN SPIELZEUG AUF!",
+  "hook_full": true,
+  "title": "Kruzadar verpasst in GTA 6 knapp den Unfall #shorts",
+  "description": "Kruzadar wartet in GTA 6 auf jemanden. Dann rast ein Auto knapp vorbei. Original-Clip: Kruzadar – https://www.twitch.tv/kruzadar/clip/ElegantRespectfulCroquetteKevinTurtle-3tTIvTSUWJJ1Va75\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kruzadar #auto #knapp",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kruzadar",
+    "auto",
+    "knapp"
+  ],
+  "tiktok": "Knapp vorbei 😮 #gta6 #gtavi #fyp",
+  "instagram": "Knapp vorbei 😮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.1,
+          5.9,
+          "Was ist los mit dir? Heb dein Spielzeug auf!",
+          "KRUZADAR"
+        ],
+        [
+          7.5,
+          12.3,
+          "Hol dein Spielzeug. Wir müssen schnell sein.",
+          "KRUZADAR"
+        ],
+        [
+          16.5,
+          29.9,
+          "Warte, was war das? Fährt da niemand?",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kruzadar",
+  "credit": "Clip: Kruzadar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

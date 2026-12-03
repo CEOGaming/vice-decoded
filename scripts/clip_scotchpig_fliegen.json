@@ -1,0 +1,39 @@
+{
+  "id": "clip_scotchpig_fliegen",
+  "source": "https://www.twitch.tv/scotchpig/clip/SuccessfulSlickPicklesAsianGlow-mCDQzOtPl4D3Hwl5",
+  "layout": "fill",
+  "hook": "I BELIEVE I CAN FLY",
+  "hook_full": true,
+  "title": "ScotchPig fliegt in GTA 6 vom Motorrad #shorts",
+  "description": "ScotchPig fährt in GTA 6 nachts Motorrad. Kurz darauf fliegt er. Original-Clip: ScotchPig – https://www.twitch.tv/scotchpig/clip/SuccessfulSlickPicklesAsianGlow-mCDQzOtPl4D3Hwl5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scotchpig #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scotchpig",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "I believe I can fly 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "I believe I can fly 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ScotchPig",
+  "credit": "Clip: ScotchPig (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

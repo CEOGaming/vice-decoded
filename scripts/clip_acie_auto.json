@@ -1,0 +1,70 @@
+{
+  "id": "clip_acie_auto",
+  "source": "https://www.twitch.tv/acie/clip/ApatheticGorgeousGaurNerfRedBlaster-FuaanoTswoS8MxAU",
+  "layout": "fill",
+  "hook": "DAS AUTO WAR GUT",
+  "hook_full": true,
+  "title": "Acie überschlägt sich in GTA 6 mit dem Sportwagen #shorts",
+  "description": "Acie fährt in GTA 6 einen guten Wagen. Fuhr. Original-Clip: Acie – https://www.twitch.tv/acie/clip/ApatheticGorgeousGaurNerfRedBlaster-FuaanoTswoS8MxAU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #acie #crash #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "acie",
+    "crash",
+    "auto"
+  ],
+  "tiktok": "War gut 🚗 #gta6 #gtavi #fyp",
+  "instagram": "War gut 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3.6,
+          "Fairerweise, das Auto war gut.",
+          "ACIE"
+        ],
+        [
+          6.6,
+          11.7,
+          "Wie sind wir da nicht gestorben?",
+          "ACIE"
+        ],
+        [
+          12.2,
+          14.2,
+          "Ich kann mich nicht bewegen.",
+          "ACIE"
+        ],
+        [
+          15,
+          20.3,
+          "Sind wir jetzt tot?",
+          "ACIE"
+        ],
+        [
+          20.6,
+          26.8,
+          "Sorry, ich hatte die Hand nicht am Stick.",
+          "ACIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Acie",
+  "credit": "Clip: Acie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

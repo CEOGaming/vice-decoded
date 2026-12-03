@@ -1,0 +1,64 @@
+{
+  "id": "clip_knimbley_laufen",
+  "source": "https://www.twitch.tv/knimbley/clip/VastObservantPorcupineWow-RvYGl4As-CQCsknI",
+  "layout": "fill",
+  "hook": "DU HAST ZU LANGE GEBRAUCHT",
+  "hook_full": true,
+  "title": "Knimbley lässt in GTA 6 die Mitfahrerin einfach stehen #shorts",
+  "description": "Knimbley wartet in GTA 6 nicht gern. Wer zu langsam ist, läuft. Original-Clip: Knimbley – https://www.twitch.tv/knimbley/clip/VastObservantPorcupineWow-RvYGl4As-CQCsknI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #knimbley #auto #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "knimbley",
+    "auto",
+    "npc"
+  ],
+  "tiktok": "Zu langsam 🚶‍♀️ #gta6 #gtavi #fyp",
+  "instagram": "Zu langsam 🚶‍♀️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7.7,
+          "Komm zurück! Los, los, Jason, steig ein!",
+          "KNIMBLEY"
+        ],
+        [
+          7.7,
+          9.9,
+          "Okay, Mädel, gleich fahr ich los.",
+          "KNIMBLEY"
+        ],
+        [
+          9.9,
+          19.5,
+          "Sorry, du hast zu lange gebraucht.",
+          "KNIMBLEY"
+        ],
+        [
+          19.5,
+          24.1,
+          "Ich hab eine Mission.",
+          "KNIMBLEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Knimbley",
+  "credit": "Clip: Knimbley (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_penta_spike",
+  "source": "https://www.twitch.tv/penta/clip/PhilanthropicCorrectWerewolfRalpherZ-wvw_n_XwnG1SgO6s",
+  "layout": "fill",
+  "hook": "VOLL ERWISCHT",
+  "hook_full": true,
+  "title": "PENTA wird in GTA 6 bei der Verfolgung gestoppt #shorts",
+  "description": "PENTA flieht in GTA 6 vor der Polizei. Dann kommt das Nagelband. Original-Clip: PENTA – https://www.twitch.tv/penta/clip/PhilanthropicCorrectWerewolfRalpherZ-wvw_n_XwnG1SgO6s\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #penta #polizei #verfolgung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "penta",
+    "polizei",
+    "verfolgung"
+  ],
+  "tiktok": "Voll erwischt 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Voll erwischt 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          10.3,
+          17,
+          "Oh mein Gott, was ist das?",
+          "PENTA"
+        ],
+        [
+          17,
+          19.5,
+          "Was zum …?",
+          "PENTA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "PENTA",
+  "credit": "Clip: PENTA (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

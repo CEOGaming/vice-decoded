@@ -1,0 +1,82 @@
+{
+  "id": "clip_elina_baer",
+  "source": "https://www.twitch.tv/elina/clip/TemperedEndearingMacaroniTTours-2ZuONf5bukEXDG-v",
+  "layout": "fill",
+  "hook": "EIN BÄR!",
+  "hook_full": true,
+  "title": "Elina trifft in GTA 6 auf einen Bären #shorts",
+  "description": "Elina ist in GTA 6 im Wald unterwegs. Dann steht da ein Bär. Original-Clip: Elina – https://www.twitch.tv/elina/clip/TemperedEndearingMacaroniTTours-2ZuONf5bukEXDG-v\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #elina #baer #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "elina",
+    "baer",
+    "tiere"
+  ],
+  "tiktok": "Bär im Wald 🐻 #gta6 #gtavi #fyp",
+  "instagram": "Bär im Wald 🐻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 37.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.1,
+          "Siehst du das?",
+          "ELINA"
+        ],
+        [
+          5.4,
+          7.4,
+          "Hau ab!",
+          "ELINA"
+        ],
+        [
+          8.7,
+          10.7,
+          "Okay, wir erschießen ihn, oder?",
+          "ELINA"
+        ],
+        [
+          13.1,
+          20,
+          "Alles gut. Lauf weg!",
+          "ELINA"
+        ],
+        [
+          20,
+          25.5,
+          "Ich kauf mir definitiv eine Waffe.",
+          "ELINA"
+        ],
+        [
+          25.5,
+          29.5,
+          "Das war mega!",
+          "ELINA"
+        ],
+        [
+          30.5,
+          36.2,
+          "Sag das mal meiner nassen Hose.",
+          "ELINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Elina",
+  "credit": "Clip: Elina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

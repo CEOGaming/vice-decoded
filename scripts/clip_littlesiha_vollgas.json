@@ -1,0 +1,70 @@
+{
+  "id": "clip_littlesiha_vollgas",
+  "source": "https://www.twitch.tv/littlesiha/clip/AdorableHyperCaterpillarDoggo-911s1FeZLYUdhnRB",
+  "layout": "fill",
+  "hook": "VOLLGAS!",
+  "hook_full": true,
+  "title": "littlesiha gibt in GTA 6 Vollgas – mit mäßigem Erfolg #shorts",
+  "description": "littlesiha gibt in GTA 6 Vollgas. Es läuft nicht immer, wie geplant. Original-Clip: littlesiha – https://www.twitch.tv/littlesiha/clip/AdorableHyperCaterpillarDoggo-911s1FeZLYUdhnRB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #littlesiha #vollgas #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "littlesiha",
+    "vollgas",
+    "fail"
+  ],
+  "tiktok": "Vollgas 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Vollgas 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          9.7,
+          "Ergibt irgendwie Sinn.",
+          "LITTLESIHA"
+        ],
+        [
+          9.7,
+          11.7,
+          "Das war enttäuschend.",
+          "LITTLESIHA"
+        ],
+        [
+          15.7,
+          21.7,
+          "Nein, ist okay.",
+          "LITTLESIHA"
+        ],
+        [
+          21.7,
+          23.7,
+          "Es läuft nicht immer, wie man will.",
+          "LITTLESIHA"
+        ],
+        [
+          25.7,
+          26.4,
+          "Passt schon.",
+          "LITTLESIHA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "littlesiha",
+  "credit": "Clip: littlesiha (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

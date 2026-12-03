@@ -1,0 +1,70 @@
+{
+  "id": "clip_ranboo_aussteigen",
+  "source": "https://www.twitch.tv/ranboolive/clip/RelatedGoodChimpanzeeStoneLightning-CBMQvaiOBm1KfhmX",
+  "layout": "fill",
+  "hook": "WARUM BIN ICH AUSGESTIEGEN?",
+  "hook_full": true,
+  "title": "RanbooLive steigt in GTA 6 im falschen Moment aus #shorts",
+  "description": "RanbooLive drückt in GTA 6 aus Versehen die falsche Taste. Jetzt sehen ihn alle. Original-Clip: RanbooLive – https://www.twitch.tv/ranboolive/clip/RelatedGoodChimpanzeeStoneLightning-CBMQvaiOBm1KfhmX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ranboo #flucht #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ranboo",
+    "flucht",
+    "fail"
+  ],
+  "tiktok": "Falsche Taste 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Falsche Taste 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 10.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          14.2,
+          22.9,
+          "Warum bin ich ausgestiegen?!",
+          "RANBOO"
+        ],
+        [
+          22.9,
+          27.9,
+          "Ich weiß nicht, warum ich Dreieck gedrückt hab!",
+          "RANBOO"
+        ],
+        [
+          27.9,
+          33.9,
+          "Gib mir das Auto zurück! Oh mein Gott!",
+          "RANBOO"
+        ],
+        [
+          34.9,
+          37.9,
+          "Die haben mich gesehen! Nein!",
+          "RANBOO"
+        ],
+        [
+          37.9,
+          43.4,
+          "Steig ins Auto! Wir müssen los!",
+          "RANBOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "RanbooLive",
+  "credit": "Clip: RanbooLive (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_repaz_schlange",
+  "source": "https://www.twitch.tv/repaz/clip/ObeseFantasticBaconYee-KdBe3JOnm3Cu0d_r",
+  "layout": "fill",
+  "hook": "SCHLANGE IM KOFFERRAUM",
+  "hook_full": true,
+  "title": "Repaz findet in GTA 6 eine Schlange im Auto #shorts",
+  "description": "Repaz öffnet in GTA 6 den Kofferraum. Drin wartet eine Schlange. Original-Clip: Repaz – https://www.twitch.tv/repaz/clip/ObeseFantasticBaconYee-KdBe3JOnm3Cu0d_r\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #repaz #schlange #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "repaz",
+    "schlange",
+    "tiere"
+  ],
+  "tiktok": "Schlange 🐍 #gta6 #gtavi #fyp",
+  "instagram": "Schlange 🐍\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.7,
+          6.7,
+          "Parkour!",
+          "REPAZ"
+        ],
+        [
+          6.7,
+          10.7,
+          "Ich dachte kurz, das wär mein Auto.",
+          "REPAZ"
+        ],
+        [
+          21.9,
+          25.2,
+          "Das ist ja ein Albtraum!",
+          "REPAZ"
+        ],
+        [
+          25.2,
+          29.2,
+          "Ich hab im echten Leben Angst bekommen.",
+          "REPAZ"
+        ],
+        [
+          29.2,
+          35.6,
+          "Mist! Mist!",
+          "REPAZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Repaz",
+  "credit": "Clip: Repaz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

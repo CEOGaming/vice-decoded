@@ -1,0 +1,58 @@
+{
+  "id": "clip_zesty_landung",
+  "source": "https://www.twitch.tv/zestybestie/clip/SuccessfulCovertGnatOneHand-WuONDtP42vFZBgn_",
+  "layout": "fill",
+  "hook": "KANN ICH DAS LANDEN?",
+  "hook_full": true,
+  "title": "ZestyBestie springt in GTA 6 vom fahrenden Auto #shorts",
+  "description": "ZestyBestie fragt in GTA 6 den Chat, ob die Landung klappt. Spoiler: nein. Original-Clip: ZestyBestie – https://www.twitch.tv/zestybestie/clip/SuccessfulCovertGnatOneHand-WuONDtP42vFZBgn_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zestybestie #sprung #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zestybestie",
+    "sprung",
+    "fail"
+  ],
+  "tiktok": "Landung? 😬 #gta6 #gtavi #fyp",
+  "instagram": "Landung? 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          3.5,
+          "Nein, nein, ich glaub, ich muss abspringen!",
+          "ZESTY"
+        ],
+        [
+          7.1,
+          15,
+          "Glaubt ihr, ich kann das landen?",
+          "ZESTY"
+        ],
+        [
+          15,
+          22,
+          "Konnte ich nicht.",
+          "ZESTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ZestyBestie",
+  "credit": "Clip: ZestyBestie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

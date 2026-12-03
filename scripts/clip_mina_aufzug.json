@@ -1,0 +1,58 @@
+{
+  "id": "clip_mina_aufzug",
+  "source": "https://www.twitch.tv/klumsymina/clip/MiniatureGeniusMallardStinkyCheese-wNsLgFFbDtGyUPpi",
+  "layout": "fill",
+  "hook": "AUFZUG-FAIL",
+  "hook_full": true,
+  "title": "KlumsyMina erlebt in GTA 6 einen Aufzug-Fail #shorts",
+  "description": "KlumsyMina will in GTA 6 nur Aufzug fahren. Das klappt nicht ganz. Original-Clip: KlumsyMina – https://www.twitch.tv/klumsymina/clip/MiniatureGeniusMallardStinkyCheese-wNsLgFFbDtGyUPpi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #klumsymina #aufzug #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "klumsymina",
+    "aufzug",
+    "fail"
+  ],
+  "tiktok": "Aufzug-Fail 🛗 #gta6 #gtavi #fyp",
+  "instagram": "Aufzug-Fail 🛗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          4.1,
+          "Keine Ahnung, warum Jason sich nicht umzieht.",
+          "MINA"
+        ],
+        [
+          4.1,
+          10,
+          "Aber ist okay.",
+          "MINA"
+        ],
+        [
+          14.6,
+          21.7,
+          "Wofür?",
+          "MINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KlumsyMina",
+  "credit": "Clip: KlumsyMina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

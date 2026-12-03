@@ -1,0 +1,58 @@
+{
+  "id": "clip_hasan_jason",
+  "source": "https://www.twitch.tv/hasanabi/clip/ThoughtfulCourteousRedpandaResidentSleeper-MeFkS8vXRo6YKLYZ",
+  "layout": "fill",
+  "hook": "DAS WAR ICH NICHT!",
+  "hook_full": true,
+  "title": "HasanAbi schwört in GTA 6: Das war er nicht #shorts",
+  "description": "HasanAbi baut in GTA 6 Mist. Aber er war es natürlich nicht. Original-Clip: HasanAbi – https://www.twitch.tv/hasanabi/clip/ThoughtfulCourteousRedpandaResidentSleeper-MeFkS8vXRo6YKLYZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hasanabi #jason #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hasanabi",
+    "jason",
+    "fail"
+  ],
+  "tiktok": "War ich nicht 🙅 #gta6 #gtavi #fyp",
+  "instagram": "War ich nicht 🙅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          18.5,
+          23.5,
+          "Das war ich nicht! Das war ich überhaupt nicht!",
+          "HASAN"
+        ],
+        [
+          23.5,
+          26.5,
+          "Ich wiederhole: Glücksrad steht noch aus.",
+          "HASAN"
+        ],
+        [
+          26.5,
+          29.5,
+          "Ich schwör's, das war ich nicht!",
+          "HASAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HasanAbi",
+  "credit": "Clip: HasanAbi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

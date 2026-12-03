@@ -1,0 +1,52 @@
+{
+  "id": "clip_midnababy_flug",
+  "source": "https://www.twitch.tv/midnababy/clip/AdorablePerfectOrcaImGlitch-nb1mZw27DQtx1LD9",
+  "layout": "fill",
+  "hook": "WARUM FLIEGT JASON?!",
+  "hook_full": true,
+  "title": "Midnababy sieht Jason in GTA 6 durch die Luft fliegen #shorts",
+  "description": "Midnababy fährt in GTA 6 durch die Stadt. Plötzlich fliegt Jason. Original-Clip: Midnababy – https://www.twitch.tv/midnababy/clip/AdorablePerfectOrcaImGlitch-nb1mZw27DQtx1LD9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #midnababy #jason #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "midnababy",
+    "jason",
+    "crash"
+  ],
+  "tiktok": "Jason fliegt 🚀 #gta6 #gtavi #fyp",
+  "instagram": "Jason fliegt 🚀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          13.7,
+          15.7,
+          "Was?",
+          "MIDNABABY"
+        ],
+        [
+          16.2,
+          22,
+          "Whoa, was ist gerade passiert?",
+          "MIDNABABY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Midnababy",
+  "credit": "Clip: Midnababy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
