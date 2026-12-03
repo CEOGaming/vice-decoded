@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 1.4,
+      "text": "Cut it out!"
+    },
+    {
+      "start": 1.4,
+      "end": 2.4,
+      "text": "Yeah, no! Cut that out!"
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "Go here and get down."
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "Don't touch me!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "That asshole's in one place."
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "I got you!"
+    }
+  ]
+}

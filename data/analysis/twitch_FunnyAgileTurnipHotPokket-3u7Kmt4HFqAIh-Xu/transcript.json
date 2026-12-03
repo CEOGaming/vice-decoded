@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "text": "Why not to alert any agents?"
+    },
+    {
+      "start": 1.5,
+      "end": 3.0,
+      "text": "Who knows how ruthless they'll be"
+    },
+    {
+      "start": 3.0,
+      "end": 11.6,
+      "text": "this close to the heart of the scheme?"
+    },
+    {
+      "start": 11.6,
+      "end": 12.4,
+      "text": "Whoa!"
+    },
+    {
+      "start": 12.4,
+      "end": 23.6,
+      "text": "Okay, we made it in good time."
+    },
+    {
+      "start": 23.6,
+      "end": 24.7,
+      "text": "Ah, come on."
+    },
+    {
+      "start": 26.5,
+      "end": 27.7,
+      "text": "Did you just see that?"
+    }
+  ]
+}

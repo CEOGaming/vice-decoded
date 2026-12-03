@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Watch the fucking car"
+    },
+    {
+      "start": 3.4,
+      "end": 8.3,
+      "text": "Don't restart the mission no"
+    },
+    {
+      "start": 21.1,
+      "end": 25.6,
+      "text": "There's no fucking way dude, there's no fucking"
+    }
+  ]
+}

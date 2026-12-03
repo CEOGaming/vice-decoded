@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Ow"
+    },
+    {
+      "start": 3.5,
+      "end": 6.3,
+      "text": "Don't fucking oo me bastard"
+    },
+    {
+      "start": 25.7,
+      "end": 30.0,
+      "text": "I'm never crashing a drone"
+    }
+  ]
+}

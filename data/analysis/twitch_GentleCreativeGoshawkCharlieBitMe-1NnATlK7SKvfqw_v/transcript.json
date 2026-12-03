@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 8.2,
+      "text": "See? See? See? See? See? This is what I'm talking about. It's all their fault."
+    },
+    {
+      "start": 8.2,
+      "end": 13.1,
+      "text": "They're getting in my way. See? That's smart. That's a smart driver right there."
+    },
+    {
+      "start": 13.1,
+      "end": 20.1,
+      "text": "He stopped the car. Another smart driver right there. Stop the car. That's what"
+    },
+    {
+      "start": 20.1,
+      "end": 22.9,
+      "text": "you do when he sees."
+    }
+  ]
+}

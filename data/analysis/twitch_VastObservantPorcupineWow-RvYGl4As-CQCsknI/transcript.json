@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.7,
+      "text": "Oh shoot, no, come back, come back, go, go, go, go, go, go, go, Jason, get in the car."
+    },
+    {
+      "start": 7.7,
+      "end": 9.9,
+      "text": "Okay, girl, you're about to get left."
+    },
+    {
+      "start": 9.9,
+      "end": 19.5,
+      "text": "Sorry, girl, you took too long."
+    },
+    {
+      "start": 19.5,
+      "end": 24.1,
+      "text": "Listen, I have a mission."
+    }
+  ]
+}

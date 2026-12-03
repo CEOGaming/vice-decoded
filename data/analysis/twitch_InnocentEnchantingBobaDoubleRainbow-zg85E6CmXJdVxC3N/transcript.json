@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 1.4,
+      "text": "vas a maté."
+    },
+    {
+      "start": 1.4,
+      "end": 2.4,
+      "text": "¿Dónde estás?"
+    },
+    {
+      "start": 2.4,
+      "end": 12.2,
+      "text": "¡Poma!"
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "¡Hostias!"
+    },
+    {
+      "start": 13.2,
+      "end": 21.3,
+      "text": "Volvame mi cuchillo, hijo de puta."
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "Madre te colegas enganchado, ¿eh?"
+    }
+  ]
+}
