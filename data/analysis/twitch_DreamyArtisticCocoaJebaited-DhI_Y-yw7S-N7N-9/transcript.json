@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Boah, schnell ist es auf jeden Fall, was anderes."
+    },
+    {
+      "start": 3.7,
+      "end": 4.6,
+      "text": "Du schaffst es!"
+    },
+    {
+      "start": 4.6,
+      "end": 6.2,
+      "text": "Ich glaub ganz fest an dich!"
+    },
+    {
+      "start": 6.7,
+      "end": 8.4,
+      "text": "Loot!"
+    },
+    {
+      "start": 8.7,
+      "end": 11.0,
+      "text": "Panda! Steig aus, du Panda!"
+    },
+    {
+      "start": 11.0,
+      "end": 11.8,
+      "text": "Egal!"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Oh mein Gott, ey!"
+    }
+  ]
+}

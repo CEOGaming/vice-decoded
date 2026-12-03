@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Also ich hab gar keinen Platz hier, oder?"
+    },
+    {
+      "start": 2.2,
+      "end": 5.7,
+      "text": "Und und und und..."
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Nein! Oh, meine Fresse!"
+    },
+    {
+      "start": 7.7,
+      "end": 10.7,
+      "text": "Raus da! Raus da! Raus da!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "Lauf!"
+    }
+  ]
+}

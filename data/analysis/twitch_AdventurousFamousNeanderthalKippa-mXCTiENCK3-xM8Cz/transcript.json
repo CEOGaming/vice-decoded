@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Wer will die"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Geld geben alter"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Das Geld hat mal deine Fresse"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Schnorminian du Penner"
+    },
+    {
+      "start": 9.2,
+      "end": 13.3,
+      "text": "Ach du Scheiße"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Penner alter du willst dir keine Kohle geben oder was"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Du stück Kacke"
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Pistisch"
+    }
+  ]
+}
