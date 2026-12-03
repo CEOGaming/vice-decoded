@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "Er ist verbackt!"
+    },
+    {
+      "start": 3.9,
+      "end": 4.8,
+      "text": "Er ist verbackt!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Was..."
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "Ey bro, er ist..."
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "HÄÄÄÄÄÄ!"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Geht ja 6 hoch, die mich verarschen oder was?!"
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "HÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ!!"
+    }
+  ]
+}
