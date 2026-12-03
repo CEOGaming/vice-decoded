@@ -1,0 +1,64 @@
+{
+  "id": "clip_baupenner_schnell",
+  "source": "https://www.twitch.tv/baupenner/clip/DreamyArtisticCocoaJebaited-DhI_Y-yw7S-N7N-9",
+  "layout": "fill",
+  "hook": "SCHNELL IST WAS ANDERES",
+  "hook_full": true,
+  "title": "BauPenner fährt in GTA 6 mit dem Transporter ins Wasser #shorts",
+  "description": "BauPenner fährt in GTA 6 einen lahmen Transporter. Dann wird's nass. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/DreamyArtisticCocoaJebaited-DhI_Y-yw7S-N7N-9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #transporter #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "transporter",
+    "wasser"
+  ],
+  "tiktok": "Schnell ist was anderes 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Schnell ist was anderes 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.7,
+          "Schnell ist auf jeden Fall was anderes.",
+          "BAUPENNER"
+        ],
+        [
+          3.7,
+          6.2,
+          "Du schaffst es! Ich glaub an dich!",
+          "BAUPENNER"
+        ],
+        [
+          8.7,
+          11,
+          "Panda! Steig aus, du Panda!",
+          "BAUPENNER"
+        ],
+        [
+          15.6,
+          16.5,
+          "Oh mein Gott, ey!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

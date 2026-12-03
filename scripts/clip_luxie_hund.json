@@ -1,0 +1,58 @@
+{
+  "id": "clip_luxie_hund",
+  "source": "https://www.twitch.tv/luxiegames/clip/DignifiedThankfulFalconWTRuck-AhgCHgCwmH_5uwCQ",
+  "layout": "fill",
+  "hook": "DER HUND RETTET MICH",
+  "hook_full": true,
+  "title": "LuxieGames wird in GTA 6 von einem Hund gerettet #shorts",
+  "description": "LuxieGames treibt in GTA 6 im Meer. Ein Hund springt zur Rettung. Original-Clip: LuxieGames – https://www.twitch.tv/luxiegames/clip/DignifiedThankfulFalconWTRuck-AhgCHgCwmH_5uwCQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #luxiegames #hund #rettung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "luxiegames",
+    "hund",
+    "rettung"
+  ],
+  "tiktok": "Rettungshund 🐕 #gta6 #gtavi #fyp",
+  "instagram": "Rettungshund 🐕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          18.9,
+          "Cooler Hund, mach deinen Job und rette mich!",
+          "LUXIE"
+        ],
+        [
+          20.9,
+          28.1,
+          "Beide!",
+          "LUXIE"
+        ],
+        [
+          28.1,
+          30,
+          "Glückwunsch!",
+          "LUXIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LuxieGames",
+  "credit": "Clip: LuxieGames (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

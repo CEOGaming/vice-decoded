@@ -1,0 +1,58 @@
+{
+  "id": "clip_luxie_hai",
+  "source": "https://www.twitch.tv/luxiegames/clip/IntelligentLachrymosePistachioHoneyBadger-XZ8OuNCsnkSYPpiY",
+  "layout": "fill",
+  "hook": "EINFACH WEITERSCHWIMMEN",
+  "hook_full": true,
+  "title": "LuxieGames schwimmt in GTA 6 und singt – bis der Hai kommt #shorts",
+  "description": "LuxieGames schwimmt in GTA 6 fröhlich durchs Meer. Einfach weiterschwimmen … Original-Clip: LuxieGames – https://www.twitch.tv/luxiegames/clip/IntelligentLachrymosePistachioHoneyBadger-XZ8OuNCsnkSYPpiY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #luxiegames #hai #schwimmen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "luxiegames",
+    "hai",
+    "schwimmen"
+  ],
+  "tiktok": "Weiterschwimmen 🦈 #gta6 #gtavi #fyp",
+  "instagram": "Weiterschwimmen 🦈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Schau, die ganzen Fische!",
+          "LUXIE"
+        ],
+        [
+          10.7,
+          20.8,
+          "Einfach weiterschwimmen, einfach weiterschwimmen …",
+          "LUXIE"
+        ],
+        [
+          21.6,
+          24.2,
+          "Einfach weiterschwimmen!",
+          "LUXIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LuxieGames",
+  "credit": "Clip: LuxieGames (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

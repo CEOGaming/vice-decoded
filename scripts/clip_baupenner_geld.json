@@ -1,0 +1,64 @@
+{
+  "id": "clip_baupenner_geld",
+  "source": "https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz",
+  "layout": "fill",
+  "hook": "WILL DIE GELD HABEN?",
+  "hook_full": true,
+  "title": "BauPenner wird in GTA 6 nach Geld gefragt – schlechte Idee #shorts",
+  "description": "Eine Frau will in GTA 6 Geld von BauPenner. Das läuft nicht wie geplant. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/AdventurousFamousNeanderthalKippa-mXCTiENCK3-xM8Cz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #geld #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "geld",
+    "npc"
+  ],
+  "tiktok": "Geld? 💸 #gta6 #gtavi #fyp",
+  "instagram": "Geld? 💸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          4.2,
+          "Wer will Geld haben, Alter?",
+          "BAUPENNER"
+        ],
+        [
+          4.2,
+          8.2,
+          "Geld? Dass ich nicht lache!",
+          "BAUPENNER"
+        ],
+        [
+          9.2,
+          13.3,
+          "Ach du Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          13.3,
+          17.3,
+          "Du willst mir keine Kohle geben, oder was?",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

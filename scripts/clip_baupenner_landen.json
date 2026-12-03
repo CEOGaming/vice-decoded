@@ -1,0 +1,64 @@
+{
+  "id": "clip_baupenner_landen",
+  "source": "https://www.twitch.tv/baupenner/clip/DullThankfulGoldfishFrankerZ-Kwq-T7bL4UAmyaFG",
+  "layout": "fill",
+  "hook": "LANDEN MUSS GELERNT SEIN",
+  "hook_full": true,
+  "title": "BauPenner versucht in GTA 6 eine Nachtlandung #shorts",
+  "description": "BauPenner sucht in GTA 6 nachts einen Landeplatz. Es gibt keinen. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/DullThankfulGoldfishFrankerZ-Kwq-T7bL4UAmyaFG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #landung #flugzeug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "landung",
+    "flugzeug"
+  ],
+  "tiktok": "Landen will gelernt sein ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Landen will gelernt sein ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Ich hab hier gar keinen Platz, oder?",
+          "BAUPENNER"
+        ],
+        [
+          5.7,
+          7.7,
+          "Nein! Oh, meine Fresse!",
+          "BAUPENNER"
+        ],
+        [
+          7.7,
+          10.7,
+          "Raus da! Raus da!",
+          "BAUPENNER"
+        ],
+        [
+          10.7,
+          11.7,
+          "Lauf!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

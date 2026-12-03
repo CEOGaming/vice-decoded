@@ -1,0 +1,52 @@
+{
+  "id": "clip_loochy_mast",
+  "source": "https://www.twitch.tv/loochytv/clip/SillyFriendlyMinkCharlietheUnicorn-mNrt_afCUHuAeGvD",
+  "layout": "fill",
+  "hook": "DIREKT IN DEN MAST",
+  "hook_full": true,
+  "title": "LoochyTV fährt in GTA 6 mit dem Supersportwagen gegen einen Mast #shorts",
+  "description": "LoochyTV darf in GTA 6 den teuren Wagen fahren. Der Laternenmast freut sich. Original-Clip: LoochyTV – https://www.twitch.tv/loochytv/clip/SillyFriendlyMinkCharlietheUnicorn-mNrt_afCUHuAeGvD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loochytv #mast #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loochytv",
+    "mast",
+    "crash"
+  ],
+  "tiktok": "Ab in den Mast 💥 #gta6 #gtavi #fyp",
+  "instagram": "Ab in den Mast 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 42.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.4,
+          8.5,
+          "Tut mir leid! Direkt in den Laternenmast!",
+          "LOOCHY"
+        ],
+        [
+          29.5,
+          41.3,
+          "Reparieren bringt jetzt nichts, wir müssen los!",
+          "LOOCHY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LoochyTV",
+  "credit": "Clip: LoochyTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

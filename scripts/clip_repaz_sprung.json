@@ -1,0 +1,70 @@
+{
+  "id": "clip_repaz_sprung",
+  "source": "https://www.twitch.tv/repaz/clip/LovelyClearClintmullinsTooSpicy-IQJ0VbHlFSoCGJYo",
+  "layout": "fill",
+  "hook": "PERFEKT UNMÖGLICH",
+  "hook_full": true,
+  "title": "Repaz springt in GTA 6 vom Leuchtturm #shorts",
+  "description": "Repaz klettert in GTA 6 auf den Leuchtturm. Der Sprung ist perfekt unmöglich. Original-Clip: Repaz – https://www.twitch.tv/repaz/clip/LovelyClearClintmullinsTooSpicy-IQJ0VbHlFSoCGJYo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #repaz #sprung #leuchtturm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "repaz",
+    "sprung",
+    "leuchtturm"
+  ],
+  "tiktok": "Perfekt unmöglich 🗼 #gta6 #gtavi #fyp",
+  "instagram": "Perfekt unmöglich 🗼\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 41.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.7,
+          7.6,
+          "Was ist los bei dem Leuchtturm hier?",
+          "REPAZ"
+        ],
+        [
+          9.8,
+          16.3,
+          "Ich hab mich eingesperrt, Chat!",
+          "REPAZ"
+        ],
+        [
+          16.8,
+          22.4,
+          "Nein, nein, nein!",
+          "REPAZ"
+        ],
+        [
+          22.8,
+          29,
+          "Das war perfekt. Perfekt unmöglich!",
+          "REPAZ"
+        ],
+        [
+          37,
+          39,
+          "Der Sprung war so perfekt!",
+          "REPAZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Repaz",
+  "credit": "Clip: Repaz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

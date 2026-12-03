@@ -1,0 +1,64 @@
+{
+  "id": "clip_tfreesshh_oma",
+  "source": "https://www.twitch.tv/tfreesshh/clip/RefinedSteamyDragonflyGivePLZ-buwMY7fOrtRIPV4U",
+  "layout": "fill",
+  "hook": "DIE OMA IST SCHNELL",
+  "hook_full": true,
+  "title": "tfreesshh jagt in GTA 6 eine Oma auf dem Elektromobil #shorts",
+  "description": "tfreesshh verfolgt in GTA 6 eine Oma auf ihrem Elektromobil. Die ist schneller als gedacht. Original-Clip: tfreesshh – https://www.twitch.tv/tfreesshh/clip/RefinedSteamyDragonflyGivePLZ-buwMY7fOrtRIPV4U\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tfreesshh #oma #elektromobil",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tfreesshh",
+    "oma",
+    "elektromobil"
+  ],
+  "tiktok": "Schnelle Oma 👵 #gta6 #gtavi #fyp",
+  "instagram": "Schnelle Oma 👵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5.0,
+      "end": 34.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.9,
+          22.3,
+          "Ich fahr los! Ich fahr los!",
+          "TFREESSHH"
+        ],
+        [
+          26.3,
+          28.3,
+          "Die ist verdammt schnell!",
+          "TFREESSHH"
+        ],
+        [
+          28.3,
+          30.3,
+          "Wo will die hin?",
+          "TFREESSHH"
+        ],
+        [
+          30.3,
+          32.3,
+          "Die ist schnell!",
+          "TFREESSHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tfreesshh",
+  "credit": "Clip: tfreesshh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

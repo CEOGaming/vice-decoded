@@ -1,0 +1,46 @@
+{
+  "id": "clip_icemanisaac_gleise",
+  "source": "https://www.twitch.tv/icemanisaac/clip/GrotesqueTacitTeaKevinTurtle-yuZXUUaRvgC97UUe",
+  "layout": "fill",
+  "hook": "RUNTER VON DEN GLEISEN",
+  "hook_full": true,
+  "title": "IceManIsaac bleibt in GTA 6 zu lange auf den Gleisen #shorts",
+  "description": "IceManIsaac weiß in GTA 6, dass er von den Gleisen sollte. Original-Clip: IceManIsaac – https://www.twitch.tv/icemanisaac/clip/GrotesqueTacitTeaKevinTurtle-yuZXUUaRvgC97UUe\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #icemanisaac #zug #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "icemanisaac",
+    "zug",
+    "fail"
+  ],
+  "tiktok": "Die Gleise 🚂 #gta6 #gtavi #fyp",
+  "instagram": "Die Gleise 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.1,
+          4.1,
+          "Ich sollte von den Gleisen runter.",
+          "ICEMANISAAC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "IceManIsaac",
+  "credit": "Clip: IceManIsaac (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

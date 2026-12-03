@@ -1,0 +1,70 @@
+{
+  "id": "clip_holly_psycho",
+  "source": "https://www.twitch.tv/h0llylp/clip/BetterThirstyEyeballOMGScoots-M2m4-nxCDjiHaLLT",
+  "layout": "fill",
+  "hook": "ICH HAB PSYCHO-KRÄFTE",
+  "hook_full": true,
+  "title": "H0llyLP entdeckt in GTA 6 Psycho-Kräfte #shorts",
+  "description": "H0llyLP lässt in GTA 6 Gegenstände schweben. Lucia ist nicht beeindruckt. Original-Clip: H0llyLP – https://www.twitch.tv/h0llylp/clip/BetterThirstyEyeballOMGScoots-M2m4-nxCDjiHaLLT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #h0llylp #bug #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "h0llylp",
+    "bug",
+    "lucia"
+  ],
+  "tiktok": "Psycho-Kräfte 🔮 #gta6 #gtavi #fyp",
+  "instagram": "Psycho-Kräfte 🔮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Lucia, Lucia, ich hab …",
+          "H0LLYLP"
+        ],
+        [
+          6,
+          9,
+          "Lucia, ich hab Psycho-Kräfte entwickelt!",
+          "H0LLYLP"
+        ],
+        [
+          9,
+          11,
+          "Ich kann Gegenstände schweben lassen!",
+          "H0LLYLP"
+        ],
+        [
+          11,
+          14.6,
+          "Lucia, guck doch mal!",
+          "H0LLYLP"
+        ],
+        [
+          14.6,
+          16.6,
+          "Na gut.",
+          "H0LLYLP"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "H0llyLP",
+  "credit": "Clip: H0llyLP (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

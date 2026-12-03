@@ -1,0 +1,58 @@
+{
+  "id": "clip_drlupo_trick",
+  "source": "https://www.twitch.tv/drlupo/clip/OddFunAnacondaOptimizePrime-gMgP3Aj_drsodWLP",
+  "layout": "fill",
+  "hook": "WOLLT IHR 'NEN TRICK SEHEN?",
+  "hook_full": true,
+  "title": "DrLupo zeigt in GTA 6 einen coolen Trick #shorts",
+  "description": "DrLupo will in GTA 6 einen coolen Trick zeigen. Das wird geclippt. Original-Clip: DrLupo – https://www.twitch.tv/drlupo/clip/OddFunAnacondaOptimizePrime-gMgP3Aj_drsodWLP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #drlupo #trick #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "drlupo",
+    "trick",
+    "fail"
+  ],
+  "tiktok": "Cooler Trick 🎩 #gta6 #gtavi #fyp",
+  "instagram": "Cooler Trick 🎩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          7,
+          "Wollt ihr einen coolen Trick sehen?",
+          "DRLUPO"
+        ],
+        [
+          7,
+          10.8,
+          "Das sollte klappen. Oh Mist!",
+          "DRLUPO"
+        ],
+        [
+          11.9,
+          13.9,
+          "Das wird garantiert geclippt.",
+          "DRLUPO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DrLupo",
+  "credit": "Clip: DrLupo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

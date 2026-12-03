@@ -1,0 +1,52 @@
+{
+  "id": "clip_cohh_roller",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/AssiduousPopularClamRitzMitz-HnUoG46SqJdmzcho",
+  "layout": "fill",
+  "hook": "NICHT AUF DEM FELDWEG",
+  "hook_full": true,
+  "title": "CohhCarnage liefert in GTA 6 mit dem Roller aus #shorts",
+  "description": "CohhCarnage will in GTA 6 den Wagen nicht auf den Feldweg nehmen. Dafür kommt der Roller-Lieferant. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/AssiduousPopularClamRitzMitz-HnUoG46SqJdmzcho\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #roller #lieferung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "roller",
+    "lieferung"
+  ],
+  "tiktok": "Lieferdienst 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Lieferdienst 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.6,
+          14,
+          "Mit dem Auto fahr ich nicht über den Feldweg.",
+          "COHH"
+        ],
+        [
+          14,
+          21.7,
+          "Wie oft darf man das am Tag nutzen? Dreimal?",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

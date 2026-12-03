@@ -1,0 +1,64 @@
+{
+  "id": "clip_ziegenmenners_landung",
+  "source": "https://www.twitch.tv/ziegenmenners/clip/ClumsyRelatedTardigradeOSfrog-WCLpWL6pzTr6sHKL",
+  "layout": "fill",
+  "hook": "WAR DAS DRIN?",
+  "hook_full": true,
+  "title": "ziegenmenners versucht in GTA 6 eine Präzisionslandung #shorts",
+  "description": "ziegenmenners springt in GTA 6 mit dem Fallschirm aufs Ziel. Fast. Original-Clip: ziegenmenners – https://www.twitch.tv/ziegenmenners/clip/ClumsyRelatedTardigradeOSfrog-WCLpWL6pzTr6sHKL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ziegenmenners #fallschirm #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ziegenmenners",
+    "fallschirm",
+    "landung"
+  ],
+  "tiktok": "War das drin? 🎯 #gta6 #gtavi #fyp",
+  "instagram": "War das drin? 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh mein Gott!",
+          "ZIEGENMENNERS"
+        ],
+        [
+          9.8,
+          11.8,
+          "Mein Kopf ist drin!",
+          "ZIEGENMENNERS"
+        ],
+        [
+          11.8,
+          13.8,
+          "Meine Leiche ist drin!",
+          "ZIEGENMENNERS"
+        ],
+        [
+          15,
+          16.5,
+          "Das war doch nah genug, oder?",
+          "ZIEGENMENNERS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ziegenmenners",
+  "credit": "Clip: ziegenmenners (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

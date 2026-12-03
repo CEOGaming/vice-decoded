@@ -1,0 +1,94 @@
+{
+  "id": "clip_meloonie_geist",
+  "source": "https://www.twitch.tv/meloonie/clip/CrunchyOnerousVanillaDatBoi-_TwMD-Urh6vkPQcz",
+  "layout": "fill",
+  "hook": "WAS IST DA PASSIERT?!",
+  "hook_full": true,
+  "title": "meloonie begegnet in GTA 6 einer Geisterfrau auf der Straße #shorts",
+  "description": "meloonie fährt in GTA 6 nachts durch den Wald. Plötzlich steht da eine Geisterfrau. Original-Clip: Meloonie – https://www.twitch.tv/meloonie/clip/CrunchyOnerousVanillaDatBoi-_TwMD-Urh6vkPQcz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #meloonie #geist #horror",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "meloonie",
+    "geist",
+    "horror"
+  ],
+  "tiktok": "Geisterfrau 👻 #gta6 #gtavi #fyp",
+  "instagram": "Geisterfrau 👻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.5,
+          "Ja, wie vorhin …",
+          "MELOONIE"
+        ],
+        [
+          4.5,
+          6.5,
+          "Was ist passiert? Hä?",
+          "MELOONIE"
+        ],
+        [
+          6.5,
+          11.8,
+          "Hab ich da gerade was aufgewirbelt?",
+          "MELOONIE"
+        ],
+        [
+          12.8,
+          14.8,
+          "Was zum … ist da passiert?",
+          "MELOONIE"
+        ],
+        [
+          20.1,
+          25.6,
+          "Bin ich da durchgefahren?",
+          "MELOONIE"
+        ],
+        [
+          25.6,
+          27.6,
+          "Ich kann nicht rückwärtsfahren!",
+          "MELOONIE"
+        ],
+        [
+          27.6,
+          32,
+          "Oh mein Gott, oh mein Gott!",
+          "MELOONIE"
+        ],
+        [
+          37,
+          39,
+          "Weg, weg, weg!",
+          "MELOONIE"
+        ],
+        [
+          39,
+          42.5,
+          "Was muss ich machen? Ach du Scheiße!",
+          "MELOONIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "meloonie",
+  "credit": "Clip: Meloonie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

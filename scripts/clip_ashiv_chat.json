@@ -1,0 +1,58 @@
+{
+  "id": "clip_ashiv_chat",
+  "source": "https://www.twitch.tv/ashiv_/clip/DifficultEndearingFerretMVGame-qVBtnflTtLxD8Uau",
+  "layout": "fill",
+  "hook": "CHAT LESEN UND FAHREN?",
+  "hook_full": true,
+  "title": "AshIV_ will in GTA 6 Chat lesen und fahren gleichzeitig #shorts",
+  "description": "AshIV_ behauptet in GTA 6, er könne fahren und Chat lesen. Natürlich. Original-Clip: AshIV_ – https://www.twitch.tv/ashiv_/clip/DifficultEndearingFerretMVGame-qVBtnflTtLxD8Uau\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ashiv #chat #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ashiv",
+    "chat",
+    "fail"
+  ],
+  "tiktok": "Multitasking 📱 #gta6 #gtavi #fyp",
+  "instagram": "Multitasking 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          3.9,
+          "Und ich bin schnell.",
+          "ASHIV"
+        ],
+        [
+          4.7,
+          6.8,
+          "Ich kann Chat lesen und gleichzeitig fahren.",
+          "ASHIV"
+        ],
+        [
+          9.3,
+          13.7,
+          "Vertraut mir … oh Mist!",
+          "ASHIV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AshIV_",
+  "credit": "Clip: AshIV_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
