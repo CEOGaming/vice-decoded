@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.9,
+      "text": "é isso"
+    },
+    {
+      "start": 2.9,
+      "end": 4.8,
+      "text": "é isso nós"
+    },
+    {
+      "start": 4.8,
+      "end": 8.6,
+      "text": "não levarmos"
+    },
+    {
+      "start": 8.6,
+      "end": 15.0,
+      "text": "só agora eu vou controlar um carro"
+    },
+    {
+      "start": 15.0,
+      "end": 18.5,
+      "text": "não mano"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "não, não, não, não, não"
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "dois azars mano"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "dois azars mano"
+    }
+  ]
+}

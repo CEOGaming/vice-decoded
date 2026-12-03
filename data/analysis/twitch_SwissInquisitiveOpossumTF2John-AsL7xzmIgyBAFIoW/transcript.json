@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Kann ich mir das kurz ausleihen?"
+    },
+    {
+      "start": 25.5,
+      "end": 29.5,
+      "text": "Besonders der kommt nicht hinterher, obwohl ich so langsam bin."
+    }
+  ]
+}

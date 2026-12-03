@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Our business is changed! Our business is changed! It's over for us!"
+    },
+    {
+      "start": 7.0,
+      "end": 16.8,
+      "text": "Don't want to hear it. This is a foolish thing to clean off."
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "They do not want to hear that."
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "Don't make a tap of that."
+    }
+  ]
+}

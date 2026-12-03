@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Mitmachen?"
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "Lucia hat verreingeschätzt, ne?"
+    },
+    {
+      "start": 20.8,
+      "end": 30.0,
+      "text": "Ist ihm bewusst, dass er für die Szene nachräglich ärger ist?"
+    }
+  ]
+}

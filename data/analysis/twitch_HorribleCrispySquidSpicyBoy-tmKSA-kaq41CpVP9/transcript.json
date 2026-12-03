@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "vamos a ir"
+    },
+    {
+      "start": 2.3,
+      "end": 6.3,
+      "text": "pero la gente, los NPC de este juego son bobos"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "por que me atropella?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "vale"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "ahora"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "le tenemos que llevar en este coche"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "no sale, no sale de este coche"
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "ok, maravilloso"
+    },
+    {
+      "start": 37.3,
+      "end": 39.3,
+      "text": "me acaba de robar el coche"
+    },
+    {
+      "start": 39.3,
+      "end": 41.3,
+      "text": "¿Quién me echa?"
+    }
+  ]
+}

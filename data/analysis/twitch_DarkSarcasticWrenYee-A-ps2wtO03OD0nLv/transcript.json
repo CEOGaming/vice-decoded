@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.4,
+      "text": "Well, she said NPCs don't have situational awareness."
+    },
+    {
+      "start": 3.4,
+      "end": 5.1,
+      "text": "She's talking about her self-chat."
+    },
+    {
+      "start": 6.4,
+      "end": 7.9,
+      "text": "Talk about you."
+    },
+    {
+      "start": 7.9,
+      "end": 9.3,
+      "text": "No, I'm talking about your mom,"
+    },
+    {
+      "start": 9.3,
+      "end": 10.7,
+      "text": "who don't have situational awareness."
+    },
+    {
+      "start": 10.7,
+      "end": 12.1,
+      "text": "Do not give birth to you."
+    }
+  ]
+}

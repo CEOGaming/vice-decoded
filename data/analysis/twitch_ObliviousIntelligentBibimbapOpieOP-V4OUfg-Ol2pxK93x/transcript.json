@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 5.3,
+      "text": "Pera,pera,pera que se me dan el maletero"
+    },
+    {
+      "start": 6.5,
+      "end": 7.3,
+      "text": "¡Ehhh!"
+    },
+    {
+      "start": 11.3,
+      "end": 16.3,
+      "text": "¡Que guapage de la ropa!"
+    },
+    {
+      "start": 24.2,
+      "end": 25.3,
+      "text": "justice"
+    }
+  ]
+}

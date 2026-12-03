@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Jack driver. Oh, no, I thought his name was Jack"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "like John driver"
+    },
+    {
+      "start": 9.0,
+      "end": 18.1,
+      "text": "Let's sit down. Maybe Jason, maybe you should move in so she"
+    },
+    {
+      "start": 20.2,
+      "end": 30.0,
+      "text": "We're gonna get divorced. What's this? Can't just sit next to each other. Why is he man-spreading so much?"
+    }
+  ]
+}

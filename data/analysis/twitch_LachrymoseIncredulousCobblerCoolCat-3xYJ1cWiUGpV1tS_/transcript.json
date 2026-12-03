@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Acá está el carro, eh."
+    },
+    {
+      "start": 5.5,
+      "end": 7.0,
+      "text": "Oh, my God."
+    },
+    {
+      "start": 7.0,
+      "end": 30.5,
+      "text": "No, ahorita, no hay que hacer música."
+    },
+    {
+      "start": 30.5,
+      "end": 32.5,
+      "text": "Que no van a darme copyright."
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "text": "¡Vámonos!"
+    },
+    {
+      "start": 38.5,
+      "end": 42.4,
+      "text": "Ya le he robado el carro a tu tío."
+    }
+  ]
+}

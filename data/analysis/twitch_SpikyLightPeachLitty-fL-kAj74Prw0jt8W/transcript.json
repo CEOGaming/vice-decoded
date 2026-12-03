@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eu estou em uma batalha de mãos..."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Deixe-me mais, rápido, rápido!"
+    },
+    {
+      "start": 11.0,
+      "end": 16.4,
+      "text": "Aqui, coloque-me."
+    },
+    {
+      "start": 32.9,
+      "end": 33.9,
+      "text": "Ei, perdi!"
+    }
+  ]
+}

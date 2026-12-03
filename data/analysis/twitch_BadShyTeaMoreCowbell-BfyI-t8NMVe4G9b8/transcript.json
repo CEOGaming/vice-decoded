@@ -1,0 +1,60 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "So, nur für..."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "So."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Top."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Alter!"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Hä?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Holy shit!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Was ist denn bei ihm los?"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Alter!"
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Habe ich aber eingeschüchtert, schnell weg!"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Tschüss, Stegger!"
+    }
+  ]
+}

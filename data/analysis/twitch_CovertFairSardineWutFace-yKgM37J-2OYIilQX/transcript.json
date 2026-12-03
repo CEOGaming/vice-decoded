@@ -1,0 +1,20 @@
+{
+  "language": "sv",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 8.5,
+      "text": "What the fuck"
+    },
+    {
+      "start": 8.5,
+      "end": 27.0,
+      "text": "Fick jag hjärtatrack?"
+    },
+    {
+      "start": 27.0,
+      "end": 34.3,
+      "text": "Eller vad?"
+    }
+  ]
+}

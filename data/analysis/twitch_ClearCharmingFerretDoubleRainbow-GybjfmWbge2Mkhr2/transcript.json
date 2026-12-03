@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "Ja, bin ich, ja, ja."
+    },
+    {
+      "start": 2.8,
+      "end": 3.5,
+      "text": "Aua!"
+    },
+    {
+      "start": 11.6,
+      "end": 12.5,
+      "text": "Ja, mach ich."
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Samantha, komm."
+    }
+  ]
+}
