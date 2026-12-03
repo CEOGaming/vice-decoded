@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Jumping yourself up?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Is it that?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "You got this."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "I should not wait"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "I'm sorry"
+    },
+    {
+      "start": 10.0,
+      "end": 17.1,
+      "text": "I saw no cheeks"
+    },
+    {
+      "start": 17.1,
+      "end": 21.9,
+      "text": "I need to go"
+    },
+    {
+      "start": 21.9,
+      "end": 28.4,
+      "text": "I need to go"
+    },
+    {
+      "start": 28.4,
+      "end": 33.0,
+      "text": "I need to pull the parachute quick"
+    }
+  ]
+}

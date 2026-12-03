@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 4.6,
+      "text": "C'est qui ?"
+    },
+    {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "En fait, j'étais à l'arène."
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Je sais pas où il faut aller, mais..."
+    },
+    {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "J'ai joué, Lucie."
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "J'ai joué ? C'est efficace, au moins."
+    }
+  ]
+}

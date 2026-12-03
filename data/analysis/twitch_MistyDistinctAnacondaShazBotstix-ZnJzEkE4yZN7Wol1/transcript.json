@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Yo, turn this shit off."
+    },
+    {
+      "start": 5.4,
+      "end": 6.3,
+      "text": "What do you mean?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.2,
+      "text": "Okay, no, you're cheating."
+    },
+    {
+      "start": 8.2,
+      "end": 9.4,
+      "text": "Give me your phone."
+    },
+    {
+      "start": 9.4,
+      "end": 10.0,
+      "text": "Give me your phone."
+    },
+    {
+      "start": 10.7,
+      "end": 11.4,
+      "text": "Give me your phone."
+    },
+    {
+      "start": 11.9,
+      "end": 12.6,
+      "text": "Give me your phone."
+    },
+    {
+      "start": 13.3,
+      "end": 13.8,
+      "text": "Up."
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "Jason."
+    },
+    {
+      "start": 14.8,
+      "end": 15.3,
+      "text": "Jason."
+    },
+    {
+      "start": 16.5,
+      "end": 17.0,
+      "text": "Jason."
+    },
+    {
+      "start": 17.8,
+      "end": 19.4,
+      "text": "Why you taking picture?"
+    }
+  ]
+}

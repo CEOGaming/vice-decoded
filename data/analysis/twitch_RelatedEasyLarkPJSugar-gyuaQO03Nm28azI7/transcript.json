@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "pero ya me entiendo con eso"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "¡Ey, que tal!"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "¡Pío!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "¡Es que soy el mío!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 11.3,
+      "text": "Get in, follow me."
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Hey, over here."
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Oh!"
+    }
+  ]
+}

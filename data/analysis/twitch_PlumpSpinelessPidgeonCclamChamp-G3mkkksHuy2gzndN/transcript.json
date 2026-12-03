@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "une copie de tes anciens élèves ?"
+    },
+    {
+      "start": 3.9,
+      "end": 4.3,
+      "text": "Non."
+    },
+    {
+      "start": 9.6,
+      "end": 10.1,
+      "text": "Non, non."
+    },
+    {
+      "start": 15.4,
+      "end": 18.9,
+      "text": "C'est une anecdote, elle est horrible sur une copie d'ancien élève, je l'ai jamais raconté, je crois."
+    }
+  ]
+}

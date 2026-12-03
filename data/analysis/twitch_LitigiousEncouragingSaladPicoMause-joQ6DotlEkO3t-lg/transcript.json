@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 5.9,
+      "text": "Four, seven, three, four, three, two, one."
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Revenge has taken down."
+    }
+  ]
+}

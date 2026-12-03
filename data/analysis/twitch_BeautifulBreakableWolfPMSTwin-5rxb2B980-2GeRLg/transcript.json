@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 11.8,
+      "text": "Das muss im weißen Bereich sein, dann."
+    },
+    {
+      "start": 11.8,
+      "end": 16.9,
+      "text": "Ich verstehe es nicht."
+    },
+    {
+      "start": 16.9,
+      "end": 33.1,
+      "text": "Im Pinken? Ok."
+    },
+    {
+      "start": 33.1,
+      "end": 36.1,
+      "text": "Ihr wisst alles wieder, alles besser, alles gut, alles gut."
+    },
+    {
+      "start": 36.1,
+      "end": 41.1,
+      "text": "Ja, du kannst das nicht auf dem Tag resetteln."
+    },
+    {
+      "start": 41.1,
+      "end": 45.1,
+      "text": "Ja, klar."
+    }
+  ]
+}

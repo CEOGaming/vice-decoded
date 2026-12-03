@@ -1,0 +1,80 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Qué haces?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¿Habéis visto eso?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "¿Habéis visto lo que me ha hecho?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "¿Qué coño pasa?"
+    },
+    {
+      "start": 8.0,
+      "end": 13.6,
+      "text": "Sacha"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Sacha para la derecha y ha hecho cipa la izquierda"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "y como me ha hecho..."
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "Claro, me ha hecho ir la trella."
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "text": "Claro."
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "Ah, no."
+    },
+    {
+      "start": 22.6,
+      "end": 23.6,
+      "text": "Bueno, mal."
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "Sí, se me ha subido, me ha subido."
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "text": "Vale, acerque a eso, eso es."
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "La mayor locura"
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "de jefe"
+    }
+  ]
+}

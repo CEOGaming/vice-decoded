@@ -1,0 +1,50 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "gel buraya"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "evet"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "evet"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "bana dön"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "bana dön"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "ne kusudum bu çocuğun"
+    },
+    {
+      "start": 12.2,
+      "end": 19.2,
+      "text": "şöyle adını elimeselim"
+    },
+    {
+      "start": 19.2,
+      "end": 21.2,
+      "text": "ıh ıh"
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "ıh"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.9,
+      "end": 13.2,
+      "text": "I'm going"
+    },
+    {
+      "start": 13.2,
+      "end": 22.3,
+      "text": "I'm going"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "I know you're damn well"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "I know you're fucking high"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "That bitch got damn fast and it's going"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "What the heck is this going for?"
+    },
+    {
+      "start": 30.3,
+      "end": 32.3,
+      "text": "She fast"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Pourquoi elle est là, va buggy ?"
+    },
+    {
+      "start": 4.7,
+      "end": 8.8,
+      "text": "Qu'est-ce qu'il fait ?"
+    },
+    {
+      "start": 11.4,
+      "end": 12.0,
+      "text": "Jason !"
+    },
+    {
+      "start": 12.0,
+      "end": 34.3,
+      "text": "On va être ma relation, mais non."
+    },
+    {
+      "start": 36.5,
+      "end": 38.1,
+      "text": "Elle attend d'un sorti des urgences."
+    },
+    {
+      "start": 39.5,
+      "end": 41.1,
+      "text": "Ah ! Ma relation a diminué."
+    },
+    {
+      "start": 47.4,
+      "end": 48.0,
+      "text": "Merde."
+    },
+    {
+      "start": 48.4,
+      "end": 49.4,
+      "text": "J'ai niqué ma relation."
+    },
+    {
+      "start": 53.4,
+      "end": 54.4,
+      "text": "Il est plus dispo ?"
+    }
+  ]
+}

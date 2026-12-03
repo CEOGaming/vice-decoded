@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Hmm... Ah, j'pahille tout en haut."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Est-ce que tu crois que je peux m'agripper ?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Attends, je vais essayer de m'agripper."
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "Hop. Non."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Attends, je vais reculer."
+    },
+    {
+      "start": 16.0,
+      "end": 23.2,
+      "text": "Là."
+    },
+    {
+      "start": 23.2,
+      "end": 24.2,
+      "text": "Non."
+    },
+    {
+      "start": 24.2,
+      "end": 27.8,
+      "text": "C'est dommage, c'est dommage. Il y avait de l'idée."
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "Il y avait de l'idée."
+    }
+  ]
+}

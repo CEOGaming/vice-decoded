@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.0,
+      "text": "Oh my god, I slept like a bitch"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "What are you doing?"
+    },
+    {
+      "start": 15.5,
+      "end": 24.1,
+      "text": "Stupid you suck. I gotta show off on my girl. No, I got hit once"
+    },
+    {
+      "start": 30.4,
+      "end": 38.4,
+      "text": "Another one dude dodge that"
+    },
+    {
+      "start": 45.2,
+      "end": 47.2,
+      "text": "Look at that"
+    },
+    {
+      "start": 47.9,
+      "end": 49.9,
+      "text": "Yo"
+    },
+    {
+      "start": 50.0,
+      "end": 59.9,
+      "text": "Is my girl okay? Uh-oh we see a help my wife"
+    }
+  ]
+}

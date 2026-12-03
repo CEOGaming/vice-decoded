@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Make me some turtle soup, some dinosaur soup for the family."
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "Domas will love my dinosaur soup."
+    }
+  ]
+}

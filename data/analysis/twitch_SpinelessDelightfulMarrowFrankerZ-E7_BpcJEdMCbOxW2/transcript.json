@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Ah, tu l'as eu Falcon ! Tu l'as vraiment mis ?"
+    },
+    {
+      "start": 4.6,
+      "end": 7.6,
+      "text": "Dis la vérité Frérot, s'il te plaît, y'a vraiment des gens qui ont besoin, hein ?"
+    },
+    {
+      "start": 8.3,
+      "end": 12.9,
+      "text": "Ce qui qu'il a eu les gars, c'est qui qu'il a eu ?"
+    },
+    {
+      "start": 16.5,
+      "end": 17.2,
+      "text": "Ok."
+    },
+    {
+      "start": 21.3,
+      "end": 22.5,
+      "text": "Bravo, il y est."
+    },
+    {
+      "start": 23.9,
+      "end": 26.0,
+      "text": "C'est plus il y est, c'est il laisse."
+    },
+    {
+      "start": 26.4,
+      "end": 29.5,
+      "text": "Bravo à ceux qui l'ont laissé aussi les gars, bravo, bravo."
+    }
+  ]
+}

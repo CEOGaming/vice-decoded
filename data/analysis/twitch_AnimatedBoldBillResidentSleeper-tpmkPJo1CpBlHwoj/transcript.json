@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Chau"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Chau"
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Ok, a ver, déjame hago..."
+    },
+    {
+      "start": 7.0,
+      "end": 9.1,
+      "text": "Mi carrito, valiendo que soy..."
+    },
+    {
+      "start": 9.1,
+      "end": 12.1,
+      "text": "Déjame hago el de los..."
+    },
+    {
+      "start": 12.1,
+      "end": 16.3,
+      "text": "El de los..."
+    },
+    {
+      "start": 23.3,
+      "end": 26.3,
+      "text": "Este es el de Solana"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Ajá"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "¿Qué es esto?"
+    }
+  ]
+}

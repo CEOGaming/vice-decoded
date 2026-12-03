@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 8.5,
+      "text": "C'est bon je pense"
+    },
+    {
+      "start": 10.0,
+      "end": 15.2,
+      "text": "Mais j'ai la police maintenant, ma maison elle brûle"
+    },
+    {
+      "start": 17.2,
+      "end": 21.2,
+      "text": "J'ai la police"
+    },
+    {
+      "start": 24.1,
+      "end": 27.9,
+      "text": "Je reste dans l'eau, on ne trouve pas"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Putain j'ai trois étoiles"
+    }
+  ]
+}

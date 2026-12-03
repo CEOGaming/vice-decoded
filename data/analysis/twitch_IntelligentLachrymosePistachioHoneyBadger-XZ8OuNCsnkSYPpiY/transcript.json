@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Look at all the fish"
+    },
+    {
+      "start": 5.0,
+      "end": 10.2,
+      "text": "Dude, and can I say three?"
+    },
+    {
+      "start": 10.7,
+      "end": 20.8,
+      "text": "Just keep swimming just keep swimming. What do we do if we swim?"
+    },
+    {
+      "start": 21.6,
+      "end": 24.2,
+      "text": "Just keep swimming just keep swimming"
+    },
+    {
+      "start": 25.1,
+      "end": 31.1,
+      "text": "Maybe my"
+    }
+  ]
+}

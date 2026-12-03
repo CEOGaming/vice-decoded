@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Non mais c'est pas possible."
+    },
+    {
+      "start": 2.0,
+      "end": 3.5,
+      "text": "Mais c'est pas possible."
+    },
+    {
+      "start": 3.5,
+      "end": 4.5,
+      "text": "C'est pas possible."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Je refuse d'y croire."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Je refuse d'y croire."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Non non, je refuse d'y croire."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Je refuse d'y croire."
+    }
+  ]
+}

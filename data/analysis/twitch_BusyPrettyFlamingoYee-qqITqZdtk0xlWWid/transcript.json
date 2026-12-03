@@ -1,0 +1,70 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "ne oldu?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "nereye gideceksiniz?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "nereye gideceksiniz?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "tamam, tamam sizi sağ ol"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "amnis"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "amnis"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "amnis"
+    },
+    {
+      "start": 14.0,
+      "end": 18.9,
+      "text": "amnis"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "amnis"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "amnis"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "amnis"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "amnis"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "amnis"
+    }
+  ]
+}

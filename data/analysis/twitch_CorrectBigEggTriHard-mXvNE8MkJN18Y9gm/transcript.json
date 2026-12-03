@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "C'est ma nouvelle moto !"
+    },
+    {
+      "start": 2.0,
+      "end": 7.4,
+      "text": "Aïe aïe aïe aïe aïe !"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Elle marche du feu de dieu !"
+    },
+    {
+      "start": 22.4,
+      "end": 25.4,
+      "text": "Mais c'est vrai que c'est un peu dangereux !"
+    },
+    {
+      "start": 25.4,
+      "end": 29.3,
+      "text": "C'est vrai que..."
+    },
+    {
+      "start": 29.3,
+      "end": 30.3,
+      "text": "Ah faut... faut..."
+    },
+    {
+      "start": 30.3,
+      "end": 32.3,
+      "text": "Ouais faut maîtriser l'engin quoi !"
+    }
+  ]
+}

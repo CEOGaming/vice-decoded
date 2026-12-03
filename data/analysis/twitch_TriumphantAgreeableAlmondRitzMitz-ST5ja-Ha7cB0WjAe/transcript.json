@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "The helicopter needs to go"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "We're going we're going"
+    }
+  ]
+}

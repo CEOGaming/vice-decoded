@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.9,
+      "text": "Hopla ! C'est ma trottinette !"
+    },
+    {
+      "start": 4.1,
+      "end": 6.3,
+      "text": "Ah mais c'est un peu lent par contre."
+    },
+    {
+      "start": 6.7,
+      "end": 8.0,
+      "text": "Apparemment on peut sauter."
+    },
+    {
+      "start": 8.2,
+      "end": 9.5,
+      "text": "Est-ce que je peux cabrer ?"
+    },
+    {
+      "start": 10.8,
+      "end": 12.3,
+      "text": "Je peux pas ? Comment on saute ?"
+    },
+    {
+      "start": 12.8,
+      "end": 13.5,
+      "text": "Ah là !"
+    },
+    {
+      "start": 13.5,
+      "end": 18.1,
+      "text": "Scooter et..."
+    },
+    {
+      "start": 21.6,
+      "end": 22.7,
+      "text": "On peut pas slide ?"
+    },
+    {
+      "start": 25.5,
+      "end": 29.5,
+      "text": "J'ai voulu sauter sur le truc, mais ça marche pas trop."
+    }
+  ]
+}

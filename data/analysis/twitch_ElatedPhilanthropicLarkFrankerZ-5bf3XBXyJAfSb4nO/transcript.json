@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "You got holes in your drawers!"
+    },
+    {
+      "start": 2.0,
+      "end": 7.5,
+      "text": "Ahhhhh! I'm done."
+    }
+  ]
+}

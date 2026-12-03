@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Team, hold up, hold up."
+    },
+    {
+      "start": 3.3,
+      "end": 4.8,
+      "text": "Chat, you ready?"
+    },
+    {
+      "start": 4.8,
+      "end": 14.1,
+      "text": "You're about to win this peak when you have two apples."
+    },
+    {
+      "start": 19.1,
+      "end": 20.3,
+      "text": "Hey, come on."
+    }
+  ]
+}

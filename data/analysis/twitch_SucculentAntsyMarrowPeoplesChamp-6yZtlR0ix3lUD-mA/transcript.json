@@ -1,0 +1,25 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Täädä tuo vielä tuollon."
+    },
+    {
+      "start": 10.3,
+      "end": 16.0,
+      "text": "Mitä?"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Mitä..."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Mitä tapahtuu?"
+    }
+  ]
+}

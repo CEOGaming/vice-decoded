@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "i dziękuję na te dniki"
+    },
+    {
+      "start": 2.2,
+      "end": 11.1,
+      "text": "biednie"
+    },
+    {
+      "start": 11.1,
+      "end": 15.1,
+      "text": "a zrobić mi klipa jak ona sobie je tutaj proszę"
+    },
+    {
+      "start": 15.1,
+      "end": 20.2,
+      "text": "do młodzieńca"
+    }
+  ]
+}

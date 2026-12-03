@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ready"
+    },
+    {
+      "start": 3.4,
+      "end": 33.0,
+      "text": "I'm sorry. Oh my god, I'm in so much trouble"
+    },
+    {
+      "start": 34.5,
+      "end": 39.8,
+      "text": "My mouth again"
+    },
+    {
+      "start": 43.8,
+      "end": 45.8,
+      "text": "We're trying to get a hold of you"
+    },
+    {
+      "start": 48.7,
+      "end": 50.7,
+      "text": "Actually, we're on the way right now"
+    },
+    {
+      "start": 55.0,
+      "end": 57.0,
+      "text": "It's been a long day"
+    }
+  ]
+}

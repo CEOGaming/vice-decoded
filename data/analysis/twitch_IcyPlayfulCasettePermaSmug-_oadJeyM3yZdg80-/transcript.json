@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "Tom Lee's"
+    },
+    {
+      "start": 1.7,
+      "end": 4.6,
+      "text": "Everybody Tom Lee's in a while. You're gonna go Tom Lee's Dar whizzy"
+    },
+    {
+      "start": 5.5,
+      "end": 7.6,
+      "text": "D zoney"
+    },
+    {
+      "start": 7.6,
+      "end": 16.0,
+      "text": "What you guys thinking?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.3,
+      "text": "GRK GRK is playing a 1v1 me"
+    },
+    {
+      "start": 19.3,
+      "end": 22.7,
+      "text": "Tony day"
+    },
+    {
+      "start": 22.7,
+      "end": 25.2,
+      "text": "What's these? Let's do these only let's do these only that's a boy"
+    }
+  ]
+}

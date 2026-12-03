@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Family establishment"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Tell everybody"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Oh"
+    },
+    {
+      "start": 36.4,
+      "end": 38.4,
+      "text": "She doesn't work here"
+    },
+    {
+      "start": 53.2,
+      "end": 57.9,
+      "text": "Excuse me, I need to tell her she's doing good job. All right. Well, okay. Good job"
+    }
+  ]
+}

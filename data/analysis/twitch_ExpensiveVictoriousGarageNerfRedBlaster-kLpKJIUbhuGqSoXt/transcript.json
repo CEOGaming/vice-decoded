@@ -1,0 +1,45 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 6.3,
+      "text": "Sontro"
+    },
+    {
+      "start": 6.3,
+      "end": 11.2,
+      "text": "Mam się rozebrać?"
+    },
+    {
+      "start": 11.2,
+      "end": 17.9,
+      "text": "Napij na niebita"
+    },
+    {
+      "start": 17.9,
+      "end": 22.8,
+      "text": "No nie napij na niebita"
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "Nie napij na niebita"
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "Nie napij na niebita"
+    },
+    {
+      "start": 26.8,
+      "end": 28.8,
+      "text": "Czy on jest..."
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "On jest..."
+    }
+  ]
+}

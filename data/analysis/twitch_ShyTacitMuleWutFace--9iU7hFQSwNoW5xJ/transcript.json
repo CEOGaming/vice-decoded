@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Attends, j'ai besoin de respire, je dois faire quoi ?"
+    },
+    {
+      "start": 4.1,
+      "end": 5.6,
+      "text": "Ok, je dois faire quoi ?"
+    },
+    {
+      "start": 5.6,
+      "end": 6.8,
+      "text": "Je cours ?"
+    },
+    {
+      "start": 7.4,
+      "end": 10.4,
+      "text": "Je vais Jason, je suis pas du tout Jason moi, je cours non ?"
+    },
+    {
+      "start": 10.4,
+      "end": 13.9,
+      "text": "Jason j'en ai rien à faire moi, j'ai chaque impression, chaque impression, chaque impression"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Ah moi mais il est un peu lent, il va mourir Jason"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Jason tempi, il meurt, moirot"
+    },
+    {
+      "start": 22.0,
+      "end": 23.5,
+      "text": "Non, on y retourne, on y retourne"
+    },
+    {
+      "start": 24.0,
+      "end": 27.9,
+      "text": "Ok, ok, je te suis mais de loin"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Je l'ai dit"
+    }
+  ]
+}
