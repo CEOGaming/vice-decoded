@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.4,
+      "text": "Alright guys, we're complying with Rockstar. No more"
+    },
+    {
+      "start": 6.2,
+      "end": 8.4,
+      "text": "No more sexual stuff on the stream"
+    },
+    {
+      "start": 9.5,
+      "end": 12.7,
+      "text": "Okay, normal family-friendly content only"
+    },
+    {
+      "start": 13.6,
+      "end": 17.6,
+      "text": "All right"
+    }
+  ]
+}

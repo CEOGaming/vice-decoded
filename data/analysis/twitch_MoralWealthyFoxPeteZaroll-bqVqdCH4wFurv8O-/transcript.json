@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.3,
+      "end": 10.1,
+      "text": "Oh my god, what is this?"
+    },
+    {
+      "start": 10.1,
+      "end": 17.9,
+      "text": "What the fuck was that man?"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Are you kidding me?"
+    },
+    {
+      "start": 21.9,
+      "end": 27.2,
+      "text": "Jesus fucking..."
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "Oh my god"
+    }
+  ]
+}

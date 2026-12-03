@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Aaaaaaaaaaa"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "BOM PÁ CARALHO"
+    },
+    {
+      "start": 6.4,
+      "end": 20.5,
+      "text": "O não da tempo, é muito rápido"
+    },
+    {
+      "start": 20.5,
+      "end": 29.1,
+      "text": "Vamo aí"
+    }
+  ]
+}

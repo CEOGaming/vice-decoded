@@ -1,0 +1,20 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 28.1,
+      "end": 46.1,
+      "text": "Widzisz ta policja?"
+    },
+    {
+      "start": 46.1,
+      "end": 48.1,
+      "text": "Uwór, tak."
+    },
+    {
+      "start": 48.1,
+      "end": 50.1,
+      "text": "Jedna wywrotka, ile mnie kosztowała."
+    }
+  ]
+}

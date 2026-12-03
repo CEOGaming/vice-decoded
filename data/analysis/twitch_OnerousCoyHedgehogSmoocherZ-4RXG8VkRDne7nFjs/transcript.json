@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Let me hit the car!"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Black!"
+    }
+  ]
+}

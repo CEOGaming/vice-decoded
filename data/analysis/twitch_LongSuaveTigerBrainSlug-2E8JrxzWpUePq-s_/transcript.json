@@ -24,10 +24,15 @@
     {
       "start": 17.2,
       "end": 19.2,
-      "text": "Oh, you like it. Thanks."
+      "text": "Oh, you like it!"
     },
     {
       "start": 19.2,
+      "end": 20.2,
+      "text": "Thanks."
+    },
+    {
+      "start": 20.2,
       "end": 21.2,
       "text": "What are you driving?"
     },
@@ -39,7 +44,7 @@
     {
       "start": 22.2,
       "end": 23.2,
-      "text": "I'll start."
+      "text": "I'll start it."
     },
     {
       "start": 25.2,
@@ -48,36 +53,36 @@
     },
     {
       "start": 26.2,
-      "end": 36.9,
+      "end": 37.9,
       "text": "I think there's something wrong with my game."
     },
     {
-      "start": 36.9,
-      "end": 38.9,
-      "text": "Something wrong with my game."
-    },
-    {
-      "start": 38.9,
+      "start": 39.9,
       "end": 40.9,
-      "text": "Guys, I know how this looks."
+      "text": "I know how this looks."
     },
     {
       "start": 40.9,
-      "end": 42.9,
+      "end": 43.9,
       "text": "I know how this looks because I'm a cat."
     },
     {
-      "start": 42.9,
-      "end": 44.9,
-      "text": "I know it looks bad because I'm a cat."
+      "start": 43.9,
+      "end": 45.9,
+      "text": "I know it looks bad because I'm a cat,"
     },
     {
-      "start": 44.9,
-      "end": 47.9,
-      "text": "But I swear to God, there's some kind of..."
+      "start": 45.9,
+      "end": 46.9,
+      "text": "but I swear to God,"
     },
     {
-      "start": 47.9,
+      "start": 46.9,
+      "end": 48.9,
+      "text": "there's some kind of..."
+    },
+    {
+      "start": 48.9,
       "end": 49.9,
       "text": "It's because of the new update, okay?"
     },
@@ -88,8 +93,13 @@
     },
     {
       "start": 50.9,
+      "end": 51.9,
+      "text": "I have to turn on ACR."
+    },
+    {
+      "start": 51.9,
       "end": 52.9,
-      "text": "I have to turn on ACR. Turn off ACR."
+      "text": "Turn off ACR."
     },
     {
       "start": 52.9,

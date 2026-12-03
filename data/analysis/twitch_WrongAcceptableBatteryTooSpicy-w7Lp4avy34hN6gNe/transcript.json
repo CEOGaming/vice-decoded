@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Can you congratulate my friends Eric and Ellie on their baby?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Congratulations to Eric and Ellie on your baby."
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "I wish I had the 50 don't know. Oh my goodness. What is going on? What the fuck?"
+    }
+  ]
+}

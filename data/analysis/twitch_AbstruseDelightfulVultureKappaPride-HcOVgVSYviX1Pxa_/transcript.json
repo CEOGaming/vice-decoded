@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.5,
+      "text": "I'm fucking carved out interstate, man."
+    },
+    {
+      "start": 4.9,
+      "end": 8.0,
+      "text": "Thank God, yeah, they got me on this one."
+    },
+    {
+      "start": 18.4,
+      "end": 19.8,
+      "text": "All right, don't hit a tree."
+    }
+  ]
+}

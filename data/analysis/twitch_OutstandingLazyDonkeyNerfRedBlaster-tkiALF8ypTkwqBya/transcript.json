@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I never used a webcam, let me hide it"
+    },
+    {
+      "start": 4.1,
+      "end": 13.5,
+      "text": "I'm about to go and rob people, what are you talking about?"
+    },
+    {
+      "start": 16.8,
+      "end": 20.7,
+      "text": "All right, I have eyes, okay, and my hair is still wet"
+    },
+    {
+      "start": 21.4,
+      "end": 26.5,
+      "text": "Should I change my part cuz you don't like it?"
+    },
+    {
+      "start": 27.1,
+      "end": 34.9,
+      "text": "What should I do? I'll do it live right now. How should I part my hair guys?"
+    },
+    {
+      "start": 35.6,
+      "end": 52.2,
+      "text": "Look how long my hair is though. I didn't put this on"
+    }
+  ]
+}

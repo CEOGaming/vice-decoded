@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "Wouah c'est de bite, ho ho ho ho ! Bah elle est immense !"
+    },
+    {
+      "start": 10.0,
+      "end": 18.0,
+      "text": "Bah elle est énorme ! Oh mon pote, je veux dire, oh la bite de ouf !"
+    },
+    {
+      "start": 18.0,
+      "end": 24.0,
+      "text": "Bon la mienne elle n'est pas comme ça ! Je vous le dis elle est énorme !"
+    },
+    {
+      "start": 24.0,
+      "end": 31.0,
+      "text": "Elle est très grande ! C'est la mienne ! Oh il est cher lui !"
+    },
+    {
+      "start": 31.0,
+      "end": 35.6,
+      "text": "Oh c'est sûr, c'est pas une bite de sens hein !"
+    },
+    {
+      "start": 35.6,
+      "end": 39.6,
+      "text": "Ça vous a plu les filles ? T'es content ? T'as mis ça là, il est là comme elle est belle !"
+    },
+    {
+      "start": 39.6,
+      "end": 45.6,
+      "text": "Incroyable ! Incroyable ! Ah bite de ouf !"
+    }
+  ]
+}

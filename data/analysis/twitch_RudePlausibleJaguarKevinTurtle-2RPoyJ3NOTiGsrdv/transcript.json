@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.7,
+      "text": "8, 4, 3, 2, 1..."
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Un believable. Un believable."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Un believable. No, no, no, no, no."
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "No, no, no, no, no. Bote unico, amigo."
+    },
+    {
+      "start": 14.7,
+      "end": 24.0,
+      "text": "Ni honor, ni pija."
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "¡Vení, vení, vení! Sí, sí, sí, sí, sí, sí."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "¡Corre, corre! ¡Cade puta!"
+    },
+    {
+      "start": 28.0,
+      "end": 37.7,
+      "text": "¡Qué tanto, amigo!"
+    },
+    {
+      "start": 37.7,
+      "end": 39.7,
+      "text": "Me rompió toda la..."
+    }
+  ]
+}

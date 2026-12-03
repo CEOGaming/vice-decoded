@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "como que no?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "ah bueno eso es verdad"
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "no lo puedo abrir de verdad"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "apoco ya"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "ah si me baño yo ya chat"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "que guapa"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "espérate espérate déjate digo algo bonito"
+    }
+  ]
+}

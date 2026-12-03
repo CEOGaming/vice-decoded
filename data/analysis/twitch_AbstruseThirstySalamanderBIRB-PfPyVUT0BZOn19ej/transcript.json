@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Sure. Yeah. Okay."
+    },
+    {
+      "start": 2.0,
+      "end": 13.4,
+      "text": "This guy's fucking voice has become such a problem for me."
+    },
+    {
+      "start": 13.4,
+      "end": 20.4,
+      "text": "That's on me."
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Whatever!"
+    }
+  ]
+}

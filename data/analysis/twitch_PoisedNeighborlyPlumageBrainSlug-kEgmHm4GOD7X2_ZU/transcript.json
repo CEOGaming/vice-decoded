@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 6.5,
+      "text": "Do I have the right to remain silent in front of officer?"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Just shut up and cry."
+    },
+    {
+      "start": 8.5,
+      "end": 11.1,
+      "text": "Yay, I'm all in us."
+    }
+  ]
+}

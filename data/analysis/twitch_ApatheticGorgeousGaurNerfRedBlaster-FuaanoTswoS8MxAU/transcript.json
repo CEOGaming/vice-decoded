@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.6,
+      "text": "I mean to be fair this car was good like anyways"
+    },
+    {
+      "start": 6.6,
+      "end": 11.7,
+      "text": "How we didn't die right there not good or it's not I don't understand"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "No, I can't I can't move"
+    },
+    {
+      "start": 15.0,
+      "end": 20.3,
+      "text": "Are we dead now?"
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "Sorry, I didn't have my hand on the"
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "On the analog"
+    }
+  ]
+}

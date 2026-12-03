@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "He's got a nurse"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "What?"
+    },
+    {
+      "start": 16.2,
+      "end": 25.6,
+      "text": "Whoa, whoa, what just happened?"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "What just happened?"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 18.5,
+      "end": 19.9,
+      "text": "No, I didn't do that!"
+    },
+    {
+      "start": 19.9,
+      "end": 21.1,
+      "text": "I did not do that!"
+    },
+    {
+      "start": 21.1,
+      "end": 23.5,
+      "text": "I did not do that at all!"
+    },
+    {
+      "start": 23.5,
+      "end": 26.5,
+      "text": "I repeat, a pending wheel spin. Over."
+    },
+    {
+      "start": 26.5,
+      "end": 29.5,
+      "text": "I did not! I swear to God I didn't do that!"
+    }
+  ]
+}

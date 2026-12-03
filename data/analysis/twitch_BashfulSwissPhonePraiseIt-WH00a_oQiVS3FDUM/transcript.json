@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.6,
+      "end": 10.6,
+      "text": "Who ain't beat it yet?"
+    },
+    {
+      "start": 10.6,
+      "end": 23.9,
+      "text": "Like what streamer still ain't beat it?"
+    },
+    {
+      "start": 23.9,
+      "end": 28.1,
+      "text": "Rage? Chris?"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "And what chapter they on?"
+    }
+  ]
+}

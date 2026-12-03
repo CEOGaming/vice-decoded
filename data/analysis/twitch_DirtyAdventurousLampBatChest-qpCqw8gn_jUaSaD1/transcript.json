@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Estaré y yo lo quito, ¿eh?"
+    },
+    {
+      "start": 5.2,
+      "end": 7.3,
+      "text": "No me voy a poner el casco porque tengo mucha daura."
+    },
+    {
+      "start": 32.8,
+      "end": 34.3,
+      "text": "¿Cómo que me debo que anticipar un poquito?"
+    },
+    {
+      "start": 36.8,
+      "end": 39.8,
+      "text": "No sabes si esta chica no te va a gustar o si piensas que eres raro."
+    },
+    {
+      "start": 39.8,
+      "end": 40.8,
+      "text": "Cuidado."
+    },
+    {
+      "start": 40.8,
+      "end": 41.8,
+      "text": "¡Esta chica!"
+    },
+    {
+      "start": 41.8,
+      "end": 43.3,
+      "text": "¡Estoy mirando! ¡Claro!"
+    },
+    {
+      "start": 43.3,
+      "end": 44.8,
+      "text": "¡Esta chica debería ser feliz!"
+    },
+    {
+      "start": 44.8,
+      "end": 45.8,
+      "text": "¡Muchas gracias!"
+    }
+  ]
+}

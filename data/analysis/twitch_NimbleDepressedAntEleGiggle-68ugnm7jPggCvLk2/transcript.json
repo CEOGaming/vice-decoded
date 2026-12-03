@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "text": "We're out here."
+    },
+    {
+      "start": 1.5,
+      "end": 6.8,
+      "text": "Oh, I could get tired."
+    },
+    {
+      "start": 6.8,
+      "end": 11.4,
+      "text": "Oh, good."
+    },
+    {
+      "start": 11.4,
+      "end": 13.0,
+      "text": "Why is there a red dot?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Why was there a red dot?"
+    },
+    {
+      "start": 15.0,
+      "end": 15.8,
+      "text": "Why is..."
+    },
+    {
+      "start": 29.4,
+      "end": 31.3,
+      "text": "Hurt people."
+    },
+    {
+      "start": 31.3,
+      "end": 33.3,
+      "text": "They don't do that."
+    },
+    {
+      "start": 33.3,
+      "end": 35.7,
+      "text": "They don't, they never harm humans."
+    },
+    {
+      "start": 35.7,
+      "end": 53.1,
+      "text": "They wouldn't harm you in GTA 6."
+    },
+    {
+      "start": 53.1,
+      "end": 54.9,
+      "text": "He pulled off my flop."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "What are you doing up there?"
+    },
+    {
+      "start": 2.2,
+      "end": 27.3,
+      "text": "Whoa!"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Well..."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Não tem um!"
+    },
+    {
+      "start": 0.8,
+      "end": 6.7,
+      "text": "Ok, eu espero que você tenha gostado!"
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "Espero que você tenha gostado!"
+    }
+  ]
+}

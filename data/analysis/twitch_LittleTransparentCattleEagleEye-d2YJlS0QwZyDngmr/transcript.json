@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "I'm with me?"
+    },
+    {
+      "start": 0.9,
+      "end": 17.8,
+      "text": "Oh, that's it."
+    },
+    {
+      "start": 17.8,
+      "end": 18.3,
+      "text": "Got one."
+    },
+    {
+      "start": 18.3,
+      "end": 19.3,
+      "text": "I can see, I can see."
+    },
+    {
+      "start": 19.3,
+      "end": 19.8,
+      "text": "I'm all blue."
+    },
+    {
+      "start": 19.8,
+      "end": 20.3,
+      "text": "That is shit."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Só acho que eu fiz muito levantamento de terra, mano."
+    },
+    {
+      "start": 8.2,
+      "end": 12.4,
+      "text": "Você pode segurar pra outra nada entre personagens."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "Posso? Vamos saber."
+    },
+    {
+      "start": 24.3,
+      "end": 25.3,
+      "text": "Eu vou rushar, J."
+    },
+    {
+      "start": 25.3,
+      "end": 26.3,
+      "text": "Hello, pai."
+    },
+    {
+      "start": 28.3,
+      "end": 29.3,
+      "text": "Não tem cura aqui."
+    },
+    {
+      "start": 29.3,
+      "end": 30.3,
+      "text": "Calma, eu tô full."
+    },
+    {
+      "start": 30.3,
+      "end": 31.3,
+      "text": "Foda-se."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Oh"
+    },
+    {
+      "start": 4.2,
+      "end": 6.8,
+      "text": "You sure that's all the money in the bag. I didn't check"
+    },
+    {
+      "start": 7.1,
+      "end": 12.4,
+      "text": "I checked on the street, man. You crazy wait till we get back in the car. Oh"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "So it was it was that easy"
+    },
+    {
+      "start": 15.7,
+      "end": 21.1,
+      "text": "Funny, but the what I'm saying. What if this isn't over in shit? I don't know if we go back"
+    },
+    {
+      "start": 21.1,
+      "end": 29.9,
+      "text": "Oh, yeah, the other option was all"
+    }
+  ]
+}

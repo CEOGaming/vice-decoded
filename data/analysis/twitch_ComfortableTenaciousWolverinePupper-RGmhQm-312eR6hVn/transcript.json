@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "O que é isso?"
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Propesto?"
+    },
+    {
+      "start": 16.5,
+      "end": 17.5,
+      "text": "Propesto?"
+    },
+    {
+      "start": 21.4,
+      "end": 26.1,
+      "text": "Porra, salve o urso!"
+    },
+    {
+      "start": 27.4,
+      "end": 29.5,
+      "text": "Vai tomar no curto do mundo!"
+    },
+    {
+      "start": 32.8,
+      "end": 34.0,
+      "text": "Sabeu, seu talho!"
+    },
+    {
+      "start": 35.2,
+      "end": 36.2,
+      "text": "Sabeu, seu merda!"
+    },
+    {
+      "start": 37.6,
+      "end": 40.1,
+      "text": "Ah, eu queria abrir o urso, né?"
+    }
+  ]
+}

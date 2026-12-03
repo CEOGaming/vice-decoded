@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I think you've got Fanta's look, Fanta's heroes."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "That's cute."
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "But, yeah, you're buying it, Frank."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "How do I put it all in like a brown bag and bring it home?"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "There you go."
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Bring it home."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "So, how's Lucy gonna eat?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Or is that just..."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "I'll wait for that in the UFG town, I'll bring anything."
+    }
+  ]
+}

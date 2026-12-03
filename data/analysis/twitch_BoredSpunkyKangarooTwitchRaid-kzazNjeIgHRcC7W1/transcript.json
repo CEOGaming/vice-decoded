@@ -1,0 +1,20 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 5.1,
+      "text": "Nie wierzę w co robię do tego Furasa."
+    },
+    {
+      "start": 5.1,
+      "end": 42.7,
+      "text": "Popa, kurwa jest źle."
+    },
+    {
+      "start": 42.7,
+      "end": 48.3,
+      "text": "Ej, nie widziałem, że to jest taki neregalny, serio."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 12.4,
+      "text": "Yeah, you are lucky nine times out of ten fucked"
+    },
+    {
+      "start": 13.0,
+      "end": 17.5,
+      "text": "So what's up with this phone call relax? I am the one who is making the phone"
+    },
+    {
+      "start": 21.0,
+      "end": 23.4,
+      "text": "Let's see how Jason is doing first"
+    },
+    {
+      "start": 26.5,
+      "end": 28.9,
+      "text": "What is this security camera?"
+    }
+  ]
+}

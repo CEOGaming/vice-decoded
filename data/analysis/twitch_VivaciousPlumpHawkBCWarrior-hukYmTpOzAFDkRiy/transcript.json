@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Mano, vai sobrar um pra contar a história, velho."
+    },
+    {
+      "start": 6.7,
+      "end": 9.4,
+      "text": "Irmão, todo mundo quer pra eu deixar vivo nesse jogo, eu já deixei."
+    },
+    {
+      "start": 9.4,
+      "end": 10.6,
+      "text": "Agora eu vou matar todo mundo, velho."
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "Tancê, velho. Só passar a perna em mim, velho."
+    },
+    {
+      "start": 14.9,
+      "end": 16.4,
+      "text": "Agora é bala em todo mundo, velho."
+    }
+  ]
+}

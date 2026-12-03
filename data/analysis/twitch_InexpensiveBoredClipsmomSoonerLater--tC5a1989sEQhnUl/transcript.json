@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 3.7,
+      "text": "doing tricks at the polls."
+    },
+    {
+      "start": 3.7,
+      "end": 9.6,
+      "text": "Hey!"
+    },
+    {
+      "start": 9.6,
+      "end": 10.4,
+      "text": "Come on!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "I don't think you don't get split."
+    },
+    {
+      "start": 12.4,
+      "end": 25.5,
+      "text": "5-3-3-0-5!"
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "5-3-3-0-5!"
+    }
+  ]
+}
