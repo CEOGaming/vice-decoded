@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.8,
+      "end": 23.5,
+      "text": "Nein, also kommt ihm auf so eine dumme Idee, Mann!"
+    },
+    {
+      "start": 23.5,
+      "end": 31.1,
+      "text": "Gigi, das war's. Das ist die Couchstelle, das ist die Couch."
+    },
+    {
+      "start": 31.1,
+      "end": 33.1,
+      "text": "Das ist die Couch."
+    },
+    {
+      "start": 33.1,
+      "end": 43.9,
+      "text": "Denkt ihr, sie wird jetzt allein in Urlaub? Was?"
+    },
+    {
+      "start": 43.9,
+      "end": 45.9,
+      "text": "Ich hab meine Plätzchen vergessen."
+    },
+    {
+      "start": 45.9,
+      "end": 46.9,
+      "text": "Und meine Plätzchen."
+    },
+    {
+      "start": 46.9,
+      "end": 48.9,
+      "text": "Aber du bist jetzt nicht sauer, oder?"
+    },
+    {
+      "start": 48.9,
+      "end": 50.9,
+      "text": "Das sind meine Plätzchen! Die hast du mir geschenkt!"
+    },
+    {
+      "start": 50.9,
+      "end": 53.9,
+      "text": "Nein, ich hab's mir anders überlegt."
+    }
+  ]
+}

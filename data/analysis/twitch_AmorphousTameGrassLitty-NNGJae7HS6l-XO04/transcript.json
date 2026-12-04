@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Ich weiß nicht, ich bin nicht der Einste, der so beschissen fährt hier."
+    },
+    {
+      "start": 3.0,
+      "end": 6.6,
+      "text": "Uh oh."
+    },
+    {
+      "start": 6.6,
+      "end": 9.6,
+      "text": "Uh oh."
+    },
+    {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Uh oh."
+    },
+    {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Uh oh."
+    },
+    {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "Ah, du Scheiße!"
+    },
+    {
+      "start": 12.6,
+      "end": 13.6,
+      "text": "Ah!"
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Geister Fahrer!"
+    },
+    {
+      "start": 14.6,
+      "end": 17.2,
+      "text": "Aber ich habe dich genannt."
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "Ich hoffe..."
+    }
+  ]
+}

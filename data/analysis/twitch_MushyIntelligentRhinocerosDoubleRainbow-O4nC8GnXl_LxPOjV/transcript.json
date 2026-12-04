@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Ach du Scheiße!"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Brückenkorabse!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Boah, guck mal, 360!"
+    },
+    {
+      "start": 8.5,
+      "end": 9.5,
+      "text": "Wuuuuh!"
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "text": "Den habt ihr gesehen?"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Das war Steilchange, alter!"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Aber ganz gut!"
+    }
+  ]
+}

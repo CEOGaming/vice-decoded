@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.9,
+      "text": "Ich habe es auch immer noch nicht geschafft, Alter, eins gegen eins, äh, oh Scheiße."
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Reichter!"
+    },
+    {
+      "start": 5.9,
+      "end": 6.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Was ist das noch, Alter?"
+    },
+    {
+      "start": 8.9,
+      "end": 11.9,
+      "text": "Wo ist das Moppen jetzt kleben geblieben?"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Und wo ist Jason?"
+    }
+  ]
+}

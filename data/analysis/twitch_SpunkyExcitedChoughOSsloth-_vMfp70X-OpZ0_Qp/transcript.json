@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "Oh my god"
+    },
+    {
+      "start": 7.1,
+      "end": 11.0,
+      "text": "Not the Russian with the Mexican accent"
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "She's still following me"
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "She followed me for a long time"
+    }
+  ]
+}
