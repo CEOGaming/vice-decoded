@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.6,
+      "end": 13.5,
+      "text": "Wieder nicht so."
+    },
+    {
+      "start": 13.5,
+      "end": 16.9,
+      "text": "Hä? Hä?"
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "Was macht Cracky denn da?"
+    },
+    {
+      "start": 18.9,
+      "end": 23.2,
+      "text": "Hey!"
+    },
+    {
+      "start": 23.2,
+      "end": 28.7,
+      "text": "Nein!"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "Wegen dem Fahrrad?"
+    },
+    {
+      "start": 30.7,
+      "end": 51.4,
+      "text": "Gut, dann machen wir es so."
+    },
+    {
+      "start": 51.4,
+      "end": 53.4,
+      "text": "Deine Kollegen, über den Aufgewandlinger!"
+    },
+    {
+      "start": 53.4,
+      "end": 55.4,
+      "text": "Was ist das denn?"
+    }
+  ]
+}

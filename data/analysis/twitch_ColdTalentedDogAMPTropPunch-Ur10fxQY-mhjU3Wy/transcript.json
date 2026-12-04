@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 6.3,
+      "text": "Oh fuck. What the heck is this? Is it some sort of a shit?"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "What?"
+    },
+    {
+      "start": 12.3,
+      "end": 17.3,
+      "text": "Oh gosh. What the fuck just happened here?"
+    },
+    {
+      "start": 18.3,
+      "end": 24.3,
+      "text": "No, no, we should put this on in a helicopter, helicopter. The way how I was flying in this car."
+    },
+    {
+      "start": 24.3,
+      "end": 27.3,
+      "text": "Okay, now I need to get another one. Oh, you know what?"
+    },
+    {
+      "start": 27.3,
+      "end": 30.3,
+      "text": "Actually, I'm going to play it nicely with me."
+    }
+  ]
+}

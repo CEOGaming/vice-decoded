@@ -1,0 +1,23 @@
+{
+  "id": "twitch_AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/dinicetea/clip/AmericanRelievedSalsifyTakeNRG-hOoP6C6nmdkd9Zhj",
+  "title": "баг от первого лица",
+  "creator": "DinIceTea",
+  "creator_login": "dinicetea",
+  "creator_url": "https://twitch.tv/DinIceTea",
+  "views": 575,
+  "duration": 60,
+  "language": "ru",
+  "created_at": "2026-12-03T22:10:42Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b3723bde-5fd8-465f-8305-1263d658bc7e/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 18.49,
+  "facecam": [
+    0.022,
+    0.4071,
+    0.1824,
+    0.2861
+  ]
+}
