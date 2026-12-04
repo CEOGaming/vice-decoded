@@ -20,7 +20,7 @@
     {
       "original": true,
       "start": 0.0,
-      "end": 22.0,
+      "end": 19.0,
       "focus": 0.5,
       "subs": [
         [
@@ -31,7 +31,7 @@
         ],
         [
           13,
-          22,
+          19.0,
           "Ich hatte schon X gedrückt, er hat den Fallschirm gezogen!",
           "STORYMODEBAE"
         ]
