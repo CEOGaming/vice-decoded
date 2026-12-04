@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 5.6,
+      "text": "Oh, das könnte eng werden mit der Ausfahrt jetzt."
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Obwohl, warte, warte, Cinema."
+    },
+    {
+      "start": 7.6,
+      "end": 14.4,
+      "text": "Wait!"
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "Oha!"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Der war komplett ins Sehen!"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Warte mal, der war krass!"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Das war die dreifache Rolle, habt ihr die gesehen?"
+    },
+    {
+      "start": 22.4,
+      "end": 23.4,
+      "text": "Oha!"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "Bro, what the fuck?"
+    }
+  ]
+}

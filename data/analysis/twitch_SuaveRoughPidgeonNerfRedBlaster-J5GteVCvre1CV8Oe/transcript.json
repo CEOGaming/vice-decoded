@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Non ! J'ai raté ! Non ! Je voulais... Non !"
+    },
+    {
+      "start": 6.3,
+      "end": 9.3,
+      "text": "Je voulais... Non ! Je voulais pas meursage !"
+    },
+    {
+      "start": 9.3,
+      "end": 12.3,
+      "text": "Je voulais... Je voulais faire un spire ! Non !"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Je voulais faire un spire !"
+    },
+    {
+      "start": 14.3,
+      "end": 17.3,
+      "text": "Je voulais faire un spire ! Je jure !"
+    },
+    {
+      "start": 17.3,
+      "end": 20.3,
+      "text": "Je jure ! Je voulais faire un spire !"
+    },
+    {
+      "start": 20.3,
+      "end": 28.1,
+      "text": "Mais quelle connerie ! J'ai pas appuyé sur L2 avant de faire R2 !"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Je voulais faire un putain de spire pour ce qu'elle avait fait !"
+    },
+    {
+      "start": 30.1,
+      "end": 32.1,
+      "text": "Il lui dit que madame, c'est pas bien !"
+    }
+  ]
+}

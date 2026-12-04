@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Quién es más rojo? Anujo, ¿y usted?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Y yo, el Anú, no te creas tuve tanto, ¿eh?"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Yo creo."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Por la impresión que me da, yo..."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Ich hab nicht drüber nachgedacht."
+    },
+    {
+      "start": 3.9,
+      "end": 18.9,
+      "text": "Das ist wie das alte F4 von Konsole."
+    },
+    {
+      "start": 18.9,
+      "end": 25.9,
+      "text": "I guess."
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "Alles für TikTok, Jet. Alles für TikTok."
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Nein, es ist nicht gestellt."
+    }
+  ]
+}

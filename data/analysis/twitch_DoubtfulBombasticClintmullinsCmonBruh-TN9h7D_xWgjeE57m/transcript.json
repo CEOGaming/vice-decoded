@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We keep buying Lycius clothes"
+    },
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "We're not buying"
+    },
+    {
+      "start": 6.1,
+      "end": 13.1,
+      "text": "How does this top make me look so fat I don't remember if it's like a horizontal stripes or vertical stripes"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "They make you look fat. Whatever this is"
+    },
+    {
+      "start": 17.3,
+      "end": 23.3,
+      "text": "Never wear sploosh if you don't want to look overweight. Holy moly. I kind of have to buy it"
+    }
+  ]
+}

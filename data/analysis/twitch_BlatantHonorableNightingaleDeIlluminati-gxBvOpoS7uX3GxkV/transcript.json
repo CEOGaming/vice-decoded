@@ -1,0 +1,30 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Herkesin suyu yabancı."
+    },
+    {
+      "start": 46.8,
+      "end": 47.8,
+      "text": "Hala Lua."
+    },
+    {
+      "start": 53.3,
+      "end": 54.8,
+      "text": "Tere tere tere."
+    },
+    {
+      "start": 55.3,
+      "end": 56.7,
+      "text": "Tere tere."
+    },
+    {
+      "start": 56.7,
+      "end": 57.2,
+      "text": "Fert..."
+    }
+  ]
+}

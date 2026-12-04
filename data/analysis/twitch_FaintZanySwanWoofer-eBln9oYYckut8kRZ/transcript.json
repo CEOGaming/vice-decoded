@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "¿Dónde estará la alarma? ¿Dónde estará la alarma?"
+    },
+    {
+      "start": 13.1,
+      "end": 26.1,
+      "text": "Oye, pero ¿por qué no puedo robar nada de aquí? A ver."
+    },
+    {
+      "start": 26.1,
+      "end": 36.6,
+      "text": "Porque no había alarma, ¿cierto?"
+    },
+    {
+      "start": 36.6,
+      "end": 43.7,
+      "text": "No mames, no le digo el que pendejo."
+    },
+    {
+      "start": 45.7,
+      "end": 47.7,
+      "text": "¿Dónde está la f***** alarma? No la encuentro."
+    }
+  ]
+}

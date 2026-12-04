@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Mais c'est une sculpture ?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Oh putain j'ai eu peur du Medus !"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Pardon, excusez-moi."
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Salut Cindy, ça va ?"
+    },
+    {
+      "start": 9.3,
+      "end": 17.3,
+      "text": "Medus de dé..."
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "C'est vrai qu'il a fri un peu là."
+    }
+  ]
+}

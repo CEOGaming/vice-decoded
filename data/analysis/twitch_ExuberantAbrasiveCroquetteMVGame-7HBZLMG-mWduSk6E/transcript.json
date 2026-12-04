@@ -1,0 +1,55 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Vou marcar a controlar a gente"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Carreia um formato novo"
+    },
+    {
+      "start": 12.0,
+      "end": 16.2,
+      "text": "Ai, com cará queries"
+    },
+    {
+      "start": 30.9,
+      "end": 32.4,
+      "text": "O gajo está ali meio..."
+    },
+    {
+      "start": 32.4,
+      "end": 34.4,
+      "text": "A senhora? Ai, a senhora, desculpa, senhora"
+    },
+    {
+      "start": 36.9,
+      "end": 40.2,
+      "text": "Ai, com car... Será?"
+    },
+    {
+      "start": 40.2,
+      "end": 43.7,
+      "text": "Olha lá o carro, o carro veio dali pra aqui"
+    },
+    {
+      "start": 44.2,
+      "end": 45.7,
+      "text": "Toda maçadinho"
+    },
+    {
+      "start": 46.2,
+      "end": 48.2,
+      "text": "Com uma curva nova"
+    },
+    {
+      "start": 50.7,
+      "end": 51.7,
+      "text": "Será que dá?"
+    }
+  ]
+}

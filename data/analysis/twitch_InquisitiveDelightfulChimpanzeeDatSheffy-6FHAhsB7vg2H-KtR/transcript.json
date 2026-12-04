@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "I almost died myself."
+    },
+    {
+      "start": 5.5,
+      "end": 9.1,
+      "text": "Jason?"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Jason?"
+    }
+  ]
+}

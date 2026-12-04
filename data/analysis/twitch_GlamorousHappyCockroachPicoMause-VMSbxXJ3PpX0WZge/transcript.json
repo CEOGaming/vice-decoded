@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 8.0,
+      "text": "Alles für stiller. Was heißt denn Scold?"
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "Ich bin hier schon wieder angst."
+    },
+    {
+      "start": 11.0,
+      "end": 16.4,
+      "text": "Cool. Fokus-Buffed. Sehr witzig."
+    },
+    {
+      "start": 16.4,
+      "end": 20.4,
+      "text": "Ich probier mal. Ich weiß nicht, was Scold heißt."
+    },
+    {
+      "start": 20.4,
+      "end": 23.4,
+      "text": "Siehst du? Schuldigung, Kätzchen."
+    },
+    {
+      "start": 23.4,
+      "end": 27.4,
+      "text": "Oh, what a good kitty."
+    },
+    {
+      "start": 27.4,
+      "end": 33.8,
+      "text": "Hatschi."
+    }
+  ]
+}

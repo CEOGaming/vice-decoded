@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "No, we're gonna have to swim."
+    },
+    {
+      "start": 0.9,
+      "end": 1.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 1.7,
+      "end": 2.6,
+      "text": "Ah!"
+    },
+    {
+      "start": 2.6,
+      "end": 5.0,
+      "text": "Ah!"
+    },
+    {
+      "start": 5.0,
+      "end": 5.8,
+      "text": "Ah!"
+    },
+    {
+      "start": 5.8,
+      "end": 6.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 6.7,
+      "end": 7.5,
+      "text": "Ah!"
+    },
+    {
+      "start": 7.5,
+      "end": 8.4,
+      "text": "Ah!"
+    }
+  ]
+}

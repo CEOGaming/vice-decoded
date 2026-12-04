@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "Ooh, let's do it."
+    },
+    {
+      "start": 2.7,
+      "end": 3.5,
+      "text": "All right."
+    },
+    {
+      "start": 3.5,
+      "end": 7.4,
+      "text": "Chill out, please."
+    },
+    {
+      "start": 7.4,
+      "end": 12.5,
+      "text": "I didn't see it."
+    },
+    {
+      "start": 12.5,
+      "end": 13.4,
+      "text": "I didn't see it."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "I just heard it."
+    }
+  ]
+}

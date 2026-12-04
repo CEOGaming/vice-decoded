@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Wo ist Lucia eigentlich?"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Ist das okay, dass ihr nicht da ist?"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Der blillt."
+    },
+    {
+      "start": 19.7,
+      "end": 22.7,
+      "text": "Kamera, blillt!"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Nein, er ist über mich gefahren."
+    }
+  ]
+}

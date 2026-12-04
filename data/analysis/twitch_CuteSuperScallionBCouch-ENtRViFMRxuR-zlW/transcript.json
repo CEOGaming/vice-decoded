@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Okay, okay, I'll think of a different approach"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Okay"
+    },
+    {
+      "start": 25.0,
+      "end": 30.8,
+      "text": "That was a different approach instead of just driving up casually"
+    },
+    {
+      "start": 34.1,
+      "end": 36.1,
+      "text": "Oh shit"
+    },
+    {
+      "start": 36.5,
+      "end": 38.5,
+      "text": "I was wondering why the gate exploded"
+    },
+    {
+      "start": 39.9,
+      "end": 42.1,
+      "text": "Okay, maybe a different airport"
+    }
+  ]
+}

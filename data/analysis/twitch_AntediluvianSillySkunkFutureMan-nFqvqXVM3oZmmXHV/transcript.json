@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.4,
+      "text": "I'm done. I'm done. I'm done. Get out the fucking car right now. Get the fuck out of the car right now."
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "GET OUT!"
+    }
+  ]
+}

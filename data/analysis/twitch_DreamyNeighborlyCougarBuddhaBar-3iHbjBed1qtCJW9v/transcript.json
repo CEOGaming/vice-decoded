@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh my god"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'm stinging the splitter"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "What just happened?"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "I was just eating"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "But crocodile"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "I didn't think I can die"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "in something like that"
+    }
+  ]
+}

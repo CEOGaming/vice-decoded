@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "I'm leaving the bike there. We've got it. Come on. Come on. Come on."
+    },
+    {
+      "start": 4.5,
+      "end": 12.7,
+      "text": "Go. Go. Go. Register. Go. We're out. We're out. We're out."
+    },
+    {
+      "start": 16.1,
+      "end": 20.0,
+      "text": "Where's Moses at? Where's Moses? There."
+    },
+    {
+      "start": 23.5,
+      "end": 27.8,
+      "text": "We've got the car, dudes. What do you mean you forgot the bumper?"
+    },
+    {
+      "start": 30.6,
+      "end": 33.0,
+      "text": "The car is the car, right? You just fix it."
+    },
+    {
+      "start": 34.8,
+      "end": 43.8,
+      "text": "Let's go. Does it have nos? Oh my God, what have I done?"
+    },
+    {
+      "start": 43.8,
+      "end": 49.6,
+      "text": "What am I doing? I just ran over a pedestrian."
+    },
+    {
+      "start": 49.6,
+      "end": 53.9,
+      "text": "I'm having a lot of this. I'm having a nightmare."
+    }
+  ]
+}

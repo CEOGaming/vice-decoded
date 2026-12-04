@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.5,
+      "text": "Ach, da gab es auch Flugzeuge."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Da sind auch wieder Container."
+    },
+    {
+      "start": 11.0,
+      "end": 12.5,
+      "text": "Doppeldreieck."
+    }
+  ]
+}

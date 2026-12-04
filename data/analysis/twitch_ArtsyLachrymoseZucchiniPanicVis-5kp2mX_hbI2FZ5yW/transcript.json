@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Bring the weapon. Where is this?"
+    },
+    {
+      "start": 5.6,
+      "end": 10.6,
+      "text": "Bring the weapon!"
+    },
+    {
+      "start": 13.0,
+      "end": 15.4,
+      "text": "Do I even have my weapon? Is the question..."
+    }
+  ]
+}

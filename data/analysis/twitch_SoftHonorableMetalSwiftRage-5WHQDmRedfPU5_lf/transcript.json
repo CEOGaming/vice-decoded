@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.0,
+      "text": "Soll ich euch auch zeigen, wo ihr das geile Fahrzeug herbekommt?"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Das geht ganz einfach."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Ich bin schon da näher."
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "Hier muss schon Geld bis Zeichen sein, wenn mir was jetzt schon Geld."
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "text": "Und hier gibt es den Wagen, den ich gerade habe."
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "Also genau hier."
+    }
+  ]
+}

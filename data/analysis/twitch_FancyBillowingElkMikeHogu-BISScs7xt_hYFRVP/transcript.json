@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Is Jason ready?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Fuck these hoes."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Fuck these hoes."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Fuck these hoes."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Fuck these hoes."
+    }
+  ]
+}

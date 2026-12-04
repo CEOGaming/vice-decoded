@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Que se joda. Lo siento, no me gusta ver coches guapos."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "Seguro que quieres pelear tú, lipolla."
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "Me estas retando, tu machango."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Lipolla."
+    }
+  ]
+}

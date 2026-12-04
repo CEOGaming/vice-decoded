@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 15.2,
+      "text": "this bike is so slippy dead man nailed it it's fine boys it's fine it's fine"
+    },
+    {
+      "start": 15.2,
+      "end": 22.4,
+      "text": "we're good good they'll never know they'll never know man they'll never"
+    },
+    {
+      "start": 22.4,
+      "end": 34.2,
+      "text": "know it's right boys it's it we're fine I'm maybe maybe bike is in the play"
+    },
+    {
+      "start": 34.2,
+      "end": 41.4,
+      "text": "maybe the bike is in the play shut up chat"
+    }
+  ]
+}

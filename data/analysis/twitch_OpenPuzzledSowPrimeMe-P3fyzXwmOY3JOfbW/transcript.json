@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "So, you mean that there is sharks around these?"
+    },
+    {
+      "start": 3.9,
+      "end": 4.4,
+      "text": "Okay."
+    },
+    {
+      "start": 5.2,
+      "end": 8.0,
+      "text": "That's actually was the perfect timing for you to tell me."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "I don't know if you actually can go."
+    },
+    {
+      "start": 15.7,
+      "end": 19.6,
+      "text": "Oh my god!"
+    }
+  ]
+}

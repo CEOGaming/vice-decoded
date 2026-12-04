@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Holy shit"
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "It's E.T."
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Oh, there is no way that's an alien"
+    },
+    {
+      "start": 7.5,
+      "end": 8.4,
+      "text": "No shot"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Oh god, it's an alien, isn't it?"
+    },
+    {
+      "start": 10.4,
+      "end": 11.4,
+      "text": "Who are you?"
+    },
+    {
+      "start": 11.4,
+      "end": 15.2,
+      "text": "You alive?"
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "You alive?"
+    },
+    {
+      "start": 16.2,
+      "end": 22.3,
+      "text": "That's no way, that's so cool"
+    },
+    {
+      "start": 22.3,
+      "end": 23.3,
+      "text": "This game is so sick"
+    },
+    {
+      "start": 23.3,
+      "end": 27.4,
+      "text": "Who the fuck are you?"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Valid"
+    },
+    {
+      "start": 29.4,
+      "end": 33.0,
+      "text": "Wait, that's an alien bro"
+    },
+    {
+      "start": 33.0,
+      "end": 35.0,
+      "text": "Do we pick it up?"
+    }
+  ]
+}

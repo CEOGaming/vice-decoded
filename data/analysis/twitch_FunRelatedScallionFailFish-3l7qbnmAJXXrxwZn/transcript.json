@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ça sort un argent plein"
+    },
+    {
+      "start": 10.3,
+      "end": 13.2,
+      "text": "Attends mais du coup si l'argent est plein peut-être que Jason"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Jason, non attends, Jason"
+    },
+    {
+      "start": 19.1,
+      "end": 23.5,
+      "text": "Toi t'es plein au niveau dessus nous ou... ah non t'es pas plein toi, toi t'es pas plein, voilà"
+    },
+    {
+      "start": 24.1,
+      "end": 26.1,
+      "text": "Au revoir je suis là, je suis là avec mon portefeuille ambulant"
+    }
+  ]
+}

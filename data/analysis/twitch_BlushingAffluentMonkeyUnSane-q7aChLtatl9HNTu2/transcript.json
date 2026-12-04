@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "That man, that's us."
+    },
+    {
+      "start": 2.1,
+      "end": 3.1,
+      "text": "What the hell are you doing?"
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "Get you here."
+    },
+    {
+      "start": 4.1,
+      "end": 5.1,
+      "text": "Okay, out."
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Don't leave anything in here."
+    }
+  ]
+}

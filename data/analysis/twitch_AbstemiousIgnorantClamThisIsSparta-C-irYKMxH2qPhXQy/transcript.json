@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.5,
+      "text": "That's cool."
+    },
+    {
+      "start": 3.5,
+      "end": 4.5,
+      "text": "Ooh."
+    },
+    {
+      "start": 4.5,
+      "end": 7.9,
+      "text": "So first up, we've got Comet S220, a good center of gravity,"
+    },
+    {
+      "start": 7.9,
+      "end": 14.2,
+      "text": "you know, tighter handling, all that."
+    },
+    {
+      "start": 14.2,
+      "end": 17.0,
+      "text": "Now, if you want something a little more stylish,"
+    },
+    {
+      "start": 17.0,
+      "end": 20.8,
+      "text": "you know, a little old school, there's a Comet Retro."
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "This feels like a James Bond car, yeah?"
+    },
+    {
+      "start": 22.8,
+      "end": 23.8,
+      "text": "All right, there, my friend, that"
+    },
+    {
+      "start": 23.8,
+      "end": 25.7,
+      "text": "is your Canis Camacho military styling,"
+    },
+    {
+      "start": 25.7,
+      "end": 29.7,
+      "text": "but with a supreme luxury feel."
+    },
+    {
+      "start": 29.7,
+      "end": 31.7,
+      "text": "Next, we've got the Comet S220."
+    }
+  ]
+}

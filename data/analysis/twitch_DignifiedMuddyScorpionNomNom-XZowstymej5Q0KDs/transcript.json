@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Look at that."
+    },
+    {
+      "start": 2.4,
+      "end": 10.4,
+      "text": "I think I picked it up."
+    },
+    {
+      "start": 10.4,
+      "end": 13.8,
+      "text": "There's another one."
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "They're all of it."
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Get me out of here, get me out of here, get me out of here."
+    },
+    {
+      "start": 25.2,
+      "end": 27.2,
+      "text": "Faster, faster, faster, faster."
+    }
+  ]
+}

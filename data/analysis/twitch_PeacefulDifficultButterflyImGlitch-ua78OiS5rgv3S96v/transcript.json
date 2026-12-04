@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 10.0,
+      "text": "¡Ah, sí que disordi!"
+    },
+    {
+      "start": 32.0,
+      "end": 33.0,
+      "text": "¡Ahora!"
+    },
+    {
+      "start": 35.0,
+      "end": 39.9,
+      "text": "¡Eso puede haber un seño, esto trica!"
+    }
+  ]
+}

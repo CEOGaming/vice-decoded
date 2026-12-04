@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Nein, nein, nein, ich will einsteigen!"
+    },
+    {
+      "start": 4.0,
+      "end": 17.6,
+      "text": "Achtiger, ja, fahr unsere Tür ab."
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Ne, gar keine Probleme, wir brauchen die auch nicht."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 8.6,
+      "text": "Across the hall. Who designed this house? Why is it so dark in here?"
+    },
+    {
+      "start": 10.3,
+      "end": 11.8,
+      "text": "There we go."
+    },
+    {
+      "start": 11.8,
+      "end": 17.8,
+      "text": "A shower."
+    },
+    {
+      "start": 17.8,
+      "end": 25.1,
+      "text": "Hey, you can't be having bots as a man. What? What do you mean?"
+    }
+  ]
+}

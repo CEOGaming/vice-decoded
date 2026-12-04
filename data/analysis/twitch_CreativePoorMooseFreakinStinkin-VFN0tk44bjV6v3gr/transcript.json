@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 8.5,
+      "text": "Moin, eine kurze Frage nicht, ich habe mal noch eine Frage, brauchen sie das Auto eigentlich noch?"
+    },
+    {
+      "start": 8.5,
+      "end": 15.5,
+      "text": "Also mal kurz so, ich frage für ein Freund, komm schon mal kurz her, komm schon mal her jetzt."
+    },
+    {
+      "start": 15.5,
+      "end": 18.5,
+      "text": "Ja, halt noch mal kurz, ich klappe jetzt, ich muss noch mal kurz was..."
+    },
+    {
+      "start": 18.5,
+      "end": 24.3,
+      "text": "Oh, mit dem Bagger und der Bagger, noch..."
+    },
+    {
+      "start": 24.3,
+      "end": 27.3,
+      "text": "Bleiben Sie mal stehen jetzt hier, hallo, bleiben Sie mal..."
+    },
+    {
+      "start": 27.3,
+      "end": 30.3,
+      "text": "Voll ein, voll ein, voll ein, voll ein, so geht das hier aber nicht."
+    }
+  ]
+}
