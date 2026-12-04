@@ -1,0 +1,40 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "...kappatapuutetaan, jos on kokeiltu."
+    },
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "Täällä, kun on tullut..."
+    },
+    {
+      "start": 4.6,
+      "end": 11.1,
+      "text": "...päivää, että olisi kokeiltu."
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Täällä, että olisi kokeiltu."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Lopu, lopu, on järveä."
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Siinä ei ole, kun tehtävä."
+    },
+    {
+      "start": 17.1,
+      "end": 19.1,
+      "text": "Ei ole, kun tehtävä."
+    }
+  ]
+}

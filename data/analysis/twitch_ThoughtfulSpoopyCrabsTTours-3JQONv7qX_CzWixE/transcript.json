@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Run the people over please."
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Bravo."
+    },
+    {
+      "start": 4.5,
+      "end": 8.5,
+      "text": "Do you see this? Hold on."
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Do you see that top one, the criminal profile?"
+    },
+    {
+      "start": 10.5,
+      "end": 14.5,
+      "text": "Do you think you get that for free?"
+    },
+    {
+      "start": 14.5,
+      "end": 18.5,
+      "text": "No! You work hard and you get that."
+    },
+    {
+      "start": 18.5,
+      "end": 19.5,
+      "text": "Right?"
+    },
+    {
+      "start": 19.5,
+      "end": 25.8,
+      "text": "And now you want me to waste it?"
+    },
+    {
+      "start": 25.8,
+      "end": 29.5,
+      "text": "Just one guy."
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "text": "One guy is fine."
+    }
+  ]
+}
