@@ -1,0 +1,58 @@
+{
+  "id": "clip_xyazyaz_nichtwahr",
+  "source": "https://www.twitch.tv/xyazyaz/clip/SpoopyBetterGarageKappaRoss-FyBGBBtaYrNnp4e4",
+  "layout": "fill",
+  "hook": "DAS KANN NICHT SEIN",
+  "hook_full": true,
+  "title": "xyazyaz kann in GTA 6 nicht glauben, was passiert #shorts",
+  "description": "xyazyaz wird in GTA 6 ausgeschaltet und kann es nicht fassen. Original-Clip: xyazyaz – https://www.twitch.tv/xyazyaz/clip/SpoopyBetterGarageKappaRoss-FyBGBBtaYrNnp4e4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #xyazyaz #deutsch #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "xyazyaz",
+    "deutsch",
+    "fail"
+  ],
+  "tiktok": "Das kann nicht sein 😩 #gta6 #gtavi #fyp",
+  "instagram": "Das kann nicht sein 😩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.7,
+          13.7,
+          "Ich schwöre, das kann doch nicht sein!",
+          "XYAZYAZ"
+        ],
+        [
+          13.7,
+          18.6,
+          "Ey Bruder, ich schwöre, das kann nicht sein, Mann!",
+          "XYAZYAZ"
+        ],
+        [
+          18.6,
+          20.6,
+          "Das kann nicht sein!",
+          "XYAZYAZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xyazyaz",
+  "credit": "Clip: xyazyaz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

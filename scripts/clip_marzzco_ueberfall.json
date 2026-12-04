@@ -1,0 +1,82 @@
+{
+  "id": "clip_marzzco_ueberfall",
+  "source": "https://www.twitch.tv/marzzco/clip/ShakingGlutenFreePoultryFutureMan-mG7EkgFDzdxRpswc",
+  "layout": "fill",
+  "hook": "DAS IST EIN ÜBERFALL",
+  "hook_full": true,
+  "title": "Marzzco überfällt in GTA 6 einen Juwelier #shorts",
+  "description": "Marzzco überfällt in GTA 6 einen Juwelier. Ein Kunde spielt den Helden. Original-Clip: Marzzco – https://www.twitch.tv/marzzco/clip/ShakingGlutenFreePoultryFutureMan-mG7EkgFDzdxRpswc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #marzzco #ueberfall #juwelier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "marzzco",
+    "ueberfall",
+    "juwelier"
+  ],
+  "tiktok": "Juwelier-Überfall 💎 #gta6 #gtavi #fyp",
+  "instagram": "Juwelier-Überfall 💎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.1,
+          "Das ist ein Überfall, alle auf den Boden!",
+          "MARZZCO"
+        ],
+        [
+          6.1,
+          8.9,
+          "Auf keinen Fall!",
+          "MARZZCO"
+        ],
+        [
+          11.8,
+          17.5,
+          "Auf den Boden!",
+          "MARZZCO"
+        ],
+        [
+          20.7,
+          22.7,
+          "Hau ab, Bruder!",
+          "MARZZCO"
+        ],
+        [
+          23,
+          34.6,
+          "Das ist ein Überfall, keine Spielchen!",
+          "MARZZCO"
+        ],
+        [
+          35.5,
+          37.5,
+          "Auf keinen Fall!",
+          "MARZZCO"
+        ],
+        [
+          37.6,
+          40.1,
+          "Du kleiner Möchtegern-Held!",
+          "MARZZCO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Marzzco",
+  "credit": "Clip: Marzzco (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

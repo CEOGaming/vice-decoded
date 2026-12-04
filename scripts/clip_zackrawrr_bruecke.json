@@ -1,0 +1,76 @@
+{
+  "id": "clip_zackrawrr_bruecke",
+  "source": "https://www.twitch.tv/zackrawrr/clip/MagnificentDelightfulOrcaKappa-HJz5mFxANcecQH_X",
+  "layout": "fill",
+  "hook": "ÜBER DIE ZUGBRÜCKE",
+  "hook_full": true,
+  "title": "zackrawrr springt in GTA 6 über die offene Zugbrücke #shorts",
+  "description": "zackrawrr flieht in GTA 6 vor der Polizei und springt mit dem Pick-up über die offene Zugbrücke. Original-Clip: zackrawrr – https://www.twitch.tv/zackrawrr/clip/MagnificentDelightfulOrcaKappa-HJz5mFxANcecQH_X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zackrawrr #zugbruecke #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zackrawrr",
+    "zugbruecke",
+    "sprung"
+  ],
+  "tiktok": "Zugbrücken-Sprung 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Zugbrücken-Sprung 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 17.8,
+      "end": 57.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          19.8,
+          20.8,
+          "Ja, kann sein.",
+          "NPC"
+        ],
+        [
+          23.8,
+          25.8,
+          "Okay, ich warte auf dich.",
+          "NPC"
+        ],
+        [
+          25.8,
+          27.8,
+          "Komm schon, lass mich raus!",
+          "NPC"
+        ],
+        [
+          27.8,
+          29.8,
+          "Sorry, ich denke nach.",
+          "ZACKRAWRR"
+        ],
+        [
+          29.8,
+          33.8,
+          "Komm schon, ich muss los!",
+          "NPC"
+        ],
+        [
+          37.6,
+          41.6,
+          "Los geht's, machen wir das!",
+          "ZACKRAWRR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zackrawrr",
+  "credit": "Clip: zackrawrr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "clip_snapscube_sterne",
+  "source": "https://www.twitch.tv/snapscube/clip/PuzzledSucculentSashimiPipeHype-2oybkVTqKmVDlMGk",
+  "layout": "fill",
+  "hook": "AB ZU DEN STERNEN",
+  "hook_full": true,
+  "title": "SnapsCube startet in GTA 6 eine Rakete im Club #shorts",
+  "description": "SnapsCube zündet in GTA 6 im Nachtclub ein Feuerwerk. Mission gescheitert. Original-Clip: SnapsCube – https://www.twitch.tv/snapscube/clip/PuzzledSucculentSashimiPipeHype-2oybkVTqKmVDlMGk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #snapscube #feuerwerk #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "snapscube",
+    "feuerwerk",
+    "fail"
+  ],
+  "tiktok": "Ab zu den Sternen 🚀 #gta6 #gtavi #fyp",
+  "instagram": "Ab zu den Sternen 🚀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.4,
+          "Komm schon, mach es!",
+          "NPC"
+        ],
+        [
+          4.4,
+          6.4,
+          "Bereit? Ich fass es nicht!",
+          "NPC"
+        ],
+        [
+          6.4,
+          8.4,
+          "Mach es! Mach es!",
+          "NPC"
+        ],
+        [
+          9.4,
+          11.4,
+          "Okay, wir haben's!",
+          "NPC"
+        ],
+        [
+          12.4,
+          14.4,
+          "Los geht's!",
+          "NPC"
+        ],
+        [
+          14.4,
+          16.4,
+          "Zu den Sternen!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SnapsCube",
+  "credit": "Clip: SnapsCube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_carmen_rydeme",
+  "source": "https://www.twitch.tv/carmen/clip/WittyRealRamenStoneLightning-79nE3dHrQd8jAMh6",
+  "layout": "fill",
+  "hook": "FAHRT ABGELEHNT",
+  "hook_full": true,
+  "title": "Jason wird in GTA 6 von der Fahrdienst-App abgelehnt #shorts",
+  "description": "carmen bestellt in GTA 6 eine Fahrt für Jason. Der Fahrer hat andere Pläne. Original-Clip: carmen – https://www.twitch.tv/carmen/clip/WittyRealRamenStoneLightning-79nE3dHrQd8jAMh6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #carmen #jason #taxi",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "carmen",
+    "jason",
+    "taxi"
+  ],
+  "tiktok": "Fahrt abgelehnt 🚕 #gta6 #gtavi #fyp",
+  "instagram": "Fahrt abgelehnt 🚕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8.5,
+          "Ja!",
+          "CARMEN"
+        ],
+        [
+          8.5,
+          12,
+          "J-Side!",
+          "CARMEN"
+        ],
+        [
+          34.5,
+          35.4,
+          "Typisch!",
+          "CARMEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "carmen",
+  "credit": "Clip: carmen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

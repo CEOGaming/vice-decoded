@@ -1,0 +1,52 @@
+{
+  "id": "clip_dansgaming_fallschirm",
+  "source": "https://www.twitch.tv/dansgaming/clip/FaintCalmBarracudaResidentSleeper-4goPQTA4FGE6LEe9",
+  "layout": "fill",
+  "hook": "LIEF NICHT NACH PLAN",
+  "hook_full": true,
+  "title": "DansGamings Fallschirm geht in GTA 6 nicht auf #shorts",
+  "description": "DansGaming springt in GTA 6 vom Berg. Der Fallschirm hat andere Pläne. Original-Clip: DansGaming – https://www.twitch.tv/dansgaming/clip/FaintCalmBarracudaResidentSleeper-4goPQTA4FGE6LEe9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dansgaming #fallschirm #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dansgaming",
+    "fallschirm",
+    "fail"
+  ],
+  "tiktok": "Fallschirm-Fail 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Fallschirm-Fail 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.3,
+          11,
+          "Warum ist er nicht aufgegangen?",
+          "DANSGAMING"
+        ],
+        [
+          11,
+          14.1,
+          "Was zur Hölle war das?",
+          "DANSGAMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DansGaming",
+  "credit": "Clip: DansGaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

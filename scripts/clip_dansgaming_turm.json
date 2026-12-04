@@ -1,0 +1,46 @@
+{
+  "id": "clip_dansgaming_turm",
+  "source": "https://www.twitch.tv/dansgaming/clip/PlacidTameButterflyStinkyCheese-8U7Cg222hMhXkrUI",
+  "layout": "fill",
+  "hook": "DAS WAR NIX",
+  "hook_full": true,
+  "title": "DansGaming springt in GTA 6 vom Turm #shorts",
+  "description": "DansGaming springt in GTA 6 vom Turm. Das Ergebnis: wasted. Original-Clip: DansGaming – https://www.twitch.tv/dansgaming/clip/PlacidTameButterflyStinkyCheese-8U7Cg222hMhXkrUI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dansgaming #sprung #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dansgaming",
+    "sprung",
+    "wasted"
+  ],
+  "tiktok": "Turmsprung 🗼 #gta6 #gtavi #fyp",
+  "instagram": "Turmsprung 🗼\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.5,
+          5.3,
+          "Reset.",
+          "DANSGAMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DansGaming",
+  "credit": "Clip: DansGaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

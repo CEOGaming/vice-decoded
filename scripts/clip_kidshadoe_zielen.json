@@ -1,0 +1,82 @@
+{
+  "id": "clip_kidshadoe_zielen",
+  "source": "https://www.twitch.tv/kidshadoe/clip/YawningOriginalTortoisePJSugar-A54UcMzABTgqWL8d",
+  "layout": "fill",
+  "hook": "DAS RUINIERT MICH",
+  "hook_full": true,
+  "title": "KidShadoe verzielt sich in GTA 6 mit dem Scharfschützengewehr #shorts",
+  "description": "KidShadoe zielt in GTA 6 mit dem Controller. Das geht komplett schief. Original-Clip: KidShadoe – https://www.twitch.tv/kidshadoe/clip/YawningOriginalTortoisePJSugar-A54UcMzABTgqWL8d\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kidshadoe #sniper #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kidshadoe",
+    "sniper",
+    "fail"
+  ],
+  "tiktok": "Zielen mit Controller 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Zielen mit Controller 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2.1,
+          "Zielen mit Controller ist Mist.",
+          "KIDSHADOE"
+        ],
+        [
+          2.7,
+          4.7,
+          "Das ist echt Mist.",
+          "KIDSHADOE"
+        ],
+        [
+          5.1,
+          7.1,
+          "Guck, das hängt total nach.",
+          "KIDSHADOE"
+        ],
+        [
+          7.3,
+          10.8,
+          "Ich berühre es doch!",
+          "KIDSHADOE"
+        ],
+        [
+          12.9,
+          15.8,
+          "Ich mach hier Karateschläge!",
+          "KIDSHADOE"
+        ],
+        [
+          16.2,
+          22.2,
+          "Nein, nein, nein, nein!",
+          "KIDSHADOE"
+        ],
+        [
+          22.2,
+          26.1,
+          "Mods, löscht den Kanal, bevor der Clip rauskommt!",
+          "KIDSHADOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KidShadoe",
+  "credit": "Clip: KidShadoe (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

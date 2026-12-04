@@ -1,0 +1,52 @@
+{
+  "id": "clip_elpasotaco_landung",
+  "source": "https://www.twitch.tv/elpasotaco1/clip/HungryGentleOctopusDeIlluminati-jSgB6dp0jc9BKQc4",
+  "layout": "fill",
+  "hook": "HARTE LANDUNG",
+  "hook_full": true,
+  "title": "ElPasoTaco1 landet in GTA 6 ein Flugzeug #shorts",
+  "description": "ElPasoTaco1 setzt in GTA 6 zur Landung an. Die fällt etwas hart aus. Original-Clip: ElPasoTaco1 – https://www.twitch.tv/elpasotaco1/clip/HungryGentleOctopusDeIlluminati-jSgB6dp0jc9BKQc4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #elpasotaco #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "elpasotaco",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Harte Landung ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Harte Landung ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.6,
+          "Okay, ich seh dich reinkommen …",
+          "ELPASOTACO1"
+        ],
+        [
+          4.6,
+          5.6,
+          "Wuhuu!",
+          "ELPASOTACO1"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ElPasoTaco1",
+  "credit": "Clip: ElPasoTaco1 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

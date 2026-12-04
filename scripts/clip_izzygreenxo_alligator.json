@@ -1,0 +1,64 @@
+{
+  "id": "clip_izzygreenxo_alligator",
+  "source": "https://www.twitch.tv/izzygreenxo/clip/ToughStupidReubenKevinTurtle-l__2OCk8lCHUm7OE",
+  "layout": "fill",
+  "hook": "SELFIE MIT ALLIGATOR",
+  "hook_full": true,
+  "title": "izzygreenxo macht in GTA 6 ein Selfie mit einem Alligator #shorts",
+  "description": "izzygreenxo will in GTA 6 ein Selfie mit einem Alligator machen. Der hat andere Pläne. Original-Clip: izzygreenxo – https://www.twitch.tv/izzygreenxo/clip/ToughStupidReubenKevinTurtle-l__2OCk8lCHUm7OE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #izzygreenxo #alligator #selfie",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "izzygreenxo",
+    "alligator",
+    "selfie"
+  ],
+  "tiktok": "Alligator-Selfie 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Alligator-Selfie 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          6,
+          "Da bist du ja. Kamera auswählen …",
+          "IZZYGREENXO"
+        ],
+        [
+          6,
+          12,
+          "Sorry, hab mich erschreckt.",
+          "IZZYGREENXO"
+        ],
+        [
+          12,
+          20.9,
+          "Okay, warte, lass uns was richtig Gutes machen.",
+          "IZZYGREENXO"
+        ],
+        [
+          20.9,
+          27.4,
+          "Ich erschrecke mich leicht, sorry. Wo ist er?",
+          "IZZYGREENXO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "izzygreenxo",
+  "credit": "Clip: izzygreenxo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

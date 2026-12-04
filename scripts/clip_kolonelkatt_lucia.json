@@ -1,0 +1,64 @@
+{
+  "id": "clip_kolonelkatt_lucia",
+  "source": "https://www.twitch.tv/kolonelkatt/clip/RamshackleZanyCookieCopyThis-WvZp-klimGZyuTmy",
+  "layout": "fill",
+  "hook": "LUCIA KÄMPFT",
+  "hook_full": true,
+  "title": "Lucia zeigt in GTA 6 ihren besten Move #shorts",
+  "description": "kolonelkatt lässt Lucia in GTA 6 kämpfen. Sie ist eine echte Kämpferin. Original-Clip: kolonelkatt – https://www.twitch.tv/kolonelkatt/clip/RamshackleZanyCookieCopyThis-WvZp-klimGZyuTmy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kolonelkatt #lucia #kampf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kolonelkatt",
+    "lucia",
+    "kampf"
+  ],
+  "tiktok": "Lucia kämpft 👊 #gta6 #gtavi #fyp",
+  "instagram": "Lucia kämpft 👊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Warte mal.",
+          "KOLONELKATT"
+        ],
+        [
+          4,
+          6.2,
+          "Ja, genau hier, dieser Move!",
+          "KOLONELKATT"
+        ],
+        [
+          20.4,
+          24.2,
+          "Sie ist so eine Kämpferin, ich liebe sie!",
+          "KOLONELKATT"
+        ],
+        [
+          25.7,
+          30,
+          "Ich krieg das nicht jedes Mal hin.",
+          "KOLONELKATT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kolonelkatt",
+  "credit": "Clip: kolonelkatt (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

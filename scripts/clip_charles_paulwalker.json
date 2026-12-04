@@ -1,0 +1,76 @@
+{
+  "id": "clip_charles_paulwalker",
+  "source": "https://www.twitch.tv/thisiseverythingcharles/clip/SpookyEagerCiderRitzMitz-Lhh1HR_RGPGinsDH",
+  "layout": "fill",
+  "hook": "PAUL WALKERS AUTO?!",
+  "hook_full": true,
+  "title": "In GTA 6 steht ein Auto wie aus Fast & Furious in der Garage #shorts",
+  "description": "ThisIsEverythingCharles öffnet in GTA 6 eine Garage und findet ein Auto wie aus Fast & Furious. Original-Clip: ThisIsEverythingCharles – https://www.twitch.tv/thisiseverythingcharles/clip/SpookyEagerCiderRitzMitz-Lhh1HR_RGPGinsDH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #charles #fastandfurious #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "charles",
+    "fastandfurious",
+    "auto"
+  ],
+  "tiktok": "Fast & Furious Auto 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Fast & Furious Auto 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.8,
+          6.8,
+          "Es steht an der Seite …",
+          "CHARLES"
+        ],
+        [
+          6.8,
+          8.8,
+          "Oh mein Gott!",
+          "CHARLES"
+        ],
+        [
+          8.8,
+          13.4,
+          "Das ist Paul Walkers Auto!",
+          "CHARLES"
+        ],
+        [
+          13.4,
+          15.4,
+          "Oh mein Gott!",
+          "CHARLES"
+        ],
+        [
+          15.4,
+          17.4,
+          "Das ist Paul Walkers Auto!",
+          "CHARLES"
+        ],
+        [
+          17.4,
+          21.4,
+          "Oh mein Gott, das ist sein Auto!",
+          "CHARLES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ThisIsEverythingCharles",
+  "credit": "Clip: ThisIsEverythingCharles (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

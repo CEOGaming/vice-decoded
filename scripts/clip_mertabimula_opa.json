@@ -1,0 +1,52 @@
+{
+  "id": "clip_mertabimula_opa",
+  "source": "https://www.twitch.tv/mertabimula/clip/GoldenCoySwanWutFace-dI2swfmazcbpv8xo",
+  "layout": "fill",
+  "hook": "OPA WIRD ÜBERFAHREN",
+  "hook_full": true,
+  "title": "Ein Opa wird in GTA 6 überfahren #shorts",
+  "description": "mertabimula legt sich in GTA 6 mit einem Opa an. Dann wird es chaotisch. Original-Clip: mertabimula – https://www.twitch.tv/mertabimula/clip/GoldenCoySwanWutFace-dI2swfmazcbpv8xo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mertabimula #opa #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mertabimula",
+    "opa",
+    "deutsch"
+  ],
+  "tiktok": "Opa wird überfahren 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Opa wird überfahren 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          16.1,
+          19.6,
+          "Wallah? Stirbt man, wenn man überfahren wird?",
+          "MERTABIMULA"
+        ],
+        [
+          20.6,
+          22.5,
+          "Alter!",
+          "MERTABIMULA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mertabimula",
+  "credit": "Clip: mertabimula (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_storymodebae_fallschirm",
+  "source": "https://www.twitch.tv/storymodebae/clip/AnnoyingLitigiousConsoleTBTacoRight-1faJj_HGdqbAoZlb",
+  "layout": "fill",
+  "hook": "FALLSCHIRM ZU SPÄT",
+  "hook_full": true,
+  "title": "Jason springt in GTA 6 vom Hochhaus #shorts",
+  "description": "storymodebae springt in GTA 6 vom Hochhaus. Der Fallschirm kommt zu spät. Original-Clip: storymodebae – https://www.twitch.tv/storymodebae/clip/AnnoyingLitigiousConsoleTBTacoRight-1faJj_HGdqbAoZlb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #storymodebae #fallschirm #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "storymodebae",
+    "fallschirm",
+    "wasted"
+  ],
+  "tiktok": "Fallschirm zu spät 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Fallschirm zu spät 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          10,
+          "Wie mach ich …",
+          "STORYMODEBAE"
+        ],
+        [
+          13,
+          22,
+          "Ich hatte schon X gedrückt, er hat den Fallschirm gezogen!",
+          "STORYMODEBAE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "storymodebae",
+  "credit": "Clip: storymodebae (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

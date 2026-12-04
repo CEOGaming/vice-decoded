@@ -1,0 +1,58 @@
+{
+  "id": "clip_snapscube_teleport",
+  "source": "https://www.twitch.tv/snapscube/clip/CourageousAgitatedEyeballYouDontSay-v6--zQ7E0J1torWR",
+  "layout": "fill",
+  "hook": "JASON KANN TELEPORTIEREN",
+  "hook_full": true,
+  "title": "Jason teleportiert sich in GTA 6 aufs Jetski #shorts",
+  "description": "SnapsCube schaut in GTA 6 zu, wie Jason plötzlich neben ihr auftaucht. Original-Clip: SnapsCube – https://www.twitch.tv/snapscube/clip/CourageousAgitatedEyeballYouDontSay-v6--zQ7E0J1torWR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #snapscube #jason #teleport",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "snapscube",
+    "jason",
+    "teleport"
+  ],
+  "tiktok": "Jason teleportiert 🌀 #gta6 #gtavi #fyp",
+  "instagram": "Jason teleportiert 🌀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.3,
+          "Mal sehen, was er sich hier einfallen lässt.",
+          "SNAPSCUBE"
+        ],
+        [
+          11.1,
+          15.2,
+          "Leih dir einfach eins. Wo kommst du denn her?",
+          "SNAPSCUBE"
+        ],
+        [
+          16.9,
+          22.3,
+          "Na gut.",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SnapsCube",
+  "credit": "Clip: SnapsCube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

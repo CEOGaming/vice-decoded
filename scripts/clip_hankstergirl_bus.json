@@ -1,0 +1,52 @@
+{
+  "id": "clip_hankstergirl_bus",
+  "source": "https://www.twitch.tv/hankstergirl/clip/KawaiiSpeedyAntDerp-mSU5fvKNRxFxqEz2",
+  "layout": "fill",
+  "hook": "BUSFAHRT ENDET SCHLECHT",
+  "hook_full": true,
+  "title": "hankstergirl fährt in GTA 6 Bus #shorts",
+  "description": "hankstergirl fährt in GTA 6 den Familienbus. Lange hält der nicht durch. Original-Clip: hankstergirl – https://www.twitch.tv/hankstergirl/clip/KawaiiSpeedyAntDerp-mSU5fvKNRxFxqEz2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hankstergirl #bus #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hankstergirl",
+    "bus",
+    "wasted"
+  ],
+  "tiktok": "Busfahrt 🚌 #gta6 #gtavi #fyp",
+  "instagram": "Busfahrt 🚌\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 31.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.4,
+          4.4,
+          "Los geht's.",
+          "HANKSTERGIRL"
+        ],
+        [
+          24,
+          28,
+          "Bringt mich einfach um.",
+          "HANKSTERGIRL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hankstergirl",
+  "credit": "Clip: hankstergirl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
