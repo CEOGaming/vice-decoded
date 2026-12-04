@@ -1,0 +1,70 @@
+{
+  "id": "clip_nathxn_motorrad",
+  "source": "https://www.twitch.tv/nathxn/clip/TolerantShyOrangeTBTacoLeft-Vhyr9TBD8KfrSOEC",
+  "layout": "fill",
+  "hook": "PERFEKT GELANDET",
+  "hook_full": true,
+  "title": "Nathxn rutscht in GTA 6 mit dem Motorrad weg #shorts",
+  "description": "Nathxn macht in GTA 6 einen Motorrad-Stunt. Perfekt gelandet, sagt er. Original-Clip: Nathxn – https://www.twitch.tv/nathxn/clip/TolerantShyOrangeTBTacoLeft-Vhyr9TBD8KfrSOEC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nathxn #motorrad #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nathxn",
+    "motorrad",
+    "stunt"
+  ],
+  "tiktok": "Perfekt gelandet 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekt gelandet 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          8,
+          "Das Motorrad ist so rutschig …",
+          "NATHXN"
+        ],
+        [
+          8,
+          15.2,
+          "Perfekt gelandet! Alles gut, Jungs!",
+          "NATHXN"
+        ],
+        [
+          15.2,
+          22.4,
+          "Die merken das nie, die merken das nie.",
+          "NATHXN"
+        ],
+        [
+          22.4,
+          34.2,
+          "Alles gut, Jungs, uns geht's gut.",
+          "NATHXN"
+        ],
+        [
+          34.2,
+          40.7,
+          "Vielleicht war das Absicht. Chat, Klappe!",
+          "NATHXN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nathxn",
+  "credit": "Clip: Nathxn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

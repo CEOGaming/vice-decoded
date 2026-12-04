@@ -1,0 +1,82 @@
+{
+  "id": "clip_v1nkub_tonyhawk",
+  "source": "https://www.twitch.tv/v1nkub/clip/ColdEndearingBurritoArsonNoSexy-j48BkXYoql6oPRzY",
+  "layout": "fill",
+  "hook": "TONY HAWK WÄRE STOLZ",
+  "hook_full": true,
+  "title": "V1nKub macht in GTA 6 Motorrad-Tricks wie Tony Hawk #shorts",
+  "description": "V1nKub springt in GTA 6 mit dem Motorrad über die Autobahn. Lucia Hawk einfach. Original-Clip: V1nKub – https://www.twitch.tv/v1nkub/clip/ColdEndearingBurritoArsonNoSexy-j48BkXYoql6oPRzY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #v1nkub #motorrad #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "v1nkub",
+    "motorrad",
+    "stunt"
+  ],
+  "tiktok": "Lucia Hawk 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Lucia Hawk 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Zählt fast? Ja, nur fast leider.",
+          "V1NKUB"
+        ],
+        [
+          3,
+          6.7,
+          "Die Geschwindigkeit war super.",
+          "V1NKUB"
+        ],
+        [
+          7.7,
+          9.7,
+          "Nein, zu viel.",
+          "V1NKUB"
+        ],
+        [
+          10.7,
+          13.7,
+          "Alter, warte mal. Oh, das war krass.",
+          "V1NKUB"
+        ],
+        [
+          13.7,
+          16.7,
+          "Tony Hawk wäre stolz auf uns!",
+          "V1NKUB"
+        ],
+        [
+          16.7,
+          19.7,
+          "Wie cool. Alter.",
+          "V1NKUB"
+        ],
+        [
+          19.7,
+          25.7,
+          "Der war richtig cool. Lucia Hawk einfach.",
+          "V1NKUB"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "V1nKub",
+  "credit": "Clip: V1nKub (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

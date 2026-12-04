@@ -1,0 +1,64 @@
+{
+  "id": "clip_v1nkub_cinema",
+  "source": "https://www.twitch.tv/v1nkub/clip/RudeEagerGrasshopperTBTacoRight-rviSyAT3NAQnxj2X",
+  "layout": "fill",
+  "hook": "ABSOLUTE CINEMA",
+  "hook_full": true,
+  "title": "V1nKub macht in GTA 6 einen perfekten Sprung #shorts",
+  "description": "V1nKub springt in GTA 6 mit dem Auto über die Brücke. Absolute Cinema. Original-Clip: V1nKub – https://www.twitch.tv/v1nkub/clip/RudeEagerGrasshopperTBTacoRight-rviSyAT3NAQnxj2X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #v1nkub #sprung #cinema",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "v1nkub",
+    "sprung",
+    "cinema"
+  ],
+  "tiktok": "Absolute Cinema 🎬 #gta6 #gtavi #fyp",
+  "instagram": "Absolute Cinema 🎬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.2,
+          7.2,
+          "Oh, oh, oh!",
+          "V1NKUB"
+        ],
+        [
+          9.6,
+          12.6,
+          "So, perfekt!",
+          "V1NKUB"
+        ],
+        [
+          13.6,
+          16.6,
+          "Cinema, absolute Cinema, Mann!",
+          "V1NKUB"
+        ],
+        [
+          19.6,
+          25.4,
+          "Immer wenn ich mit dir rede, mache ich den perfekten Jump.",
+          "V1NKUB"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "V1nKub",
+  "credit": "Clip: V1nKub (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

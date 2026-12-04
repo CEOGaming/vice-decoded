@@ -1,0 +1,70 @@
+{
+  "id": "clip_magicmagy_hai",
+  "source": "https://www.twitch.tv/magicmagytv/clip/OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW",
+  "layout": "fill",
+  "hook": "HIER GIBT ES HAIE?",
+  "hook_full": true,
+  "title": "MagicMagyTv erfährt in GTA 6 im Boot von Haien #shorts",
+  "description": "MagicMagyTv fährt in GTA 6 Boot. Genau dann erfährt sie, dass hier Haie sind. Original-Clip: MagicMagyTv – https://www.twitch.tv/magicmagytv/clip/OpenPuzzledSowPrimeMe-P3fyzXwmOY3JOfbW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #magicmagy #hai #boot",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "magicmagy",
+    "hai",
+    "boot"
+  ],
+  "tiktok": "Haie im Wasser 🦈 #gta6 #gtavi #fyp",
+  "instagram": "Haie im Wasser 🦈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.7,
+          "Du meinst, hier gibt es Haie?",
+          "MAGICMAGYTV"
+        ],
+        [
+          3.9,
+          4.4,
+          "Okay.",
+          "MAGICMAGYTV"
+        ],
+        [
+          5.2,
+          8,
+          "Perfektes Timing, mir das jetzt zu sagen.",
+          "MAGICMAGYTV"
+        ],
+        [
+          8,
+          10,
+          "Keine Ahnung, ob du weiterkommst.",
+          "MAGICMAGYTV"
+        ],
+        [
+          15.7,
+          19.6,
+          "Oh mein Gott!",
+          "MAGICMAGYTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MagicMagyTv",
+  "credit": "Clip: MagicMagyTv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

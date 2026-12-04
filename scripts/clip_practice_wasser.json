@@ -1,0 +1,64 @@
+{
+  "id": "clip_practice_wasser",
+  "source": "https://www.twitch.tv/practice/clip/InnocentZealousSnailVoteNay-PzkeA2EIYSLxBLSH",
+  "layout": "fill",
+  "hook": "BITTE NICHT INS WASSER",
+  "hook_full": true,
+  "title": "pRactiCe landet in GTA 6 mit dem Auto im Wasser #shorts",
+  "description": "pRactiCe fährt in GTA 6 mit dem Sportwagen am Kanal entlang. Bitte nicht, bitte nicht … Original-Clip: pRactiCe – https://www.twitch.tv/practice/clip/InnocentZealousSnailVoteNay-PzkeA2EIYSLxBLSH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #practice #wasser #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "practice",
+    "wasser",
+    "deutsch"
+  ],
+  "tiktok": "Bitte nicht 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Bitte nicht 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.5,
+          7.1,
+          "Chill, chill. Sorry, Mann.",
+          "PRACTICE"
+        ],
+        [
+          7.1,
+          14,
+          "Nein, nein, nein, nein!",
+          "PRACTICE"
+        ],
+        [
+          22.7,
+          24.7,
+          "Da geht's doch runter!",
+          "PRACTICE"
+        ],
+        [
+          24.7,
+          26.7,
+          "Bitte nicht, bitte nicht!",
+          "PRACTICE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pRactiCe",
+  "credit": "Clip: pRactiCe (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

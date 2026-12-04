@@ -1,0 +1,70 @@
+{
+  "id": "clip_baupenner_moped",
+  "source": "https://www.twitch.tv/baupenner/clip/VastHorribleHyenaSquadGoals-rdtq9NfOTTovB_EF",
+  "layout": "fill",
+  "hook": "WAS IST DA PASSIERT?",
+  "hook_full": true,
+  "title": "BauPenners Moped bleibt in GTA 6 am Auto kleben #shorts",
+  "description": "BauPenner fährt in GTA 6 Moped. Nach dem Crash klebt das Moped irgendwo fest und Jason ist weg. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/VastHorribleHyenaSquadGoals-rdtq9NfOTTovB_EF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #moped #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "moped",
+    "crash"
+  ],
+  "tiktok": "Wo ist Jason? 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist Jason? 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          4.9,
+          "Ich hab's immer noch nicht geschafft, eins gegen eins … oh Scheiße.",
+          "BAUPENNER"
+        ],
+        [
+          5.9,
+          6.9,
+          "Ah!",
+          "BAUPENNER"
+        ],
+        [
+          6.9,
+          8.9,
+          "Was ist das, Mann, Alter?",
+          "BAUPENNER"
+        ],
+        [
+          8.9,
+          11.9,
+          "Wo ist das Moped jetzt kleben geblieben?",
+          "BAUPENNER"
+        ],
+        [
+          11.9,
+          13.9,
+          "Und wo ist Jason?",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

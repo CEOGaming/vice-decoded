@@ -1,0 +1,46 @@
+{
+  "id": "clip_kiilanie_wasser",
+  "source": "https://www.twitch.tv/kiilanie/clip/TenaciousPlumpAsteriskDAESuppy-sYMwNHyXtTvOcreo",
+  "layout": "fill",
+  "hook": "NICHT LABERN BEIM FAHREN",
+  "hook_full": true,
+  "title": "Kiilanie fährt in GTA 6 beim Quatschen ins Wasser #shorts",
+  "description": "Kiilanie erzählt in GTA 6 beim Fahren etwas über Outfits. Dann ist das Auto im Wasser. Original-Clip: Kiilanie – https://www.twitch.tv/kiilanie/clip/TenaciousPlumpAsteriskDAESuppy-sYMwNHyXtTvOcreo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kiilanie #wasser #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kiilanie",
+    "wasser",
+    "auto"
+  ],
+  "tiktok": "Nicht labern 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Nicht labern 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          8.5,
+          "Das Beste an fremden Streams ist, wie sie Jason und Lucia anziehen …",
+          "KIILANIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kiilanie",
+  "credit": "Clip: Kiilanie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

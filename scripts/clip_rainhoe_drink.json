@@ -1,0 +1,46 @@
+{
+  "id": "clip_rainhoe_drink",
+  "source": "https://www.twitch.tv/rainhoe/clip/InventiveSavoryGarlicDAESuppy-Asdy0QT8J656O11L",
+  "layout": "fill",
+  "hook": "ER ZAHLT TROTZDEM",
+  "hook_full": true,
+  "title": "Rainhoe wird in GTA 6 überfahren #shorts",
+  "description": "Rainhoe wird in GTA 6 nachts überfahren. Zahlen muss er trotzdem. Original-Clip: Rainhoe – https://www.twitch.tv/rainhoe/clip/InventiveSavoryGarlicDAESuppy-Asdy0QT8J656O11L\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rainhoe #wasted #nacht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rainhoe",
+    "wasted",
+    "nacht"
+  ],
+  "tiktok": "Zahlt trotzdem 🍹 #gta6 #gtavi #fyp",
+  "instagram": "Zahlt trotzdem 🍹\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          12,
+          "Den Drink lass ich ihn trotzdem zahlen.",
+          "RAINHOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Rainhoe",
+  "credit": "Clip: Rainhoe (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

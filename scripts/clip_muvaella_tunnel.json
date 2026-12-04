@@ -1,0 +1,58 @@
+{
+  "id": "clip_muvaella_tunnel",
+  "source": "https://www.twitch.tv/muvaellaivy/clip/SmallHandsomeAlpacaKreygasm-WbvHQuR2NOYXBXz0",
+  "layout": "fill",
+  "hook": "WIR SIND IM TUNNEL",
+  "hook_full": true,
+  "title": "muvaellaivy rast in GTA 6 durch den Tunnel #shorts",
+  "description": "muvaellaivy fährt in GTA 6 durch einen Tunnel. Die Freude ist groß. Original-Clip: muvaellaivy – https://www.twitch.tv/muvaellaivy/clip/SmallHandsomeAlpacaKreygasm-WbvHQuR2NOYXBXz0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #muvaellaivy #tunnel #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "muvaellaivy",
+    "tunnel",
+    "auto"
+  ],
+  "tiktok": "Tunnel 🚇 #gta6 #gtavi #fyp",
+  "instagram": "Tunnel 🚇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.5,
+          "Oh mein Gott, wir sind im Tunnel!",
+          "MUVAELLAIVY"
+        ],
+        [
+          2.5,
+          9.8,
+          "Wir sind im Tunnel!",
+          "MUVAELLAIVY"
+        ],
+        [
+          9.8,
+          10.8,
+          "Aus dem Weg!",
+          "MUVAELLAIVY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muvaellaivy",
+  "credit": "Clip: muvaellaivy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

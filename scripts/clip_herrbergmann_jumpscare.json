@@ -1,0 +1,58 @@
+{
+  "id": "clip_herrbergmann_jumpscare",
+  "source": "https://www.twitch.tv/herrbergmann/clip/TawdryBreakableNuggetsBudBlast-9PXRHds534c0ochM",
+  "layout": "fill",
+  "hook": "JUMPSCARE IN JASONS HAUS",
+  "hook_full": true,
+  "title": "HerrBergmann erschreckt sich in GTA 6 in Jasons Haus #shorts",
+  "description": "HerrBergmann geht in GTA 6 entspannt durch Jasons Haus. Dann steht plötzlich jemand mit Maske da. Original-Clip: HerrBergmann – https://www.twitch.tv/herrbergmann/clip/TawdryBreakableNuggetsBudBlast-9PXRHds534c0ochM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #herrbergmann #jumpscare #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "herrbergmann",
+    "jumpscare",
+    "deutsch"
+  ],
+  "tiktok": "Jumpscare 😱 #gta6 #gtavi #fyp",
+  "instagram": "Jumpscare 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Ich lagere meine Ersparnisse ja gar nicht hier, sondern auf der Bank.",
+          "HERRBERGMANN"
+        ],
+        [
+          7,
+          13,
+          "Smart, dass man den Spieler zwingt, mit Lucia weiterzumachen.",
+          "HERRBERGMANN"
+        ],
+        [
+          20.5,
+          22.5,
+          "Wie mich das gekriegt hat!",
+          "HERRBERGMANN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HerrBergmann",
+  "credit": "Clip: HerrBergmann (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

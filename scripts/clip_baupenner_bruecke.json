@@ -1,0 +1,70 @@
+{
+  "id": "clip_baupenner_bruecke",
+  "source": "https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV",
+  "layout": "fill",
+  "hook": "DAS KÖNNEN AUTOS AUCH?",
+  "hook_full": true,
+  "title": "BauPenner sieht in GTA 6 ein Auto an der Brücke kleben #shorts",
+  "description": "BauPenner fährt in GTA 6 über eine Brücke. Ein Auto macht dabei etwas, das Autos eigentlich nicht können. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/MushyIntelligentRhinocerosDoubleRainbow-O4nC8GnXl_LxPOjV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #bruecke #physik",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "bruecke",
+    "physik"
+  ],
+  "tiktok": "Brücken-Auto 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Brücken-Auto 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          2.5,
+          "Ach du Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          4.5,
+          6.5,
+          "Brückenkollaps!",
+          "BAUPENNER"
+        ],
+        [
+          6.5,
+          8.5,
+          "Boah, guck mal, 360!",
+          "BAUPENNER"
+        ],
+        [
+          8.5,
+          11.5,
+          "Habt ihr das gesehen? Was für ein Style-Change, Alter!",
+          "BAUPENNER"
+        ],
+        [
+          11.5,
+          13.4,
+          "Aber ganz gut!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

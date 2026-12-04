@@ -1,0 +1,64 @@
+{
+  "id": "clip_cohh_laterne",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10",
+  "layout": "fill",
+  "hook": "WO KAM DIE HER?",
+  "hook_full": true,
+  "title": "CohhCarnage kracht in GTA 6 mit dem Motorrad gegen eine Laterne #shorts",
+  "description": "CohhCarnage fährt in GTA 6 nachts Motorrad. Die Laterne war eben noch nicht da. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/ScrumptiousBelovedClipsdadOptimizePrime-FW0Q5vIZJ9E40X10\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #motorrad #laterne",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "motorrad",
+    "laterne"
+  ],
+  "tiktok": "Laterne aus dem Nichts 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Laterne aus dem Nichts 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Wo kam die Laterne her?",
+          "COHHCARNAGE"
+        ],
+        [
+          5,
+          9.6,
+          "Ich schwöre, die war eben noch nicht da.",
+          "COHHCARNAGE"
+        ],
+        [
+          9.6,
+          13,
+          "Genau, Lucia, ich stimme dir zu.",
+          "COHHCARNAGE"
+        ],
+        [
+          13,
+          17.6,
+          "Die ist aus dem Dunkeln gesprungen wie ein Dämon.",
+          "COHHCARNAGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

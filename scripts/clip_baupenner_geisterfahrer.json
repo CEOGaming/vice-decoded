@@ -1,0 +1,76 @@
+{
+  "id": "clip_baupenner_geisterfahrer",
+  "source": "https://www.twitch.tv/baupenner/clip/AmorphousTameGrassLitty-NNGJae7HS6l-XO04",
+  "layout": "fill",
+  "hook": "VOLLGAS AUF DER AUTOBAHN",
+  "hook_full": true,
+  "title": "BauPenner gibt in GTA 6 Vollgas auf der Autobahn #shorts",
+  "description": "BauPenner rast in GTA 6 über die Autobahn. Dann kommt ihm ein Geisterfahrer entgegen. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/AmorphousTameGrassLitty-NNGJae7HS6l-XO04\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #autobahn #geisterfahrer",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "autobahn",
+    "geisterfahrer"
+  ],
+  "tiktok": "Geisterfahrer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Geisterfahrer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.5,
+          "Ich bin nicht der Einzige, der hier so beschissen fährt.",
+          "BAUPENNER"
+        ],
+        [
+          6.1,
+          9.4,
+          "Uh oh.",
+          "BAUPENNER"
+        ],
+        [
+          9.5,
+          11.5,
+          "Uh oh, uh oh!",
+          "BAUPENNER"
+        ],
+        [
+          11.5,
+          13.5,
+          "Ach du Scheiße! Aaaah!",
+          "BAUPENNER"
+        ],
+        [
+          14,
+          15.2,
+          "Geisterfahrer!",
+          "BAUPENNER"
+        ],
+        [
+          17.4,
+          18.6,
+          "Hätte ich nicht gedacht …",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

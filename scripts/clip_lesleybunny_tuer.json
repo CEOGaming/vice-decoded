@@ -1,0 +1,58 @@
+{
+  "id": "clip_lesleybunny_tuer",
+  "source": "https://www.twitch.tv/lesleybunny/clip/AwkwardShakingPartridgeCoolStoryBro-Gb4WYeKun7wXUFP-",
+  "layout": "fill",
+  "hook": "WIR BRAUCHEN KEINE TÜR",
+  "hook_full": true,
+  "title": "LesleyBunny verliert in GTA 6 die Autotür #shorts",
+  "description": "LesleyBunny will in GTA 6 einsteigen. Der Lieferwagen fährt die Tür einfach ab. Original-Clip: LesleyBunny – https://www.twitch.tv/lesleybunny/clip/AwkwardShakingPartridgeCoolStoryBro-Gb4WYeKun7wXUFP-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lesleybunny #tuer #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lesleybunny",
+    "tuer",
+    "deutsch"
+  ],
+  "tiktok": "Keine Tür 🚪 #gta6 #gtavi #fyp",
+  "instagram": "Keine Tür 🚪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Nein, nein, nein, ich will einsteigen!",
+          "LESLEYBUNNY"
+        ],
+        [
+          4,
+          10,
+          "Ja klar, fahr unsere Tür ab.",
+          "LESLEYBUNNY"
+        ],
+        [
+          17.6,
+          19.6,
+          "Kein Problem, die brauchen wir auch nicht.",
+          "LESLEYBUNNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LesleyBunny",
+  "credit": "Clip: LesleyBunny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
