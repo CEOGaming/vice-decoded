@@ -1,0 +1,100 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "No!"
+    },
+    {
+      "start": 1.0,
+      "end": 4.9,
+      "text": "Shut up!"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Oh my God, Rosie! I told you!"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Shut up! Shut up! Shut up!"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "I'm sorry!"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Shut up! Stop! Stop!"
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "Come."
+    },
+    {
+      "start": 13.9,
+      "end": 14.9,
+      "text": "Give him to me."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Bye!"
+    },
+    {
+      "start": 15.9,
+      "end": 16.9,
+      "text": "Thank you."
+    },
+    {
+      "start": 16.9,
+      "end": 17.9,
+      "text": "Don't listen."
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "Thank you."
+    },
+    {
+      "start": 18.9,
+      "end": 19.9,
+      "text": "Okay, bye."
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 20.9,
+      "end": 21.9,
+      "text": "No, you're not."
+    },
+    {
+      "start": 21.9,
+      "end": 22.9,
+      "text": "See ya!"
+    },
+    {
+      "start": 22.9,
+      "end": 23.9,
+      "text": "You guys were right."
+    },
+    {
+      "start": 23.9,
+      "end": 24.9,
+      "text": "Goodbye."
+    },
+    {
+      "start": 24.9,
+      "end": 30.1,
+      "text": "I ignored him. He's beating me."
+    }
+  ]
+}

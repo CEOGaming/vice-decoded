@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "toi tu es en train de me dire ça en salle"
+    },
+    {
+      "start": 11.2,
+      "end": 15.1,
+      "text": "trop belle rôle"
+    },
+    {
+      "start": 15.1,
+      "end": 23.7,
+      "text": "oh sorry"
+    },
+    {
+      "start": 23.7,
+      "end": 28.7,
+      "text": "visage festif, visage festif, visage festif, visage festif, visage festif, visage festif"
+    },
+    {
+      "start": 28.7,
+      "end": 31.6,
+      "text": "ah check vous les shoulder"
+    }
+  ]
+}

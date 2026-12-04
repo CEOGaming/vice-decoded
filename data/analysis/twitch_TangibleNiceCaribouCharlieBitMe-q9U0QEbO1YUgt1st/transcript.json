@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay, let's spend on this one"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Why does it do that?"
+    },
+    {
+      "start": 10.1,
+      "end": 12.0,
+      "text": "Oh my god"
+    },
+    {
+      "start": 12.0,
+      "end": 16.9,
+      "text": "My heart"
+    },
+    {
+      "start": 16.9,
+      "end": 18.6,
+      "text": "Oh my god"
+    },
+    {
+      "start": 18.6,
+      "end": 23.0,
+      "text": "I feel like I can't breathe"
+    },
+    {
+      "start": 23.0,
+      "end": 25.1,
+      "text": "Oh my god, you fucker"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "I was just like so focused on trying"
+    }
+  ]
+}

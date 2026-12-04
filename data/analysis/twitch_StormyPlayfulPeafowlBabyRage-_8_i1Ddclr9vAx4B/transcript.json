@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.6,
+      "text": "They all just try to jump me for no reason."
+    },
+    {
+      "start": 4.6,
+      "end": 5.9,
+      "text": "Heck of a Rolls-Royce was good to me."
+    },
+    {
+      "start": 5.9,
+      "end": 6.9,
+      "text": "I know y'all see that."
+    }
+  ]
+}

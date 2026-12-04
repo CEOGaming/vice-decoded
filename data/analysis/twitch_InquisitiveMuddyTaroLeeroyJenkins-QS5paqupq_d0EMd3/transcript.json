@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "She ran to me."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Oh, she got 4."
+    },
+    {
+      "start": 5.0,
+      "end": 10.4,
+      "text": "She went you!"
+    },
+    {
+      "start": 10.4,
+      "end": 13.4,
+      "text": "Oh, no."
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "text": "I mean."
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Oh, Switch Clipped That?"
+    },
+    {
+      "start": 19.4,
+      "end": 25.4,
+      "text": "I did clip it, but I guess I deserved that, but..."
+    },
+    {
+      "start": 25.4,
+      "end": 45.0,
+      "text": "oh shoot oh oh oh my gosh when someone's robbing a bank"
+    }
+  ]
+}

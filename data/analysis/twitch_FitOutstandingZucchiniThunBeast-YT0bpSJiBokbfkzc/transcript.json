@@ -1,0 +1,25 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Ma che cazzo fa?"
+    },
+    {
+      "start": 6.0,
+      "end": 10.1,
+      "text": "No dai ragazzi, non ci posso credere che successe a sta cosa."
+    },
+    {
+      "start": 10.1,
+      "end": 27.2,
+      "text": "Ha fatto tutto da sola."
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "Ma che cazzo fa?"
+    }
+  ]
+}
