@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "Couldn't Brian just I don't know do this intro with text or something"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "What was that?"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Do this intro"
+    }
+  ]
+}

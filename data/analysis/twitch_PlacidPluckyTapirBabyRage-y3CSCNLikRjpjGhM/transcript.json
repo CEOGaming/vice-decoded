@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Pas mal du tout"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Allez on trace, on trace, on trace"
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Oh y'a les flics... Oh merde !"
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "Rocher !"
+    },
+    {
+      "start": 23.2,
+      "end": 24.7,
+      "text": "Oh non !"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Merde !"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Oh mince !"
+    }
+  ]
+}

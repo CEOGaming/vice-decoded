@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 4.3,
+      "text": "Você vai pegar essa bolsa"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "E você vai vender essa merda"
+    },
+    {
+      "start": 15.1,
+      "end": 17.4,
+      "text": "Fuga perfeito"
+    },
+    {
+      "start": 23.2,
+      "end": 26.2,
+      "text": "Jesus não! Jesus!"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "Ele tá bem, ele tá bem, ele tá bem"
+    },
+    {
+      "start": 31.2,
+      "end": 33.2,
+      "text": "Cara, foi com Deus mano"
+    }
+  ]
+}

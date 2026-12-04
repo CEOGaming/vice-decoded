@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "fuck you"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "we love you"
+    }
+  ]
+}

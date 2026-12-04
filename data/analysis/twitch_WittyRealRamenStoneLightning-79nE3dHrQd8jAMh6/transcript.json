@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.5,
+      "text": "Yes!"
+    },
+    {
+      "start": 8.5,
+      "end": 19.9,
+      "text": "J-Side!"
+    },
+    {
+      "start": 34.5,
+      "end": 35.5,
+      "text": "Typical!"
+    }
+  ]
+}

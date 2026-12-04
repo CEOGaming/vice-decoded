@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.8,
+      "text": "Look ma'am. This is a motherfucking robbery. Yo"
+    },
+    {
+      "start": 6.3,
+      "end": 8.4,
+      "text": "Down down everybody"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "listen"
+    },
+    {
+      "start": 12.1,
+      "end": 17.1,
+      "text": "You might not die. Thank you"
+    },
+    {
+      "start": 18.3,
+      "end": 35.1,
+      "text": "About you. All right. Yeah, you think she's not serious bro step away from the car, bro"
+    },
+    {
+      "start": 36.8,
+      "end": 38.8,
+      "text": "Whoa, buddy"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Oh, miss you there."
+    },
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "You handle this, bitch."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "No good."
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "That's dangerous."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Please stop!"
+    }
+  ]
+}

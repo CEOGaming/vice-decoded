@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.3,
+      "end": 11.8,
+      "text": "Ah c'est chaud qu'on dure et tiens, Marie, Marie, Marie, tu m'éteins, tu m'éteins qu'il arrive trop."
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "Allez, ça passe."
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Allez, roule ma poule."
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "T'inquiète."
+    },
+    {
+      "start": 15.8,
+      "end": 17.3,
+      "text": "On a des sacs à vomir, tout va bien."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Aidez de mettre des puissants, là."
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "Oh merde."
+    },
+    {
+      "start": 23.0,
+      "end": 28.7,
+      "text": "T'es chèque."
+    }
+  ]
+}

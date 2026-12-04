@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Good"
+    },
+    {
+      "start": 3.6,
+      "end": 8.3,
+      "text": "You're my you're my wrinkly vein ballsack. It's beautiful. Oh, yeah"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Go back in"
+    },
+    {
+      "start": 12.6,
+      "end": 16.3,
+      "text": "Bruh, she got upset I called her my wrinkly ballsack"
+    },
+    {
+      "start": 19.9,
+      "end": 22.5,
+      "text": "She got upset I called her my wrinkly ballsack bruh"
+    },
+    {
+      "start": 23.9,
+      "end": 25.8,
+      "text": "Come back. I'm sorry. It's a joke"
+    },
+    {
+      "start": 25.8,
+      "end": 29.9,
+      "text": "Joke is a joke"
+    }
+  ]
+}

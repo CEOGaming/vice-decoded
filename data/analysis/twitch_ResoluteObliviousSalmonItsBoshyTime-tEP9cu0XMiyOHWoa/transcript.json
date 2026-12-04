@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.2,
+      "text": "Oh, what? There's an e-grid over there."
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Oh!"
+    }
+  ]
+}

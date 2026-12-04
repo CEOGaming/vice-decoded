@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 8.2,
+      "text": "¿Qué pasa?"
+    },
+    {
+      "start": 8.2,
+      "end": 19.9,
+      "text": "A ver, vuelvo otra."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "¿Qué coño?"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "¿Qué pasó? No había nada ahí, no."
+    },
+    {
+      "start": 24.9,
+      "end": 25.9,
+      "text": "¿What?"
+    }
+  ]
+}

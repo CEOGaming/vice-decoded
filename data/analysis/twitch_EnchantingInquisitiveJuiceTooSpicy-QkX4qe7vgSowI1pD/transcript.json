@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Bonne année m'est chéguée"
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Bonne année 2013 m'est chéguée"
+    },
+    {
+      "start": 12.2,
+      "end": 20.2,
+      "text": "2014 j'ai plus"
+    },
+    {
+      "start": 28.9,
+      "end": 49.8,
+      "text": "Non mais c'est une blague, mais c'est une blague"
+    },
+    {
+      "start": 50.4,
+      "end": 54.7,
+      "text": "Mais c'est une blague, mais c'est une blague, mais c'est une blague"
+    },
+    {
+      "start": 55.5,
+      "end": 59.1,
+      "text": "Les gars je vous jure que si on me disait si on me demandait"
+    }
+  ]
+}

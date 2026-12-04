@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 8.9,
+      "text": "All right, this car is stored, right? They're not worth selling, okay"
+    },
+    {
+      "start": 13.7,
+      "end": 31.9,
+      "text": "Why does this happen to me?"
+    },
+    {
+      "start": 32.3,
+      "end": 35.6,
+      "text": "Why does the most random crap happen to me?"
+    },
+    {
+      "start": 36.9,
+      "end": 49.0,
+      "text": "You've got to be kidding me. I didn't do anything. I saw the van there and the next thing I know like any I'm getting run over by it"
+    },
+    {
+      "start": 50.6,
+      "end": 52.4,
+      "text": "What I?"
+    },
+    {
+      "start": 52.4,
+      "end": 55.4,
+      "text": "Mean at least I kept the car, but what was that?"
+    }
+  ]
+}

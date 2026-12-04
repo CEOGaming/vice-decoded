@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Ese plano la maneja con los dos pies."
+    },
+    {
+      "start": 5.0,
+      "end": 15.4,
+      "text": "Ok, al menos sobreviví."
+    },
+    {
+      "start": 15.4,
+      "end": 29.4,
+      "text": "Deja tú el insulto más grande."
+    }
+  ]
+}

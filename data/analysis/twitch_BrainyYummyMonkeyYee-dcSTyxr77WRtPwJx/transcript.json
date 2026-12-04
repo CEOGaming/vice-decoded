@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "era de real simulator"
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "después de un día de arreglar toda la casa me lo merezco"
+    },
+    {
+      "start": 7.0,
+      "end": 11.7,
+      "text": "me puedo poner en el teléfono"
+    },
+    {
+      "start": 11.7,
+      "end": 19.7,
+      "text": "que gana de dormir"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "hey si antes no te gustaba"
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "ya que lindos sus pescados"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "me da el derecho de..."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "What's the issue? I'm doing, I'm doing hardcore. I'm doing no focus mode."
+    },
+    {
+      "start": 5.3,
+      "end": 6.2,
+      "text": "I'm home."
+    },
+    {
+      "start": 7.6,
+      "end": 11.4,
+      "text": "I'm home. Why am I home?"
+    },
+    {
+      "start": 16.1,
+      "end": 20.5,
+      "text": "Where's the, the van is here. Why is this happening?"
+    },
+    {
+      "start": 21.2,
+      "end": 23.7,
+      "text": "What is happening? I'm stressed."
+    }
+  ]
+}

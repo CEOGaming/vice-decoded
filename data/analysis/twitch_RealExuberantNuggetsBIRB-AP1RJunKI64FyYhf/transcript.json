@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¡Ojo! ¿Dónde te subí esta mi camioneta?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¡Ey!"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "¿Qué quiere hacer?"
+    },
+    {
+      "start": 11.7,
+      "end": 17.2,
+      "text": "Mira, te cago en piña y te robo ahora, por Gil."
+    },
+    {
+      "start": 17.2,
+      "end": 21.4,
+      "text": "Me quería rogar a él."
+    },
+    {
+      "start": 21.4,
+      "end": 24.4,
+      "text": "¡Ah! Esa era ya la mía."
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "¡Perdoname!"
+    }
+  ]
+}

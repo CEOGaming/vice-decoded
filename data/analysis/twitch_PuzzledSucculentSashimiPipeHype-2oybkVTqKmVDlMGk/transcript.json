@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Come on, you gotta do it!"
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "Ready?"
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "I can't believe it!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "Do it!"
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "Do it!"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "Alright, alright!"
+    },
+    {
+      "start": 10.4,
+      "end": 11.4,
+      "text": "We got it, we got it!"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Come on!"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Here we go!"
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "Alright, come on!"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "To the door!"
+    }
+  ]
+}

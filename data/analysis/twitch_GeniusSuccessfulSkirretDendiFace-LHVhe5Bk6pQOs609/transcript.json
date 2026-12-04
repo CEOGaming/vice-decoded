@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Hey guys"
+    },
+    {
+      "start": 2.9,
+      "end": 7.7,
+      "text": "I'll mask up to"
+    },
+    {
+      "start": 7.7,
+      "end": 15.8,
+      "text": "Let's go. I'm in I'm here. I'm ready. Fuck. Yeah, let's go boys"
+    },
+    {
+      "start": 16.5,
+      "end": 21.1,
+      "text": "What I'm talking about"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "teamwork dream work"
+    }
+  ]
+}

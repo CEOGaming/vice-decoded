@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.5,
+      "text": "Mãe, eu só vi a arma do cara!"
+    },
+    {
+      "start": 12.5,
+      "end": 23.7,
+      "text": "Eu só vi a arma do cara, filho!"
+    },
+    {
+      "start": 23.7,
+      "end": 29.7,
+      "text": "Mano, o cara souber que eu só vi a arma dele, velho!"
+    },
+    {
+      "start": 29.7,
+      "end": 41.8,
+      "text": "Mais subindo, mais subindo, mais subindo!"
+    },
+    {
+      "start": 41.8,
+      "end": 47.8,
+      "text": "Embaixo de nós!"
+    },
+    {
+      "start": 51.8,
+      "end": 53.8,
+      "text": "Aí é foda, filho!"
+    },
+    {
+      "start": 53.8,
+      "end": 55.8,
+      "text": "Só vi a arma do cara, filho!"
+    },
+    {
+      "start": 55.8,
+      "end": 57.8,
+      "text": "Aí não é foda, vou matar o cara fome!"
+    },
+    {
+      "start": 57.8,
+      "end": 59.8,
+      "text": "Só vi a arma dele!"
+    }
+  ]
+}

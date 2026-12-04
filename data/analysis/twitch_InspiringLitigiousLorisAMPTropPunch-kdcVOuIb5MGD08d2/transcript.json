@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Y ésta maldita se estupida."
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "No, no, no, no, didn't leave."
+    },
+    {
+      "start": 8.1,
+      "end": 9.9,
+      "text": "A ti meenty."
+    }
+  ]
+}

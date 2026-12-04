@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm gonna go for a little jog."
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Hi, Mario."
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Duxie!"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "Duxie Raid."
+    },
+    {
+      "start": 29.9,
+      "end": 33.1,
+      "text": "Thank you for the raid, Duxie."
+    },
+    {
+      "start": 34.6,
+      "end": 36.6,
+      "text": "Thank you so much."
+    },
+    {
+      "start": 37.4,
+      "end": 40.0,
+      "text": "Where about a ghost deal, Shirley Scooter?"
+    }
+  ]
+}

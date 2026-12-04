@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 3.2,
+      "text": "Oh my god."
+    },
+    {
+      "start": 3.2,
+      "end": 6.0,
+      "text": "Quick! You take the weight. I'll unhook him."
+    },
+    {
+      "start": 6.0,
+      "end": 6.8,
+      "text": "Guys?"
+    },
+    {
+      "start": 7.8,
+      "end": 8.5,
+      "text": "Kev!"
+    },
+    {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "What? What the?"
+    },
+    {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "He knew the safe word. He didn't say anything."
+    },
+    {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Broke!"
+    },
+    {
+      "start": 17.6,
+      "end": 23.5,
+      "text": "Oh no."
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "text": "Yeah, I got him."
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "Broke!"
+    }
+  ]
+}

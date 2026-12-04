@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.1,
+      "text": "My god, bro. Hey guys wait"
+    },
+    {
+      "start": 12.0,
+      "end": 23.1,
+      "text": "No, let me in yeah, yeah, I got you guys. I got you. I got you. I got you. Oh, no, no"
+    },
+    {
+      "start": 23.8,
+      "end": 26.9,
+      "text": "It's not embarrassing. Don't even worry. We can do this together. I got you"
+    },
+    {
+      "start": 28.2,
+      "end": 35.1,
+      "text": "That's not too hard. Yeah, let's go. How are you? Oh?"
+    },
+    {
+      "start": 38.3,
+      "end": 40.3,
+      "text": "Yeah"
+    }
+  ]
+}

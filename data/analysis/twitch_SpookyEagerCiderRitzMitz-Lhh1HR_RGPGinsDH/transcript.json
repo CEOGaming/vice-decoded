@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "It's on the side"
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "oh my god"
+    },
+    {
+      "start": 8.8,
+      "end": 13.4,
+      "text": "it's the car water's car"
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "oh my god"
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "it's the car water's car"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "oh my god"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "it's the car water's car"
+    }
+  ]
+}

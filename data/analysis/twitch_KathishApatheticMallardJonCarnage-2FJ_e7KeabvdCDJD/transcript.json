@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Je peux rester comme ça ce parable. Je fais attention."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Euh petit casque."
+    },
+    {
+      "start": 18.0,
+      "end": 22.3,
+      "text": "Oh bah là je suis morte."
+    },
+    {
+      "start": 22.3,
+      "end": 27.3,
+      "text": "Ah ouais mais si je les sentis, la réception sur les chevilles ça allait être fatale."
+    },
+    {
+      "start": 27.3,
+      "end": 30.3,
+      "text": "Et pourtant j'avais un casque. Comme quoi. En vrai."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 8.3,
+      "text": "I don't have a shotgun."
+    },
+    {
+      "start": 8.3,
+      "end": 20.3,
+      "text": "Let's see her run!"
+    }
+  ]
+}

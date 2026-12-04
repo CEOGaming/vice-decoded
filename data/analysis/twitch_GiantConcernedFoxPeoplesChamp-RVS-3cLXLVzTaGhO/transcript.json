@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.2,
+      "text": "Oh, damn it."
+    },
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "Darling!"
+    },
+    {
+      "start": 3.2,
+      "end": 6.2,
+      "text": "You just turned me into a light-blooming lesbian!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Excuse me?"
+    }
+  ]
+}

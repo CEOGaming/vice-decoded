@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Here we go."
+    },
+    {
+      "start": 4.4,
+      "end": 60.4,
+      "text": "Actually, just kill me."
+    }
+  ]
+}

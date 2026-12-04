@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 7.5,
+      "text": "Là, si je fais un accident... Normalement les gars, ils doivent être agéctés si je fais un accident."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Attends, je vais te gâcher un truc, tu peux te le trouver pour voir ?"
+    },
+    {
+      "start": 9.5,
+      "end": 27.3,
+      "text": "HAH !"
+    },
+    {
+      "start": 27.3,
+      "end": 29.5,
+      "text": "HAH !"
+    },
+    {
+      "start": 29.5,
+      "end": 30.0,
+      "text": "HAH !"
+    },
+    {
+      "start": 30.0,
+      "end": 30.5,
+      "text": "HAH !"
+    },
+    {
+      "start": 30.5,
+      "end": 31.0,
+      "text": "HAH !"
+    },
+    {
+      "start": 31.0,
+      "end": 39.0,
+      "text": "HAH !"
+    },
+    {
+      "start": 39.0,
+      "end": 39.5,
+      "text": "HAH !"
+    },
+    {
+      "start": 39.5,
+      "end": 40.0,
+      "text": "HAH !"
+    },
+    {
+      "start": 40.0,
+      "end": 42.6,
+      "text": "OUAH ! Ça m'a..."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.1,
+      "text": "Cadê o metrô?"
+    },
+    {
+      "start": 1.1,
+      "end": 6.6,
+      "text": "Como é que vai pro metrô?"
+    },
+    {
+      "start": 6.6,
+      "end": 10.3,
+      "text": "Por que o metrô tá subindo?"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Galera!"
+    }
+  ]
+}

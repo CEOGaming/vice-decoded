@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "Wait wait wait"
+    },
+    {
+      "start": 6.8,
+      "end": 13.2,
+      "text": "Look who we have here"
+    },
+    {
+      "start": 13.3,
+      "end": 19.9,
+      "text": "Today, we're gonna be doing a little bit of an over-the-top getaway from this little heist that we're about to do behind us"
+    },
+    {
+      "start": 19.9,
+      "end": 24.1,
+      "text": "Now is it gonna work? Probably not, but we're here to do it. Let's get into it"
+    },
+    {
+      "start": 25.1,
+      "end": 27.2,
+      "text": "Alright, here we go"
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "Got"
+    }
+  ]
+}

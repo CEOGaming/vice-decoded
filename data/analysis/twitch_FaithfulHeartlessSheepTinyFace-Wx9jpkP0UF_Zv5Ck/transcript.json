@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 5.5,
+      "text": "Such a fucking dad-bot, that's soccer moms, bro."
+    },
+    {
+      "start": 6.5,
+      "end": 8.2,
+      "text": "Hey, there's some good stuff back there."
+    },
+    {
+      "start": 8.2,
+      "end": 15.5,
+      "text": "Oh, it's been so clean, boy."
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "text": "Ow!"
+    },
+    {
+      "start": 16.5,
+      "end": 20.0,
+      "text": "What?"
+    }
+  ]
+}

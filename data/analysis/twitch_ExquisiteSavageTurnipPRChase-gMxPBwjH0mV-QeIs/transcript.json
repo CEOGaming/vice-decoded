@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.3,
+      "text": "cat at the game. I am having fun. Can I pet the cat? Oh, I guess I got to eat the"
+    },
+    {
+      "start": 13.3,
+      "end": 19.3,
+      "text": "donut first. I need a little, I need a little more energy. So, someone in chat"
+    },
+    {
+      "start": 19.3,
+      "end": 25.7,
+      "text": "earlier was saying that there weren't any cats. Can I pet you? Can I pet that dog?"
+    },
+    {
+      "start": 25.7,
+      "end": 39.1,
+      "text": "Can I pet that dog? How do I pet the cat? I was trying to pet-"
+    }
+  ]
+}

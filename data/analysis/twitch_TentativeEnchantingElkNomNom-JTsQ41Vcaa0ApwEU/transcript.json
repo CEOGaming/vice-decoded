@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.8,
+      "text": "This one chat members like go to Mandy"
+    },
+    {
+      "start": 4.6,
+      "end": 9.4,
+      "text": "But I need you to go to Mandy. Please. I need to see her"
+    },
+    {
+      "start": 9.7,
+      "end": 12.8,
+      "text": "Please grab an apple from her kitchen table"
+    },
+    {
+      "start": 13.7,
+      "end": 21.7,
+      "text": "Please boot please. I need to goon. Go to Mandy. So I may goon"
+    },
+    {
+      "start": 22.2,
+      "end": 29.8,
+      "text": "Please boot please boot. See her boob. Please boot go see Mandy"
+    }
+  ]
+}
