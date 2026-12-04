@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 11.6,
+      "text": "Oh merde, hey, je l'ai trouvé, il est là-bas."
+    },
+    {
+      "start": 11.6,
+      "end": 14.6,
+      "text": "Allez-y, nous pouvons l'attendre maintenant !"
+    },
+    {
+      "start": 36.0,
+      "end": 41.4,
+      "text": "Hey, allez-y, il y a quelque chose de grand."
+    },
+    {
+      "start": 41.4,
+      "end": 44.4,
+      "text": "Qu'est-ce que..."
+    }
+  ]
+}

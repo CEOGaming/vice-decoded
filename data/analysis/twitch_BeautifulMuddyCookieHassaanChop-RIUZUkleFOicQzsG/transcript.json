@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "estrellas tío es sobrevivido a cinco"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "estrellas"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "a ver"
+    },
+    {
+      "start": 5.0,
+      "end": 16.1,
+      "text": "¿Qué dices?"
+    },
+    {
+      "start": 16.1,
+      "end": 17.1,
+      "text": "¿Qué?"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Eu estou atentado a... Oh, não!"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Atropou a polícia!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "Toma!"
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "Ok, aqui vamos dois!"
+    },
+    {
+      "start": 12.4,
+      "end": 17.2,
+      "text": "Ok, ciclistas não!"
+    },
+    {
+      "start": 17.2,
+      "end": 20.2,
+      "text": "Ciclistas não! Eu não quero dar razão a uns como restos!"
+    },
+    {
+      "start": 20.2,
+      "end": 26.9,
+      "text": "Chegar real, mas..."
+    }
+  ]
+}

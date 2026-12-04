@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.3,
+      "text": "Oh, go to Donnie."
+    },
+    {
+      "start": 3.1,
+      "end": 5.7,
+      "text": "Go to Donnie or to Brian."
+    },
+    {
+      "start": 5.7,
+      "end": 6.9,
+      "text": "Which one?"
+    },
+    {
+      "start": 6.9,
+      "end": 10.1,
+      "text": "Brian is not paying me that much though."
+    },
+    {
+      "start": 10.1,
+      "end": 11.6,
+      "text": "Wait."
+    },
+    {
+      "start": 11.6,
+      "end": 13.4,
+      "text": "Wait, let me check."
+    },
+    {
+      "start": 13.4,
+      "end": 20.9,
+      "text": "But can I give it to..."
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "What do Donnie..."
+    },
+    {
+      "start": 22.9,
+      "end": 24.3,
+      "text": "Ah, narcotics."
+    },
+    {
+      "start": 25.5,
+      "end": 26.9,
+      "text": "Actually."
+    },
+    {
+      "start": 26.9,
+      "end": 28.7,
+      "text": "Wait, let me see."
+    },
+    {
+      "start": 28.7,
+      "end": 29.5,
+      "text": "Very low."
+    },
+    {
+      "start": 29.5,
+      "end": 31.9,
+      "text": "Oh, this is going to Donnie."
+    },
+    {
+      "start": 31.9,
+      "end": 34.7,
+      "text": "Yeah, Donnie is offering me more."
+    },
+    {
+      "start": 34.7,
+      "end": 36.7,
+      "text": "I'm working for Donnie now."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "This song being on, something's about to happen."
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "What's going on with all your new friends?"
+    },
+    {
+      "start": 6.5,
+      "end": 9.5,
+      "text": "There is so much."
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "Oh my god."
+    },
+    {
+      "start": 11.5,
+      "end": 14.5,
+      "text": "I'm driving."
+    },
+    {
+      "start": 14.5,
+      "end": 21.8,
+      "text": "What the fuck? You still didn't change that?"
+    },
+    {
+      "start": 21.8,
+      "end": 27.4,
+      "text": "Oh my gosh."
+    },
+    {
+      "start": 27.4,
+      "end": 34.2,
+      "text": "RIP headphone users."
+    },
+    {
+      "start": 34.2,
+      "end": 40.4,
+      "text": "Oh my heart's going a million miles per hour."
+    },
+    {
+      "start": 40.4,
+      "end": 42.4,
+      "text": "Oh my."
+    },
+    {
+      "start": 42.4,
+      "end": 43.4,
+      "text": "Really?"
+    },
+    {
+      "start": 43.4,
+      "end": 45.4,
+      "text": "Thank you."
+    }
+  ]
+}

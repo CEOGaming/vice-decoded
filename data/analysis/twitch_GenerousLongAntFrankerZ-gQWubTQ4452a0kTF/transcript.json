@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.7,
+      "text": "Aller viens la jazon"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "Ah merde trop chiant"
+    },
+    {
+      "start": 6.7,
+      "end": 14.2,
+      "text": "Aller arrête de faire le nonchalant et monte là bâtard"
+    },
+    {
+      "start": 14.2,
+      "end": 19.3,
+      "text": "C'est bon c'est bien"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "Désolé je suis trop dans mon personnage"
+    }
+  ]
+}

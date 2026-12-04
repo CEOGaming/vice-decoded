@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.1,
+      "text": "Voilà. Vince dans la haine."
+    },
+    {
+      "start": 3.1,
+      "end": 7.3,
+      "text": "C'est à moi que tu parles !"
+    },
+    {
+      "start": 10.4,
+      "end": 14.8,
+      "text": "Ça me dit que tu parles les gars, c'est à moi que tu parles, c'est à moi que tu parles !"
+    },
+    {
+      "start": 14.8,
+      "end": 19.9,
+      "text": "Vous avez la rêve, je suppose."
+    },
+    {
+      "start": 19.9,
+      "end": 24.4,
+      "text": "C'est pas la rêve, parce que si vous avez pas la rêve, vous allez le voir, le film."
+    },
+    {
+      "start": 24.4,
+      "end": 28.1,
+      "text": "Vous hésitez au corporel."
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Allez, on s'est mis dans la haine. Pareil."
+    },
+    {
+      "start": 30.1,
+      "end": 32.1,
+      "text": "Comment on parle de torres, c'est tout."
+    },
+    {
+      "start": 32.1,
+      "end": 34.1,
+      "text": "C'est à moi que tu parles !"
+    }
+  ]
+}

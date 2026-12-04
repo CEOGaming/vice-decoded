@@ -1,0 +1,60 @@
+{
+  "language": "sv",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Men jag tror att du förgår att du har dem."
+    },
+    {
+      "start": 2.0,
+      "end": 4.5,
+      "text": "Kan du ha dem för att fixa min säng?"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Ja, jag älskar det men."
+    },
+    {
+      "start": 7.5,
+      "end": 9.0,
+      "text": "Vad är det, Jason?"
+    },
+    {
+      "start": 9.0,
+      "end": 10.5,
+      "text": "Varför inte du inte liker mig?"
+    },
+    {
+      "start": 10.5,
+      "end": 11.5,
+      "text": "Vad?"
+    },
+    {
+      "start": 11.5,
+      "end": 12.5,
+      "text": "Vem är du med?"
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "text": "Några."
+    },
+    {
+      "start": 25.0,
+      "end": 26.5,
+      "text": "Du är lika."
+    },
+    {
+      "start": 28.0,
+      "end": 29.5,
+      "text": "Ja, du är."
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Du är lika."
+    }
+  ]
+}

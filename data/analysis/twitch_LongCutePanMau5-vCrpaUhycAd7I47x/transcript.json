@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Oh, what the hell?"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Ah!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Ah!"
+    },
+    {
+      "start": 8.0,
+      "end": 8.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 9.9,
+      "end": 10.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "It's called on the field."
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "You just ran right in front of me!"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "The fuck?"
+    }
+  ]
+}

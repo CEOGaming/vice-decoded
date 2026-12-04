@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Mal, kann ich wieder ändern?"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Nein, noch nicht!"
+    }
+  ]
+}

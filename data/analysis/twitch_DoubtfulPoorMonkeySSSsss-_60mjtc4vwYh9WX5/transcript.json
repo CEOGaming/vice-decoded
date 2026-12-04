@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Stenpherius! Okay!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Oh, sorry!"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Oh, oh, oh, oh!"
+    },
+    {
+      "start": 13.1,
+      "end": 17.4,
+      "text": "Okay! See you in a moment!"
+    }
+  ]
+}

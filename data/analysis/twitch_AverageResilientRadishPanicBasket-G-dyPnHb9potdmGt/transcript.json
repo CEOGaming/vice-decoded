@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Il n'est pas moi !"
+    },
+    {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Qu'est-ce qu'il y a ?"
+    },
+    {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Il y a aussi là !"
+    },
+    {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Allez !"
+    },
+    {
+      "start": 8.6,
+      "end": 9.6,
+      "text": "Allez !"
+    },
+    {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Allez !"
+    },
+    {
+      "start": 10.6,
+      "end": 25.9,
+      "text": "C'est quoi ce truc de fou ?"
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "What the hell ?"
+    }
+  ]
+}

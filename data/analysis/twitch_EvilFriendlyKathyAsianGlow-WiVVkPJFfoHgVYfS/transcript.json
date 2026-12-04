@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.7,
+      "text": "Oh egg bar you should give an update on what's happening."
+    },
+    {
+      "start": 4.7,
+      "end": 14.9,
+      "text": "Bro I said split up woman!"
+    },
+    {
+      "start": 14.9,
+      "end": 17.4,
+      "text": "What?"
+    }
+  ]
+}

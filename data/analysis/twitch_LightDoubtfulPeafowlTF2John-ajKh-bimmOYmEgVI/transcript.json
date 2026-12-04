@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Are we gonna steal the helicopter?"
+    },
+    {
+      "start": 3.6,
+      "end": 7.1,
+      "text": "Yeah, bro. I'm gonna steal the helicopter. It's my man voice"
+    },
+    {
+      "start": 7.9,
+      "end": 17.9,
+      "text": "Can you like refuel these at all?"
+    }
+  ]
+}

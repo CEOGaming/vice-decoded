@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We're shooting at one side"
+    },
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "I'm cooking right now"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "I swear I don't do it on purpose"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "I swear I don't do it on purpose"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Broly's trying to dodge it"
+    }
+  ]
+}
