@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ey, Leute, das ist nur ein Ball!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Du Scheiß, Penner!"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Ich krieg dir ja Anfälle oder was, ey!"
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "Bleck den Ball in die Fresse, Alter!"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Ja, was ist los?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Also, guck nicht!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Penner! Oh Scheiße!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Penner! Bleib liegen!"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Gib mir mein Ball!"
+    }
+  ]
+}

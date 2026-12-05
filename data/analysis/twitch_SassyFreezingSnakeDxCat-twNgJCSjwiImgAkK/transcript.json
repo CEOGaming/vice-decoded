@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 5.5,
+      "text": "Bitte nicht, bitte nicht."
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Das ist krank, ist das."
+    },
+    {
+      "start": 9.5,
+      "end": 15.7,
+      "text": "Ist das? Die haben eine eigene Physik. Die Scheiß-Eier haben eine eigene Physik."
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Ich seh das Arschloch, gut."
+    },
+    {
+      "start": 40.5,
+      "end": 50.1,
+      "text": "Ich dachte ich kann den hinten ablegen. Ich dachte ich kann den hinten ablegen Freunde."
+    },
+    {
+      "start": 54.5,
+      "end": 57.5,
+      "text": "Oh mein..."
+    }
+  ]
+}

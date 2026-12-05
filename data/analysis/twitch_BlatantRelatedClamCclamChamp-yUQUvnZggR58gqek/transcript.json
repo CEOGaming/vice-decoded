@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.0,
+      "text": "Ah, die gucken mich an, manze genau in die Mitte, manze treffe ich alle!"
+    },
+    {
+      "start": 5.0,
+      "end": 8.1,
+      "text": "Scheiß drauf, boom!"
+    },
+    {
+      "start": 8.1,
+      "end": 11.1,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Richtiger Penal!"
+    }
+  ]
+}
