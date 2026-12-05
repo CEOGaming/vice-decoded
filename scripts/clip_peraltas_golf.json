@@ -1,0 +1,46 @@
+{
+  "id": "clip_peraltas_golf",
+  "source": "https://www.twitch.tv/peraltas_place/clip/ClearSoftJellyfishOSkomodo-D653TqchnOqGdD2G",
+  "layout": "fill",
+  "hook": "HOLE IN ONE",
+  "hook_full": true,
+  "title": "peraltas_place fährt in GTA 6 mit dem Quad vom Dach #shorts",
+  "description": "peraltas_place springt in GTA 6 mit dem Quad. Die Landung ist ein Hole in One. Original-Clip: peraltas_place – https://www.twitch.tv/peraltas_place/clip/ClearSoftJellyfishOSkomodo-D653TqchnOqGdD2G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #peraltas #quad #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "peraltas",
+    "quad",
+    "sprung"
+  ],
+  "tiktok": "Hole in One ⛳ #gta6 #gtavi #fyp",
+  "instagram": "Hole in One ⛳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          19.1,
+          24.2,
+          "Hab ich den Typen umgebracht?",
+          "PERALTAS_PLACE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "peraltas_place",
+  "credit": "Clip: peraltas_place (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_dili_oma",
+  "source": "https://www.twitch.tv/dili/clip/EnjoyableDeafMushroomBCouch--Wfo3LEHOcgbkq2u",
+  "layout": "fill",
+  "hook": "OMA AUF DEM E-SCOOTER",
+  "hook_full": true,
+  "title": "Dili entdeckt in GTA 6 eine Oma auf dem E-Scooter #shorts",
+  "description": "Dili sieht in GTA 6 eine Oma auf einem E-Scooter. Die ist richtig schnell. Original-Clip: Dili – https://www.twitch.tv/dili/clip/EnjoyableDeafMushroomBCouch--Wfo3LEHOcgbkq2u\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dili #oma #escooter",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dili",
+    "oma",
+    "escooter"
+  ],
+  "tiktok": "Oma auf E-Scooter 👵 #gta6 #gtavi #fyp",
+  "instagram": "Oma auf E-Scooter 👵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5.0,
+      "end": 42.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.2,
+          9.2,
+          "Ist da eine Oma?",
+          "DILI"
+        ],
+        [
+          9.2,
+          16.8,
+          "Eine Oma auf einem E-Scooter?",
+          "DILI"
+        ],
+        [
+          16.8,
+          26.9,
+          "Das ist ja voll krass.",
+          "DILI"
+        ],
+        [
+          26.9,
+          29.9,
+          "Das hab ich noch nie im Spiel gesehen.",
+          "DILI"
+        ],
+        [
+          30.9,
+          32.9,
+          "Wow, die Oma ist schnell!",
+          "DILI"
+        ],
+        [
+          32.9,
+          34.9,
+          "Holy shit!",
+          "DILI"
+        ],
+        [
+          36.9,
+          38.9,
+          "Die Oma ist ja richtig schnell!",
+          "DILI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Dili",
+  "credit": "Clip: Dili (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

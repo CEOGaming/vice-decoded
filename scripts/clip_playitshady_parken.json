@@ -1,0 +1,58 @@
+{
+  "id": "clip_playitshady_parken",
+  "source": "https://www.twitch.tv/playitshady/clip/OddAdventurousWrenCoolStoryBro-TVYKEGIYZ-_k0TJc",
+  "layout": "fill",
+  "hook": "HIER DARFST DU NICHT PARKEN",
+  "hook_full": true,
+  "title": "PlayitShady fährt in GTA 6 durch die Stadt #shorts",
+  "description": "PlayitShady fährt in GTA 6 mit dem Sportwagen. Am Ende gibt es noch einen Hinweis zum Parken. Original-Clip: PlayitShady – https://www.twitch.tv/playitshady/clip/OddAdventurousWrenCoolStoryBro-TVYKEGIYZ-_k0TJc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #playitshady #auto #parken",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "playitshady",
+    "auto",
+    "parken"
+  ],
+  "tiktok": "Parkverbot 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Parkverbot 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 42.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          30.4,
+          32.8,
+          "Meine Güte.",
+          "PLAYITSHADY"
+        ],
+        [
+          37.5,
+          39.5,
+          "Hier darfst du nicht parken.",
+          "NPC"
+        ],
+        [
+          39.5,
+          40.9,
+          "Danke für den Hinweis.",
+          "PLAYITSHADY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "PlayitShady",
+  "credit": "Clip: PlayitShady (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

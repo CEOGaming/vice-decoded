@@ -1,0 +1,100 @@
+{
+  "id": "clip_cohh_radfahrer",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+  "layout": "fill",
+  "hook": "RADFAHRER RASTET AUS",
+  "hook_full": true,
+  "title": "Ein Radfahrer rastet in GTA 6 bei CohhCarnage komplett aus #shorts",
+  "description": "CohhCarnage trifft in GTA 6 einen Radfahrer, der eine aufrichtige Entschuldigung verlangt. Das eskaliert. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #npc #radfahrer",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "npc",
+    "radfahrer"
+  ],
+  "tiktok": "Radfahrer rastet aus 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Radfahrer rastet aus 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 41.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.8,
+          "Ich verlange eine aufrichtige Entschuldigung, okay?",
+          "NPC"
+        ],
+        [
+          4.8,
+          5.6,
+          "Aufrichtig.",
+          "NPC"
+        ],
+        [
+          6.6,
+          7.4,
+          "Was kann ich tun?",
+          "JASON"
+        ],
+        [
+          7.4,
+          9.8,
+          "Vielleicht musst du einfach mal durchatmen.",
+          "JASON"
+        ],
+        [
+          11.4,
+          13.8,
+          "Oh, du denkst, ich übertreibe?",
+          "NPC"
+        ],
+        [
+          13.8,
+          23.9,
+          "Du denkst, ich übertreibe bei Unterdrückung?",
+          "NPC"
+        ],
+        [
+          24.1,
+          28.4,
+          "Weißt du, wie es ist, in Leonida Radfahrer zu sein?",
+          "NPC"
+        ],
+        [
+          28.4,
+          32.8,
+          "Nein, nein, das kannst du nicht nehmen!",
+          "NPC"
+        ],
+        [
+          32.8,
+          36.2,
+          "Du stiehlst meine Identität!",
+          "NPC"
+        ],
+        [
+          36.2,
+          38.6,
+          "Wie soll ich in diesen Schuhen nach Hause laufen?",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

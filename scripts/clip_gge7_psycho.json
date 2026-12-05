@@ -1,0 +1,64 @@
+{
+  "id": "clip_gge7_psycho",
+  "source": "https://www.twitch.tv/gge7_/clip/GlutenFreeClearPuffinRuleFive-dJmiPM5bXDWJAmg4",
+  "layout": "fill",
+  "hook": "WAS PASSIERT HIER?",
+  "hook_full": true,
+  "title": "gge7_ ballert in GTA 6 im Hafen #shorts",
+  "description": "gge7_ zeigt in GTA 6, wie man im Hafen aufräumt. Dann passiert etwas Unerwartetes. Original-Clip: gge7_ – https://www.twitch.tv/gge7_/clip/GlutenFreeClearPuffinRuleFive-dJmiPM5bXDWJAmg4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gge7 #hafen #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gge7",
+    "hafen",
+    "deutsch"
+  ],
+  "tiktok": "Psycho 🔫 #gta6 #gtavi #fyp",
+  "instagram": "Psycho 🔫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          8,
+          "Ey, guck mal, so, so, voraus …",
+          "GGE7_"
+        ],
+        [
+          8,
+          16,
+          "Nachladen, schön …",
+          "GGE7_"
+        ],
+        [
+          16,
+          23.4,
+          "Und bam!",
+          "GGE7_"
+        ],
+        [
+          25.4,
+          30,
+          "Was passiert hier?",
+          "GGE7_"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gge7_",
+  "credit": "Clip: gge7_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

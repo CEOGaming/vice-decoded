@@ -1,0 +1,52 @@
+{
+  "id": "clip_laserguy_achso",
+  "source": "https://www.twitch.tv/laserguy_live/clip/VibrantInventiveSproutMcaT-RaLSZa6-bQoUnGWw",
+  "layout": "fill",
+  "hook": "IST DAS GEWOLLT?",
+  "hook_full": true,
+  "title": "Laserguy_Live fällt in GTA 6 durch die Welt #shorts",
+  "description": "Laserguy_Live landet in GTA 6 plötzlich unter der Map. Ist das gewollt? Original-Clip: Laserguy_Live – https://www.twitch.tv/laserguy_live/clip/VibrantInventiveSproutMcaT-RaLSZa6-bQoUnGWw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #laserguy #glitch #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "laserguy",
+    "glitch",
+    "deutsch"
+  ],
+  "tiktok": "Ist das gewollt? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Ist das gewollt? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Hä? Ähm. Hä?",
+          "LASERGUY_LIVE"
+        ],
+        [
+          5,
+          10.6,
+          "Ist das gewollt? Nein.",
+          "LASERGUY_LIVE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Laserguy_Live",
+  "credit": "Clip: Laserguy_Live (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

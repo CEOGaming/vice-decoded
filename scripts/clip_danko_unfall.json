@@ -1,0 +1,46 @@
+{
+  "id": "clip_danko_unfall",
+  "source": "https://www.twitch.tv/its_danko/clip/EphemeralBlightedManateeAllenHuhu-og2xOrWHYNHTyXsI",
+  "layout": "fill",
+  "hook": "DARAUF HAB ICH BOCK",
+  "hook_full": true,
+  "title": "its_DANKO crasht in GTA 6 in einen Laster #shorts",
+  "description": "its_DANKO hat in GTA 6 mehr Bock auf Rasen. Der Laster hat andere Pläne. Original-Clip: its_DANKO – https://www.twitch.tv/its_danko/clip/EphemeralBlightedManateeAllenHuhu-og2xOrWHYNHTyXsI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #danko #unfall #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "danko",
+    "unfall",
+    "deutsch"
+  ],
+  "tiktok": "Unfall 💥 #gta6 #gtavi #fyp",
+  "instagram": "Unfall 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Okay, dann machen wir das. Darauf hab ich mehr Bock.",
+          "ITS_DANKO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "its_DANKO",
+  "credit": "Clip: its_DANKO (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

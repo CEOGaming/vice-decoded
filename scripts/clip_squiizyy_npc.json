@@ -1,0 +1,82 @@
+{
+  "id": "clip_squiizyy_npc",
+  "source": "https://www.twitch.tv/xsquiizyy/clip/KnottyComfortableChowderWutFace-Inz_3zOP5uTvxgbt",
+  "layout": "fill",
+  "hook": "DER UNSTERBLICHE NPC",
+  "hook_full": true,
+  "title": "xSquiizyy erledigt in GTA 6 den unsterblichen NPC #shorts",
+  "description": "Der NPC hält in GTA 6 70 Patronen aus. Aber kein Messer. Original-Clip: xSquiizyy – https://www.twitch.tv/xsquiizyy/clip/KnottyComfortableChowderWutFace-Inz_3zOP5uTvxgbt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #squiizyy #npc #messer",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "squiizyy",
+    "npc",
+    "messer"
+  ],
+  "tiktok": "Unsterblicher NPC 🔪 #gta6 #gtavi #fyp",
+  "instagram": "Unsterblicher NPC 🔪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.3,
+          11.3,
+          "Ich bin leer!",
+          "XSQUIIZYY"
+        ],
+        [
+          12.7,
+          14.7,
+          "Ich mach's mit dem Messer.",
+          "XSQUIIZYY"
+        ],
+        [
+          26.1,
+          33.1,
+          "Ich hab ihn, ich hab ihn!",
+          "XSQUIIZYY"
+        ],
+        [
+          33.1,
+          37.1,
+          "Oh mein Gott, hat das funktioniert?",
+          "XSQUIIZYY"
+        ],
+        [
+          37.1,
+          45.1,
+          "Ich hab ihn geholt!",
+          "XSQUIIZYY"
+        ],
+        [
+          49.6,
+          53.6,
+          "Ich hab ihn mit dem Messer geholt!",
+          "XSQUIIZYY"
+        ],
+        [
+          55.6,
+          60,
+          "70 Patronen hält er aus, aber ein Messer nicht.",
+          "XSQUIIZYY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xSquiizyy",
+  "credit": "Clip: xSquiizyy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

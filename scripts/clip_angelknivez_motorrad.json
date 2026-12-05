@@ -1,0 +1,46 @@
+{
+  "id": "clip_angelknivez_motorrad",
+  "source": "https://www.twitch.tv/angelknivez/clip/PlainLazyBillDatBoi-98KBdAEOBMN_hLr1",
+  "layout": "fill",
+  "hook": "DAS IST SO GENIAL",
+  "hook_full": true,
+  "title": "AngelKnivez fliegt in GTA 6 nachts vom Motorrad #shorts",
+  "description": "AngelKnivez fährt in GTA 6 nachts Motorrad. Das ist so genial. Bis es das nicht mehr ist. Original-Clip: AngelKnivez – https://www.twitch.tv/angelknivez/clip/PlainLazyBillDatBoi-98KBdAEOBMN_hLr1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #angelknivez #motorrad #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "angelknivez",
+    "motorrad",
+    "wasted"
+  ],
+  "tiktok": "So genial 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "So genial 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          2.5,
+          "Leute, das ist so genial!",
+          "ANGELKNIVEZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AngelKnivez",
+  "credit": "Clip: AngelKnivez (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_tickles_krokodil",
+  "source": "https://www.twitch.tv/the__tickles/clip/ExpensiveSlipperyFriesRuleFive-93o5sVWwpiuVKsfc",
+  "layout": "fill",
+  "hook": "EIN KROKODIL!",
+  "hook_full": true,
+  "title": "The__Tickles wird in GTA 6 im Wasser von einem Krokodil gejagt #shorts",
+  "description": "The__Tickles schwimmt in GTA 6 durch den Kanal. Plötzlich ist da ein Krokodil. Original-Clip: The__Tickles – https://www.twitch.tv/the__tickles/clip/ExpensiveSlipperyFriesRuleFive-93o5sVWwpiuVKsfc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tickles #krokodil #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tickles",
+    "krokodil",
+    "wasser"
+  ],
+  "tiktok": "Krokodil 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Krokodil 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.5,
+          6.5,
+          "Oh mein Gott, ein Krokodil!",
+          "THE__TICKLES"
+        ],
+        [
+          6.5,
+          8.5,
+          "Oh mein Gott, Alter!",
+          "THE__TICKLES"
+        ],
+        [
+          9.5,
+          10.5,
+          "Warum?",
+          "THE__TICKLES"
+        ],
+        [
+          10.5,
+          12.5,
+          "Weg von mir!",
+          "THE__TICKLES"
+        ],
+        [
+          12.5,
+          13.5,
+          "Oh mein Gott!",
+          "THE__TICKLES"
+        ],
+        [
+          13.5,
+          20,
+          "Mal sehen, ob er es abknallt.",
+          "THE__TICKLES"
+        ],
+        [
+          20,
+          25.2,
+          "Hilf mir!",
+          "THE__TICKLES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "The__Tickles",
+  "credit": "Clip: The__Tickles (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

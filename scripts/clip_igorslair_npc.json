@@ -1,0 +1,64 @@
+{
+  "id": "clip_igorslair_npc",
+  "source": "https://www.twitch.tv/igorslair/clip/InterestingTawdryCheetahTheThing-gADBKYiooh63QhGJ",
+  "layout": "fill",
+  "hook": "DA IST ER WIEDER",
+  "hook_full": true,
+  "title": "IgorsLair trifft in GTA 6 den unsterblichen NPC #shorts",
+  "description": "IgorsLair sieht in GTA 6 den unsterblichen NPC wieder. Es geht los. Original-Clip: IgorsLair – https://www.twitch.tv/igorslair/clip/InterestingTawdryCheetahTheThing-gADBKYiooh63QhGJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #igorslair #npc #unsterblich",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "igorslair",
+    "npc",
+    "unsterblich"
+  ],
+  "tiktok": "Unsterblicher NPC 👀 #gta6 #gtavi #fyp",
+  "instagram": "Unsterblicher NPC 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 55.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          9.4,
+          "Warte, warum hältst du an? Oh Scheiße, das ist er!",
+          "IGORSLAIR"
+        ],
+        [
+          10.8,
+          25,
+          "Okay, es geht los. Verdammt.",
+          "IGORSLAIR"
+        ],
+        [
+          25,
+          38.9,
+          "Das ist echt furchteinflößend.",
+          "IGORSLAIR"
+        ],
+        [
+          40,
+          51.8,
+          "Da ist er, guck ihn dir an! Kann ich durch das hier schießen?",
+          "IGORSLAIR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "IgorsLair",
+  "credit": "Clip: IgorsLair (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_mastertay_drogen",
+  "source": "https://www.twitch.tv/mastertay/clip/HotOddNikudonStinkyCheese-YWzmoZUBtFYjg1zw",
+  "layout": "fill",
+  "hook": "DAS SIND KEINE MINEN",
+  "hook_full": true,
+  "title": "MasterTay schwimmt in GTA 6 durch ein Drogenpaket-Feld #shorts",
+  "description": "MasterTay schwimmt in GTA 6 zwischen Paketen. Das sind Drogen, keine Minen. Oder? Original-Clip: MasterTay – https://www.twitch.tv/mastertay/clip/HotOddNikudonStinkyCheese-YWzmoZUBtFYjg1zw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mastertay #boot #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mastertay",
+    "boot",
+    "deutsch"
+  ],
+  "tiktok": "Keine Minen 💥 #gta6 #gtavi #fyp",
+  "instagram": "Keine Minen 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.1,
+          7.1,
+          "Ach, das sind Drogen, keine Minen.",
+          "MASTERTAY"
+        ],
+        [
+          7.7,
+          8.5,
+          "Egal.",
+          "MASTERTAY"
+        ],
+        [
+          9.4,
+          10.3,
+          "Bin ich hier sicher?",
+          "MASTERTAY"
+        ],
+        [
+          10.6,
+          13.4,
+          "Irgendwo ein Hai oder so?",
+          "MASTERTAY"
+        ],
+        [
+          13.4,
+          15.6,
+          "Uuh! Oh mein Gott!",
+          "MASTERTAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MasterTay",
+  "credit": "Clip: MasterTay (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

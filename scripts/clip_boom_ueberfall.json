@@ -1,0 +1,64 @@
+{
+  "id": "clip_boom_ueberfall",
+  "source": "https://www.twitch.tv/boom555/clip/AmazonianShyCodNotLikeThis-HegQGslZvZSwy8E2",
+  "layout": "fill",
+  "hook": "WILLST DU MICH AUSRAUBEN?",
+  "hook_full": true,
+  "title": "BOOM555 wird in GTA 6 überfallen #shorts",
+  "description": "Ein NPC will BOOM555 in GTA 6 ausrauben. Schlechte Idee. Original-Clip: BOOM555 – https://www.twitch.tv/boom555/clip/AmazonianShyCodNotLikeThis-HegQGslZvZSwy8E2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boom555 #ueberfall #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boom555",
+    "ueberfall",
+    "npc"
+  ],
+  "tiktok": "Überfall 🥊 #gta6 #gtavi #fyp",
+  "instagram": "Überfall 🥊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          2.4,
+          "Was zur Hölle?",
+          "BOOM555"
+        ],
+        [
+          5.2,
+          8.2,
+          "Willst du mich ausrauben? Ich mach keine Spielchen.",
+          "BOOM555"
+        ],
+        [
+          8.8,
+          15.7,
+          "Du weißt nicht, mit wem du dich anlegst!",
+          "BOOM555"
+        ],
+        [
+          20.6,
+          28.6,
+          "Ich drück die Tasten! Okay, ich geh rein.",
+          "BOOM555"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BOOM555",
+  "credit": "Clip: BOOM555 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
