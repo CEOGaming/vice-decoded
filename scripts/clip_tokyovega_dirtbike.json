@@ -1,0 +1,46 @@
+{
+  "id": "clip_tokyovega_dirtbike",
+  "source": "https://www.twitch.tv/tokyovega97/clip/AstuteAlluringParrotDendiFace-RzLtS8SLqsgu_RiY",
+  "layout": "fill",
+  "hook": "BESTER FREUND DES JAHRES",
+  "hook_full": true,
+  "title": "tokyovega97 fährt in GTA 6 Dirtbike-Rennen #shorts",
+  "description": "tokyovega97 fährt in GTA 6 ein Dirtbike-Rennen. Bester Freund des Jahres. Original-Clip: tokyovega97 – https://www.twitch.tv/tokyovega97/clip/AstuteAlluringParrotDendiFace-RzLtS8SLqsgu_RiY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tokyovega #dirtbike #rennen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tokyovega",
+    "dirtbike",
+    "rennen"
+  ],
+  "tiktok": "Bester Freund 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Bester Freund 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.8,
+          5.8,
+          "Oh, oh mein Gott!",
+          "TOKYOVEGA97"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tokyovega97",
+  "credit": "Clip: tokyovega97 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

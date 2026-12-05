@@ -1,0 +1,70 @@
+{
+  "id": "clip_ssohpkc_alligator",
+  "source": "https://www.twitch.tv/ssohpkc/clip/CrunchyEnjoyableLemurPunchTrees-Fq_JKvITNXqa_Hit",
+  "layout": "fill",
+  "hook": "ALLIGATOR WEGGETRETEN",
+  "hook_full": true,
+  "title": "SSoHPKC tritt in GTA 6 einen Alligator #shorts",
+  "description": "SSoHPKC trifft in GTA 6 im Sumpf auf einen Alligator. Statt zu schießen, tritt er ihn einfach weg. Original-Clip: SSoHPKC – https://www.twitch.tv/ssohpkc/clip/CrunchyEnjoyableLemurPunchTrees-Fq_JKvITNXqa_Hit\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ssohpkc #alligator #sumpf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ssohpkc",
+    "alligator",
+    "sumpf"
+  ],
+  "tiktok": "Alligator getreten 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Alligator getreten 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.5,
+          10,
+          "Heilige Scheiße, gleich knall ich ihn ab!",
+          "SSOHPKC"
+        ],
+        [
+          10,
+          15,
+          "Wo will er hin? Er rennt einfach weg.",
+          "SSOHPKC"
+        ],
+        [
+          15,
+          19,
+          "Ich kann nicht schießen. Oh nein!",
+          "SSOHPKC"
+        ],
+        [
+          20.2,
+          23.3,
+          "Getreten! Ihr habt gesagt, hier gibt's keine Alligatoren!",
+          "SSOHPKC"
+        ],
+        [
+          24.7,
+          28.9,
+          "Ihr habt gelogen!",
+          "SSOHPKC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SSoHPKC",
+  "credit": "Clip: SSoHPKC (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

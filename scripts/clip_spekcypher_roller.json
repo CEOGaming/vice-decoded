@@ -1,0 +1,58 @@
+{
+  "id": "clip_spekcypher_roller",
+  "source": "https://www.twitch.tv/spekcypher/clip/ThoughtfulUnsightlyAlmondTebowing-TXkPEPNtu4O-EKPN",
+  "layout": "fill",
+  "hook": "GUCKT EUCH DAS AN",
+  "hook_full": true,
+  "title": "SpekCypher fährt in GTA 6 mit dem Roller ins Wasser #shorts",
+  "description": "SpekCypher flieht in GTA 6 auf dem Roller. Am Ende landet er im Kanal. Original-Clip: SpekCypher – https://www.twitch.tv/spekcypher/clip/ThoughtfulUnsightlyAlmondTebowing-TXkPEPNtu4O-EKPN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #spekcypher #roller #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "spekcypher",
+    "roller",
+    "wasser"
+  ],
+  "tiktok": "Roller-Flucht 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Roller-Flucht 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.1,
+          3.1,
+          "Sie ist mir vors Auto gelaufen.",
+          "SPEKCYPHER"
+        ],
+        [
+          28.2,
+          35.1,
+          "Gott, guckt euch das an!",
+          "SPEKCYPHER"
+        ],
+        [
+          35.1,
+          37.6,
+          "Oh!",
+          "SPEKCYPHER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SpekCypher",
+  "credit": "Clip: SpekCypher (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

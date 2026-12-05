@@ -1,0 +1,52 @@
+{
+  "id": "clip_muxxboss_motorrad",
+  "source": "https://www.twitch.tv/muxxboss/clip/CrispyThankfulCurrySwiftRage--uqSaDlDTt4E4J8n",
+  "layout": "fill",
+  "hook": "DAS SIEHT FALSCH AUS",
+  "hook_full": true,
+  "title": "Jason und Lucia fahren in GTA 6 zu zweit auf dem Motorrad #shorts",
+  "description": "muxxboss fährt in GTA 6 mit Jason hinten auf dem Motorrad. Irgendwas stimmt da nicht. Original-Clip: muxxboss – https://www.twitch.tv/muxxboss/clip/CrispyThankfulCurrySwiftRage--uqSaDlDTt4E4J8n\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #muxxboss #motorrad #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "muxxboss",
+    "motorrad",
+    "jason"
+  ],
+  "tiktok": "Das sieht falsch aus 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Das sieht falsch aus 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Das ist nicht richtig. Jason ist viel zu riesig hinten drauf.",
+          "MUXXBOSS"
+        ],
+        [
+          7,
+          9,
+          "Wisst ihr, was ich meine?",
+          "MUXXBOSS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muxxboss",
+  "credit": "Clip: muxxboss (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

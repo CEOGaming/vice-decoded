@@ -1,0 +1,70 @@
+{
+  "id": "clip_azrazk_tanz",
+  "source": "https://www.twitch.tv/azrazk/clip/AnnoyingMuddyRaisinThisIsSparta-ewQKei6vDIBSwGgE",
+  "layout": "fill",
+  "hook": "WARUM TANZT DER?",
+  "hook_full": true,
+  "title": "Ein Affe tanzt in GTA 6 im Käfig #shorts",
+  "description": "azrazk sieht in GTA 6 einen Affen, der tanzt. Was ist hier los? Original-Clip: azrazk – https://www.twitch.tv/azrazk/clip/AnnoyingMuddyRaisinThisIsSparta-ewQKei6vDIBSwGgE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #azrazk #affe #tanz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "azrazk",
+    "affe",
+    "tanz"
+  ],
+  "tiktok": "Tanzender Affe 🐒 #gta6 #gtavi #fyp",
+  "instagram": "Tanzender Affe 🐒\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          3.4,
+          "Warum tanzt der? Macht der etwa …",
+          "AZRAZK"
+        ],
+        [
+          3.4,
+          5.4,
+          "Wie heißt dieser Shuffle-Tanz?",
+          "AZRAZK"
+        ],
+        [
+          7.4,
+          9.4,
+          "Was ist mit dem Affen los?",
+          "AZRAZK"
+        ],
+        [
+          9.4,
+          12.4,
+          "Der tanzt wirklich! Was ist das?",
+          "AZRAZK"
+        ],
+        [
+          12.4,
+          14.4,
+          "Der tanzt besser als ich.",
+          "AZRAZK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "azrazk",
+  "credit": "Clip: azrazk (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_kozykara_flugzeug",
+  "source": "https://www.twitch.tv/kozykara/clip/AnimatedAlluringWebGivePLZ-JFnf62O29bsWKPIA",
+  "layout": "fill",
+  "hook": "WIR STEHEN KOPF",
+  "hook_full": true,
+  "title": "kozykara stürzt in GTA 6 mit dem Flugzeug ab #shorts",
+  "description": "kozykara fliegt in GTA 6 ein Flugzeug. Plötzlich steht alles kopf. Original-Clip: kozykara – https://www.twitch.tv/kozykara/clip/AnimatedAlluringWebGivePLZ-JFnf62O29bsWKPIA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kozykara #flugzeug #absturz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kozykara",
+    "flugzeug",
+    "absturz"
+  ],
+  "tiktok": "Kopfüber ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Kopfüber ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          9,
+          "Oh nein, oh nein, wir stehen kopf!",
+          "KOZYKARA"
+        ],
+        [
+          9,
+          18,
+          "Was passiert hier? Oh mein Gott!",
+          "KOZYKARA"
+        ],
+        [
+          18,
+          30,
+          "Jason, okay …",
+          "KOZYKARA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kozykara",
+  "credit": "Clip: kozykara (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

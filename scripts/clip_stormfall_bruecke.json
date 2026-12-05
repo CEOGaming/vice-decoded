@@ -1,0 +1,70 @@
+{
+  "id": "clip_stormfall_bruecke",
+  "source": "https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ",
+  "layout": "fill",
+  "hook": "ÜBER DIE ZUGBRÜCKE",
+  "hook_full": true,
+  "title": "Stormfall33 springt in GTA 6 über die offene Zugbrücke #shorts",
+  "description": "Stormfall33 rast in GTA 6 auf die offene Zugbrücke zu. Bist du sicher? Original-Clip: Stormfall33 – https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stormfall #zugbruecke #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stormfall",
+    "zugbruecke",
+    "sprung"
+  ],
+  "tiktok": "Brückensprung 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Brückensprung 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4.6,
+          "Nein!",
+          "STORMFALL33"
+        ],
+        [
+          4.6,
+          6.6,
+          "Oh Gott.",
+          "STORMFALL33"
+        ],
+        [
+          6.6,
+          10.2,
+          "Bist du sicher?",
+          "LUCIA"
+        ],
+        [
+          14.2,
+          16.2,
+          "Heilige Scheiße!",
+          "STORMFALL33"
+        ],
+        [
+          16.2,
+          19.2,
+          "Das Ding ist abgegangen!",
+          "STORMFALL33"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Stormfall33",
+  "credit": "Clip: Stormfall33 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

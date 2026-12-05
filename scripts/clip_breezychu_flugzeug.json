@@ -1,0 +1,70 @@
+{
+  "id": "clip_breezychu_flugzeug",
+  "source": "https://www.twitch.tv/breezychu/clip/StormyRockyBatteryKAPOW-iZSO4CiST7zrLj3K",
+  "layout": "fill",
+  "hook": "WIE FLIEGT MAN DAS?",
+  "hook_full": true,
+  "title": "breezychu startet in GTA 6 ein Wasserflugzeug #shorts",
+  "description": "breezychu soll in GTA 6 das Wasserflugzeug in die Luft bringen. Wie fliegt man das? Original-Clip: breezychu – https://www.twitch.tv/breezychu/clip/StormyRockyBatteryKAPOW-iZSO4CiST7zrLj3K\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #breezychu #flugzeug #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "breezychu",
+    "flugzeug",
+    "wasser"
+  ],
+  "tiktok": "Wie fliegt man? ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Wie fliegt man? ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Warte, ihr seid schon in der Luft!",
+          "BREEZYCHU"
+        ],
+        [
+          2.2,
+          7,
+          "Sorry, oh Gott.",
+          "BREEZYCHU"
+        ],
+        [
+          7,
+          12.2,
+          "Los geht's!",
+          "BREEZYCHU"
+        ],
+        [
+          12.2,
+          14.2,
+          "Warte, warte, warte!",
+          "BREEZYCHU"
+        ],
+        [
+          18.2,
+          20,
+          "Wie zur Hölle fliegt man?",
+          "BREEZYCHU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "breezychu",
+  "credit": "Clip: breezychu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_puddle_laster",
+  "source": "https://www.twitch.tv/avoidingthepuddle/clip/RespectfulRenownedPastaStoneLightning-xAL3bQ2OxU3BOacG",
+  "layout": "fill",
+  "hook": "EINGEQUETSCHT",
+  "hook_full": true,
+  "title": "AvoidingThePuddle wird in GTA 6 zwischen Lastern eingequetscht #shorts",
+  "description": "AvoidingThePuddle fährt in GTA 6 auf der Autobahn. Plötzlich wird es eng. Original-Clip: AvoidingThePuddle – https://www.twitch.tv/avoidingthepuddle/clip/RespectfulRenownedPastaStoneLightning-xAL3bQ2OxU3BOacG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #puddle #laster #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "puddle",
+    "laster",
+    "wasted"
+  ],
+  "tiktok": "Eingequetscht 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Eingequetscht 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          3.5,
+          "Was? Wie kannst du was sehen?",
+          "AVOIDINGTHEPUDDLE"
+        ],
+        [
+          3.5,
+          7.5,
+          "Eingequetscht! Oh Gott!",
+          "AVOIDINGTHEPUDDLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AvoidingThePuddle",
+  "credit": "Clip: AvoidingThePuddle (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

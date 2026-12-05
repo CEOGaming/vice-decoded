@@ -1,0 +1,46 @@
+{
+  "id": "clip_horik_fallschirm",
+  "source": "https://www.twitch.tv/horikamarth/clip/ObeseThirstyCroquetteYouDontSay-aP1vApuj6RSd-ZQD",
+  "layout": "fill",
+  "hook": "FALLSCHIRM!!!",
+  "hook_full": true,
+  "title": "HorikAmarth springt in GTA 6 vom Hochhaus #shorts",
+  "description": "HorikAmarth springt in GTA 6 vom Hochhaus. Fallschirm! Original-Clip: HorikAmarth – https://www.twitch.tv/horikamarth/clip/ObeseThirstyCroquetteYouDontSay-aP1vApuj6RSd-ZQD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #horikamarth #fallschirm #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "horikamarth",
+    "fallschirm",
+    "sprung"
+  ],
+  "tiktok": "Fallschirm 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Fallschirm 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 7.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Fallschirm!",
+          "HORIKAMARTH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HorikAmarth",
+  "credit": "Clip: HorikAmarth (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

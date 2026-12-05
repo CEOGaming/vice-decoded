@@ -1,0 +1,64 @@
+{
+  "id": "clip_certifiedjio_lucia",
+  "source": "https://www.twitch.tv/certifiedjio/clip/CarelessCarelessStrawberryBIRB-5fG42DGS-_A6GViY",
+  "layout": "fill",
+  "hook": "LUCIA, WAS MACHST DU?",
+  "hook_full": true,
+  "title": "Lucia fährt in GTA 6 über rote Ampeln #shorts",
+  "description": "certifiedjio lässt Lucia in GTA 6 fahren. Sie verursacht ein riesiges Chaos. Original-Clip: certifiedjio – https://www.twitch.tv/certifiedjio/clip/CarelessCarelessStrawberryBIRB-5fG42DGS-_A6GViY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #certifiedjio #lucia #ampel",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "certifiedjio",
+    "lucia",
+    "ampel"
+  ],
+  "tiktok": "Lucia am Steuer 🚦 #gta6 #gtavi #fyp",
+  "instagram": "Lucia am Steuer 🚦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.8,
+          "Sie fährt über rote Ampeln, was machst du?",
+          "CERTIFIEDJIO"
+        ],
+        [
+          4.3,
+          14.2,
+          "Was ist mit ihr los?",
+          "CERTIFIEDJIO"
+        ],
+        [
+          16.1,
+          23.4,
+          "Ist alles okay mit ihr? Sie verursacht ein Riesenchaos!",
+          "CERTIFIEDJIO"
+        ],
+        [
+          24.9,
+          26.8,
+          "Warum hast du das gemacht?",
+          "CERTIFIEDJIO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "certifiedjio",
+  "credit": "Clip: certifiedjio (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

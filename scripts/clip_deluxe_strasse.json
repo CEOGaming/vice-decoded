@@ -1,0 +1,70 @@
+{
+  "id": "clip_deluxe_strasse",
+  "source": "https://www.twitch.tv/thedeluxe4/clip/IcyJoyousAmazonFunRun-30dVRek8dAZoW7Ra",
+  "layout": "fill",
+  "hook": "WO KAM DAS AUTO HER?",
+  "hook_full": true,
+  "title": "TheDeluxe4 wird in GTA 6 aus dem Nichts angefahren #shorts",
+  "description": "TheDeluxe4 steht in GTA 6 auf der Straße. Ein Auto kommt aus dem Nichts. Original-Clip: TheDeluxe4 – https://www.twitch.tv/thedeluxe4/clip/IcyJoyousAmazonFunRun-30dVRek8dAZoW7Ra\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #deluxe #auto #roadrage",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "deluxe",
+    "auto",
+    "roadrage"
+  ],
+  "tiktok": "Aus dem Nichts 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Aus dem Nichts 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 12.0,
+      "end": 43.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          13.7,
+          15.5,
+          "Alle sterben.",
+          "THEDELUXE4"
+        ],
+        [
+          15.5,
+          23.9,
+          "Das habt ihr davon.",
+          "THEDELUXE4"
+        ],
+        [
+          27.6,
+          29.6,
+          "Hab ich das Auto überhaupt getroffen?",
+          "THEDELUXE4"
+        ],
+        [
+          30.4,
+          32.6,
+          "Die kamen aus dem Nichts!",
+          "THEDELUXE4"
+        ],
+        [
+          34.4,
+          43.2,
+          "Die hatten Road Rage, was zur Hölle?",
+          "THEDELUXE4"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TheDeluxe4",
+  "credit": "Clip: TheDeluxe4 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

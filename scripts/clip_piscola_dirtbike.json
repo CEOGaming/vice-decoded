@@ -1,0 +1,64 @@
+{
+  "id": "clip_piscola_dirtbike",
+  "source": "https://www.twitch.tv/piscola_tv/clip/SplendidAffluentJuiceRiPepperonis-oIdSWUI4kRQk1FMU",
+  "layout": "fill",
+  "hook": "DAS WAR NICHT ZU VERMEIDEN",
+  "hook_full": true,
+  "title": "Piscola_TV crasht in GTA 6 mit dem Dirtbike #shorts",
+  "description": "Piscola_TV fährt in GTA 6 ein Dirtbike-Rennen. Der Crash war nicht zu vermeiden. Original-Clip: Piscola_TV – https://www.twitch.tv/piscola_tv/clip/SplendidAffluentJuiceRiPepperonis-oIdSWUI4kRQk1FMU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #piscola #dirtbike #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "piscola",
+    "dirtbike",
+    "crash"
+  ],
+  "tiktok": "Dirtbike-Crash 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Dirtbike-Crash 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 31.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          14.1,
+          17.1,
+          "Mann! Das Auto ist auf mich gefallen!",
+          "PISCOLA_TV"
+        ],
+        [
+          17.1,
+          23.2,
+          "Das Auto ist auf mich gefallen, na toll!",
+          "PISCOLA_TV"
+        ],
+        [
+          24.2,
+          26.2,
+          "Nein! Na super!",
+          "PISCOLA_TV"
+        ],
+        [
+          26.2,
+          28.2,
+          "Wie hätte ich das vermeiden sollen?",
+          "PISCOLA_TV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Piscola_TV",
+  "credit": "Clip: Piscola_TV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

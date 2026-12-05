@@ -1,0 +1,70 @@
+{
+  "id": "clip_chance_jet",
+  "source": "https://www.twitch.tv/chance_805/clip/HelpfulGrossVelociraptorFailFish-nYUx31ymI_2m6XxB",
+  "layout": "fill",
+  "hook": "WARUM PIEPT DAS?",
+  "hook_full": true,
+  "title": "Chance_805 fliegt in GTA 6 einen Kampfjet #shorts",
+  "description": "Chance_805 klaut in GTA 6 einen Kampfjet. Dann fängt es an zu piepen. Original-Clip: Chance_805 – https://www.twitch.tv/chance_805/clip/HelpfulGrossVelociraptorFailFish-nYUx31ymI_2m6XxB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chance #jet #rakete",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chance",
+    "jet",
+    "rakete"
+  ],
+  "tiktok": "Kampfjet ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Kampfjet ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 56.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          0.9,
+          "Sorry, Lou.",
+          "CHANCE_805"
+        ],
+        [
+          9.6,
+          22.9,
+          "Guck dir das an, ich hab dich abgehängt.",
+          "CHANCE_805"
+        ],
+        [
+          22.9,
+          33,
+          "Guckt mal, guckt mal.",
+          "CHANCE_805"
+        ],
+        [
+          33,
+          38.5,
+          "Was piept da?",
+          "CHANCE_805"
+        ],
+        [
+          38.5,
+          56,
+          "Warum piept das?",
+          "CHANCE_805"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Chance_805",
+  "credit": "Clip: Chance_805 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

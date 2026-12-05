@@ -1,0 +1,52 @@
+{
+  "id": "clip_carmen_sprung",
+  "source": "https://www.twitch.tv/carmen/clip/PatientSpeedyRingSSSsss-cU1Ycmjgq44XkHyf",
+  "layout": "fill",
+  "hook": "AUTO KLEBT AN DER BRÜCKE",
+  "hook_full": true,
+  "title": "carmens Auto fliegt in GTA 6 und bleibt an der Brücke hängen #shorts",
+  "description": "carmen springt in GTA 6 über die Zugbrücke. Das Auto bleibt senkrecht an der Brücke hängen. Original-Clip: carmen – https://www.twitch.tv/carmen/clip/PatientSpeedyRingSSSsss-cU1Ycmjgq44XkHyf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #carmen #sprung #bruecke",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "carmen",
+    "sprung",
+    "bruecke"
+  ],
+  "tiktok": "Hängt fest 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Hängt fest 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.7,
+          16.1,
+          "Wie ist das bitte meine Schuld, Abe?",
+          "CARMEN"
+        ],
+        [
+          16.1,
+          17,
+          "Optionen?",
+          "CARMEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "carmen",
+  "credit": "Clip: carmen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
