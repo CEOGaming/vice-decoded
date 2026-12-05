@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Ow!"
+    },
+    {
+      "start": 10.2,
+      "end": 16.2,
+      "text": "You can't sneak upon somebody with an ass like that."
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Jesus Christ."
+    },
+    {
+      "start": 36.2,
+      "end": 42.2,
+      "text": "He's dark, dark, you know? Thanks for asking."
+    },
+    {
+      "start": 42.2,
+      "end": 49.7,
+      "text": "So, what do you think is on here? Crypto, bank records?"
+    }
+  ]
+}

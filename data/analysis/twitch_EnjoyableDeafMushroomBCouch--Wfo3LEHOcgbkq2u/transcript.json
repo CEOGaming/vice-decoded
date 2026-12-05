@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Ist da eine Oma?"
+    },
+    {
+      "start": 9.2,
+      "end": 16.8,
+      "text": "Eine Oma auf einem E-Scooter?"
+    },
+    {
+      "start": 16.8,
+      "end": 26.9,
+      "text": "Das ist ja voll krass."
+    },
+    {
+      "start": 26.9,
+      "end": 29.9,
+      "text": "Das finde ich ja, das habe ich jetzt noch nie im Spiel gesehen."
+    },
+    {
+      "start": 30.9,
+      "end": 32.9,
+      "text": "Wow, Oma ist fast!"
+    },
+    {
+      "start": 32.9,
+      "end": 34.9,
+      "text": "Holy shit!"
+    },
+    {
+      "start": 36.9,
+      "end": 38.9,
+      "text": "Oma ist ja richtig schnell!"
+    }
+  ]
+}

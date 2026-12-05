@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 8.9,
+      "text": "This is crazy this is actually insane some people are smart they get out of the way"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "We're literally playing bowling right now"
+    },
+    {
+      "start": 21.2,
+      "end": 27.2,
+      "text": "Wow if I had a regular truck we would have been flipped over by now"
+    }
+  ]
+}
