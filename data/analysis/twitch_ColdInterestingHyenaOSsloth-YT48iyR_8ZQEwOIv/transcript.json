@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Hello?"
+    },
+    {
+      "start": 9.7,
+      "end": 17.6,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Sure, it's better be a fucking prank."
+    },
+    {
+      "start": 19.6,
+      "end": 25.3,
+      "text": "Hello?"
+    }
+  ]
+}

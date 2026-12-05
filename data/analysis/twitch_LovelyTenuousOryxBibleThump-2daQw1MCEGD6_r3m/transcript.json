@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5,
+      "text": "Scheiße, wo kommt ihr denn hier?"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Probleme, ich werde schon gepusht."
+    },
+    {
+      "start": 10.5,
+      "end": 16.6,
+      "text": "Geh mich!"
+    }
+  ]
+}

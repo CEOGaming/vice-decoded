@@ -1,0 +1,60 @@
+{
+  "language": "no",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Hei, hei, hei!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Jeg prøver å sticke opp, men jeg er ikke sikker."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Nei, nei, nei, nei!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Gider, ride med!"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Ride med! Nå skal du faen meg ut derfra!"
+    },
+    {
+      "start": 14.0,
+      "end": 19.1,
+      "text": "Nå skal du faen meg ut derfra!"
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "Nei, nei, nei, nei, nei!"
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "Jeg blir ikke i rysentans!"
+    },
+    {
+      "start": 23.1,
+      "end": 26.6,
+      "text": "Her vik ut så jeg må!"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "Det er så dårlig!"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Hei, hei, hei!"
+    }
+  ]
+}

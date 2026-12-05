@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Wenn ich da draufgehe, dann geht's nicht."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Wenn ich da draufgehe, dann geht's nicht."
+    },
+    {
+      "start": 4.0,
+      "end": 8.7,
+      "text": "Really?"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Da bin ich jetzt nackig."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Ich bin nackig."
+    },
+    {
+      "start": 12.7,
+      "end": 16.4,
+      "text": "Komm."
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Komm."
+    },
+    {
+      "start": 18.4,
+      "end": 21.8,
+      "text": "Warte."
+    },
+    {
+      "start": 21.8,
+      "end": 25.5,
+      "text": "Da muss ich mit Luzia."
+    }
+  ]
+}

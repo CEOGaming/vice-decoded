@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "text": "I HATE THIS GAME! You know what, no, you deserve to die."
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Like, genuinely."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Holy fuck."
+    },
+    {
+      "start": 10.9,
+      "end": 27.5,
+      "text": "Bro, she just died in one kick."
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "And there's a cop right there. Jesus Christ."
+    }
+  ]
+}

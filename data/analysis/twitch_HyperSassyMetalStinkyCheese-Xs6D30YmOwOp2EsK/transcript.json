@@ -1,0 +1,20 @@
+{
+  "language": "no",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Er det høst det her?"
+    },
+    {
+      "start": 3.7,
+      "end": 4.7,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 4.7,
+      "end": 5.7,
+      "text": "Nei!"
+    }
+  ]
+}

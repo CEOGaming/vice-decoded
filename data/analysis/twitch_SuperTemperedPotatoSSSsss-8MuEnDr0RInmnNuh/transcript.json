@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.1,
+      "end": 12.5,
+      "text": "I didn't see it either."
+    },
+    {
+      "start": 12.5,
+      "end": 15.0,
+      "text": "That was love."
+    },
+    {
+      "start": 15.0,
+      "end": 16.5,
+      "text": "Thanks, Lou."
+    },
+    {
+      "start": 16.5,
+      "end": 17.8,
+      "text": "Thanks, girl."
+    },
+    {
+      "start": 17.8,
+      "end": 23.6,
+      "text": "She didn't see it either, Chad."
+    },
+    {
+      "start": 23.6,
+      "end": 26.9,
+      "text": "It's going to put on the top of the damn thing, isn't it?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Where are we?"
+    },
+    {
+      "start": 4.5,
+      "end": 9.4,
+      "text": "Oh, where are we?"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Please tell me if I'm at the train station."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "WOOOOOO!"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Les commissons des vannes des maisons"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "2000 dollars"
+    },
+    {
+      "start": 4.0,
+      "end": 15.7,
+      "text": "Je l'ai vu arriver sur ma vie, je voulais pas m'arrêter de cabrile"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "J'ai été trop beau le cabrage"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "J'peux pas m'arrêter"
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "Éclaté je l'ai rendu"
+    },
+    {
+      "start": 30.1,
+      "end": 32.1,
+      "text": "Avauture sur le dos"
+    }
+  ]
+}

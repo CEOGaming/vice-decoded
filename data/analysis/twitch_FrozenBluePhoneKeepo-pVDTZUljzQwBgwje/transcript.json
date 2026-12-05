@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Ai, Lima! Ai!"
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "Oh, meu Deus! Pega o cadê, velho?"
+    },
+    {
+      "start": 9.0,
+      "end": 12.0,
+      "text": "Oh, ele pensou!"
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "text": "Um rino!"
+    },
+    {
+      "start": 16.0,
+      "end": 25.8,
+      "text": "Iotaris, velho! Ai, doeu, velho!"
+    },
+    {
+      "start": 25.8,
+      "end": 29.8,
+      "text": "Ai, cadê a porra do dinheiro?"
+    }
+  ]
+}

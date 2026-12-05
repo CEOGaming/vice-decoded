@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "On peut même pas les voler les l'heure."
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Tu veux pas prendre ça là ?"
+    },
+    {
+      "start": 6.1,
+      "end": 12.9,
+      "text": "Je sais que c'est ok."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "J'ai qu'un deuxième sur quatre."
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "Je suis devant 50% des autres coureurs."
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "Ça va."
+    }
+  ]
+}

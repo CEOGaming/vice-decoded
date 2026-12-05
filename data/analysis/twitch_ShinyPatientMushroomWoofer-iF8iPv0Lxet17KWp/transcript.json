@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Those are fun."
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "I'll start it."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Shit. Shit."
+    },
+    {
+      "start": 7.3,
+      "end": 13.6,
+      "text": "Fuck."
+    }
+  ]
+}

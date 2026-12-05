@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "3-1 !"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "64 !"
+    },
+    {
+      "start": 6.6,
+      "end": 9.5,
+      "text": "64 !"
+    },
+    {
+      "start": 9.5,
+      "end": 15.0,
+      "text": "Ce gars là,"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "il a un Urus 64"
+    }
+  ]
+}

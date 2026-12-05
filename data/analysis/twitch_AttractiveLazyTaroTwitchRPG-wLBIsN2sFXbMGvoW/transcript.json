@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Dude, my dad hasn't even started yet."
+    },
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "You ruined it."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "What you say to me?"
+    },
+    {
+      "start": 7.2,
+      "end": 16.0,
+      "text": "Are you tired?"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Right back at him."
+    },
+    {
+      "start": 17.0,
+      "end": 20.5,
+      "text": "Help!"
+    },
+    {
+      "start": 20.5,
+      "end": 21.5,
+      "text": "Is there anyone?"
+    },
+    {
+      "start": 21.5,
+      "end": 22.5,
+      "text": "Anyone?"
+    },
+    {
+      "start": 22.5,
+      "end": 25.2,
+      "text": "Anyone?"
+    },
+    {
+      "start": 25.2,
+      "end": 26.2,
+      "text": "Come on."
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "Yeah."
+    },
+    {
+      "start": 28.2,
+      "end": 29.2,
+      "text": "Go fuck something!"
+    }
+  ]
+}

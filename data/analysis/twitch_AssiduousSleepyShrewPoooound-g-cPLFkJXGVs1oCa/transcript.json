@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "ça comptait ?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "non"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "non"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "ah comme ça"
+    },
+    {
+      "start": 17.4,
+      "end": 23.2,
+      "text": "oh non"
+    },
+    {
+      "start": 23.2,
+      "end": 27.2,
+      "text": "attendez"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "clipé"
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "je veux un clip de ça"
+    }
+  ]
+}

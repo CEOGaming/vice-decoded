@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Look FM"
+    },
+    {
+      "start": 3.1,
+      "end": 9.6,
+      "text": "We make you a job, please. I just have to look up on Casey"
+    },
+    {
+      "start": 10.2,
+      "end": 19.6,
+      "text": "You know I need to cut that"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "I need to cut that"
+    }
+  ]
+}

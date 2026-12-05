@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "My most cherished Odo"
+    },
+    {
+      "start": 2.5,
+      "end": 4.9,
+      "text": "You'll give me hope"
+    },
+    {
+      "start": 5.9,
+      "end": 6.7,
+      "text": "No"
+    },
+    {
+      "start": 6.7,
+      "end": 10.0,
+      "text": "No, no, no, no, no, no, no, no, no, no"
+    },
+    {
+      "start": 10.0,
+      "end": 13.6,
+      "text": "No, die up"
+    },
+    {
+      "start": 13.6,
+      "end": 20.9,
+      "text": "Why?"
+    },
+    {
+      "start": 21.3,
+      "end": 22.9,
+      "text": "I thought so"
+    },
+    {
+      "start": 23.5,
+      "end": 25.3,
+      "text": "Did you say they flew?"
+    },
+    {
+      "start": 25.3,
+      "end": 26.3,
+      "text": "No"
+    },
+    {
+      "start": 26.3,
+      "end": 28.0,
+      "text": "No, you had my money"
+    },
+    {
+      "start": 28.0,
+      "end": 29.5,
+      "text": "Yeah why are it to eat"
+    },
+    {
+      "start": 29.5,
+      "end": 30.0,
+      "text": "What are-"
+    }
+  ]
+}

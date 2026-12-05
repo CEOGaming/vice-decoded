@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Ach, das sind Drogen, das sind keine Minen."
+    },
+    {
+      "start": 7.7,
+      "end": 8.5,
+      "text": "Egal."
+    },
+    {
+      "start": 9.4,
+      "end": 10.3,
+      "text": "Bin ich hier sicher?"
+    },
+    {
+      "start": 10.6,
+      "end": 13.4,
+      "text": "Irgendwo ein High oder so?"
+    },
+    {
+      "start": 13.4,
+      "end": 14.1,
+      "text": "Uuh!"
+    },
+    {
+      "start": 14.6,
+      "end": 15.6,
+      "text": "Oh mein Gott!"
+    }
+  ]
+}

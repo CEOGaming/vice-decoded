@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 6.9,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Shit!"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Das war jetzt aber nicht meine Absicht."
+    }
+  ]
+}

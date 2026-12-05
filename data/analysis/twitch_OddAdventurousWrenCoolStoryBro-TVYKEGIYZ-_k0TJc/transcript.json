@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 30.4,
+      "end": 32.8,
+      "text": "My freaking god."
+    },
+    {
+      "start": 32.8,
+      "end": 37.5,
+      "text": "I have never killed that many innocent people in one go before."
+    },
+    {
+      "start": 37.5,
+      "end": 39.5,
+      "text": "You can't park there."
+    },
+    {
+      "start": 39.5,
+      "end": 40.9,
+      "text": "Thanks for letting me know."
+    }
+  ]
+}

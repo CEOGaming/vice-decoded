@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.5,
+      "text": "si me voy por aca puedo llegar"
+    },
+    {
+      "start": 3.5,
+      "end": 4.5,
+      "text": "si"
+    },
+    {
+      "start": 4.5,
+      "end": 8.5,
+      "text": "no me van a poder frenar ahora si"
+    },
+    {
+      "start": 8.5,
+      "end": 21.1,
+      "text": "jajaja"
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "nadie me detendrá"
+    }
+  ]
+}

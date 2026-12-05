@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "A pretender sits upon his dark throne!"
+    },
+    {
+      "start": 2.5,
+      "end": 4.0,
+      "text": "I'll say no!"
+    },
+    {
+      "start": 4.5,
+      "end": 7.0,
+      "text": "Look into the fire! Look into the fire!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.5,
+      "text": "Whoa, what the fire?"
+    },
+    {
+      "start": 8.5,
+      "end": 10.0,
+      "text": "Look into the fire!"
+    },
+    {
+      "start": 10.5,
+      "end": 11.5,
+      "text": "Fuck!"
+    },
+    {
+      "start": 11.5,
+      "end": 12.5,
+      "text": "Ah, shit!"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Look into the fire!"
+    },
+    {
+      "start": 13.5,
+      "end": 14.5,
+      "text": "From the-"
+    },
+    {
+      "start": 15.5,
+      "end": 17.0,
+      "text": "What the fuck?!"
+    },
+    {
+      "start": 17.0,
+      "end": 20.7,
+      "text": "Holy shit!"
+    },
+    {
+      "start": 20.7,
+      "end": 30.6,
+      "text": "Back home!"
+    },
+    {
+      "start": 31.6,
+      "end": 32.6,
+      "text": "Fuck you!"
+    }
+  ]
+}

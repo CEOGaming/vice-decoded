@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Ça va très vite. En plus maintenant, je suis devenue une professionnelle de la conduite."
+    },
+    {
+      "start": 4.2,
+      "end": 15.4,
+      "text": "Donc..."
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "Évidemment, évidemment..."
+    }
+  ]
+}

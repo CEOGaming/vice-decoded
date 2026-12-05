@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 15.0,
+      "end": 19.6,
+      "text": "Oh, come on now!"
+    },
+    {
+      "start": 19.6,
+      "end": 22.6,
+      "text": "Alright, I'm out of here. I can't. I'm too..."
+    },
+    {
+      "start": 22.6,
+      "end": 23.6,
+      "text": "LOL."
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "I'm too sleepy."
+    },
+    {
+      "start": 24.6,
+      "end": 25.6,
+      "text": "R-O-F-L."
+    },
+    {
+      "start": 25.6,
+      "end": 29.6,
+      "text": "Uh, I'll be back tomorrow."
+    },
+    {
+      "start": 29.6,
+      "end": 30.6,
+      "text": "Later."
+    }
+  ]
+}

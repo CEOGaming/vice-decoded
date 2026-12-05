@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.1,
+      "text": "Ich habe mich so zugeschissen."
+    },
+    {
+      "start": 5.1,
+      "end": 12.1,
+      "text": "Ich habe mich erschrocken. Das war meine eigene Hapune."
+    },
+    {
+      "start": 12.1,
+      "end": 18.2,
+      "text": "Ich muss vielleicht ins Bettchen lassen. Das macht mich zu fertig, bitte tauchen."
+    }
+  ]
+}

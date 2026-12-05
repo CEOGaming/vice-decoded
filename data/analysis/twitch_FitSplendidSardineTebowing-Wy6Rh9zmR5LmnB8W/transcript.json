@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Let's go! Let's go!"
+    },
+    {
+      "start": 2.0,
+      "end": 5.7,
+      "text": "Wie geil ist das denn?"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Wir haben die sechs Sterne Chat!"
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "Wir haben die sechs Sterne!"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Wir haben die sechs Sterne!"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Oh mein Gott, wir haben die sechs Sterne!"
+    },
+    {
+      "start": 13.7,
+      "end": 18.1,
+      "text": "Frage in die Runde, kann man hier abhauen?"
+    }
+  ]
+}

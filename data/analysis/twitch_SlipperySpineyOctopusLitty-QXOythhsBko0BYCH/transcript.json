@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.6,
+      "text": "They look like complete shit."
+    },
+    {
+      "start": 5.6,
+      "end": 9.5,
+      "text": "Girl, they've been through the ringer."
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "But it's okay."
+    },
+    {
+      "start": 11.5,
+      "end": 27.1,
+      "text": "Okay."
+    },
+    {
+      "start": 27.1,
+      "end": 29.9,
+      "text": "Wait, what the fuck is wrong with-"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "All right"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Girl boss my nails"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Oh shit"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "I'm good. How are you?"
+    }
+  ]
+}

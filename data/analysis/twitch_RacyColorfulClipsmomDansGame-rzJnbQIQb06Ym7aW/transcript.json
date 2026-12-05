@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "À la prochaine. À la prochaine, Jim."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Tu l'as."
+    }
+  ]
+}

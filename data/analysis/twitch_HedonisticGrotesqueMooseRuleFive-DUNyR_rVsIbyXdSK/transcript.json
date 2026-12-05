@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh my god, let's see what it's about."
+    },
+    {
+      "start": 2.0,
+      "end": 8.2,
+      "text": "Ooh, robbery spree."
+    },
+    {
+      "start": 8.2,
+      "end": 13.2,
+      "text": "I've got to get savings for my family account, so..."
+    },
+    {
+      "start": 13.2,
+      "end": 23.9,
+      "text": "It's not a robbery spree."
+    },
+    {
+      "start": 23.9,
+      "end": 24.9,
+      "text": "We're done yet?"
+    },
+    {
+      "start": 24.9,
+      "end": 29.8,
+      "text": "That's pissing me off."
+    },
+    {
+      "start": 29.8,
+      "end": 35.9,
+      "text": "I wanted to go back to the car manufacturers."
+    },
+    {
+      "start": 35.9,
+      "end": 38.9,
+      "text": "Yeah, I mean, I haven't gone above professional yet"
+    },
+    {
+      "start": 38.9,
+      "end": 41.9,
+      "text": "and I've definitely accidentally killed a bunch of people, so..."
+    }
+  ]
+}

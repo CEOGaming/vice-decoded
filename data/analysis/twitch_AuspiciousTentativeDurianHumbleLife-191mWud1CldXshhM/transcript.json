@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "Oh shit, am I alive?"
+    },
+    {
+      "start": 10.1,
+      "end": 17.9,
+      "text": "I'm alive."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "My engine is wack."
+    },
+    {
+      "start": 19.9,
+      "end": 24.7,
+      "text": "No, I gotta deliver it to Randy."
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "Fuck!"
+    }
+  ]
+}

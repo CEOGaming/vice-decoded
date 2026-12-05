@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.7,
+      "text": "Go say hi to Iron Mouse for me and I hope to see you all again, maybe even tonight."
+    },
+    {
+      "start": 12.7,
+      "end": 14.1,
+      "text": "I've kind of been doing every day."
+    },
+    {
+      "start": 14.1,
+      "end": 16.5,
+      "text": "We might keep it going."
+    },
+    {
+      "start": 16.5,
+      "end": 22.6,
+      "text": "At some point I'll have to take a day off, but I hope the next time I come back I'm"
+    },
+    {
+      "start": 22.6,
+      "end": 23.6,
+      "text": "still following."
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "I hope so too."
+    },
+    {
+      "start": 24.6,
+      "end": 25.6,
+      "text": "I'm sorry about that."
+    },
+    {
+      "start": 25.6,
+      "end": 27.7,
+      "text": "I don't know why that's happening."
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "That's out of my control."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "That's a twitch thing."
+    }
+  ]
+}

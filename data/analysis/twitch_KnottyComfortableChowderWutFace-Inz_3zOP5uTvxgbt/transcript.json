@@ -3,33 +3,98 @@
   "segments": [
     {
       "start": 0.2,
-      "end": 14.6,
-      "text": "ich bin leer, ich, ich, ich, ich, ich bin leer, ich werfe ihn ab mit ein Messer Chat"
+      "end": 2.2,
+      "text": "oder"
     },
     {
-      "start": 14.6,
-      "end": 28.9,
-      "text": "ah, das Messer ist es, muss er, ich glaub ich hab ihn, ich glaub ich hab ihn, ich glaub ich hab ihn, Chat"
+      "start": 2.2,
+      "end": 8.6,
+      "text": "was"
     },
     {
-      "start": 28.9,
-      "end": 36.9,
-      "text": "ich glaub ich hab ihn, what? Oh mein Gott, ich hab ihn, Chat, ich will, hat, hat das funktioniert, hat das funktioniert"
+      "start": 9.3,
+      "end": 11.3,
+      "text": "ich bin leer ich bin"
     },
     {
-      "start": 41.0,
-      "end": 48.0,
-      "text": "ich hab ihn, Chat, ich hab ihn geholt, nee, nee, nee, nee, ne, nee, nee, nee, was hast du dabei?"
+      "start": 12.7,
+      "end": 14.7,
+      "text": "ich werde mit messen"
     },
     {
-      "start": 48.0,
-      "end": 56.0,
-      "text": "ist das erst das war oder was das, ich hab ihn aber geholt, mit dem Messer, hey, Chat, also 70"
+      "start": 16.2,
+      "end": 24.6,
+      "text": "das messer ist es"
     },
     {
-      "start": 56.0,
-      "end": 61.0,
-      "text": "Patronen hält er aus, aber ein Messer hält er nicht aus."
+      "start": 24.6,
+      "end": 26.1,
+      "text": "muss er"
+    },
+    {
+      "start": 26.1,
+      "end": 29.1,
+      "text": "ich habe ich habe ihn ich habe ich habe ihn ich habe ich habe ihn"
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "ich habe ich habe ihn"
+    },
+    {
+      "start": 31.1,
+      "end": 33.1,
+      "text": "was"
+    },
+    {
+      "start": 33.1,
+      "end": 35.1,
+      "text": "oh mein Gott"
+    },
+    {
+      "start": 35.1,
+      "end": 37.1,
+      "text": "hat das funktioniert"
+    },
+    {
+      "start": 37.1,
+      "end": 42.2,
+      "text": "ich habe ihn"
+    },
+    {
+      "start": 43.1,
+      "end": 45.1,
+      "text": "ich habe geholt"
+    },
+    {
+      "start": 45.1,
+      "end": 49.6,
+      "text": "die die die die die die die die was hast du dabei ist das das war oder was das"
+    },
+    {
+      "start": 49.6,
+      "end": 51.6,
+      "text": "ich habe ihn aber geholt"
+    },
+    {
+      "start": 51.6,
+      "end": 53.6,
+      "text": "mit dem Messer"
+    },
+    {
+      "start": 53.6,
+      "end": 55.6,
+      "text": "ey"
+    },
+    {
+      "start": 55.6,
+      "end": 58.6,
+      "text": "also 70 Patronen hält er aus aber ein Messer"
+    },
+    {
+      "start": 58.6,
+      "end": 60.6,
+      "text": "hält er nicht aus, ich meine"
     }
   ]
 }

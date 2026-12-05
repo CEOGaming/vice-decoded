@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "On va voir si vous avez le code sur vous."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Les ordures !"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "C'était quoi ça ? Les gars, c'était quoi ?"
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "On est bien d'accord, t'as vu un truc remonter ici ?"
+    }
+  ]
+}
