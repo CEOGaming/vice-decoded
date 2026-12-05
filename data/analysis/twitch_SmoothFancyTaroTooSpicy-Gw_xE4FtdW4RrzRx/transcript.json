@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 17.1,
+      "text": "See you later. Let's go"
+    },
+    {
+      "start": 20.7,
+      "end": 23.4,
+      "text": "The music and everything the orchestra"
+    },
+    {
+      "start": 24.3,
+      "end": 28.8,
+      "text": "All right, that's our fucking money right there. Stop the fucking truck"
+    }
+  ]
+}
