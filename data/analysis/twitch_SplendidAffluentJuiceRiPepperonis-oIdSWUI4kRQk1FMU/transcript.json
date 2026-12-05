@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "¡Mucho, tu madre! Me cayó el auto-sino, bueh!"
+    },
+    {
+      "start": 17.1,
+      "end": 23.2,
+      "text": "¡No me cayó el auto-sino, bueh!"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "¡No, bueh! ¡Pues, bueh!"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "¡Pues, bueh! ¡Que voy a evitar eso!"
+    }
+  ]
+}

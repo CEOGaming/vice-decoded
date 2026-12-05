@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 19.6,
+      "text": "Oh merde ! Elle est morte ! Oh merde !"
+    },
+    {
+      "start": 19.6,
+      "end": 25.3,
+      "text": "Mais je l'ai même pas touché les gars ! Je l'ai même pas touché !"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "J'ai tué ma pote ! Je l'ai même pas touché !"
+    }
+  ]
+}

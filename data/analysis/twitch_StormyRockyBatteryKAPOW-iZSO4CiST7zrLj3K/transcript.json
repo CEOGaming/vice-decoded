@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Wait, you're just all in the air!"
+    },
+    {
+      "start": 2.2,
+      "end": 7.0,
+      "text": "But I'm sorry, oh god."
+    },
+    {
+      "start": 7.0,
+      "end": 12.2,
+      "text": "Let's go!"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Wait, wait, wait!"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "How the fuck do you fly?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "¡Un furro!"
+    },
+    {
+      "start": 4.0,
+      "end": 9.7,
+      "text": "¡La voy a ver! ¡Cuidado! ¡Cuidado en un furro!"
+    },
+    {
+      "start": 9.7,
+      "end": 21.4,
+      "text": "¡Furry Demons!"
+    },
+    {
+      "start": 21.4,
+      "end": 25.4,
+      "text": "Ya, espérame, déjela buscar un poquito de agüita y vuelvo ya."
+    },
+    {
+      "start": 25.4,
+      "end": 28.4,
+      "text": "Se va a 10.38 igual, me queda unos 10 minutos."
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "Yo creo que alcanzo a hacer como esta..."
+    }
+  ]
+}

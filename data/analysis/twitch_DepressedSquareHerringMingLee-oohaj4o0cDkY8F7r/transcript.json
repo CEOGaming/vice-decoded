@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Pará quedas!"
+    },
+    {
+      "start": 2.0,
+      "end": 19.7,
+      "text": "Eu quase engasguei ele, vida!"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "O que que nao tem o fante?"
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "text": "Ai, desculpa!"
+    }
+  ]
+}

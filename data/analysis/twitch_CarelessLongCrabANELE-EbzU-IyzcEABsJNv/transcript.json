@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Te amo, tienes bebé en el final este hijo de puta"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¡Hombre!"
+    },
+    {
+      "start": 4.0,
+      "end": 9.6,
+      "text": "¡Noooooo!"
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "¡Cabrón!"
+    },
+    {
+      "start": 11.6,
+      "end": 17.3,
+      "text": "Nooo"
+    },
+    {
+      "start": 17.3,
+      "end": 24.8,
+      "text": "Espera, espera, espera, espera"
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "¡Pero vamos a matarlo!"
+    },
+    {
+      "start": 26.8,
+      "end": 28.8,
+      "text": "¡Lo tuuu, cabrón!"
+    }
+  ]
+}

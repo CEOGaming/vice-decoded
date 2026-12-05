@@ -1,0 +1,55 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "A gente tem um objetivo."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "E aí, cadela, oh!"
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "E aí..."
+    },
+    {
+      "start": 9.0,
+      "end": 15.5,
+      "text": "Não era cadela!"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Socorro!"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Desculpa, e aí, cadela, não."
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Cadê? Cadê mensagem?"
+    },
+    {
+      "start": 21.5,
+      "end": 25.1,
+      "text": "Acho que era essa."
+    },
+    {
+      "start": 25.1,
+      "end": 27.1,
+      "text": "E aí, cadela, não é? Cadê?"
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "E aí, cadela?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Oh yeah."
+    },
+    {
+      "start": 8.1,
+      "end": 12.1,
+      "text": "Brad, I know you want to also live in Florida."
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "NOOO!"
+    },
+    {
+      "start": 21.4,
+      "end": 26.2,
+      "text": "Fuck it, chill, bro."
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "I gotta chill, bro."
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Fuck the guy!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "¿Por qué está bailando cabrón? ¿Me está haciendo el..."
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "¿Cómo se llama esta madre de Shuffle?"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "¿Me está haciendo el baile del forno y del cabrón?"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "¿Qué pedo con el pinche chango, wey?"
+    },
+    {
+      "start": 9.4,
+      "end": 12.4,
+      "text": "¿Está bailando el forno y wey? ¿Qué chingadas madre es esto, wey?"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "Me da mejor que yo ya nos dimos cuenta, cabrón."
+    }
+  ]
+}

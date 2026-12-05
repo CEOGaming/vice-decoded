@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.3,
+      "text": "Sabe o que rapá?"
+    },
+    {
+      "start": 2.8,
+      "end": 4.1,
+      "text": "Passa a grana aí"
+    },
+    {
+      "start": 5.2,
+      "end": 7.0,
+      "text": "Passa a grana agora"
+    },
+    {
+      "start": 8.4,
+      "end": 11.2,
+      "text": "50 mil bits, 5 mil reais"
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "Bora"
+    },
+    {
+      "start": 13.0,
+      "end": 14.5,
+      "text": "Bora, Bora, Bora, Bora"
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Passa a grana"
+    },
+    {
+      "start": 18.1,
+      "end": 19.2,
+      "text": "Bora Derranjo"
+    }
+  ]
+}

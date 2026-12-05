@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 4.2,
+      "text": "He's in the trunk"
+    },
+    {
+      "start": 10.7,
+      "end": 11.9,
+      "text": "Sure"
+    },
+    {
+      "start": 11.9,
+      "end": 16.8,
+      "text": "Now we gotta get dr. Bill out of the trunk"
+    },
+    {
+      "start": 18.0,
+      "end": 36.5,
+      "text": "Right, you know he kicked me. What they just killed dr. Bill. Why'd they shoot the doctor?"
+    }
+  ]
+}

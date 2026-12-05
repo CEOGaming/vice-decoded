@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 14.5,
+      "end": 19.0,
+      "text": "That's how I get cooked."
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "Ace!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "No, no, no, not like this!"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "Not like this!"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "Not like this!"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Where's my gun?"
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Why didn't I pick it back up?"
+    }
+  ]
+}

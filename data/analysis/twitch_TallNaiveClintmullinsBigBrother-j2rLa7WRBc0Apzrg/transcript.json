@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Um chameguinho."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Que isso?"
+    },
+    {
+      "start": 22.0,
+      "end": 30.8,
+      "text": "Que isso, mulher?"
+    },
+    {
+      "start": 35.2,
+      "end": 37.2,
+      "text": "Deixa eu ver como é meu perfil."
+    },
+    {
+      "start": 38.2,
+      "end": 40.2,
+      "text": "Ah, mano, eles estão só apaixonados."
+    },
+    {
+      "start": 41.2,
+      "end": 43.2,
+      "text": "Ah lá, eu tô profa..."
+    }
+  ]
+}

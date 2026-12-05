@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "You failed on the waffles? Well, how is that possible? Possibly."
+    },
+    {
+      "start": 7.7,
+      "end": 11.7,
+      "text": "My dad makes waffles with ice cream, it's like a tradition."
+    },
+    {
+      "start": 11.7,
+      "end": 15.7,
+      "text": "Well, you've tried something new, you know? Sometimes."
+    },
+    {
+      "start": 16.7,
+      "end": 20.7,
+      "text": "Yep, you know, us adventurous people, we try new things."
+    },
+    {
+      "start": 21.7,
+      "end": 27.7,
+      "text": "And of course it's the case that when you're an adventure, not everything is going to work out."
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "But you know what? Now you know."
+    }
+  ]
+}

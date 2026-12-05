@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "I think that's Cambria."
+    },
+    {
+      "start": 2.6,
+      "end": 5.6,
+      "text": "Oh, you're from that 10, Phoenix."
+    },
+    {
+      "start": 5.6,
+      "end": 6.4,
+      "text": "Works pretty good."
+    },
+    {
+      "start": 6.4,
+      "end": 9.6,
+      "text": "Kid Tribe, I love you."
+    },
+    {
+      "start": 9.6,
+      "end": 12.4,
+      "text": "I hear people."
+    },
+    {
+      "start": 12.4,
+      "end": 13.9,
+      "text": "Oh, my god."
+    },
+    {
+      "start": 13.9,
+      "end": 16.4,
+      "text": "Yo, he just pooped his pants."
+    },
+    {
+      "start": 16.4,
+      "end": 20.4,
+      "text": "Oh, my god."
+    },
+    {
+      "start": 20.4,
+      "end": 23.4,
+      "text": "Aw, nah, bro."
+    }
+  ]
+}

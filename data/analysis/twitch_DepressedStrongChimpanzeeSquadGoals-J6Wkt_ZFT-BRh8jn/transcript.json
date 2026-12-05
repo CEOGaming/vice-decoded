@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 5.1,
+      "text": "Ah, fine."
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Ah, ungebunga."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Where my hug at though?"
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "text": "Where my hug at though?"
+    },
+    {
+      "start": 15.1,
+      "end": 18.9,
+      "text": "Look for you, got it."
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Oh, you have to look for him now."
+    }
+  ]
+}

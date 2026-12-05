@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich bin da, ich bin da."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ich bin da, ich bin da."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Da haben wir ein Tüten noch, ich bin da."
+    },
+    {
+      "start": 6.0,
+      "end": 9.3,
+      "text": "Alle mal."
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "So Leute,"
+    },
+    {
+      "start": 11.3,
+      "end": 15.3,
+      "text": "Fahrtzer, Fertighunde geladen."
+    },
+    {
+      "start": 15.3,
+      "end": 21.3,
+      "text": "Komm auch mal ein, lass mich speichern."
+    }
+  ]
+}

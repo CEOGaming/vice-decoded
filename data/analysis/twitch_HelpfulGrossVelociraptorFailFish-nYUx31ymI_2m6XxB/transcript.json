@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "I'm sorry, Lou."
+    },
+    {
+      "start": 8.9,
+      "end": 9.6,
+      "text": "SIGAR!"
+    },
+    {
+      "start": 9.6,
+      "end": 22.9,
+      "text": "Look at this shit, I lost you."
+    },
+    {
+      "start": 22.9,
+      "end": 33.0,
+      "text": "Watch this, watch this."
+    },
+    {
+      "start": 33.0,
+      "end": 38.5,
+      "text": "What's that beeping?"
+    },
+    {
+      "start": 38.5,
+      "end": 58.9,
+      "text": "Why is it beeping?"
+    },
+    {
+      "start": 58.9,
+      "end": 59.9,
+      "text": "It's scared me."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 9.5,
+      "text": "la madre es tu"
+    },
+    {
+      "start": 9.5,
+      "end": 19.6,
+      "text": "toda lenta"
+    },
+    {
+      "start": 19.6,
+      "end": 21.6,
+      "text": "wey"
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "no eres mexicana no des de la india"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "de como era de la india"
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "text": "ahora es turca"
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "no decirle la india"
+    },
+    {
+      "start": 29.6,
+      "end": 48.4,
+      "text": "wey"
+    },
+    {
+      "start": 48.4,
+      "end": 50.4,
+      "text": "que wey"
+    },
+    {
+      "start": 52.4,
+      "end": 54.4,
+      "text": "y esa caída wey"
+    }
+  ]
+}

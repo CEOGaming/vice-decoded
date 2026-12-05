@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 8.5,
+      "text": "Ele arrumou um emprego no aeroporto só pra investigar ele? Talvez."
+    },
+    {
+      "start": 14.0,
+      "end": 14.5,
+      "text": "Mano!"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Esse é Dilma!"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Dilma, agora lá eu tô doido!"
+    },
+    {
+      "start": 18.0,
+      "end": 18.5,
+      "text": "Maluco."
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "Tinha..."
+    },
+    {
+      "start": 20.5,
+      "end": 22.0,
+      "text": "Alguma coisa naquela janela."
+    }
+  ]
+}

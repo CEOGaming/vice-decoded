@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh, you could grab a good time, okay?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.6,
+      "text": "No!"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Oh, God."
+    },
+    {
+      "start": 6.6,
+      "end": 10.2,
+      "text": "You sure?"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Holy shit!"
+    },
+    {
+      "start": 16.2,
+      "end": 19.2,
+      "text": "That thing fucking blew!"
+    }
+  ]
+}

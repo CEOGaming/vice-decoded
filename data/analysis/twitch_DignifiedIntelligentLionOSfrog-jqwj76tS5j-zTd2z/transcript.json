@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Well, that's some jewelry"
+    },
+    {
+      "start": 3.7,
+      "end": 12.8,
+      "text": "Hmm time to skrr skrr to the liquor stir. I'll tuck back in a little bit flavor recommendations"
+    },
+    {
+      "start": 14.2,
+      "end": 21.1,
+      "text": "I'm about to time to skrr skrr to the liquor stir"
+    },
+    {
+      "start": 23.3,
+      "end": 27.9,
+      "text": "Hey, I'm about to go hit the liquor stir. I'm gonna just skrr skrr out of here. Hey"
+    }
+  ]
+}

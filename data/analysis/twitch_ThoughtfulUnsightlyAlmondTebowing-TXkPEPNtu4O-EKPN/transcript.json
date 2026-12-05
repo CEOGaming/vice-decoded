@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "She ran in front of me"
+    },
+    {
+      "start": 28.2,
+      "end": 35.1,
+      "text": "There one God watches watch this"
+    },
+    {
+      "start": 35.1,
+      "end": 37.6,
+      "text": "Oh"
+    }
+  ]
+}

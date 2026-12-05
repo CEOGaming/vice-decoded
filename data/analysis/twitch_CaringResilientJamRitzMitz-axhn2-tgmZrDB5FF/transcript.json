@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 2.6,
+      "text": "I think they can catch us."
+    },
+    {
+      "start": 2.6,
+      "end": 4.1,
+      "text": "Not if we drive fast enough."
+    },
+    {
+      "start": 4.1,
+      "end": 5.6,
+      "text": "I think they can catch us."
+    },
+    {
+      "start": 5.6,
+      "end": 8.3,
+      "text": "You know?"
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "Let's fucking go!"
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Hold them off!"
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Okay."
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "That is cool though."
+    },
+    {
+      "start": 12.3,
+      "end": 14.2,
+      "text": "You guys should have told me there was a standoff in the fucking pier."
+    }
+  ]
+}

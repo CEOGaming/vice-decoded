@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "What? How do you have visual, dude?"
+    },
+    {
+      "start": 3.5,
+      "end": 7.5,
+      "text": "Wheeze! Oh, God!"
+    }
+  ]
+}

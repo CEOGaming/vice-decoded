@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Esto puede ser referencia a Bob Esponja, ¿verdad?"
+    },
+    {
+      "start": 4.7,
+      "end": 6.2,
+      "text": "Esto no puede ser, un bug, amigos."
+    },
+    {
+      "start": 6.5,
+      "end": 8.7,
+      "text": "Esto, claramente, es una referencia a Bob Esponja."
+    },
+    {
+      "start": 9.6,
+      "end": 11.1,
+      "text": "Bueno, voy a guardar mi carro, entonces."
+    },
+    {
+      "start": 13.6,
+      "end": 16.4,
+      "text": "Amigo, no puedo meter este carro, gente. ¿Por qué?"
+    },
+    {
+      "start": 19.2,
+      "end": 20.7,
+      "text": "A ver, ¿y si le hablo qué onda?"
+    },
+    {
+      "start": 23.1,
+      "end": 25.7,
+      "text": "Le hablo."
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "Ah, espera, tenemos que roliar con él."
+    },
+    {
+      "start": 28.3,
+      "end": 29.8,
+      "text": "Lo sacamos del auto."
+    }
+  ]
+}
