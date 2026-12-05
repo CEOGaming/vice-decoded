@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.1,
+      "text": "These are really expensive. Okay, we got to be careful. Oh"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "My god. Oh"
+    },
+    {
+      "start": 14.6,
+      "end": 18.2,
+      "text": "I'm broke. Oh"
+    },
+    {
+      "start": 18.4,
+      "end": 35.5,
+      "text": "I have to go deposit that $7,000 bag. These are so cute. My god. Oh"
+    },
+    {
+      "start": 37.2,
+      "end": 39.8,
+      "text": "We have to come back here. We have to oh"
+    },
+    {
+      "start": 40.7,
+      "end": 42.7,
+      "text": "My god, we have to come back here"
+    },
+    {
+      "start": 42.8,
+      "end": 52.2,
+      "text": "Babe, we're going bro. Who's Tomas? I've never heard of him before"
+    },
+    {
+      "start": 55.9,
+      "end": 57.9,
+      "text": "Babe we got to come back later. We're broke"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Get down from there now!"
+    },
+    {
+      "start": 1.6,
+      "end": 2.4,
+      "text": "I won't go!"
+    },
+    {
+      "start": 2.4,
+      "end": 3.6,
+      "text": "I won't go anywhere!"
+    },
+    {
+      "start": 3.6,
+      "end": 4.8,
+      "text": "I won't go anywhere!"
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "Ha ha ha ha ha ha ha!"
+    },
+    {
+      "start": 6.8,
+      "end": 8.0,
+      "text": "You come any closer!"
+    },
+    {
+      "start": 8.0,
+      "end": 9.2,
+      "text": "I'll fly!"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Here I go!"
+    },
+    {
+      "start": 11.2,
+      "end": 12.0,
+      "text": "Fuck it!"
+    },
+    {
+      "start": 12.0,
+      "end": 13.2,
+      "text": "Stunt! Stunt!"
+    },
+    {
+      "start": 13.2,
+      "end": 14.4,
+      "text": "Woo hoo!"
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "Woo hoo hoo!"
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "Woo hoo!"
+    }
+  ]
+}

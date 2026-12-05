@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Maybe there's a manual in the glove compartment."
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "I don't read those."
+    },
+    {
+      "start": 5.7,
+      "end": 9.8,
+      "text": "What did I just say?"
+    }
+  ]
+}

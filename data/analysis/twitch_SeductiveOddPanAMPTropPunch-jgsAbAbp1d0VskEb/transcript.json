@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Jetzt!"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "So, so, so, so, so, so, so!"
+    },
+    {
+      "start": 9.0,
+      "end": 21.3,
+      "text": "So ne Scheiße, Alter!"
+    },
+    {
+      "start": 21.3,
+      "end": 29.7,
+      "text": "So ein beschissener, kleiner Drecks-Kack-Mist,"
+    },
+    {
+      "start": 29.7,
+      "end": 34.1,
+      "text": "Alter, der hält ja gar nix aus, ey!"
+    },
+    {
+      "start": 34.1,
+      "end": 37.1,
+      "text": "Was ist das für ne Pisse, ey? Ohne Scheiß?"
+    },
+    {
+      "start": 37.1,
+      "end": 39.1,
+      "text": "Kann ich Spaß sein?"
+    }
+  ]
+}

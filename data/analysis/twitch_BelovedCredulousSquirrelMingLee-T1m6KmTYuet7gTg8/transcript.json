@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Lesson job!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Mom miss!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "I was just for the soup!"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "You're gonna be glad you saw..."
+    }
+  ]
+}
