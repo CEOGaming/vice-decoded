@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "I"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "You oh"
+    },
+    {
+      "start": 10.2,
+      "end": 22.3,
+      "text": "Shit, I didn't know those movies. Oh, okay. No, that's like that's crazy crazy. Okay. They're really they're really in love"
+    },
+    {
+      "start": 23.6,
+      "end": 26.0,
+      "text": "All right, my relationship is going good"
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "So I'm thinking for the 69 months"
+    },
+    {
+      "start": 33.3,
+      "end": 35.6,
+      "text": "God, I'm just good at relationships. Look at me"
+    }
+  ]
+}

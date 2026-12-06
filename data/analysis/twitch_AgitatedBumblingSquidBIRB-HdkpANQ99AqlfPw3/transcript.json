@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 4.4,
+      "text": "Regarde, il n'est pas du tout abîmé en plus cet avion, c'est magnifique !"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Un atterrissage de maître !"
+    },
+    {
+      "start": 13.4,
+      "end": 20.9,
+      "text": "Successfully fail !"
+    }
+  ]
+}

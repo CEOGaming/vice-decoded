@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "Você não falou nada?"
+    },
+    {
+      "start": 3.8,
+      "end": 5.8,
+      "text": "Acabei de falar, a verdade é uma tira mesmo"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "A verdade é a borda de hoje"
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Lásquei, rapaziada"
+    }
+  ]
+}

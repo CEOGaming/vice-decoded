@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 12.7,
+      "text": "Nein, der geht wieder rein."
+    },
+    {
+      "start": 12.7,
+      "end": 36.3,
+      "text": "Yeah, I don't think."
+    },
+    {
+      "start": 36.3,
+      "end": 43.3,
+      "text": "Was?"
+    },
+    {
+      "start": 43.3,
+      "end": 53.3,
+      "text": "Was? Ein Bastard-Affe?"
+    },
+    {
+      "start": 53.3,
+      "end": 59.3,
+      "text": "Bruder, wir sind dabei, ihn zu retten."
+    }
+  ]
+}

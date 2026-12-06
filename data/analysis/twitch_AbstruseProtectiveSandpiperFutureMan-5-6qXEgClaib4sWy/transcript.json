@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.4,
+      "text": "Allez, c'est maintenant ! Bravo à tout le monde !"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Le mec qui a mis des pylônes..."
+    }
+  ]
+}

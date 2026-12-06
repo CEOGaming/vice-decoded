@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Now we can celebrate."
+    },
+    {
+      "start": 9.3,
+      "end": 12.2,
+      "text": "Cheers!"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "That must have been the perfect run."
+    },
+    {
+      "start": 14.2,
+      "end": 15.2,
+      "text": "Woo!"
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Good job!"
+    },
+    {
+      "start": 16.2,
+      "end": 19.2,
+      "text": "I'm going to be the best in the world."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.6,
+      "end": 7.6,
+      "text": "We're out here. You can see where they're headed."
+    },
+    {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "All right, people, these guys."
+    },
+    {
+      "start": 8.6,
+      "end": 11.6,
+      "text": "He's always going after those guys."
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "King got jumped yesterday."
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Hey, kill them!"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "You don't even want to put that bitch in the stall."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "Keine Versuche für uns. Blöd."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Das ist echt blöd gelaufen."
+    },
+    {
+      "start": 7.3,
+      "end": 15.5,
+      "text": "Ich sag wie es ist."
+    },
+    {
+      "start": 15.5,
+      "end": 22.7,
+      "text": "Keine Ahnung, wo ich jetzt hinfahre."
+    },
+    {
+      "start": 22.7,
+      "end": 27.7,
+      "text": "Nein, nein, nein, ich hatte..."
+    }
+  ]
+}

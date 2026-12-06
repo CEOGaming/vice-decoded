@@ -1,0 +1,45 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 11.2,
+      "text": "Alô?"
+    },
+    {
+      "start": 11.2,
+      "end": 16.8,
+      "text": "Mantenham sapatinhos aqui galera"
+    },
+    {
+      "start": 16.8,
+      "end": 23.3,
+      "text": "Tem uma roupa também"
+    },
+    {
+      "start": 23.3,
+      "end": 28.5,
+      "text": "Um sutiã"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "E se fosse um pessoal se amando?"
+    },
+    {
+      "start": 30.5,
+      "end": 40.6,
+      "text": "Barulhês?"
+    },
+    {
+      "start": 40.6,
+      "end": 51.4,
+      "text": "Não tem lanterna?"
+    },
+    {
+      "start": 51.4,
+      "end": 53.4,
+      "text": "Caralho, caralho, tem uma parada ali"
+    }
+  ]
+}

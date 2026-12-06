@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Pourquoi qu'elle fout de son héberto ?"
+    },
+    {
+      "start": 2.3,
+      "end": 5.3,
+      "text": "Mais..."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Mais la police c'est..."
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Mais j'ai pas raison si vous êtes en premier de la route !"
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "C'est mal !"
+    }
+  ]
+}

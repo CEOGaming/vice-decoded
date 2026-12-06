@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I can't be"
+    },
+    {
+      "start": 4.1,
+      "end": 8.8,
+      "text": "Maybe you're glad maybe remember safe work from DMS"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "No"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "I'm gonna fight back"
+    },
+    {
+      "start": 30.8,
+      "end": 32.8,
+      "text": "Shit"
+    },
+    {
+      "start": 51.2,
+      "end": 53.2,
+      "text": "Yeah, what is taking so long"
+    }
+  ]
+}

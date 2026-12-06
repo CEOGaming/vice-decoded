@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.1,
+      "text": "I'm nice to meet you."
+    },
+    {
+      "start": 3.1,
+      "end": 16.9,
+      "text": "Bar versus bar."
+    }
+  ]
+}

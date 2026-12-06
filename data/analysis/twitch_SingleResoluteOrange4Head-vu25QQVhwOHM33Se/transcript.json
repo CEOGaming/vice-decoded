@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Suggesten?"
+    },
+    {
+      "start": 5.3,
+      "end": 10.3,
+      "text": "Warte, du kütter alle rüber, alle Wallach, oder was machst du da alle?"
+    },
+    {
+      "start": 10.3,
+      "end": 20.6,
+      "text": "Schwor mein Herz, mein Herz, oder was war das alle Wallach?"
+    }
+  ]
+}

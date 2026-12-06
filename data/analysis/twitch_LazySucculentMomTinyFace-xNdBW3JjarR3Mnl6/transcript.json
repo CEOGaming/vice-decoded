@@ -1,0 +1,90 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "You don't get it."
+    },
+    {
+      "start": 2.4,
+      "end": 4.7,
+      "text": "We're changing the driver."
+    },
+    {
+      "start": 4.7,
+      "end": 6.0,
+      "text": "I can't move."
+    },
+    {
+      "start": 6.0,
+      "end": 9.6,
+      "text": "No, no, no, no, no, this is the guys."
+    },
+    {
+      "start": 9.6,
+      "end": 11.1,
+      "text": "Yeah, calm down."
+    },
+    {
+      "start": 11.1,
+      "end": 12.6,
+      "text": "Calm down."
+    },
+    {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "I'm on the train."
+    },
+    {
+      "start": 14.1,
+      "end": 15.7,
+      "text": "I'm going to drop you off."
+    },
+    {
+      "start": 15.7,
+      "end": 17.2,
+      "text": "Okay, go ahead."
+    },
+    {
+      "start": 17.2,
+      "end": 19.9,
+      "text": "Go ahead."
+    },
+    {
+      "start": 19.9,
+      "end": 21.6,
+      "text": "Lucia, we're good?"
+    },
+    {
+      "start": 21.6,
+      "end": 22.9,
+      "text": "Yeah, we're good."
+    },
+    {
+      "start": 22.9,
+      "end": 23.8,
+      "text": "He made the call."
+    },
+    {
+      "start": 23.8,
+      "end": 25.4,
+      "text": "Yeah, baby."
+    },
+    {
+      "start": 25.4,
+      "end": 26.9,
+      "text": "Jason, they load it up?"
+    },
+    {
+      "start": 26.9,
+      "end": 28.7,
+      "text": "Uh-huh."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Good."
+    }
+  ]
+}

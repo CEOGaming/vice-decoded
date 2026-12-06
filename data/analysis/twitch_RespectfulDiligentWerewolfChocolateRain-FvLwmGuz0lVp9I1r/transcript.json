@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 9.3,
+      "text": "My god, there's so many gators. Oh my god. I'm fucking scared. Excuse me"
+    },
+    {
+      "start": 11.2,
+      "end": 18.1,
+      "text": "Excuse me sir"
+    },
+    {
+      "start": 18.1,
+      "end": 35.8,
+      "text": "I'm taking your croquet. Are we good? Oh my god. Oh my god. Oh my god. Oh my god. Oh my god. Oh my god. Oh my god"
+    },
+    {
+      "start": 36.4,
+      "end": 54.4,
+      "text": "Jason oh my fucking god get in the boat"
+    },
+    {
+      "start": 55.6,
+      "end": 58.9,
+      "text": "We're good"
+    }
+  ]
+}

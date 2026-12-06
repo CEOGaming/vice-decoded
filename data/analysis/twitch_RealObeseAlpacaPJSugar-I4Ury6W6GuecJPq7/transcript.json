@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "I'm with you all the way."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "You know that, right?"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Of course."
+    },
+    {
+      "start": 7.3,
+      "end": 9.7,
+      "text": "Let's go."
+    }
+  ]
+}

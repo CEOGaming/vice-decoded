@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.1,
+      "text": "Someone someone got top marks in drama class"
+    },
+    {
+      "start": 5.8,
+      "end": 9.0,
+      "text": "Look is there a way we can repair this car before we race it"
+    },
+    {
+      "start": 30.2,
+      "end": 34.7,
+      "text": "Straight to the junk, please you pull up it's not goofy in a crush. Yeah"
+    },
+    {
+      "start": 35.6,
+      "end": 37.4,
+      "text": "Okay ready"
+    },
+    {
+      "start": 37.4,
+      "end": 46.8,
+      "text": "Type yes, if you think I'm gonna win this race type. No if you think I'm not gonna win it"
+    },
+    {
+      "start": 47.3,
+      "end": 51.2,
+      "text": "Just to remind you I have won the previous race before this"
+    },
+    {
+      "start": 52.2,
+      "end": 56.1,
+      "text": "No, okay. Well, you have no faith in me and that it's very disappointing"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "Mixing with Australian..."
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "What?"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "Abragonals?"
+    },
+    {
+      "start": 8.4,
+      "end": 12.0,
+      "text": "What is that?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "The worst people in the world are created by"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "race mixing."
+    }
+  ]
+}

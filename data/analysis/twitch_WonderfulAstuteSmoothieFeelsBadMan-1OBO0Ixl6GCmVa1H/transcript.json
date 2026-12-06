@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "o lo que está jugando Gina?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¿Dónde va el tractor?"
+    },
+    {
+      "start": 4.0,
+      "end": 17.8,
+      "text": "¿Qué hace? Está borrachísimo."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.8,
+      "text": "Yeah, we'll have to go later."
+    },
+    {
+      "start": 2.8,
+      "end": 3.3,
+      "text": "OK."
+    },
+    {
+      "start": 3.3,
+      "end": 3.8,
+      "text": "Hey!"
+    },
+    {
+      "start": 3.8,
+      "end": 5.3,
+      "text": "Whoa!"
+    },
+    {
+      "start": 5.3,
+      "end": 12.8,
+      "text": "Whoa!"
+    },
+    {
+      "start": 12.8,
+      "end": 13.3,
+      "text": "Whoa!"
+    }
+  ]
+}

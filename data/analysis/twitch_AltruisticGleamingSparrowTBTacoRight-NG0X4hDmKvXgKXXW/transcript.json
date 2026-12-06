@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "Und jetzt fährt er eigentlich, wenn ich auf dem Auto bin."
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "Hello."
+    }
+  ]
+}

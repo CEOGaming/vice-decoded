@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.0,
+      "text": "Nope, I can think."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "LNG."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Pshh."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Contrajects."
+    },
+    {
+      "start": 6.0,
+      "end": 9.1,
+      "text": "Absolutely bodyless here."
+    }
+  ]
+}

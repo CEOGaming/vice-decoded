@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Maybe later."
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Oh, you a baddie, huh?"
+    },
+    {
+      "start": 7.7,
+      "end": 10.7,
+      "text": "I'm gonna need that bag off you."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.6,
+      "text": "They give you a quad bike and I didn't see it. Are you kidding me? Okay? It's not too late. It's not too late"
+    },
+    {
+      "start": 5.6,
+      "end": 23.8,
+      "text": "It's not too late. Oh my god. I think I ran over a cow. What the hell is happening here? Oh"
+    },
+    {
+      "start": 24.4,
+      "end": 25.5,
+      "text": "God"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "This is bad. This is bad"
+    },
+    {
+      "start": 27.7,
+      "end": 33.1,
+      "text": "Because I swear I didn't see the little golf court. I didn't I swear"
+    }
+  ]
+}

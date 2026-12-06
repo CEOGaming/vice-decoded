@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.7,
+      "text": "¡Pormidable! ¿Cómo esquivó, eh? Por aquí, por aquí, por aquí."
+    },
+    {
+      "start": 3.7,
+      "end": 8.1,
+      "text": "Si me quedó quieto, yendo recto, me esquivan ellos."
+    },
+    {
+      "start": 9.6,
+      "end": 11.1,
+      "text": "¡Ojo, eh! ¡Ojo, ojo!"
+    },
+    {
+      "start": 11.1,
+      "end": 14.4,
+      "text": "Vale, no."
+    },
+    {
+      "start": 14.4,
+      "end": 17.1,
+      "text": "¡Fuck you, cabeza rodilla! ¡Me dice! ¡Porque estoy calvo!"
+    },
+    {
+      "start": 17.8,
+      "end": 19.3,
+      "text": "¡Qué grande, la señora!"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "¡Fuck you, cabeza rodilla!"
+    }
+  ]
+}

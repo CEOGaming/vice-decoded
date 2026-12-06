@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Oh, the other day I played for seven hours straight, I didn't do anything."
+    },
+    {
+      "start": 19.0,
+      "end": 23.9,
+      "text": "Yeah. Yeah, yeah, yeah, yeah, yeah, yeah."
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "Am I getting scammed?"
+    },
+    {
+      "start": 32.9,
+      "end": 35.9,
+      "text": "I am, please, let's keep this all on Trenu, shall we?"
+    },
+    {
+      "start": 35.9,
+      "end": 41.9,
+      "text": "This item could prove to be very significant for people such as yourselves."
+    },
+    {
+      "start": 41.9,
+      "end": 44.9,
+      "text": "I didn't get scammed, did I? Oh, I hope I didn't get scammed."
+    },
+    {
+      "start": 45.9,
+      "end": 48.9,
+      "text": "What is Godforsley supposed to mean?"
+    }
+  ]
+}
