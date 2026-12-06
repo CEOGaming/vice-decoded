@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Nice."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "On se casse, viens, viens, viens."
+    },
+    {
+      "start": 12.0,
+      "end": 13.5,
+      "text": "On se casse, on se casse, à boutille."
+    },
+    {
+      "start": 14.0,
+      "end": 20.9,
+      "text": "Oh, s'il te plaît !"
+    },
+    {
+      "start": 25.9,
+      "end": 27.4,
+      "text": "Where are you going ? By where are we going ?"
+    },
+    {
+      "start": 29.9,
+      "end": 30.9,
+      "text": "Pardon, le chat !"
+    },
+    {
+      "start": 40.0,
+      "end": 41.0,
+      "text": "J'ai tout perdu."
+    },
+    {
+      "start": 41.0,
+      "end": 42.0,
+      "text": "Ah là, j'ai tout perdu."
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": "J'écrase le chat, l'autre connard y tire."
+    },
+    {
+      "start": 49.5,
+      "end": 52.3,
+      "text": "Putain..."
+    }
+  ]
+}

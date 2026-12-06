@@ -1,0 +1,20 @@
+{
+  "id": "twitch_PlausibleDeadOxStoneLightning-v1NFYMyQNCKhHK2u",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/bigpuffer/clip/PlausibleDeadOxStoneLightning-v1NFYMyQNCKhHK2u",
+  "title": "puffer core",
+  "creator": "Bigpuffer",
+  "creator_login": "bigpuffer",
+  "creator_url": "https://twitch.tv/Bigpuffer",
+  "views": 10,
+  "duration": 30,
+  "language": "en",
+  "created_at": "2026-12-06T03:27:27Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/88451b4a-845f-4ecc-a997-76ba76eeb422/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "facecam": [
+    0.0,
+    0.0561,
+    0.37,
+    0.5
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.9,
+      "text": "Let's make a little U-Eat."
+    },
+    {
+      "start": 4.9,
+      "end": 7.9,
+      "text": "Oh, I don't like this U-Turn. It's kind of scary."
+    },
+    {
+      "start": 7.9,
+      "end": 11.9,
+      "text": "Oh my God. Oh my God. Oh my God."
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "Sorry."
+    }
+  ]
+}

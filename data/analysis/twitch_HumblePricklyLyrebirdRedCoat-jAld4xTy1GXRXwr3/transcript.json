@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 7.5,
+      "end": 13.0,
+      "text": "No no, no! Es un árbol!"
+    },
+    {
+      "start": 13.7,
+      "end": 14.7,
+      "text": "Nierda!"
+    },
+    {
+      "start": 14.8,
+      "end": 20.4,
+      "text": "Esta viene como sin nada."
+    },
+    {
+      "start": 21.0,
+      "end": 23.3,
+      "text": "Me partí la madre, esta viene como sin nada."
+    },
+    {
+      "start": 23.4,
+      "end": 25.2,
+      "text": "Genial..."
+    },
+    {
+      "start": 26.8,
+      "end": 31.1,
+      "text": "No me lo vas a..."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "You better be treating you right."
+    },
+    {
+      "start": 1.4,
+      "end": 4.2,
+      "text": "Let me know if I need to catch another case."
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Oh, this guy's serious."
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "So..."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "My man was supposed to pick me up."
+    }
+  ]
+}

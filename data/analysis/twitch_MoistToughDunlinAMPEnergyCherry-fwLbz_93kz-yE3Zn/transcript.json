@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I think you're really like this next location."
+    },
+    {
+      "start": 3.7,
+      "end": 9.9,
+      "text": "We're gonna get shot tonight, you're gonna get shot."
+    },
+    {
+      "start": 9.9,
+      "end": 14.9,
+      "text": "Wait a minute, I just, I can't even explode."
+    },
+    {
+      "start": 18.0,
+      "end": 21.6,
+      "text": "Damn it, why won't I die?"
+    },
+    {
+      "start": 21.6,
+      "end": 28.4,
+      "text": "I just wanna die, damn it, okay, well."
+    }
+  ]
+}

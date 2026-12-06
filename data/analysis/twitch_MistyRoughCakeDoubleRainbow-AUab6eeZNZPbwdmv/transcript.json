@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Stop it's nice"
+    },
+    {
+      "start": 3.2,
+      "end": 5.8,
+      "text": "He's allergic always allergic to this"
+    },
+    {
+      "start": 7.6,
+      "end": 13.0,
+      "text": "Who the fucking turn fuck your mom"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "What the fuck"
+    },
+    {
+      "start": 18.1,
+      "end": 21.8,
+      "text": "Bro, I was driving on the right side of the fucking road"
+    },
+    {
+      "start": 22.7,
+      "end": 25.8,
+      "text": "I'm so fucking done like actually fuck off"
+    },
+    {
+      "start": 27.2,
+      "end": 30.0,
+      "text": "I'm trying I'm trying my darned it's you know a crash break"
+    }
+  ]
+}

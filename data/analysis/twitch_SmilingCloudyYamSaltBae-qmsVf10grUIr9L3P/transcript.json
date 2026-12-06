@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Realmente con Raúl estamos sentados."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Por eso tomamos, pero es que que más puedo hacer, se intentó."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "¿Por contestarte, Fernel? ¿Ven lo que haces?"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "¡A la mierda! ¿Cómo voló? Se murió Jason."
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "¿Cómo voló? ¿Y yo volé?"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "¡A la mierda!"
+    }
+  ]
+}

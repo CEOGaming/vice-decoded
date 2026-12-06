@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Sorry, yeah, what's wank?"
+    },
+    {
+      "start": 2.2,
+      "end": 5.6,
+      "text": "I still never did that."
+    },
+    {
+      "start": 5.6,
+      "end": 7.0,
+      "text": "Well, okay."
+    },
+    {
+      "start": 7.0,
+      "end": 10.6,
+      "text": "I still never, yeah, I didn't do that."
+    },
+    {
+      "start": 12.1,
+      "end": 13.9,
+      "text": "Stop, question mark me."
+    },
+    {
+      "start": 13.9,
+      "end": 18.9,
+      "text": "It's a feature in the game."
+    },
+    {
+      "start": 18.9,
+      "end": 19.8,
+      "text": "Sure."
+    },
+    {
+      "start": 20.8,
+      "end": 22.0,
+      "text": "No need to tell us."
+    },
+    {
+      "start": 22.0,
+      "end": 24.7,
+      "text": "It's a feature in the game."
+    },
+    {
+      "start": 24.7,
+      "end": 25.5,
+      "text": "It's a feature."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "I'm just gonna fight as far as I'm at."
+    },
+    {
+      "start": 3.9,
+      "end": 20.3,
+      "text": "I'm just gonna never do it."
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "Fight!"
+    }
+  ]
+}

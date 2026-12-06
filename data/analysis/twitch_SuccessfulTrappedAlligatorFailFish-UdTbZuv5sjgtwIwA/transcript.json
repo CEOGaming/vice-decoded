@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Yeah, check it out."
+    },
+    {
+      "start": 2.3,
+      "end": 3.3,
+      "text": "Yeah."
+    },
+    {
+      "start": 3.3,
+      "end": 22.6,
+      "text": "Yo, that's just about to fall for me."
+    },
+    {
+      "start": 22.6,
+      "end": 25.6,
+      "text": "Yo, clip that for me."
+    },
+    {
+      "start": 25.6,
+      "end": 28.6,
+      "text": "That would be crazy though, bro."
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "I'm trying to make it simple."
+    }
+  ]
+}

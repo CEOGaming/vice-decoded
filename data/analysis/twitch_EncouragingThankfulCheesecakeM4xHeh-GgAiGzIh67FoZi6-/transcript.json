@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "Wait, I see something"
+    },
+    {
+      "start": 14.1,
+      "end": 16.9,
+      "text": "I'm gonna do a citizen's arrest on this guy. He just had his penis out"
+    },
+    {
+      "start": 17.9,
+      "end": 21.6,
+      "text": "I'm not getting I need to do a citizen's arrest on you. You had your penis out"
+    },
+    {
+      "start": 23.9,
+      "end": 26.5,
+      "text": "You saw he really has penis out in public"
+    },
+    {
+      "start": 26.5,
+      "end": 30.0,
+      "text": "Go back in the vaude. I need to do it"
+    }
+  ]
+}

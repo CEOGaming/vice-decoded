@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.7,
+      "text": "I'm going over here, but those guys are probably gonna join in. Okay, let's go for this"
+    },
+    {
+      "start": 18.5,
+      "end": 21.0,
+      "text": "Oh my god, I thought it was a leg"
+    },
+    {
+      "start": 22.2,
+      "end": 30.6,
+      "text": "I'll start over. Oh my god. I'm so sorry. I thought it was a leg. I thought it was a leg, bro"
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Dude fuck me man. I suck at this"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Snack!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Here, can you eat the snack? I dropped two snacks."
+    },
+    {
+      "start": 4.0,
+      "end": 8.4,
+      "text": "Eat the snack, please."
+    },
+    {
+      "start": 8.4,
+      "end": 13.3,
+      "text": "Eat the fucking snack before I scold you."
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Do you want to snack, babes?"
+    },
+    {
+      "start": 15.3,
+      "end": 16.3,
+      "text": "I dropped you, too."
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "No, I don't want my hair done."
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "I'm done. Bye."
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "There's two snacks for you on the fucking floor. Eat it."
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "No, no, no, no, no."
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Wait! No! Come back!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Oh my god, what happened to this thing?"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Fucking Bob again!"
+    },
+    {
+      "start": 7.0,
+      "end": 29.1,
+      "text": "Maybe they're watching."
+    },
+    {
+      "start": 29.1,
+      "end": 30.1,
+      "text": "Where's Jason?"
+    },
+    {
+      "start": 30.1,
+      "end": 39.2,
+      "text": "Oh my god."
+    },
+    {
+      "start": 39.2,
+      "end": 41.2,
+      "text": "Where's Jason?"
+    }
+  ]
+}

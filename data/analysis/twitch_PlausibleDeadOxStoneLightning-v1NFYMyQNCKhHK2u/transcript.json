@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 6.2,
+      "text": "You like this Cornell I love this dog"
+    },
+    {
+      "start": 13.3,
+      "end": 17.7,
+      "text": "Cornell watch this shit"
+    }
+  ]
+}

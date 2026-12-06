@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.2,
+      "text": "Shit. Shit. Shit."
+    },
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "No, no, no, no, no."
+    },
+    {
+      "start": 3.2,
+      "end": 7.4,
+      "text": "Ma!"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Hey, hey, Mr. Bossman."
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "You're in the big chair."
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Doing this isn't going to solve your problem."
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "Bitch, what the fuck up?"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "No problem, is that?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.4,
+      "text": "The cops."
+    },
+    {
+      "start": 17.4,
+      "end": 20.4,
+      "text": "The ones that roll past your place every ten minutes?"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Making your business difficult?"
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "I can help you make that go away."
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Oh, ma!"
+    }
+  ]
+}

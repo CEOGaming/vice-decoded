@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "¡Epa, la tipa sacó la pistola!"
+    },
+    {
+      "start": 3.1,
+      "end": 3.6,
+      "text": "Bueno..."
+    },
+    {
+      "start": 16.1,
+      "end": 17.2,
+      "text": "¡Hermano, el perrito!"
+    },
+    {
+      "start": 19.4,
+      "end": 24.9,
+      "text": "¡No lo mates, Lucía! ¡No! ¡No! ¡Lucía te odio! ¡Dios mío!"
+    }
+  ]
+}

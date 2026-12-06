@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "aberto os potrões"
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "eu to sem arma, eu não consigo puxar a arma"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "eu não consigo puxar a arma, essa porra"
+    },
+    {
+      "start": 8.5,
+      "end": 13.3,
+      "text": "puxe"
+    }
+  ]
+}

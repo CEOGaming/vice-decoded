@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "If you want to be cool, follow one single rule."
+    },
+    {
+      "start": 2.4,
+      "end": 4.5,
+      "text": "Don't mess with me in mini golf."
+    },
+    {
+      "start": 4.5,
+      "end": 6.7,
+      "text": "All right, now."
+    },
+    {
+      "start": 6.7,
+      "end": 9.1,
+      "text": "Oh, shut the fuck up!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.4,
+      "text": "My God!"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "I did it!"
+    },
+    {
+      "start": 14.4,
+      "end": 16.1,
+      "text": "It happened!"
+    },
+    {
+      "start": 16.1,
+      "end": 18.5,
+      "text": "It happened!"
+    },
+    {
+      "start": 18.5,
+      "end": 20.3,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 20.3,
+      "end": 21.6,
+      "text": "Oh my God!"
+    }
+  ]
+}

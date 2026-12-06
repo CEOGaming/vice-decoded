@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.3,
+      "text": "You want a little..."
+    },
+    {
+      "start": 3.5,
+      "end": 4.0,
+      "text": "Push!"
+    },
+    {
+      "start": 5.8,
+      "end": 6.5,
+      "text": "Got it!"
+    },
+    {
+      "start": 6.8,
+      "end": 15.1,
+      "text": "Go away!"
+    },
+    {
+      "start": 15.1,
+      "end": 16.1,
+      "text": "Oh, I'll cover!"
+    },
+    {
+      "start": 19.0,
+      "end": 19.8,
+      "text": "I got you!"
+    },
+    {
+      "start": 25.0,
+      "end": 25.8,
+      "text": "Come on!"
+    }
+  ]
+}

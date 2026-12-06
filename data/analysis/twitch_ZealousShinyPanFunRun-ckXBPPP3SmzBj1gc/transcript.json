@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.7,
+      "text": "es imposible como, osea es imposible como la moto que es intacta"
+    },
+    {
+      "start": 4.7,
+      "end": 10.9,
+      "text": "el tipo me escribe genial"
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "puede faltar gasolines no es que le falta"
+    },
+    {
+      "start": 12.9,
+      "end": 23.4,
+      "text": "ay pero..."
+    },
+    {
+      "start": 23.4,
+      "end": 27.9,
+      "text": "amigo que... amigo que paso?"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "amigo como que maté a Jason?"
+    }
+  ]
+}

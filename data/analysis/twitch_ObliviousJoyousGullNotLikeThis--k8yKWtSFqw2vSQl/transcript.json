@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "dreams"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'm just gonna go down the elevator"
+    },
+    {
+      "start": 8.5,
+      "end": 21.7,
+      "text": "Was this a go across"
+    }
+  ]
+}

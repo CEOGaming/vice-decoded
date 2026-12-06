@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Use me, Doug Van Dyke."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Grave, wait, Grave!"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Grave, it's past your bedtime!"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "It's past your bedtime, okay?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "The hell, Grave?"
+    }
+  ]
+}

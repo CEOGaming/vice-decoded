@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Get on, get on, get on, get on!"
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Get your walking."
+    },
+    {
+      "start": 5.9,
+      "end": 10.6,
+      "text": "We should split up till this cools off."
+    },
+    {
+      "start": 10.6,
+      "end": 15.5,
+      "text": "Idiots are f*****!"
+    }
+  ]
+}

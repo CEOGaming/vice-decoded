@@ -1,0 +1,55 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 4.7,
+      "text": "Oxi."
+    },
+    {
+      "start": 4.7,
+      "end": 5.7,
+      "text": "Por favor."
+    },
+    {
+      "start": 5.7,
+      "end": 6.7,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "Queido!"
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Jogá-lo!"
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "Queido!"
+    },
+    {
+      "start": 9.7,
+      "end": 14.4,
+      "text": "Queido!"
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "Queido!"
+    },
+    {
+      "start": 15.4,
+      "end": 39.2,
+      "text": "O que aconteceu, irmão?"
+    },
+    {
+      "start": 39.2,
+      "end": 40.2,
+      "text": "Eu vi nos fantasmas."
+    }
+  ]
+}

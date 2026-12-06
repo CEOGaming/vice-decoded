@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 10.0,
+      "text": "Oh, oh, oh I get a little squirrely here. Oh, I believe I can fly. Oh"
+    },
+    {
+      "start": 19.5,
+      "end": 25.2,
+      "text": "Oh my god, that's the worst motorcycle crash I've ever seen in the game"
+    },
+    {
+      "start": 28.9,
+      "end": 34.4,
+      "text": "Dude he went flying then he went splat like a bug on a windshield. Oh my god"
+    },
+    {
+      "start": 34.4,
+      "end": 37.4,
+      "text": "Holy crap"
+    }
+  ]
+}

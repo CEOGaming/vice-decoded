@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.6,
+      "text": "She's gonna be so excited"
+    },
+    {
+      "start": 3.6,
+      "end": 6.6,
+      "text": "Why is hashtag believe women pinched?"
+    },
+    {
+      "start": 6.6,
+      "end": 11.9,
+      "text": "You distracted me and I just caused a crash"
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "See what I mean this is"
+    }
+  ]
+}

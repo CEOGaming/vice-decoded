@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 4.2,
+      "text": "I don't know how to stop them though. Let me see them."
+    },
+    {
+      "start": 6.2,
+      "end": 11.8,
+      "text": "A turtle!"
+    },
+    {
+      "start": 11.8,
+      "end": 14.8,
+      "text": "Jason, no! Leave it alone!"
+    },
+    {
+      "start": 14.8,
+      "end": 18.6,
+      "text": "Wait! You got fun!"
+    }
+  ]
+}
