@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "The keys, Jay. Drive to the keys."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Ari, I miss my turn."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "I miss my turn."
+    },
+    {
+      "start": 7.0,
+      "end": 15.5,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Um..."
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Man, I wish we weren't alive."
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "We should just start over."
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "Can we start over?"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Can we start over?"
+    }
+  ]
+}
