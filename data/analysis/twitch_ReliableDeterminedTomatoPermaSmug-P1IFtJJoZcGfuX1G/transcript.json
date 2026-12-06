@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Wir fliegen mit dem Flugzeug rüber wieder."
+    },
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "Ticker!"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Alter, hab ich mich ja schrocken!"
+    },
+    {
+      "start": 7.2,
+      "end": 17.8,
+      "text": "Das ist einfach eine Katze im Auto!"
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "Der!"
+    }
+  ]
+}

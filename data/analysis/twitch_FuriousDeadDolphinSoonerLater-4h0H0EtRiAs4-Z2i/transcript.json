@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 7.0,
+      "text": "Okay, apparently there's Dolores right there. Oh my goodness"
+    },
+    {
+      "start": 15.9,
+      "end": 18.1,
+      "text": "She has eggs, bro"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "We're letting her free"
+    },
+    {
+      "start": 26.9,
+      "end": 30.0,
+      "text": "That's so cute Dolores you have a good one buddy"
+    },
+    {
+      "start": 31.0,
+      "end": 33.0,
+      "text": "You have a good life girl. All right"
+    },
+    {
+      "start": 33.0,
+      "end": 35.3,
+      "text": "I'll be on my way"
+    }
+  ]
+}

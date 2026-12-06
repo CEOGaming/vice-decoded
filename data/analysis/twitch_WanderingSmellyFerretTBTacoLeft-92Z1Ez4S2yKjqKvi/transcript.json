@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Was war das?"
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Oh, die Shit."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Ich hoffe, das war kein Tier."
+    }
+  ]
+}

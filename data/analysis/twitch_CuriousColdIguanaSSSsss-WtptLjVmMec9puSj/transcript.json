@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.0,
+      "text": "I'm not f***ing good!"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "It's funny when I do it."
+    },
+    {
+      "start": 36.5,
+      "end": 37.5,
+      "text": "No."
+    },
+    {
+      "start": 39.5,
+      "end": 41.5,
+      "text": "Die sollen mal alle rechnen."
+    }
+  ]
+}

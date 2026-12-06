@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.3,
+      "text": "Okay, this is Flamingo Island."
+    },
+    {
+      "start": 2.3,
+      "end": 3.8,
+      "text": "There's another helipad, we can just get more-"
+    },
+    {
+      "start": 3.8,
+      "end": 17.4,
+      "text": "AHHHHHH!"
+    },
+    {
+      "start": 17.4,
+      "end": 18.1,
+      "text": "Are you fucking-"
+    }
+  ]
+}

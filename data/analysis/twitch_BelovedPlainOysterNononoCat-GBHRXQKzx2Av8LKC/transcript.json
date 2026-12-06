@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Ich bin diesen Zeitdigger an!"
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Hey, halt's Maul! Wo hat sie noch gehangt?"
+    },
+    {
+      "start": 8.7,
+      "end": 18.3,
+      "text": "Was ist da hin?"
+    },
+    {
+      "start": 18.3,
+      "end": 23.0,
+      "text": "Mann, Digger, wo hat sie noch gehangt?"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "An dem Diggendigger!"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Ey, Mann!"
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "text": "Habt ihr das nicht bekommen?"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "Nee."
+    }
+  ]
+}
