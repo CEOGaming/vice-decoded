@@ -1,0 +1,82 @@
+{
+  "id": "clip_saxoman_fahrer",
+  "source": "https://www.twitch.tv/saxoman3/clip/SmoggyBombasticCockroachShadyLulu-vbl1qp9tAKeUsUS6",
+  "layout": "fill",
+  "hook": "DU FÄHRST SO SCHLECHT",
+  "hook_full": true,
+  "title": "Saxoman3 regt sich in GTA 6 über seinen Fahrer auf #shorts",
+  "description": "Saxoman3 sitzt in GTA 6 bei Chris im Auto. Chris fährt wirklich schlecht. Original-Clip: Saxoman3 – https://www.twitch.tv/saxoman3/clip/SmoggyBombasticCockroachShadyLulu-vbl1qp9tAKeUsUS6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #saxoman #fahrer #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "saxoman",
+    "fahrer",
+    "auto"
+  ],
+  "tiktok": "Schlechter Fahrer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Schlechter Fahrer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.4,
+          "Chris, du fährst falsch rum!",
+          "SAXOMAN3"
+        ],
+        [
+          1.4,
+          4.4,
+          "Du fährst so schlecht!",
+          "SAXOMAN3"
+        ],
+        [
+          4.4,
+          7.8,
+          "Nein!",
+          "SAXOMAN3"
+        ],
+        [
+          7.8,
+          9.8,
+          "Du baust nur Mist!",
+          "SAXOMAN3"
+        ],
+        [
+          15.8,
+          19.8,
+          "Nein, du bist echt schlecht.",
+          "SAXOMAN3"
+        ],
+        [
+          19.8,
+          21.8,
+          "Schönes Auto.",
+          "SAXOMAN3"
+        ],
+        [
+          24.8,
+          26.8,
+          "Das ist so schlecht, Mann.",
+          "SAXOMAN3"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Saxoman3",
+  "credit": "Clip: Saxoman3 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

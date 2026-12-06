@@ -1,0 +1,58 @@
+{
+  "id": "clip_smush_heli",
+  "source": "https://www.twitch.tv/smush/clip/RealFastRadish4Head-c9Kbvg22a9x4ZhWD",
+  "layout": "fill",
+  "hook": "DIESE HELIS NERVEN",
+  "hook_full": true,
+  "title": "smush will in GTA 6 einen Polizeihubschrauber abschießen #shorts",
+  "description": "smush versucht in GTA 6, den Hubschrauber vom Himmel zu holen. Der Hubschrauber gewinnt. Original-Clip: smush – https://www.twitch.tv/smush/clip/RealFastRadish4Head-c9Kbvg22a9x4ZhWD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #smush #hubschrauber #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "smush",
+    "hubschrauber",
+    "wasted"
+  ],
+  "tiktok": "Helis nerven 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Helis nerven 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          6,
+          "Ich muss diesen Heli runterholen, die schießen auf mich!",
+          "SMUSH"
+        ],
+        [
+          6.5,
+          14.1,
+          "Ich kann nicht, ich kann nicht, Bruder!",
+          "SMUSH"
+        ],
+        [
+          15.4,
+          17.3,
+          "Das nervt so!",
+          "SMUSH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "smush",
+  "credit": "Clip: smush (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

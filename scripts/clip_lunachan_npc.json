@@ -1,0 +1,58 @@
+{
+  "id": "clip_lunachan_npc",
+  "source": "https://www.twitch.tv/lunachan_x3_/clip/SaltyNaiveKoalaCoolCat-ZCGe252AXbm7Xjee",
+  "layout": "fill",
+  "hook": "DIE NPCS SIND WILD",
+  "hook_full": true,
+  "title": "Ein NPC tanzt in GTA 6 vor dem Café #shorts",
+  "description": "lunachan_x3_ trifft in GTA 6 einen NPC, der nicht aufhört zu tanzen. Original-Clip: lunachan_x3_ – https://www.twitch.tv/lunachan_x3_/clip/SaltyNaiveKoalaCoolCat-ZCGe252AXbm7Xjee\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lunachan #npc #tanz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lunachan",
+    "npc",
+    "tanz"
+  ],
+  "tiktok": "Wilde NPCs 💃 #gta6 #gtavi #fyp",
+  "instagram": "Wilde NPCs 💃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.8,
+          9.3,
+          "Das kannst du nicht machen, bitte!",
+          "NPC"
+        ],
+        [
+          9.3,
+          10.3,
+          "Nein, ich verzichte.",
+          "JASON"
+        ],
+        [
+          10.3,
+          12.3,
+          "Du kennst keinen Mariachi, Mann.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lunachan_x3_",
+  "credit": "Clip: lunachan_x3_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

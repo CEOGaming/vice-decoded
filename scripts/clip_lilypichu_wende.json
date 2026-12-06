@@ -1,0 +1,64 @@
+{
+  "id": "clip_lilypichu_wende",
+  "source": "https://www.twitch.tv/lilypichu/clip/CoweringSassyPotBCWarrior-a4ryLE3g5rRV_s6P",
+  "layout": "fill",
+  "hook": "GRUSELIGE WENDE",
+  "hook_full": true,
+  "title": "lilypichu macht in GTA 6 eine Kehrtwende auf der Autobahn #shorts",
+  "description": "lilypichu wendet in GTA 6 auf der Autobahn. Das ist irgendwie gruselig. Original-Clip: lilypichu – https://www.twitch.tv/lilypichu/clip/CoweringSassyPotBCWarrior-a4ryLE3g5rRV_s6P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lilypichu #wende #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lilypichu",
+    "wende",
+    "auto"
+  ],
+  "tiktok": "Kehrtwende 🔄 #gta6 #gtavi #fyp",
+  "instagram": "Kehrtwende 🔄\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.9,
+          "Machen wir eine kleine Wende.",
+          "LILYPICHU"
+        ],
+        [
+          4.9,
+          7.9,
+          "Die Wende gefällt mir nicht, die ist gruselig.",
+          "LILYPICHU"
+        ],
+        [
+          7.9,
+          11.9,
+          "Oh mein Gott, oh mein Gott!",
+          "LILYPICHU"
+        ],
+        [
+          11.9,
+          12.6,
+          "Sorry.",
+          "LILYPICHU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lilypichu",
+  "credit": "Clip: lilypichu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

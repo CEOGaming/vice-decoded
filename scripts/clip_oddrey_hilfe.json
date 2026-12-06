@@ -1,0 +1,46 @@
+{
+  "id": "clip_oddrey_hilfe",
+  "source": "https://www.twitch.tv/oddrey/clip/FrailRockyTapirSmoocherZ-NmJDCpko5wyo8zHv",
+  "layout": "fill",
+  "hook": "LUCIA, HILF MIR!",
+  "hook_full": true,
+  "title": "Jason wird in GTA 6 im Laden verprügelt #shorts",
+  "description": "oddrey wird in GTA 6 im Juwelierladen angegriffen. Lucia, bitte hilf! Original-Clip: oddrey – https://www.twitch.tv/oddrey/clip/FrailRockyTapirSmoocherZ-NmJDCpko5wyo8zHv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #oddrey #lucia #hilfe",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "oddrey",
+    "lucia",
+    "hilfe"
+  ],
+  "tiktok": "Lucia hilf mir 🆘 #gta6 #gtavi #fyp",
+  "instagram": "Lucia hilf mir 🆘\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          5,
+          "Oh mein Gott! Lucia, bitte hilf mir!",
+          "ODDREY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "oddrey",
+  "credit": "Clip: oddrey (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

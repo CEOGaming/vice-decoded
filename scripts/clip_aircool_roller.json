@@ -1,0 +1,58 @@
+{
+  "id": "clip_aircool_roller",
+  "source": "https://www.twitch.tv/aircool/clip/MiniatureConsiderateCroissantAMPEnergyCherry-7mWAEMjfvMoaQxXM",
+  "layout": "fill",
+  "hook": "SIE FÄLLT GLEICH",
+  "hook_full": true,
+  "title": "aircool jagt in GTA 6 eine Oma auf dem Elektromobil #shorts",
+  "description": "aircool fährt in GTA 6 einer Oma auf dem Elektromobil hinterher. Vollgas. Original-Clip: aircool – https://www.twitch.tv/aircool/clip/MiniatureConsiderateCroissantAMPEnergyCherry-7mWAEMjfvMoaQxXM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #aircool #oma #elektromobil",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "aircool",
+    "oma",
+    "elektromobil"
+  ],
+  "tiktok": "Vollgas Oma 👵 #gta6 #gtavi #fyp",
+  "instagram": "Vollgas Oma 👵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 44.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          15,
+          "Komm schon.",
+          "AIRCOOL"
+        ],
+        [
+          15,
+          25,
+          "Sie fällt gleich!",
+          "AIRCOOL"
+        ],
+        [
+          25,
+          37.4,
+          "Vollgas!",
+          "AIRCOOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "aircool",
+  "credit": "Clip: aircool (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

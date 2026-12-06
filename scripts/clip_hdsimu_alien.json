@@ -1,0 +1,64 @@
+{
+  "id": "clip_hdsimu_alien",
+  "source": "https://www.twitch.tv/hdsimu/clip/DelightfulSilkyBisonBatChest-YoBkwaxwzc7u2IWQ",
+  "layout": "fill",
+  "hook": "ICH HALTE EINE ALIEN-HAND",
+  "hook_full": true,
+  "title": "HDSimu findet in GTA 6 ein Alien #shorts",
+  "description": "HDSimu entdeckt in GTA 6 ein Alien und hält plötzlich seine Hand. Original-Clip: HDSimu – https://www.twitch.tv/hdsimu/clip/DelightfulSilkyBisonBatChest-YoBkwaxwzc7u2IWQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hdsimu #alien #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hdsimu",
+    "alien",
+    "easteregg"
+  ],
+  "tiktok": "Alien-Hand 👽 #gta6 #gtavi #fyp",
+  "instagram": "Alien-Hand 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          14.4,
+          "Ich halte eine Alien-Hand!",
+          "HDSIMU"
+        ],
+        [
+          14.4,
+          16.4,
+          "Ich halte eine verdammte Alien-Hand!",
+          "HDSIMU"
+        ],
+        [
+          20.4,
+          29.5,
+          "Oh mein Gott!",
+          "HDSIMU"
+        ],
+        [
+          29.5,
+          31.5,
+          "Heilige Scheiße!",
+          "HDSIMU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HDSimu",
+  "credit": "Clip: HDSimu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

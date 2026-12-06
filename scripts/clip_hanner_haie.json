@@ -1,0 +1,70 @@
+{
+  "id": "clip_hanner_haie",
+  "source": "https://www.twitch.tv/hanner/clip/HumbleVibrantSpaghettiTooSpicy-WnPkZYLNDDbfn67J",
+  "layout": "fill",
+  "hook": "ES GIBT HAIE?!",
+  "hook_full": true,
+  "title": "hanner entdeckt in GTA 6 Haie am Strand #shorts",
+  "description": "hanner läuft in GTA 6 ins Meer. Dort gibt es tatsächlich Haie. Original-Clip: hanner – https://www.twitch.tv/hanner/clip/HumbleVibrantSpaghettiTooSpicy-WnPkZYLNDDbfn67J\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hanner #hai #strand",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hanner",
+    "hai",
+    "strand"
+  ],
+  "tiktok": "Haie im Spiel 🦈 #gta6 #gtavi #fyp",
+  "instagram": "Haie im Spiel 🦈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.8,
+          "Der wird von Haien gefressen.",
+          "HANNER"
+        ],
+        [
+          1.8,
+          3,
+          "Es gibt Haie!",
+          "HANNER"
+        ],
+        [
+          5.2,
+          6.9,
+          "Die haben Haie in diesem Spiel.",
+          "HANNER"
+        ],
+        [
+          6.9,
+          13.9,
+          "Das sind echt Haie.",
+          "HANNER"
+        ],
+        [
+          17.1,
+          19.6,
+          "Wie im echten Leben. Ich kann tauchen!",
+          "HANNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hanner",
+  "credit": "Clip: hanner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

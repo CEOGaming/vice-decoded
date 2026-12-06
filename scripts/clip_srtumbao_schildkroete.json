@@ -1,0 +1,82 @@
+{
+  "id": "clip_srtumbao_schildkroete",
+  "source": "https://www.twitch.tv/srtumbao/clip/FurtiveGlutenFreePandaKippa-iv8aNk4wQ-iGrZRs",
+  "layout": "fill",
+  "hook": "SIE WAR ECHT?!",
+  "hook_full": true,
+  "title": "SrTumbao hält in GTA 6 eine Schildkröte für Deko #shorts",
+  "description": "SrTumbao dachte in GTA 6, die Schildkröte sei nur Deko. Sie war echt. Original-Clip: SrTumbao – https://www.twitch.tv/srtumbao/clip/FurtiveGlutenFreePandaKippa-iv8aNk4wQ-iGrZRs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #srtumbao #schildkroete #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "srtumbao",
+    "schildkroete",
+    "fail"
+  ],
+  "tiktok": "Arme Schildkröte 🐢 #gta6 #gtavi #fyp",
+  "instagram": "Arme Schildkröte 🐢\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.8,
+          "Da ist eine Schildkröte! Wie hübsch!",
+          "SRTUMBAO"
+        ],
+        [
+          3.2,
+          4.8,
+          "Sie … sie war echt!",
+          "SRTUMBAO"
+        ],
+        [
+          5.4,
+          10.8,
+          "Ich dachte, das ist Deko!",
+          "SRTUMBAO"
+        ],
+        [
+          10.8,
+          13,
+          "Ich schwöre, wirklich!",
+          "SRTUMBAO"
+        ],
+        [
+          13.6,
+          15.6,
+          "Ich dachte, das ist Deko.",
+          "SRTUMBAO"
+        ],
+        [
+          16.1,
+          20.2,
+          "Wie kann man eine Schildkröte haben?!",
+          "SRTUMBAO"
+        ],
+        [
+          22.2,
+          24.7,
+          "Jetzt fühl ich mich schlecht.",
+          "SRTUMBAO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SrTumbao",
+  "credit": "Clip: SrTumbao (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

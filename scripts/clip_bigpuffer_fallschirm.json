@@ -1,0 +1,52 @@
+{
+  "id": "clip_bigpuffer_fallschirm",
+  "source": "https://www.twitch.tv/bigpuffer/clip/CheerfulFaintWhaleItsBoshyTime-UmOw_9N2lc-y6ETa",
+  "layout": "fill",
+  "hook": "HÄTTE EINEN FALLSCHIRM GEBRAUCHT",
+  "hook_full": true,
+  "title": "Bigpuffer springt in GTA 6 vom Parkhaus #shorts",
+  "description": "Bigpuffer will in GTA 6 vom Parkhaus springen und sich abfangen. Hat nicht geklappt. Original-Clip: Bigpuffer – https://www.twitch.tv/bigpuffer/clip/CheerfulFaintWhaleItsBoshyTime-UmOw_9N2lc-y6ETa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bigpuffer #sprung #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bigpuffer",
+    "sprung",
+    "wasted"
+  ],
+  "tiktok": "Ohne Fallschirm 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Ohne Fallschirm 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          3,
+          "Wo soll ich hin?",
+          "BIGPUFFER"
+        ],
+        [
+          8.6,
+          27.3,
+          "Ich dachte, ich hätte mich abgefangen.",
+          "BIGPUFFER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bigpuffer",
+  "credit": "Clip: Bigpuffer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

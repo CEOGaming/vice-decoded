@@ -1,0 +1,76 @@
+{
+  "id": "clip_chance_jason",
+  "source": "https://www.twitch.tv/chance_805/clip/PolishedAbstemiousDotterelCoolCat-Dkx6l_Xb9DmRHrRO",
+  "layout": "fill",
+  "hook": "WO IST JASON?",
+  "hook_full": true,
+  "title": "Chance_805 verliert in GTA 6 Jason bei der Flucht #shorts",
+  "description": "Chance_805 flieht in GTA 6 nachts im Auto. Plötzlich ist Jason weg. Original-Clip: Chance_805 – https://www.twitch.tv/chance_805/clip/PolishedAbstemiousDotterelCoolCat-Dkx6l_Xb9DmRHrRO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chance #jason #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chance",
+    "jason",
+    "flucht"
+  ],
+  "tiktok": "Wo ist Jason? 💥 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist Jason? 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Oh mein Gott, was ist mit dem Ding passiert?",
+          "CHANCE_805"
+        ],
+        [
+          5,
+          7,
+          "Schon wieder Bob!",
+          "CHANCE_805"
+        ],
+        [
+          7,
+          20,
+          "Vielleicht schauen sie zu.",
+          "CHANCE_805"
+        ],
+        [
+          29.1,
+          30.1,
+          "Wo ist Jason?",
+          "CHANCE_805"
+        ],
+        [
+          30.1,
+          39.2,
+          "Oh mein Gott.",
+          "CHANCE_805"
+        ],
+        [
+          39.2,
+          41.2,
+          "Wo ist Jason?",
+          "CHANCE_805"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Chance_805",
+  "credit": "Clip: Chance_805 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

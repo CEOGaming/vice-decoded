@@ -1,0 +1,52 @@
+{
+  "id": "clip_notkennie_molotow",
+  "source": "https://www.twitch.tv/notkennietv/clip/TardyGoldenMonkeyKappaWealth-bBtqZmhIRRlb9gz4",
+  "layout": "fill",
+  "hook": "MOLOTOW UNO REVERSE",
+  "hook_full": true,
+  "title": "notkennietv wird in GTA 6 vom eigenen Molotow erwischt #shorts",
+  "description": "notkennietv kämpft in GTA 6 im Motel. Der Molotow kommt zurück. Original-Clip: notkennietv – https://www.twitch.tv/notkennietv/clip/TardyGoldenMonkeyKappaWealth-bBtqZmhIRRlb9gz4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #notkennie #molotow #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "notkennie",
+    "molotow",
+    "fail"
+  ],
+  "tiktok": "Uno Reverse 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Uno Reverse 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          3.9,
+          "Ich kämpf einfach von hier aus.",
+          "NOTKENNIETV"
+        ],
+        [
+          20.3,
+          20.9,
+          "Kämpf!",
+          "NOTKENNIETV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "notkennietv",
+  "credit": "Clip: notkennietv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

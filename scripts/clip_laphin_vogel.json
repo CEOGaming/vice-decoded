@@ -1,0 +1,46 @@
+{
+  "id": "clip_laphin_vogel",
+  "source": "https://www.twitch.tv/laphin/clip/ArborealVivaciousKiwiUnSane-GVB3f6oJ5NzouN9J",
+  "layout": "fill",
+  "hook": "VOGEL WEGGEBOXT",
+  "hook_full": true,
+  "title": "Lucia boxt in GTA 6 einen Vogel #shorts",
+  "description": "Laphin wusste nicht, dass man in GTA 6 einen Vogel boxen kann. Jetzt schon. Original-Clip: Laphin – https://www.twitch.tv/laphin/clip/ArborealVivaciousKiwiUnSane-GVB3f6oJ5NzouN9J\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #laphin #vogel #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "laphin",
+    "vogel",
+    "lucia"
+  ],
+  "tiktok": "Vogel geboxt 🐦 #gta6 #gtavi #fyp",
+  "instagram": "Vogel geboxt 🐦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          12.4,
+          19.5,
+          "Ich wusste nicht, dass man einen Vogel boxen kann. Aber wir haben's geschafft!",
+          "LAPHIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Laphin",
+  "credit": "Clip: Laphin (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

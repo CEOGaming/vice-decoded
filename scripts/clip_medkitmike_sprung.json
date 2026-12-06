@@ -1,0 +1,64 @@
+{
+  "id": "clip_medkitmike_sprung",
+  "source": "https://www.twitch.tv/medkitmike8/clip/FairYawningKittenPeteZaroll-Qn9O1Ewia70D0OOU",
+  "layout": "fill",
+  "hook": "KEIN FALLSCHADEN?",
+  "hook_full": true,
+  "title": "medkitmike8 springt in GTA 6 vom Dach #shorts",
+  "description": "medkitmike8 springt in GTA 6 auf Wunsch des Chats vom Dach. Fallschaden? Fehlanzeige. Original-Clip: medkitmike8 – https://www.twitch.tv/medkitmike8/clip/FairYawningKittenPeteZaroll-Qn9O1Ewia70D0OOU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #medkitmike #sprung #dach",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "medkitmike",
+    "sprung",
+    "dach"
+  ],
+  "tiktok": "Kein Fallschaden 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Kein Fallschaden 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          2.7,
+          "Da kann man runterspringen …",
+          "MEDKITMIKE8"
+        ],
+        [
+          3,
+          10,
+          "Sagt mir, dass ich springen soll, dann spring ich!",
+          "MEDKITMIKE8"
+        ],
+        [
+          10,
+          17.9,
+          "Okay, los geht's!",
+          "MEDKITMIKE8"
+        ],
+        [
+          23,
+          25.5,
+          "Das muss ich clippen.",
+          "MEDKITMIKE8"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "medkitmike8",
+  "credit": "Clip: medkitmike8 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

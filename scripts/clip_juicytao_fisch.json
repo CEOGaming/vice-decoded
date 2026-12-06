@@ -1,0 +1,46 @@
+{
+  "id": "clip_juicytao_fisch",
+  "source": "https://www.twitch.tv/juicy_tao/clip/ExpensiveBoringLyrebirdMVGame-2GFYRzTJVnrfaPhc",
+  "layout": "fill",
+  "hook": "SCHLAFENDER FISCH",
+  "hook_full": true,
+  "title": "Juicy_Tao entdeckt in GTA 6 einen schlafenden Fisch #shorts",
+  "description": "Juicy_Tao taucht in GTA 6 nachts am Riff. Dort schläft ein Fisch. Original-Clip: Juicy_Tao – https://www.twitch.tv/juicy_tao/clip/ExpensiveBoringLyrebirdMVGame-2GFYRzTJVnrfaPhc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #juicytao #fisch #tauchen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "juicytao",
+    "fisch",
+    "tauchen"
+  ],
+  "tiktok": "Schlafender Fisch 🐟 #gta6 #gtavi #fyp",
+  "instagram": "Schlafender Fisch 🐟\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          25.1,
+          27.1,
+          "Oh, ein schlafender Fisch! Sehr clever!",
+          "JUICY_TAO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Juicy_Tao",
+  "credit": "Clip: Juicy_Tao (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

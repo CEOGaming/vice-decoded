@@ -1,0 +1,52 @@
+{
+  "id": "clip_jericho_fallschirm",
+  "source": "https://www.twitch.tv/jericho/clip/RacyPatientAlmondBibleThump-nfWHk3_h7hOiIGtq",
+  "layout": "fill",
+  "hook": "WIE ZIEH ICH DEN FALLSCHIRM?",
+  "hook_full": true,
+  "title": "JERICHO springt in GTA 6 ohne zu wissen, wie der Fallschirm geht #shorts",
+  "description": "JERICHO springt in GTA 6. Wie zieht man nochmal den Fallschirm? Original-Clip: JERICHO – https://www.twitch.tv/jericho/clip/RacyPatientAlmondBibleThump-nfWHk3_h7hOiIGtq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jericho #fallschirm #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jericho",
+    "fallschirm",
+    "wasted"
+  ],
+  "tiktok": "Fallschirm? 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Fallschirm? 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          10,
+          "Verdammt, spring!",
+          "JERICHO"
+        ],
+        [
+          10,
+          22,
+          "Wie zieh ich den Fallschirm?",
+          "JERICHO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "JERICHO",
+  "credit": "Clip: JERICHO (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
