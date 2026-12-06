@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "It's thinkin' I'm quiet."
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "I'm not here."
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "Oh god."
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "Okay."
+    }
+  ]
+}

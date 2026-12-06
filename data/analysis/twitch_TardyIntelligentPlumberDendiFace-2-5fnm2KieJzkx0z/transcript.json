@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "There it is."
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Yeah, yeah, yeah, yeah."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Alright, I have to go."
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "I have to go."
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "I'm going to go see my brother."
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Peace out."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "You're gonna face me. That's it. I'm taking you in myself."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Front door arrest!"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Oh, fuck!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Hand!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Fuck!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Fuck!"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Oh, fuck!"
+    }
+  ]
+}

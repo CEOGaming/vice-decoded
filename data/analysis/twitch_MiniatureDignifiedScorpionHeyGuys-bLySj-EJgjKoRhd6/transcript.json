@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "No, no, no, mejor que..."
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "Uy..."
+    },
+    {
+      "start": 3.8,
+      "end": 7.8,
+      "text": "Espérate, espérate, espérate, espérate, espérate..."
+    },
+    {
+      "start": 7.8,
+      "end": 11.8,
+      "text": "Que tiene una puta llave, o sea que tiene una puta palanca, ¿eh?"
+    },
+    {
+      "start": 16.4,
+      "end": 25.4,
+      "text": "Me he colado, ¿eh? La verdad."
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "Bueno, pues ya no hay queso, ni nada."
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Vamos a reparar el coche."
+    }
+  ]
+}

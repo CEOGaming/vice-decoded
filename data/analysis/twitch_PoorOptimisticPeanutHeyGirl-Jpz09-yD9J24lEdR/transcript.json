@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "What's up girl? All good?"
+    },
+    {
+      "start": 2.4,
+      "end": 5.3,
+      "text": "I don't know"
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "Can I get you?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Wait, I want that one"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "I want that one"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Wait, how you type it type it"
+    },
+    {
+      "start": 15.3,
+      "end": 16.4,
+      "text": "Abaha"
+    },
+    {
+      "start": 16.4,
+      "end": 27.3,
+      "text": "I need it"
+    },
+    {
+      "start": 27.3,
+      "end": 28.3,
+      "text": "I need her"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Okay, let me stop the troll"
+    }
+  ]
+}

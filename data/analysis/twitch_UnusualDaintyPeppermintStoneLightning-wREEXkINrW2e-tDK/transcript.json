@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.0,
+      "text": "Und mit dem Heli weiter?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Schon eigentlich, ne?"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Wie ist das passiert?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Wie ist das passiert?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Es gibt keinen Sinn."
+    }
+  ]
+}
