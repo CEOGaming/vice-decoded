@@ -1,0 +1,30 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Bızağdan!"
+    },
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Bızağdan bak, kriki neydi?"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Bırağın bırağın..."
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Ah, şu şerse!"
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Bırağın asıl yaşamını..."
+    }
+  ]
+}

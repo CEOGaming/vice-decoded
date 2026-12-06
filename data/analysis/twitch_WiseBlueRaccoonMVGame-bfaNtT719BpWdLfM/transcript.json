@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Oh, Scheiße!"
+    },
+    {
+      "start": 2.8,
+      "end": 8.7,
+      "text": "Das war verheilt."
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Oh, Scheiße!"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Was ist das denn?"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Warum trifft die Granate?"
+    }
+  ]
+}

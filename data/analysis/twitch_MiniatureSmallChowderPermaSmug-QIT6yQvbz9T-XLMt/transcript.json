@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 35.0,
+      "text": "I just can't take the blame for that."
+    },
+    {
+      "start": 35.0,
+      "end": 43.7,
+      "text": "I fell off the bike, my head got under the truck's tire and it all happened because"
+    },
+    {
+      "start": 43.7,
+      "end": 48.2,
+      "text": "a nice chatter said my driving had improved and that jinxed it."
+    }
+  ]
+}

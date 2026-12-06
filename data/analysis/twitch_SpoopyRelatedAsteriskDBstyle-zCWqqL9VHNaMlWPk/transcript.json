@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Das muss ich jetzt machen"
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "Guck mal hier"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Scheiße, ne"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "Dünnches Deluxe"
+    }
+  ]
+}

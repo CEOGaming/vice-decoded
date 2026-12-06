@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Braucht er hier acht Stunden für so ne Kacke?"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Ach du heilige Scheiße!"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Ey, was war das?"
+    },
+    {
+      "start": 7.0,
+      "end": 10.8,
+      "text": "Da hat meine Scheiß Karren kaputt gemacht!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.2,
+      "text": "Nein! Gehen wir weg von diesem Haus?"
+    },
+    {
+      "start": 5.2,
+      "end": 10.6,
+      "text": "Oh mein Gott, ich mich erschreckt, Tigger! Oh mein Gott!"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Ey, was? Nein, ich bin ja noch sehr..."
+    }
+  ]
+}
