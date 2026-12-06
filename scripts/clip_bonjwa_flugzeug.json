@@ -20,7 +20,7 @@
     {
       "original": true,
       "start": 0.0,
-      "end": 25.0,
+      "end": 23.5,
       "focus": 0.5,
       "subs": [
         [
@@ -31,7 +31,7 @@
         ],
         [
           20,
-          25,
+          23.5,
           "Was ist passiert?",
           "BONJWA"
         ]

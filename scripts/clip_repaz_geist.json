@@ -20,7 +20,7 @@
     {
       "original": true,
       "start": 0.0,
-      "end": 41.0,
+      "end": 37.0,
       "focus": 0.5,
       "subs": [
         [
@@ -39,12 +39,6 @@
           32,
           37,
           "Passt ja auch zum Park.",
-          "REPAZ"
-        ],
-        [
-          37,
-          41,
-          "Wie krass! Warum ist das nicht auf der Karte markiert?",
           "REPAZ"
         ]
       ]
