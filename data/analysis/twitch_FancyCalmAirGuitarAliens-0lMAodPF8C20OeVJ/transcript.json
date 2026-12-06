@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Why are you watching this?"
+    },
+    {
+      "start": 12.4,
+      "end": 15.4,
+      "text": "Nah, I'm not seeing this, bro."
+    },
+    {
+      "start": 16.4,
+      "end": 19.4,
+      "text": "Wait, wait, wait, wait. I'm not seeing this, bro."
+    },
+    {
+      "start": 19.4,
+      "end": 20.4,
+      "text": "I'm sorry."
+    },
+    {
+      "start": 23.1,
+      "end": 25.1,
+      "text": "I'm gonna clear this shit, you know?"
+    },
+    {
+      "start": 25.1,
+      "end": 29.9,
+      "text": "I'm gonna clear this..."
+    }
+  ]
+}

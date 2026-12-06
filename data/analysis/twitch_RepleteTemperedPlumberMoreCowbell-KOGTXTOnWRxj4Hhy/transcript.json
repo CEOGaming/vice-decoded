@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 7.8,
+      "text": "I was trying to figure out how to throw a beer that's okay we'll do another one I"
+    },
+    {
+      "start": 7.8,
+      "end": 26.2,
+      "text": "go find another one do it just gotta get a new case of beer and a new car oh fuck"
+    },
+    {
+      "start": 26.2,
+      "end": 29.2,
+      "text": "that was smooth"
+    }
+  ]
+}

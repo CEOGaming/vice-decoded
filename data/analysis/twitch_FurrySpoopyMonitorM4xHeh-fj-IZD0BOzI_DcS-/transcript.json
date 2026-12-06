@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 11.1,
+      "text": "She's ten toes, and I ran out of gas."
+    },
+    {
+      "start": 11.1,
+      "end": 14.1,
+      "text": "I push it."
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "There's a way to push the car."
+    },
+    {
+      "start": 16.1,
+      "end": 22.8,
+      "text": "Yo, ain't no way."
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "These niggas just ran me over."
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "You saw that?"
+    },
+    {
+      "start": 26.8,
+      "end": 28.8,
+      "text": "What the hell was that?"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Yeah, what the fuck was that?"
+    }
+  ]
+}

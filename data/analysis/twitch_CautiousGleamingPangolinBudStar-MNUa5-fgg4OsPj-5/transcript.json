@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Right behind him!"
+    },
+    {
+      "start": 2.6,
+      "end": 15.3,
+      "text": "Dick!"
+    },
+    {
+      "start": 15.3,
+      "end": 21.6,
+      "text": "Ah, fuck off, Sharky."
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "That's actually a funny clip, though."
+    },
+    {
+      "start": 24.6,
+      "end": 27.4,
+      "text": "Ahhhh!"
+    }
+  ]
+}

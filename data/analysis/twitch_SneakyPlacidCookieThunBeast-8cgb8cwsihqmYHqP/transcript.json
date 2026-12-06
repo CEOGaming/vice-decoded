@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Will you let me sit next to you?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Hi."
+    },
+    {
+      "start": 7.0,
+      "end": 13.0,
+      "text": "Hello."
+    },
+    {
+      "start": 24.7,
+      "end": 25.7,
+      "text": "I would-"
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "Leave me alone."
+    },
+    {
+      "start": 31.7,
+      "end": 32.7,
+      "text": "Leave me alone."
+    },
+    {
+      "start": 33.7,
+      "end": 34.7,
+      "text": "Leave me alone."
+    },
+    {
+      "start": 34.7,
+      "end": 38.3,
+      "text": "Oh, you missed me."
+    },
+    {
+      "start": 39.3,
+      "end": 40.3,
+      "text": "Oop!"
+    },
+    {
+      "start": 40.3,
+      "end": 42.6,
+      "text": "Oop!"
+    },
+    {
+      "start": 43.6,
+      "end": 44.6,
+      "text": "Oop, you dropped your f-"
+    },
+    {
+      "start": 44.6,
+      "end": 45.6,
+      "text": "Ow!"
+    },
+    {
+      "start": 45.6,
+      "end": 46.6,
+      "text": "Ah, you son of a f-"
+    },
+    {
+      "start": 47.6,
+      "end": 48.6,
+      "text": "God damn it!"
+    }
+  ]
+}

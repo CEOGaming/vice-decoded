@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Nicht gut."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh, doch, das kann man hier wieder sehen, ein bisschen."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Nicht gut, nicht gut. Oh, oh, nein."
+    },
+    {
+      "start": 13.0,
+      "end": 19.7,
+      "text": "Stop, stop, stopping, stopping, nein."
+    },
+    {
+      "start": 21.7,
+      "end": 22.7,
+      "text": "Warte mal, wir müssen..."
+    },
+    {
+      "start": 23.7,
+      "end": 24.7,
+      "text": "Okay."
+    },
+    {
+      "start": 25.7,
+      "end": 27.7,
+      "text": "Oh shit, warte, oh shit, nee, okay."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Oh, fuck, verpasst."
+    }
+  ]
+}

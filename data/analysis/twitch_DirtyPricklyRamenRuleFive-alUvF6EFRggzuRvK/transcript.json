@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Vuey! Vuey!"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Lideramente tato de esquivarte."
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "El perico de mis tlí."
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Entonces no hagas una meme coin miss."
+    },
+    {
+      "start": 17.7,
+      "end": 18.7,
+      "text": "Una meme coin."
+    }
+  ]
+}

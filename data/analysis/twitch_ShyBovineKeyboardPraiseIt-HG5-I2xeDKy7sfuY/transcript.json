@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "We're doing it. We're doing it. Let's go. Keep it stealthy."
+    },
+    {
+      "start": 3.8,
+      "end": 6.0,
+      "text": "Why can't I walk through it? What, what, what?"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 11.2,
+      "end": 16.1,
+      "text": "Somebody clip that. Somebody clip that. Somebody clip that. What the fuck just happened?"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "What the fuck just happened?"
+    },
+    {
+      "start": 21.2,
+      "end": 25.6,
+      "text": "What in, what in God's name just fucking happened?"
+    }
+  ]
+}
