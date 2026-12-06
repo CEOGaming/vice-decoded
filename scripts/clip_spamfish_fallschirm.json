@@ -1,0 +1,64 @@
+{
+  "id": "clip_spamfish_fallschirm",
+  "source": "https://www.twitch.tv/spamfish/clip/PuzzledAthleticFlyStinkyCheese-lWGbesG1TaVcKOZY",
+  "layout": "fill",
+  "hook": "JAMES BOND? EHER NICHT",
+  "hook_full": true,
+  "title": "Spamfish springt in GTA 6 mit dem Fallschirm #shorts",
+  "description": "Spamfish fühlt sich in GTA 6 wie James Bond. Die Landung sieht das anders. Original-Clip: Spamfish – https://www.twitch.tv/spamfish/clip/PuzzledAthleticFlyStinkyCheese-lWGbesG1TaVcKOZY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #spamfish #fallschirm #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "spamfish",
+    "fallschirm",
+    "fail"
+  ],
+  "tiktok": "James Bond Landung 🪂 #gta6 #gtavi #fyp",
+  "instagram": "James Bond Landung 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Weg, Sprung, Fallschirm!",
+          "SPAMFISH"
+        ],
+        [
+          8,
+          16.2,
+          "Die Vögel kreisen um mich, als wäre ich …",
+          "SPAMFISH"
+        ],
+        [
+          16.2,
+          24,
+          "James Bond!",
+          "SPAMFISH"
+        ],
+        [
+          26,
+          34,
+          "Auf keinen verdammten Fall!",
+          "SPAMFISH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Spamfish",
+  "credit": "Clip: Spamfish (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

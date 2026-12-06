@@ -1,0 +1,58 @@
+{
+  "id": "clip_merqyy_hose",
+  "source": "https://www.twitch.tv/merqyy/clip/QuaintFragileElephantBuddhaBar-r9jUus0gu0ciJWlW",
+  "layout": "fill",
+  "hook": "WARUM LÄUFT ER SO?",
+  "hook_full": true,
+  "title": "merqyy wundert sich in GTA 6 über Jasons Gang #shorts",
+  "description": "merqyy fragt sich in GTA 6, warum Jason so komisch läuft. Original-Clip: merqyy – https://www.twitch.tv/merqyy/clip/QuaintFragileElephantBuddhaBar-r9jUus0gu0ciJWlW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #merqyy #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "merqyy",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Warum läuft er so? 💩 #gta6 #gtavi #fyp",
+  "instagram": "Warum läuft er so? 💩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Warum läuft er so komisch? Hat er sich in die Hose gemacht?",
+          "MERQYY"
+        ],
+        [
+          6,
+          13.1,
+          "Kann man das jetzt noch retten?",
+          "MERQYY"
+        ],
+        [
+          13.1,
+          16,
+          "Oh mein Gott!",
+          "MERQYY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "merqyy",
+  "credit": "Clip: merqyy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

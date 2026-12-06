@@ -1,0 +1,76 @@
+{
+  "id": "clip_jeanne_kuh",
+  "source": "https://www.twitch.tv/jeanneplayss/clip/ConsideratePopularRingVoHiYo-h2tMBZsZB82swHcD",
+  "layout": "fill",
+  "hook": "ICH HAB EINE KUH ÜBERFAHREN",
+  "hook_full": true,
+  "title": "jeanneplayss überfährt in GTA 6 aus Versehen eine Kuh #shorts",
+  "description": "jeanneplayss hat in GTA 6 die Kuh wirklich nicht gesehen. Ehrlich. Original-Clip: jeanneplayss – https://www.twitch.tv/jeanneplayss/clip/ConsideratePopularRingVoHiYo-h2tMBZsZB82swHcD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jeanneplayss #kuh #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jeanneplayss",
+    "kuh",
+    "tiere"
+  ],
+  "tiktok": "Ich hab sie nicht gesehen 🐄 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab sie nicht gesehen 🐄\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          3,
+          "Die geben dir ein Quad und ich hab's nicht gesehen.",
+          "JEANNEPLAYSS"
+        ],
+        [
+          3,
+          5.6,
+          "Ist noch nicht zu spät!",
+          "JEANNEPLAYSS"
+        ],
+        [
+          5.6,
+          12,
+          "Oh mein Gott, ich glaub, ich hab eine Kuh überfahren!",
+          "JEANNEPLAYSS"
+        ],
+        [
+          12,
+          20,
+          "Was passiert hier?",
+          "JEANNEPLAYSS"
+        ],
+        [
+          25.5,
+          27.5,
+          "Das ist schlecht, ganz schlecht.",
+          "JEANNEPLAYSS"
+        ],
+        [
+          27.7,
+          33.1,
+          "Ich schwöre, ich hab sie nicht gesehen!",
+          "JEANNEPLAYSS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jeanneplayss",
+  "credit": "Clip: jeanneplayss (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

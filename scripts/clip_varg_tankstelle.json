@@ -1,0 +1,88 @@
+{
+  "id": "clip_varg_tankstelle",
+  "source": "https://www.twitch.tv/vargskelethor/clip/HappyEntertainingYakinikuBlargNaut-DP7uRz5FPoXNJWg-",
+  "layout": "fill",
+  "hook": "TANKSTELLEN-CHAOS",
+  "hook_full": true,
+  "title": "Vargskelethor löst in GTA 6 Chaos an der Tankstelle aus #shorts",
+  "description": "Vargskelethor will in GTA 6 nur tanken. Es wird ein Desaster. Original-Clip: Vargskelethor – https://www.twitch.tv/vargskelethor/clip/HappyEntertainingYakinikuBlargNaut-DP7uRz5FPoXNJWg-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vargskelethor #tankstelle #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vargskelethor",
+    "tankstelle",
+    "chaos"
+  ],
+  "tiktok": "Nur kurz tanken ⛽ #gta6 #gtavi #fyp",
+  "instagram": "Nur kurz tanken ⛽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 56.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.8,
+          10.7,
+          "Scheiße, Scheiße, Scheiße! Oh nein!",
+          "VARGSKELETHOR"
+        ],
+        [
+          10.7,
+          13.1,
+          "Gleich tanz ich!",
+          "VARGSKELETHOR"
+        ],
+        [
+          15.1,
+          18.9,
+          "Der will mich umbringen.",
+          "VARGSKELETHOR"
+        ],
+        [
+          18.9,
+          20.9,
+          "Heute nicht.",
+          "VARGSKELETHOR"
+        ],
+        [
+          20.9,
+          22.9,
+          "Okay, los!",
+          "VARGSKELETHOR"
+        ],
+        [
+          24.9,
+          26.9,
+          "Meine Augen sind offen!",
+          "VARGSKELETHOR"
+        ],
+        [
+          26.9,
+          32,
+          "Was?",
+          "VARGSKELETHOR"
+        ],
+        [
+          51,
+          54.9,
+          "Oh Mama.",
+          "VARGSKELETHOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vargskelethor",
+  "credit": "Clip: Vargskelethor (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

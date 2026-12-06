@@ -1,0 +1,58 @@
+{
+  "id": "clip_mada_traktor",
+  "source": "https://www.twitch.tv/mada/clip/WonderfulAstuteSmoothieFeelsBadMan-1OBO0Ixl6GCmVa1H",
+  "layout": "fill",
+  "hook": "DER TRAKTOR IST BETRUNKEN",
+  "hook_full": true,
+  "title": "Mada sieht in GTA 6 einen betrunkenen Traktor #shorts",
+  "description": "Mada beobachtet in GTA 6 einen Traktor, der eindeutig zu viel getrunken hat. Original-Clip: Mada – https://www.twitch.tv/mada/clip/WonderfulAstuteSmoothieFeelsBadMan-1OBO0Ixl6GCmVa1H\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mada #traktor #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mada",
+    "traktor",
+    "npc"
+  ],
+  "tiktok": "Betrunkener Traktor 🚜 #gta6 #gtavi #fyp",
+  "instagram": "Betrunkener Traktor 🚜\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Was spielt Gina da?",
+          "MADA"
+        ],
+        [
+          2,
+          4,
+          "Wo fährt der Traktor hin?",
+          "MADA"
+        ],
+        [
+          4,
+          12,
+          "Was macht der? Der ist sturzbetrunken.",
+          "MADA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Mada",
+  "credit": "Clip: Mada (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

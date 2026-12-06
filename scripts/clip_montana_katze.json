@@ -1,0 +1,58 @@
+{
+  "id": "clip_montana_katze",
+  "source": "https://www.twitch.tv/montanablack88/clip/ReliableDeterminedTomatoPermaSmug-P1IFtJJoZcGfuX1G",
+  "layout": "fill",
+  "hook": "KATZE IM AUTO!",
+  "hook_full": true,
+  "title": "MontanaBlack erschreckt sich in GTA 6 vor einer Katze #shorts",
+  "description": "MontanaBlack steigt in GTA 6 ins Auto und plötzlich sitzt da eine Katze. Original-Clip: MontanaBlack88 – https://www.twitch.tv/montanablack88/clip/ReliableDeterminedTomatoPermaSmug-P1IFtJJoZcGfuX1G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #montanablack #katze #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "montanablack",
+    "katze",
+    "tiere"
+  ],
+  "tiktok": "Katzenangriff 🐈 #gta6 #gtavi #fyp",
+  "instagram": "Katzenangriff 🐈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Wir fliegen mit dem Flugzeug wieder rüber.",
+          "MONTANABLACK"
+        ],
+        [
+          4.2,
+          6.2,
+          "Alter, hab ich mich erschrocken!",
+          "MONTANABLACK"
+        ],
+        [
+          7.2,
+          13,
+          "Das ist einfach eine Katze im Auto!",
+          "MONTANABLACK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MontanaBlack88",
+  "credit": "Clip: MontanaBlack88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

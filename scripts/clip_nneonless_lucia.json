@@ -1,0 +1,58 @@
+{
+  "id": "clip_nneonless_lucia",
+  "source": "https://www.twitch.tv/nneonless/clip/CalmIgnorantVelociraptorAsianGlow-QKfop5gXoYp-1Kk9",
+  "layout": "fill",
+  "hook": "LUCIA KANN NICHT SCHWIMMEN",
+  "hook_full": true,
+  "title": "nneonless lässt in GTA 6 Lucia im Wasser zurück #shorts",
+  "description": "nneonless soll in GTA 6 einer Frau im Wasser helfen. Jason hat andere Pläne. Original-Clip: nneonless – https://www.twitch.tv/nneonless/clip/CalmIgnorantVelociraptorAsianGlow-QKfop5gXoYp-1Kk9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nneonless #lucia #jetski",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nneonless",
+    "lucia",
+    "jetski"
+  ],
+  "tiktok": "Lucia kann nicht schwimmen 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Lucia kann nicht schwimmen 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.7,
+          "Jetzt hilf doch, Jason! Hilf dieser Frau, sie kann nicht schwimmen!",
+          "NNEONLESS"
+        ],
+        [
+          4.7,
+          8.3,
+          "Die will ertrinken. Schaut, was du machst!",
+          "NNEONLESS"
+        ],
+        [
+          8.3,
+          16,
+          "Ich fahr nicht mehr her, Lucia kann eh schwimmen.",
+          "NNEONLESS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nneonless",
+  "credit": "Clip: nneonless (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

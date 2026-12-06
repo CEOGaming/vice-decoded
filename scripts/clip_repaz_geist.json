@@ -1,0 +1,64 @@
+{
+  "id": "clip_repaz_geist",
+  "source": "https://www.twitch.tv/repaz/clip/AlertLittleLorisBCouch-5L3KbzCzAJV7g7qg",
+  "layout": "fill",
+  "hook": "SCHON WIEDER EIN GEIST!",
+  "hook_full": true,
+  "title": "Repaz trifft in GTA 6 zum zweiten Mal einen Geist #shorts",
+  "description": "Repaz wird in GTA 6 schon wieder von einem Geist heimgesucht. Und es ist nicht mal auf der Karte markiert. Original-Clip: Repaz – https://www.twitch.tv/repaz/clip/AlertLittleLorisBCouch-5L3KbzCzAJV7g7qg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #repaz #geist #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "repaz",
+    "geist",
+    "easteregg"
+  ],
+  "tiktok": "Schon wieder ein Geist 👻 #gta6 #gtavi #fyp",
+  "instagram": "Schon wieder ein Geist 👻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 41.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.6,
+          15,
+          "Schon wieder! Der kann doch nicht zweimal von einem Geist heimgesucht werden!",
+          "REPAZ"
+        ],
+        [
+          27.3,
+          32,
+          "Es gibt also zwei Spots und ich hab beide zufällig gefunden.",
+          "REPAZ"
+        ],
+        [
+          32,
+          37,
+          "Passt ja auch zum Park.",
+          "REPAZ"
+        ],
+        [
+          37,
+          41,
+          "Wie krass! Warum ist das nicht auf der Karte markiert?",
+          "REPAZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Repaz",
+  "credit": "Clip: Repaz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

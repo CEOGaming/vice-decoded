@@ -1,0 +1,52 @@
+{
+  "id": "clip_kai_wand",
+  "source": "https://www.twitch.tv/kaicenat/clip/TenderAdventurousSlothCoolStoryBro-R0THtdI_rHMhhfTD",
+  "layout": "fill",
+  "hook": "WIE WAR DAS EINE WAND?",
+  "hook_full": true,
+  "title": "Kai Cenat crasht in GTA 6 in eine unsichtbare Wand #shorts",
+  "description": "Kai Cenat versteht in GTA 6 nicht, woran er gerade hängen geblieben ist. Original-Clip: KaiCenat – https://www.twitch.tv/kaicenat/clip/TenderAdventurousSlothCoolStoryBro-R0THtdI_rHMhhfTD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kaicenat #crash #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kaicenat",
+    "crash",
+    "auto"
+  ],
+  "tiktok": "Wie war das eine Wand? 🧱 #gta6 #gtavi #fyp",
+  "instagram": "Wie war das eine Wand? 🧱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.9,
+          5.9,
+          "Das hat mich einfach rausgehauen, Bro. Wie war das eine Wand?",
+          "KAICENAT"
+        ],
+        [
+          7.2,
+          12.2,
+          "Ja Bro, gibt's hier ein Problem? Oh mein Gott!",
+          "KAICENAT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KaiCenat",
+  "credit": "Clip: KaiCenat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

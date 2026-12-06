@@ -1,0 +1,58 @@
+{
+  "id": "clip_swearin_flamingo",
+  "source": "https://www.twitch.tv/swearin/clip/FunnyMoldyStarlingCmonBruh-wTgrS9mExIUsSJqi",
+  "layout": "fill",
+  "hook": "DAS WAR DER HELIPAD",
+  "hook_full": true,
+  "title": "Swearin stürzt in GTA 6 mit dem Heli ab #shorts",
+  "description": "Swearin sucht in GTA 6 noch einen Helipad. Der Boden war schneller. Original-Clip: Swearin – https://www.twitch.tv/swearin/clip/FunnyMoldyStarlingCmonBruh-wTgrS9mExIUsSJqi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #swearin #heli #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "swearin",
+    "heli",
+    "fail"
+  ],
+  "tiktok": "Helipad gefunden 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Helipad gefunden 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          2.3,
+          "Okay, das ist Flamingo Island.",
+          "SWEARIN"
+        ],
+        [
+          2.3,
+          3.8,
+          "Da ist noch ein Helipad, da kriegen wir mehr …",
+          "SWEARIN"
+        ],
+        [
+          3.8,
+          11,
+          "AAAAAH!",
+          "SWEARIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Swearin",
+  "credit": "Clip: Swearin (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

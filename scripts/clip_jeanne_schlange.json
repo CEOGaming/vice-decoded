@@ -1,0 +1,70 @@
+{
+  "id": "clip_jeanne_schlange",
+  "source": "https://www.twitch.tv/jeanneplayss/clip/FuriousDeadDolphinSoonerLater-4h0H0EtRiAs4-Z2i",
+  "layout": "fill",
+  "hook": "SIE HAT EIER!",
+  "hook_full": true,
+  "title": "jeanneplayss lässt in GTA 6 eine Schlange frei #shorts",
+  "description": "jeanneplayss findet in GTA 6 die Schlange Dolores mit ihren Eiern und lässt sie frei. Original-Clip: jeanneplayss – https://www.twitch.tv/jeanneplayss/clip/FuriousDeadDolphinSoonerLater-4h0H0EtRiAs4-Z2i\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jeanneplayss #schlange #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jeanneplayss",
+    "schlange",
+    "tiere"
+  ],
+  "tiktok": "Gute Reise, Dolores 🐍 #gta6 #gtavi #fyp",
+  "instagram": "Gute Reise, Dolores 🐍\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          7,
+          "Okay, da ist anscheinend Dolores. Oh meine Güte!",
+          "JEANNEPLAYSS"
+        ],
+        [
+          15.9,
+          18.1,
+          "Sie hat Eier, Bro!",
+          "JEANNEPLAYSS"
+        ],
+        [
+          23.4,
+          25.4,
+          "Wir lassen sie frei.",
+          "JEANNEPLAYSS"
+        ],
+        [
+          26.9,
+          30,
+          "Wie süß. Mach's gut, Dolores!",
+          "JEANNEPLAYSS"
+        ],
+        [
+          31,
+          33,
+          "Hab ein schönes Leben, Mädchen!",
+          "JEANNEPLAYSS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jeanneplayss",
+  "credit": "Clip: jeanneplayss (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

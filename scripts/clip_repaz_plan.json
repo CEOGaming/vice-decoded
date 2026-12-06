@@ -1,0 +1,76 @@
+{
+  "id": "clip_repaz_plan",
+  "source": "https://www.twitch.tv/repaz/clip/DarkResilientKiwiKlappa-KI5Vyx0wqbwjOLef",
+  "layout": "fill",
+  "hook": "ALLES TEIL DES PLANS",
+  "hook_full": true,
+  "title": "Repaz fährt in GTA 6 ins Wasser und nennt es Plan #shorts",
+  "description": "Repaz landet in GTA 6 mit dem Auto im Wasser. Natürlich gehört das alles zum Plan. Original-Clip: Repaz – https://www.twitch.tv/repaz/clip/DarkResilientKiwiKlappa-KI5Vyx0wqbwjOLef\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #repaz #unfall #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "repaz",
+    "unfall",
+    "wasser"
+  ],
+  "tiktok": "Alles nach Plan 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Alles nach Plan 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 18.0,
+      "end": 51.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          22.4,
+          30,
+          "Ah, einfach Korb! Ach so, ist kein Korb!",
+          "REPAZ"
+        ],
+        [
+          30,
+          34.8,
+          "Wo bin ich gegen gefahren?",
+          "REPAZ"
+        ],
+        [
+          34.8,
+          40.5,
+          "Das gehört alles zum Plan.",
+          "REPAZ"
+        ],
+        [
+          40.5,
+          42.9,
+          "Keiner weiß, wo ich bin.",
+          "REPAZ"
+        ],
+        [
+          42.9,
+          46,
+          "Niemand weiß es.",
+          "REPAZ"
+        ],
+        [
+          46,
+          50.8,
+          "Da muss ich mich halt anpassen können.",
+          "REPAZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Repaz",
+  "credit": "Clip: Repaz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

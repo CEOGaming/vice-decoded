@@ -1,0 +1,52 @@
+{
+  "id": "clip_rachelkay_orca",
+  "source": "https://www.twitch.tv/rachelkay/clip/MiniatureAgitatedWrenSeemsGood-6qPqFYkci2buu-gT",
+  "layout": "fill",
+  "hook": "DER ORCA FRISST SIE",
+  "hook_full": true,
+  "title": "RachelKay sieht in GTA 6 einen Orca springen #shorts",
+  "description": "RachelKay ahnt in GTA 6 schon, was der Orca vorhat. Dann springt er. Original-Clip: RachelKay – https://www.twitch.tv/rachelkay/clip/MiniatureAgitatedWrenSeemsGood-6qPqFYkci2buu-gT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rachelkay #orca #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rachelkay",
+    "orca",
+    "tiere"
+  ],
+  "tiktok": "Der Orca hatte Hunger 🐋 #gta6 #gtavi #fyp",
+  "instagram": "Der Orca hatte Hunger 🐋\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.8,
+          7.5,
+          "Ich glaub, der frisst sie gleich.",
+          "RACHELKAY"
+        ],
+        [
+          7.5,
+          12.5,
+          "Ja, ich hab das Gefühl, der frisst sie.",
+          "RACHELKAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "RachelKay",
+  "credit": "Clip: RachelKay (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
