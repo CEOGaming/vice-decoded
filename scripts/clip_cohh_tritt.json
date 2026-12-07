@@ -1,0 +1,64 @@
+{
+  "id": "clip_cohh_tritt",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/CovertPlumpWitchBigBrother-69cKHlbUeS_fbtZf",
+  "layout": "fill",
+  "hook": "JASON TRITT ZU",
+  "hook_full": true,
+  "title": "CohhCarnage tritt in GTA 6 aus Versehen einen Passanten #shorts",
+  "description": "CohhCarnage drückt in GTA 6 die falsche Taste. Jason tritt einfach zu. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/CovertPlumpWitchBigBrother-69cKHlbUeS_fbtZf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Ups, falscher Knopf 🦵 #gta6 #gtavi #fyp",
+  "instagram": "Ups, falscher Knopf 🦵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.3,
+          6.3,
+          "Schade, geht wohl nicht. Brauchen wir nicht.",
+          "COHHCARNAGE"
+        ],
+        [
+          8.3,
+          11.3,
+          "Oh je! Entschuldigung, Mann!",
+          "COHHCARNAGE"
+        ],
+        [
+          13.3,
+          14.3,
+          "Da kann ich das nicht mal!",
+          "COHHCARNAGE"
+        ],
+        [
+          18.6,
+          19.1,
+          "Ich will nicht …",
+          "COHHCARNAGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

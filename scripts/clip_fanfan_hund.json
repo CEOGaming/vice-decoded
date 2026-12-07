@@ -1,0 +1,70 @@
+{
+  "id": "clip_fanfan_hund",
+  "source": "https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv",
+  "layout": "fill",
+  "hook": "DU BIST GAR NICHT SO SCHLIMM",
+  "hook_full": true,
+  "title": "fanfan streichelt in GTA 6 einen Hund #shorts",
+  "description": "fanfan freundet sich in GTA 6 mit einem Hund an und ist danach ganz gerührt. Original-Clip: fanfan – https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fanfan #hund #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fanfan",
+    "hund",
+    "tiere"
+  ],
+  "tiktok": "Guter Hund 🐕 #gta6 #gtavi #fyp",
+  "instagram": "Guter Hund 🐕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          4.9,
+          "Du bist ein liebes Tier. Ein liebes Tier.",
+          "FANFAN"
+        ],
+        [
+          4.9,
+          11.2,
+          "Siehst du?",
+          "FANFAN"
+        ],
+        [
+          11.2,
+          18.1,
+          "Du bist gar nicht so schlimm, oder?",
+          "FANFAN"
+        ],
+        [
+          18.1,
+          21.9,
+          "Oh mein Gott.",
+          "FANFAN"
+        ],
+        [
+          21.9,
+          30,
+          "Na gut.",
+          "FANFAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fanfan",
+  "credit": "Clip: fanfan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

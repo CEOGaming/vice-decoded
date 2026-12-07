@@ -1,0 +1,64 @@
+{
+  "id": "clip_slow_eskalation",
+  "source": "https://www.twitch.tv/slowwalkthroughs/clip/NastyGloriousTitanTinyFace-HVfcnSjdkL0GjdBW",
+  "layout": "fill",
+  "hook": "DAS ESKALIERT SCHNELL",
+  "hook_full": true,
+  "title": "SlowWalkthroughs löst in GTA 6 eine Massenschlägerei aus #shorts",
+  "description": "Bei SlowWalkthroughs eskaliert in GTA 6 eine kleine Rempelei sehr schnell. Original-Clip: SlowWalkthroughs – https://www.twitch.tv/slowwalkthroughs/clip/NastyGloriousTitanTinyFace-HVfcnSjdkL0GjdBW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #slowwalkthroughs #npc #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "slowwalkthroughs",
+    "npc",
+    "chaos"
+  ],
+  "tiktok": "Schnelle Eskalation 👊 #gta6 #gtavi #fyp",
+  "instagram": "Schnelle Eskalation 👊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.4,
+          11.1,
+          "Tut mir leid!",
+          "SLOWWALKTHROUGHS"
+        ],
+        [
+          11.1,
+          12.3,
+          "Ah, Mist.",
+          "SLOWWALKTHROUGHS"
+        ],
+        [
+          12.3,
+          13.4,
+          "Sorry!",
+          "SLOWWALKTHROUGHS"
+        ],
+        [
+          36.5,
+          39,
+          "Schau, was du angerichtet hast.",
+          "SLOWWALKTHROUGHS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SlowWalkthroughs",
+  "credit": "Clip: SlowWalkthroughs (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "clip_baupenner_granate",
+  "source": "https://www.twitch.tv/baupenner/clip/PerfectTriumphantLyrebirdTheThing-1rYVSQ9XtUjsjgN6",
+  "layout": "fill",
+  "hook": "GRANATEN-FAIL",
+  "hook_full": true,
+  "title": "BauPenner sprengt sich in GTA 6 mit der eigenen Granate #shorts",
+  "description": "BauPenner wirft in GTA 6 eine Granate. Sie kommt zurück. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/PerfectTriumphantLyrebirdTheThing-1rYVSQ9XtUjsjgN6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #granate #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "granate",
+    "fail"
+  ],
+  "tiktok": "Granaten-Fail 💣 #gta6 #gtavi #fyp",
+  "instagram": "Granaten-Fail 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Das heißt: Granate!",
+          "BAUPENNER"
+        ],
+        [
+          2,
+          6.7,
+          "Ey, mach mal das Scheißteil hier!",
+          "BAUPENNER"
+        ],
+        [
+          8.7,
+          9.7,
+          "Oh oh!",
+          "BAUPENNER"
+        ],
+        [
+          9.7,
+          14,
+          "Fuck, Alter!",
+          "BAUPENNER"
+        ],
+        [
+          14,
+          16,
+          "Nein!",
+          "BAUPENNER"
+        ],
+        [
+          16,
+          18.7,
+          "Alter, ich hab nur klick, klick, klick gehört!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

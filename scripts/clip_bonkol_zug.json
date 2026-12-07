@@ -1,0 +1,70 @@
+{
+  "id": "clip_bonkol_zug",
+  "source": "https://www.twitch.tv/bonkol/clip/VastSparklySwordRaccAttack-G4UE7raSqL9QMxr6",
+  "layout": "fill",
+  "hook": "ZUG IM ZUG",
+  "hook_full": true,
+  "title": "Bonkol findet in GTA 6 einen Zug-Glitch #shorts",
+  "description": "Bei Bonkol ist in GTA 6 ein Zug in einem anderen Zug gespawnt. Original-Clip: Bonkol – https://www.twitch.tv/bonkol/clip/VastSparklySwordRaccAttack-G4UE7raSqL9QMxr6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bonkol #zug #glitch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bonkol",
+    "zug",
+    "glitch"
+  ],
+  "tiktok": "Zug im Zug 🚆 #gta6 #gtavi #fyp",
+  "instagram": "Zug im Zug 🚆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.3,
+          12.5,
+          "Was ist denn mit dem Spiel passiert?",
+          "BONKOL"
+        ],
+        [
+          12.5,
+          16.3,
+          "Es ist verbuggt, schau!",
+          "BONKOL"
+        ],
+        [
+          16.3,
+          19.3,
+          "Ein Zug ist im Zug gespawnt.",
+          "BONKOL"
+        ],
+        [
+          22.1,
+          26.5,
+          "Was redest du da?",
+          "BONKOL"
+        ],
+        [
+          26.5,
+          28,
+          "Schau, und die Leute sitzen drin …",
+          "BONKOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bonkol",
+  "credit": "Clip: Bonkol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

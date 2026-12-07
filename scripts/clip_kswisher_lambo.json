@@ -1,0 +1,64 @@
+{
+  "id": "clip_kswisher_lambo",
+  "source": "https://www.twitch.tv/kswishersweet/clip/FlirtyRealEagleBloodTrail-r4EDyefd4Su2OEoa",
+  "layout": "fill",
+  "hook": "DAS DING IST SO SCHNELL",
+  "hook_full": true,
+  "title": "kswishersweet fährt in GTA 6 einen viel zu schnellen Sportwagen #shorts",
+  "description": "kswishersweet ist in GTA 6 lange nicht mehr Sportwagen gefahren. Man merkt es. Original-Clip: kswishersweet – https://www.twitch.tv/kswishersweet/clip/FlirtyRealEagleBloodTrail-r4EDyefd4Su2OEoa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kswishersweet #auto #speed",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kswishersweet",
+    "auto",
+    "speed"
+  ],
+  "tiktok": "Viel zu schnell 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Viel zu schnell 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.5,
+          8.3,
+          "WOAH WOAH WOAH!",
+          "KSWISHERSWEET"
+        ],
+        [
+          8.3,
+          10.8,
+          "Bin das Auto lange nicht gefahren, mein Fehler.",
+          "KSWISHERSWEET"
+        ],
+        [
+          10.8,
+          14.3,
+          "Sorry, sorry!",
+          "KSWISHERSWEET"
+        ],
+        [
+          14.3,
+          22,
+          "Heilige Scheiße, ist das Ding schnell!",
+          "KSWISHERSWEET"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kswishersweet",
+  "credit": "Clip: kswishersweet (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

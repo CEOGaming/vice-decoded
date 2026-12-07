@@ -1,0 +1,64 @@
+{
+  "id": "clip_floyd_risiko",
+  "source": "https://www.twitch.tv/floydschov/clip/ConfidentFairHerdCmonBruh-aIJV7Qt65a3KpPHk",
+  "layout": "fill",
+  "hook": "VOLLES RISIKO",
+  "hook_full": true,
+  "title": "FloydSchov geht in GTA 6 volles Risiko #shorts",
+  "description": "FloydSchov geht in GTA 6 auf der geraden Strecke volles Risiko. Ergebnis: alles tot. Original-Clip: FloydSchov – https://www.twitch.tv/floydschov/clip/ConfidentFairHerdCmonBruh-aIJV7Qt65a3KpPHk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #floydschov #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "floydschov",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Volles Risiko 💀 #gta6 #gtavi #fyp",
+  "instagram": "Volles Risiko 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Jetzt haben wir eine gerade Strecke.",
+          "FLOYDSCHOV"
+        ],
+        [
+          2.2,
+          7.1,
+          "Volles Risiko! Ja!",
+          "FLOYDSCHOV"
+        ],
+        [
+          7.1,
+          9.1,
+          "Leitplanke mitnehmen. Falsche Richtung.",
+          "FLOYDSCHOV"
+        ],
+        [
+          9.1,
+          11.1,
+          "Tot, Knochen gebrochen, alles tot.",
+          "FLOYDSCHOV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "FloydSchov",
+  "credit": "Clip: FloydSchov (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

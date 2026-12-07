@@ -1,0 +1,46 @@
+{
+  "id": "clip_brit_crash",
+  "source": "https://www.twitch.tv/thetacticalbrit/clip/OriginalProtectiveFriseeKeyboardCat-Wqx3wSyDigENzIYA",
+  "layout": "fill",
+  "hook": "ICH VERMEIDE JEDEN CRASH",
+  "hook_full": true,
+  "title": "thetacticalbrit versucht in GTA 6 einen Crash zu vermeiden #shorts",
+  "description": "thetacticalbrit gibt in GTA 6 sein Bestes, um nicht zu crashen. Fast. Original-Clip: thetacticalbrit – https://www.twitch.tv/thetacticalbrit/clip/OriginalProtectiveFriseeKeyboardCat-Wqx3wSyDigENzIYA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #thetacticalbrit #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "thetacticalbrit",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Kein Crash. Fast. 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Kein Crash. Fast. 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.1,
+          5.1,
+          "Ich tu alles, um einen Crash zu vermeiden.",
+          "THETACTICALBRIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "thetacticalbrit",
+  "credit": "Clip: thetacticalbrit (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

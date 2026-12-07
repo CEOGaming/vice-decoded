@@ -1,0 +1,46 @@
+{
+  "id": "clip_floyd_helm",
+  "source": "https://www.twitch.tv/floydschov/clip/ResilientMoralWoodpeckerMingLee-jWPzy6xmAX9TIx44",
+  "layout": "fill",
+  "hook": "ERST MAL HELM AUF",
+  "hook_full": true,
+  "title": "FloydSchov setzt in GTA 6 den Helm auf und crasht sofort #shorts",
+  "description": "FloydSchov setzt in GTA 6 vorsorglich den Helm auf. Gute Idee. Original-Clip: FloydSchov – https://www.twitch.tv/floydschov/clip/ResilientMoralWoodpeckerMingLee-jWPzy6xmAX9TIx44\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #floydschov #motorrad #helm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "floydschov",
+    "motorrad",
+    "helm"
+  ],
+  "tiktok": "Erst mal Helm auf 🪖 #gta6 #gtavi #fyp",
+  "instagram": "Erst mal Helm auf 🪖\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          4.9,
+          "Helm auf, bevor ich hier irgendwo gegen krache.",
+          "FLOYDSCHOV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "FloydSchov",
+  "credit": "Clip: FloydSchov (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

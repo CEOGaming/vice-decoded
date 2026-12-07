@@ -1,0 +1,52 @@
+{
+  "id": "clip_deadlyslob_blick",
+  "source": "https://www.twitch.tv/deadlyslob/clip/TastyBelovedFennelThunBeast-yoWH1iPALbP91Afa",
+  "layout": "fill",
+  "hook": "HAT DAS JEMAND GESEHEN?",
+  "hook_full": true,
+  "title": "Deadlyslob sieht in GTA 6 etwas im Augenwinkel #shorts",
+  "description": "Deadlyslob sieht in GTA 6 beim Fahren etwas Seltsames im Augenwinkel. Original-Clip: Deadlyslob – https://www.twitch.tv/deadlyslob/clip/TastyBelovedFennelThunBeast-yoWH1iPALbP91Afa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #deadlyslob #easteregg #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "deadlyslob",
+    "easteregg",
+    "auto"
+  ],
+  "tiktok": "Hat das jemand gesehen? 👀 #gta6 #gtavi #fyp",
+  "instagram": "Hat das jemand gesehen? 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.5,
+          10.7,
+          "Oh, hat das jemand gesehen? Hab ich das im Augenwinkel gesehen?",
+          "DEADLYSLOB"
+        ],
+        [
+          13.4,
+          16.9,
+          "Was war das? Hat das jemand geclippt?",
+          "DEADLYSLOB"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Deadlyslob",
+  "credit": "Clip: Deadlyslob (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

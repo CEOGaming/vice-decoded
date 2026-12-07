@@ -1,0 +1,64 @@
+{
+  "id": "clip_montana_tauben",
+  "source": "https://www.twitch.tv/montanablack88/clip/CrackyTardyPoultryPrimeMe-2LNGFoy26MtYhAc4",
+  "layout": "fill",
+  "hook": "JASON, WAS SOLL DAS?",
+  "hook_full": true,
+  "title": "MontanaBlack ekelt sich in GTA 6 über Jason #shorts",
+  "description": "MontanaBlack sieht Jason in GTA 6 an der Wand stehen und hat einen sehr bestimmten Verdacht. Original-Clip: MontanaBlack88 – https://www.twitch.tv/montanablack88/clip/CrackyTardyPoultryPrimeMe-2LNGFoy26MtYhAc4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #montanablack #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "montanablack",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Jason, was soll das? 🤢 #gta6 #gtavi #fyp",
+  "instagram": "Jason, was soll das? 🤢\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          3.5,
+          "Digga, sieht aus, als würde er pinkeln, oder?",
+          "MONTANABLACK"
+        ],
+        [
+          5.5,
+          8.5,
+          "Sieht aus, als würde er da gerade abstrahlen, Digga.",
+          "MONTANABLACK"
+        ],
+        [
+          12.5,
+          17.5,
+          "Der haut die Portion ja auf die Tauben drauf, widerlich!",
+          "MONTANABLACK"
+        ],
+        [
+          17.5,
+          19.5,
+          "Jason, was soll das?",
+          "MONTANABLACK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MontanaBlack88",
+  "credit": "Clip: MontanaBlack88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

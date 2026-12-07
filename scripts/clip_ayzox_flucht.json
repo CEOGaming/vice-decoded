@@ -1,0 +1,52 @@
+{
+  "id": "clip_ayzox_flucht",
+  "source": "https://www.twitch.tv/ayzox/clip/SucculentNimbleGuanacoYouDontSay-7TNVvljr-yYfIrsX",
+  "layout": "fill",
+  "hook": "VERTRAU MIR EINFACH",
+  "hook_full": true,
+  "title": "Ayzox plant in GTA 6 eine waghalsige Flucht #shorts",
+  "description": "Ayzox springt in GTA 6 über die Dächer. Einfach vertrauen. Original-Clip: Ayzox – https://www.twitch.tv/ayzox/clip/SucculentNimbleGuanacoYouDontSay-7TNVvljr-yYfIrsX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ayzox #flucht #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ayzox",
+    "flucht",
+    "sprung"
+  ],
+  "tiktok": "Vertrau mir 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Vertrau mir 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          8.8,
+          "Ich bin direkt hinter dir. Warte kurz.",
+          "AYZOX"
+        ],
+        [
+          8.8,
+          17.3,
+          "Keine Sorge, behalt mich einfach im Auge.",
+          "AYZOX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ayzox",
+  "credit": "Clip: Ayzox (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
