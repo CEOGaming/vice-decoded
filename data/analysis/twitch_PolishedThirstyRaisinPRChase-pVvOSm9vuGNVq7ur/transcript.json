@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Jason, you better talk right now. You better give me something."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "What the fuck, Jason? I'm doing the wheelie!"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "I'm alright, guys. I'm alright."
+    },
+    {
+      "start": 22.3,
+      "end": 23.3,
+      "text": "I can sleep at home."
+    }
+  ]
+}

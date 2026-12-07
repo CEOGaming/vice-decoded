@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 5.2,
+      "text": "Ah, mein Flügel ist ab!"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Ey, das ist so gut gemacht, ne?"
+    },
+    {
+      "start": 7.2,
+      "end": 11.7,
+      "text": "Ey, ich hab' nur noch easy fliegen!"
+    },
+    {
+      "start": 11.7,
+      "end": 12.7,
+      "text": "Wie geil ist das denn?"
+    },
+    {
+      "start": 12.7,
+      "end": 19.5,
+      "text": "Mann, ich würd' sogar mehr jetfliegen."
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Und Rotor kaputt."
+    },
+    {
+      "start": 21.5,
+      "end": 55.2,
+      "text": "Was für'n Abgang!"
+    },
+    {
+      "start": 56.2,
+      "end": 57.2,
+      "text": "Wahnsinn!"
+    }
+  ]
+}

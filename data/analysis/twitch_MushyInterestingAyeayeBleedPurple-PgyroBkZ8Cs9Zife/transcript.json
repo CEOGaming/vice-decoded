@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 7.3,
+      "text": "Come on, Lou."
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Ugh."
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Things you find at Port Gellhorn, huh?"
+    }
+  ]
+}
