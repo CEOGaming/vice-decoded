@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 9.0,
+      "text": "Hang on a second"
+    },
+    {
+      "start": 12.6,
+      "end": 15.2,
+      "text": "Yep, or what's left of them"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "ar",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "because he was really nice"
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "تاعدت فعل بشات"
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "so"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "يستاهر جديد"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "دهام"
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "هك دهام"
+    },
+    {
+      "start": 10.2,
+      "end": 16.0,
+      "text": "دهام"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "يلا هل اجلق لي لي بشات"
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "يلا دهام"
+    }
+  ]
+}

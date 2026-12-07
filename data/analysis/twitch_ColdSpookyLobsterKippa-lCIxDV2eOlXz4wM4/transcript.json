@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 13.0,
+      "text": "Y yo... ¿Lo escucha yo o no, tío?"
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "Vaya puta... ¿Pero que parece que es aquí, eh?"
+    },
+    {
+      "start": 16.0,
+      "end": 19.0,
+      "text": "Es que parece que el puto rayo ha caído ahí delante, tío."
+    }
+  ]
+}

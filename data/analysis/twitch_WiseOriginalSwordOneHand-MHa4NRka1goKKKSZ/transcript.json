@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "press it. Alright, we're just gonna chill I guess for a while."
+    },
+    {
+      "start": 9.0,
+      "end": 18.0,
+      "text": "I don't know how to do it bro. It says press X or B, I'm doing it. I'm doing it."
+    },
+    {
+      "start": 18.0,
+      "end": 25.2,
+      "text": "I literally cannot do shit. Like what do I do? I'm doing it and it's not working."
+    },
+    {
+      "start": 25.2,
+      "end": 29.2,
+      "text": "It says press X or B and it's not working. I know shit is working."
+    }
+  ]
+}
