@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Hey, der F..."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Jaaaaaaa!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.5,
+      "text": "Jaaa!"
+    },
+    {
+      "start": 11.5,
+      "end": 17.4,
+      "text": "Meine Fresse! Alles muss die Frau selber machen!"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Mein Gott!"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Okay, okay, hallo. Okay."
+    },
+    {
+      "start": 22.4,
+      "end": 27.3,
+      "text": "Reden, pommes!"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Reden, pommes!"
+    }
+  ]
+}

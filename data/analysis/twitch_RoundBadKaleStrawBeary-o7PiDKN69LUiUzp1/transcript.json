@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 24.4,
+      "text": "Existing medical conditions I should know about?"
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "No."
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Right, right, okay."
+    }
+  ]
+}

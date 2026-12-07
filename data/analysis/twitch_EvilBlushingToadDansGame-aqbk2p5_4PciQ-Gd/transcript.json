@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Was?"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Keine Weiße, was jetzt gleich gibt?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Keine Weiße, was jetzt gleich gibt?"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Was für eine?"
+    },
+    {
+      "start": 40.8,
+      "end": 42.8,
+      "text": "Der hat das gemacht oder?"
+    },
+    {
+      "start": 42.8,
+      "end": 44.8,
+      "text": "Nein, aber ich hab das bei Dings gesehen, bei TikTok gesehen, bei einem..."
+    },
+    {
+      "start": 44.8,
+      "end": 46.8,
+      "text": "Ach so."
+    }
+  ]
+}

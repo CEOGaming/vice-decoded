@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "text": "Öffnen und rein rein rein rein"
+    },
+    {
+      "start": 4.7,
+      "end": 7.7,
+      "text": "Ja wir haben es geschafft, wir haben es geschafft, wir haben es geschafft!"
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Jawohl!"
+    },
+    {
+      "start": 9.7,
+      "end": 14.3,
+      "text": "Und jetzt ist die Frage, verlieren wir die Sterne oder nicht?"
+    },
+    {
+      "start": 17.7,
+      "end": 18.7,
+      "text": "Verlieren wir die Sterne oder nicht?"
+    },
+    {
+      "start": 27.8,
+      "end": 41.8,
+      "text": "Hm, wir haben hier Ruhe, Moment, Moment, Moment, Moment, Moment"
+    },
+    {
+      "start": 55.2,
+      "end": 59.2,
+      "text": "Ich weiß es nicht gerade, letztes mal haben wir sie glaube ich direkt verloren oder?"
+    }
+  ]
+}

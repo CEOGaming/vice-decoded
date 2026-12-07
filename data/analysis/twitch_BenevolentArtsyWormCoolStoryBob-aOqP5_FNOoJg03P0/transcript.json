@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eu me amaguei lá já outra vez."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Vai para cima do carro, os carregou-me."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Dá-me algo."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Vamo indo!"
+    },
+    {
+      "start": 7.0,
+      "end": 18.4,
+      "text": "E é tão bom o cara!"
+    }
+  ]
+}

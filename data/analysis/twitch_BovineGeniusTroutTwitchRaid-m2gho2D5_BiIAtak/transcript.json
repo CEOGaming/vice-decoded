@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.9,
+      "text": "Das machen sie nicht."
+    },
+    {
+      "start": 3.9,
+      "end": 4.9,
+      "text": "Also hier ist..."
+    },
+    {
+      "start": 4.9,
+      "end": 8.3,
+      "text": "Moment, Moment!"
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "Moment!"
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Moment!"
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "Sie blinken!"
+    },
+    {
+      "start": 13.3,
+      "end": 23.9,
+      "text": "Erprof, ihr Dicker!"
+    },
+    {
+      "start": 23.9,
+      "end": 24.9,
+      "text": "Ja!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 7.1,
+      "text": "Who's that? Oh look what we got here. That's what I'm saying"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Where he's doing"
+    },
+    {
+      "start": 42.1,
+      "end": 44.1,
+      "text": "He's taking the police call"
+    },
+    {
+      "start": 45.5,
+      "end": 47.5,
+      "text": "He took the cop car"
+    },
+    {
+      "start": 51.4,
+      "end": 53.4,
+      "text": "He took the cop car"
+    },
+    {
+      "start": 53.4,
+      "end": 55.5,
+      "text": "Yo, he took the cop car chair"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Und die Tasse ist halt aus Metall. Hör mal."
+    },
+    {
+      "start": 2.0,
+      "end": 9.1,
+      "text": "So, die kann jetzt auf jeden Fall anders."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Es ist nichts passiert, Bro."
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Sie seile, guck, sie seile."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Es ist nicht verdellt. Kein Kratzer drin."
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Alles gut."
+    }
+  ]
+}

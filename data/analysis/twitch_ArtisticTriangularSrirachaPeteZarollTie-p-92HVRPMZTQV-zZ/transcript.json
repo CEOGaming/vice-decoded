@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.7,
+      "text": "I could probably solve most crimes, but"
+    },
+    {
+      "start": 4.2,
+      "end": 11.7,
+      "text": "This is a crazy conversation. Yeah, I think we got enough people here. I want to start"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "You've been ignoring me too"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Oh"
+    },
+    {
+      "start": 21.3,
+      "end": 33.0,
+      "text": "I'm gonna fuck your car. Okay, let's slow it down. Yeah. Yeah, it's that"
+    }
+  ]
+}

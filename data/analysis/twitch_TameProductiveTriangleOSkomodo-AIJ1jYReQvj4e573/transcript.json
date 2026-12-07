@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.3,
+      "end": 9.4,
+      "text": "Stay back, stay back!"
+    },
+    {
+      "start": 9.4,
+      "end": 11.1,
+      "text": "Charles, relax."
+    },
+    {
+      "start": 11.1,
+      "end": 11.9,
+      "text": "Know me, man."
+    },
+    {
+      "start": 11.9,
+      "end": 13.7,
+      "text": "How the fuck you know me?"
+    },
+    {
+      "start": 13.7,
+      "end": 15.2,
+      "text": "Fuck, they made it."
+    },
+    {
+      "start": 15.2,
+      "end": 16.5,
+      "text": "Bro, listen to me."
+    },
+    {
+      "start": 16.5,
+      "end": 17.3,
+      "text": "Just calm down."
+    },
+    {
+      "start": 17.3,
+      "end": 18.2,
+      "text": "Fuck."
+    },
+    {
+      "start": 18.2,
+      "end": 26.5,
+      "text": "What?"
+    }
+  ]
+}

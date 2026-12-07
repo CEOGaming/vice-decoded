@@ -1,0 +1,35 @@
+{
+  "language": "bs",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "An..."
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "Ovo je realno znači."
+    },
+    {
+      "start": 6.5,
+      "end": 11.0,
+      "text": "Prve dobra. Prve dobra."
+    },
+    {
+      "start": 11.0,
+      "end": 19.6,
+      "text": "Kakao štiti. Kakao štiti."
+    },
+    {
+      "start": 19.6,
+      "end": 22.6,
+      "text": "Ajde govorite u progizdjanje, ne?"
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "Pražite ono jevo."
+    }
+  ]
+}

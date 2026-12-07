@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 10.5,
+      "text": "Oh my god, are you okay?"
+    },
+    {
+      "start": 10.5,
+      "end": 13.5,
+      "text": "Oh, your scooter bro just now ran into that car."
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Oh, it's okay."
+    },
+    {
+      "start": 15.5,
+      "end": 18.5,
+      "text": "Oh, you don't have to run. I didn't hit you."
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "You fell off on your own."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Don't tell people I hit you."
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "That better not be mo- Oh!"
+    },
+    {
+      "start": 28.5,
+      "end": 31.5,
+      "text": "She reported me?"
+    },
+    {
+      "start": 31.5,
+      "end": 36.4,
+      "text": "You did that!"
+    },
+    {
+      "start": 36.4,
+      "end": 38.4,
+      "text": "Unbelievable."
+    },
+    {
+      "start": 38.4,
+      "end": 40.4,
+      "text": "She was so embarrassed."
+    },
+    {
+      "start": 40.4,
+      "end": 44.4,
+      "text": "She was so embarrassed about running into the car that she reported me."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.2,
+      "text": "No, you gotta be more specific."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "I'm gonna meet them in the bag."
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Okay."
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "I think that's right."
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "No, not there."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "No, you gotta be nice."
+    }
+  ]
+}
