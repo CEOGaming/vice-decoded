@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "No, it's fucking."
+    },
+    {
+      "start": 2.0,
+      "end": 9.2,
+      "text": "Ah! All I see is signs! All I see is all the signs!"
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "Ah!"
+    }
+  ]
+}

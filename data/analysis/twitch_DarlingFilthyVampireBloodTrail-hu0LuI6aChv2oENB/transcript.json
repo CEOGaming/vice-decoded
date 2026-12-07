@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 3.8,
+      "text": "Yeah"
+    },
+    {
+      "start": 7.6,
+      "end": 14.0,
+      "text": "You can just like ingest everything about a person find out everything you want to know"
+    },
+    {
+      "start": 14.8,
+      "end": 17.5,
+      "text": "Like what kind of music they listen to?"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "I'm trying to fix your thing"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Where they work out?"
+    },
+    {
+      "start": 24.1,
+      "end": 26.1,
+      "text": "I think there's called stalking Mandy"
+    },
+    {
+      "start": 26.9,
+      "end": 30.0,
+      "text": "No, it's not stalking if you've met"
+    }
+  ]
+}

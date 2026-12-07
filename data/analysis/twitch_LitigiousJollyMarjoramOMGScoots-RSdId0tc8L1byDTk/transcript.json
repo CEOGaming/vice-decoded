@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "got it"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "calling a fucking cab jason jason we're calling"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "we're calling a cab come on"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "in found pickup spot"
+    },
+    {
+      "start": 9.0,
+      "end": 14.0,
+      "text": "kill yourself i'm so upset oh my god"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Dupę namurwała."
+    },
+    {
+      "start": 8.2,
+      "end": 13.5,
+      "text": "Granatnik!"
+    },
+    {
+      "start": 17.5,
+      "end": 25.0,
+      "text": "Oj, o kurwa!"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Sorry, ta jest jeszcze jedna pura."
+    }
+  ]
+}

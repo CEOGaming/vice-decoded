@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "This isn't good"
+    },
+    {
+      "start": 30.8,
+      "end": 56.8,
+      "text": "My mom drives better than you and she's legally all right, that's enough that's enough"
+    }
+  ]
+}

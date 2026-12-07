@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "The train's coming."
+    },
+    {
+      "start": 5.3,
+      "end": 10.3,
+      "text": "Ooh, sun's shining today."
+    }
+  ]
+}

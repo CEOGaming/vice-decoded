@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.9,
+      "text": "Oh no, this is not good for my driving skills."
+    },
+    {
+      "start": 17.0,
+      "end": 23.7,
+      "text": "Shit."
+    },
+    {
+      "start": 23.7,
+      "end": 27.4,
+      "text": "That was close."
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Okay."
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "This is stressful."
+    },
+    {
+      "start": 31.4,
+      "end": 36.4,
+      "text": "Oh no."
+    },
+    {
+      "start": 36.4,
+      "end": 38.4,
+      "text": "Was the way that I went in fine?"
+    },
+    {
+      "start": 38.4,
+      "end": 40.4,
+      "text": "Now I know where it is."
+    },
+    {
+      "start": 40.4,
+      "end": 43.4,
+      "text": "Now I just know I can't shoot them either."
+    },
+    {
+      "start": 43.4,
+      "end": 49.5,
+      "text": "There are two exits."
+    },
+    {
+      "start": 49.5,
+      "end": 51.5,
+      "text": "There's an easier door to get out of."
+    },
+    {
+      "start": 51.5,
+      "end": 52.5,
+      "text": "Okay."
+    },
+    {
+      "start": 52.5,
+      "end": 53.5,
+      "text": "Do I keep going?"
+    },
+    {
+      "start": 53.5,
+      "end": 55.5,
+      "text": "Okay."
+    }
+  ]
+}

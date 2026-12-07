@@ -1,0 +1,30 @@
+{
+  "language": "sv",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Att det här är perfekt så"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "så jävlar vad bra det är"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "vad bra det är"
+    },
+    {
+      "start": 6.0,
+      "end": 9.3,
+      "text": "vad bra det är"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "vad bra det är"
+    }
+  ]
+}

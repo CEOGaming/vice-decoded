@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "I'm not gonna fuck with you!"
+    },
+    {
+      "start": 14.9,
+      "end": 22.4,
+      "text": "Hey! Hey! You got one hole over here!"
+    },
+    {
+      "start": 22.4,
+      "end": 25.5,
+      "text": "Fuck!"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "What the fuck?"
+    }
+  ]
+}

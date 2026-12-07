@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.4,
+      "end": 8.3,
+      "text": "Oh my god, Jason, what are you doing?"
+    },
+    {
+      "start": 8.3,
+      "end": 14.9,
+      "text": "Fuck!"
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "I can't get out of here!"
+    },
+    {
+      "start": 15.9,
+      "end": 16.9,
+      "text": "I can't get out of here!"
+    },
+    {
+      "start": 16.9,
+      "end": 17.9,
+      "text": "What the fuck are you doing?"
+    }
+  ]
+}

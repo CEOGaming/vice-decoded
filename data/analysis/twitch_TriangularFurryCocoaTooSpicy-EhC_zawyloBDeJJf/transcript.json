@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Qué piensas ahora mismo, jefe?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Jefe, nada más ascaso, jefe."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "¿Te quieres algo?"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "¿Puedo estar aquí si quiero?"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "¡Ey!"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "¡Ey!"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "¡Suscríbete!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Estoy diciendo que..."
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "Estoy diciendo que te calmes."
+    },
+    {
+      "start": 21.0,
+      "end": 26.0,
+      "text": "Haz en caso, jefe."
+    }
+  ]
+}

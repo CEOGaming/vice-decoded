@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Please! Please! Just give me one more chance!"
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "Please! Please, Nico, please! I beg you! I beg you, please!"
+    },
+    {
+      "start": 15.5,
+      "end": 20.5,
+      "text": "One more chance, Georgia. I don't have to tell you what happens next."
+    },
+    {
+      "start": 34.5,
+      "end": 38.7,
+      "text": "See you around, tough guy."
+    },
+    {
+      "start": 38.7,
+      "end": 43.7,
+      "text": "Katsu, Katsu... Katsu... I'm so fucked."
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "I was just thinking that."
+    },
+    {
+      "start": 45.7,
+      "end": 47.7,
+      "text": "How are we supposed to fix this?"
+    },
+    {
+      "start": 47.7,
+      "end": 50.7,
+      "text": "The Coast Guard base. It's no problem, right?"
+    },
+    {
+      "start": 50.7,
+      "end": 52.7,
+      "text": "We can get him back his coke."
+    },
+    {
+      "start": 52.7,
+      "end": 59.7,
+      "text": "But stopping that shipment from getting to Europe, there will be 20,000 containers on that..."
+    }
+  ]
+}

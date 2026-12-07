@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.5,
+      "text": "Oh, I just lost all the bags, too!"
+    },
+    {
+      "start": 3.5,
+      "end": 5.0,
+      "text": "Fuck!"
+    },
+    {
+      "start": 5.0,
+      "end": 26.0,
+      "text": "Oh, no, I, I, no, I, I still got them, alright."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Non on peut pas"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "C'est dommage tiens"
+    },
+    {
+      "start": 5.6,
+      "end": 23.2,
+      "text": "C'est dommage tiens"
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Passe la merde"
+    },
+    {
+      "start": 25.3,
+      "end": 41.7,
+      "text": "Je vais lui faire un truc stylé, je vais lui me jeter avant mais y'a une latence en tout moment où t'appuies"
+    },
+    {
+      "start": 41.7,
+      "end": 43.7,
+      "text": "Y'a un mode attend tout douche"
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "Je vous la porte tout douche"
+    },
+    {
+      "start": 45.7,
+      "end": 46.7,
+      "text": "On casse des goûts"
+    },
+    {
+      "start": 46.7,
+      "end": 49.0,
+      "text": "Y'a plus de trucs à te que j'ai commencé à avoir de vrais pluie, ah ouais"
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "Ok"
+    },
+    {
+      "start": 50.0,
+      "end": 53.9,
+      "text": "Mais c'est bizarre qu'en vrai la pluie soit liée"
+    },
+    {
+      "start": 53.9,
+      "end": 54.9,
+      "text": "Oh là je banque"
+    },
+    {
+      "start": 54.9,
+      "end": 56.9,
+      "text": "C'est bizarre que la pluie soit liée à la"
+    },
+    {
+      "start": 56.9,
+      "end": 59.9,
+      "text": "Elle avance dans le jeu"
+    }
+  ]
+}

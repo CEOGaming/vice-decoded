@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.4,
+      "text": "I'm sorry dog. Oh, I have to do this. That's a vicious dog. I'm sorry"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Okay"
+    },
+    {
+      "start": 13.9,
+      "end": 16.3,
+      "text": "Don't ask where I got this money from dude, but here's the dollar"
+    },
+    {
+      "start": 17.7,
+      "end": 19.8,
+      "text": "Five dollars so generous"
+    }
+  ]
+}

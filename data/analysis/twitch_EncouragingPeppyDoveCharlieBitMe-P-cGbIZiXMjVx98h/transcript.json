@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Hold on, man."
+    },
+    {
+      "start": 1.6,
+      "end": 2.5,
+      "text": "Oh, I got a phone."
+    },
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "text": "Oh!"
+    },
+    {
+      "start": 3.5,
+      "end": 4.0,
+      "text": "Oh!"
+    }
+  ]
+}

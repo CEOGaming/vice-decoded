@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "C'est quoi ton problème avec son voiture là ?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Il y a pucer dans ma voiture, c'était ça le bruit ?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Tu es une faune ma gueule ?"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "C'est quoi ton problème ?"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Lucian !"
+    },
+    {
+      "start": 22.7,
+      "end": 23.7,
+      "text": "Allez !"
+    },
+    {
+      "start": 24.7,
+      "end": 27.7,
+      "text": "Allez toi t'es mort, toi je te dis"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "T'as pucer dans ma voiture"
+    },
+    {
+      "start": 31.7,
+      "end": 32.7,
+      "text": "Allez !"
+    },
+    {
+      "start": 33.7,
+      "end": 35.7,
+      "text": "C'est quoi ton problème pucer sur ma voiture ?"
+    }
+  ]
+}

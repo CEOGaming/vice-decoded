@@ -1,0 +1,80 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "no"
+    },
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "eh"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "ves alí"
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "lento lento"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "gracias"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "perrero"
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "oh, quien se atas con la comida"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "ayúdame"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "no parece monster"
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "text": "4, 3, 2, 1"
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "te tengan los vehículos"
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "termina la carrera"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "termina la vuelta"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "deben determinar la vuelta"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "ah, ok"
+    }
+  ]
+}

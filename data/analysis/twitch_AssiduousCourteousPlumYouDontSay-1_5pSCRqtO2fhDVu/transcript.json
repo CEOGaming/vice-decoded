@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.7,
+      "text": "Okay"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Just paint it's all good"
+    }
+  ]
+}

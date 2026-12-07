@@ -1,0 +1,45 @@
+{
+  "language": "vi",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Nó mặc mệt dễ..."
+    },
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "Oh... kìa..."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Chịng gà lạ, quỳ..."
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Mặc mệt dễ..."
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "Hôm nay, hôm nay, hôm nay, hôm nay..."
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "Hôm nay, hôm nay, hôm nay, hôm nay..."
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Oh... kìa..."
+    },
+    {
+      "start": 14.3,
+      "end": 15.3,
+      "text": "Pê nâu, quỳ..."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm scared"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Lady, you're in a row. Oh"
+    },
+    {
+      "start": 4.2,
+      "end": 8.4,
+      "text": "I feel weird at all. Yeah, don't make me call up. Let me actually"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "I just stole money from her house. Damn"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "For what?"
+    },
+    {
+      "start": 25.7,
+      "end": 36.9,
+      "text": "Oh out of it lady"
+    }
+  ]
+}

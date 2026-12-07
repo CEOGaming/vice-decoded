@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 12.1,
+      "text": "Let's go. Oh, come on. Come on. Don't be a"
+    },
+    {
+      "start": 12.1,
+      "end": 20.7,
+      "text": "Why are they all coming up here? Hit me again. I'm not dead yet."
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Oh"
+    },
+    {
+      "start": 45.6,
+      "end": 50.9,
+      "text": "My god, I'm out"
+    }
+  ]
+}

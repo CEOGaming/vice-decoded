@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "não tá sem cobertura tá só o bolo crule vou comer bolo crua vou esperar"
+    },
+    {
+      "start": 5.3,
+      "end": 10.9,
+      "text": "cobertura feita agora com nescal quer dizer nescal não né que agora tô"
+    },
+    {
+      "start": 10.9,
+      "end": 16.0,
+      "text": "comprando chocolate dos três corações muito mais gostoso que nescal de"
+    },
+    {
+      "start": 16.0,
+      "end": 18.6,
+      "text": "passagem"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Oh, now I'm at 5."
+    },
+    {
+      "start": 8.2,
+      "end": 14.8,
+      "text": "Ah, me? I can't- oh my gosh, I'm gonna die."
+    },
+    {
+      "start": 14.8,
+      "end": 19.6,
+      "text": "I ain't no word of- RUN!"
+    },
+    {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Oh!"
+    },
+    {
+      "start": 20.6,
+      "end": 26.4,
+      "text": "Whoa, those helicopter people just drop from the sky."
+    },
+    {
+      "start": 26.4,
+      "end": 29.4,
+      "text": "And of course my shit glitches out."
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "Uh-"
+    }
+  ]
+}

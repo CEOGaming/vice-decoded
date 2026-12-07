@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 13.8,
+      "text": "Our second suspect is in their 30s, Latina female."
+    },
+    {
+      "start": 13.8,
+      "end": 16.8,
+      "text": "Where's your Latina girlfriend walking behind you?"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "The police is actually not."
+    },
+    {
+      "start": 24.1,
+      "end": 27.1,
+      "text": "Any officers on scene, please review in."
+    }
+  ]
+}

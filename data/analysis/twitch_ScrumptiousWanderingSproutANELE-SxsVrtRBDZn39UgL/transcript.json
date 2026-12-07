@@ -1,0 +1,35 @@
+{
+  "language": "sv",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Att rita här är perfekt så."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Så jävlar, vad bra grejer."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Vad bra grejer."
+    },
+    {
+      "start": 6.0,
+      "end": 9.4,
+      "text": "Ja, vad bra grejer."
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Ja, vad bra grejer."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "Det var han till."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 10.6,
+      "text": "It's time, Lucia, she's ready."
+    },
+    {
+      "start": 10.6,
+      "end": 12.8,
+      "text": "All right, let's do this."
+    },
+    {
+      "start": 13.6,
+      "end": 22.7,
+      "text": "You're free!"
+    },
+    {
+      "start": 22.7,
+      "end": 23.5,
+      "text": "Here it comes."
+    },
+    {
+      "start": 41.3,
+      "end": 50.1,
+      "text": "Oh, shit, Jess."
+    }
+  ]
+}

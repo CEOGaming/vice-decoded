@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "I got them, dog!"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Hey!"
+    },
+    {
+      "start": 4.4,
+      "end": 24.8,
+      "text": "Get your stupid hands off me!"
+    },
+    {
+      "start": 24.8,
+      "end": 25.8,
+      "text": "Alright man."
+    },
+    {
+      "start": 25.8,
+      "end": 31.2,
+      "text": "I'm coming, give it up!"
+    },
+    {
+      "start": 31.2,
+      "end": 32.2,
+      "text": "I'm giving up!"
+    },
+    {
+      "start": 32.2,
+      "end": 33.2,
+      "text": "I'm giving up!"
+    },
+    {
+      "start": 33.2,
+      "end": 34.2,
+      "text": "I'm giving up!"
+    },
+    {
+      "start": 34.2,
+      "end": 39.3,
+      "text": "I'm giving up!"
+    },
+    {
+      "start": 39.3,
+      "end": 40.3,
+      "text": "You know what?"
+    },
+    {
+      "start": 40.3,
+      "end": 43.5,
+      "text": "Get down!"
+    },
+    {
+      "start": 43.5,
+      "end": 48.6,
+      "text": "Go to jail!"
+    },
+    {
+      "start": 48.6,
+      "end": 49.6,
+      "text": "I can't go to jail!"
+    },
+    {
+      "start": 49.6,
+      "end": 50.6,
+      "text": "I can't go to..."
+    },
+    {
+      "start": 50.6,
+      "end": 51.6,
+      "text": "Go to..."
+    }
+  ]
+}

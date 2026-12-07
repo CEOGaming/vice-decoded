@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Ma! Come out here! I'm ready to sue!"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Ma!"
+    }
+  ]
+}

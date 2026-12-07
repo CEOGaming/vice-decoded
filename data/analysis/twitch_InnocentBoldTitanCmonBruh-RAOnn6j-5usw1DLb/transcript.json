@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Ey, diese Musik, den mag ich einfach!"
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Ey, den Krokotange an!"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 11.0,
+      "end": 16.1,
+      "text": "Er hat einen Krokotange an!"
+    },
+    {
+      "start": 16.1,
+      "end": 19.1,
+      "text": "Ich fasse es nicht!"
+    },
+    {
+      "start": 19.1,
+      "end": 22.7,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 22.7,
+      "end": 23.7,
+      "text": "Was ist denn da los?"
+    }
+  ]
+}

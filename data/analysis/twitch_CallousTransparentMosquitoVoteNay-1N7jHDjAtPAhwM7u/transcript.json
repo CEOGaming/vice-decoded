@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Ah, tá suave."
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "E aí?"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Essa tá de boa."
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Ok."
+    },
+    {
+      "start": 16.2,
+      "end": 27.9,
+      "text": "Parou de beber?"
+    },
+    {
+      "start": 37.9,
+      "end": 59.0,
+      "text": "Como ia queimar o viva?"
+    },
+    {
+      "start": 59.0,
+      "end": 60.0,
+      "text": "Maluco!"
+    }
+  ]
+}

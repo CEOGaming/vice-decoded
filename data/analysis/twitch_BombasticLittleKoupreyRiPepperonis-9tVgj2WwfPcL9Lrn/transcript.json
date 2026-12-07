@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Are you listening?"
+    },
+    {
+      "start": 0.8,
+      "end": 1.3,
+      "text": "No?"
+    },
+    {
+      "start": 1.3,
+      "end": 1.8,
+      "text": "OK."
+    },
+    {
+      "start": 1.8,
+      "end": 2.8,
+      "text": "I'm going to have to do it."
+    },
+    {
+      "start": 2.8,
+      "end": 7.4,
+      "text": "I don't want to."
+    },
+    {
+      "start": 7.4,
+      "end": 11.0,
+      "text": "Stimulation can reduce period cramps by over 50%."
+    },
+    {
+      "start": 11.0,
+      "end": 13.5,
+      "text": "Why have pain when you can have pleasure?"
+    },
+    {
+      "start": 13.5,
+      "end": 17.1,
+      "text": "Introducing Monday's new line of ripped 100% co-"
+    }
+  ]
+}

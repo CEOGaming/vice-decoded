@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 8.6,
+      "text": "5k and chapter 3. I spent a bunch of money on clothes yesterday."
+    },
+    {
+      "start": 8.6,
+      "end": 13.6,
+      "text": "You should join Prague's Pride Week next year. We are big fans of you."
+    },
+    {
+      "start": 13.6,
+      "end": 20.7,
+      "text": "Prague? Where is Prague? Where is Prague? Is that in England?"
+    }
+  ]
+}
