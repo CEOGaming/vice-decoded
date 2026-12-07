@@ -1,0 +1,52 @@
+{
+  "id": "clip_bigpuffer_halt",
+  "source": "https://www.twitch.tv/bigpuffer/clip/SmilingDifficultClintUnSane-P00H9kvARTJIko-_",
+  "layout": "fill",
+  "hook": "JASON, HALT MICH",
+  "hook_full": true,
+  "title": "Bigpuffer fliegt in GTA 6 vom Motorrad #shorts",
+  "description": "Bigpuffer fährt in GTA 6 entspannt Motorrad. Dann braucht er Jason. Original-Clip: Bigpuffer – https://www.twitch.tv/bigpuffer/clip/SmilingDifficultClintUnSane-P00H9kvARTJIko-_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bigpuffer #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bigpuffer",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Jason, halt mich 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Jason, halt mich 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.5,
+          12.8,
+          "Gar nichts, Mann. Ich glaub, ich mach gar nichts. Was?",
+          "BIGPUFFER"
+        ],
+        [
+          14.5,
+          16.5,
+          "Jason, halt mich!",
+          "BIGPUFFER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bigpuffer",
+  "credit": "Clip: Bigpuffer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

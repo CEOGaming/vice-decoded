@@ -1,0 +1,58 @@
+{
+  "id": "clip_bigpuffer_tief",
+  "source": "https://www.twitch.tv/bigpuffer/clip/ToughResilientPterodactylKlappa-u8GhFEL4hNw1HAUW",
+  "layout": "fill",
+  "hook": "SO TIEF IST ES NICHT",
+  "hook_full": true,
+  "title": "Bigpuffer rechtfertigt in GTA 6 einen Unfall #shorts",
+  "description": "Bigpuffer baut in GTA 6 einen Unfall und erklärt dem Chat, dass es nicht so tief ist. Original-Clip: Bigpuffer – https://www.twitch.tv/bigpuffer/clip/ToughResilientPterodactylKlappa-u8GhFEL4hNw1HAUW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bigpuffer #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bigpuffer",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Nicht so tief 😅 #gta6 #gtavi #fyp",
+  "instagram": "Nicht so tief 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Oh mein Gott, es ist nicht so tief!",
+          "BIGPUFFER"
+        ],
+        [
+          6,
+          12,
+          "Leute, es ist wirklich nicht so tief!",
+          "BIGPUFFER"
+        ],
+        [
+          12,
+          16.7,
+          "Alles, was ich gemacht hab, war falsch …",
+          "BIGPUFFER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bigpuffer",
+  "credit": "Clip: Bigpuffer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

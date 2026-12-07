@@ -1,0 +1,76 @@
+{
+  "id": "clip_kruzadar_fahren",
+  "source": "https://www.twitch.tv/kruzadar/clip/AffluentSparklyCakeLitty-W77kavcjLuR_rZTm",
+  "layout": "fill",
+  "hook": "WER LÄSST KRUZ FAHREN?",
+  "hook_full": true,
+  "title": "Kruzadar muss in GTA 6 plötzlich fahren #shorts",
+  "description": "Kruzadar muss in GTA 6 plötzlich ans Steuer. Langsam und gleichmäßig, oder? Original-Clip: Kruzadar – https://www.twitch.tv/kruzadar/clip/AffluentSparklyCakeLitty-W77kavcjLuR_rZTm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kruzadar #auto #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kruzadar",
+    "auto",
+    "chaos"
+  ],
+  "tiktok": "Wer lässt Kruz fahren? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wer lässt Kruz fahren? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 53.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Er hat uns gesehen, los!",
+          "KRUZADAR"
+        ],
+        [
+          8,
+          17.9,
+          "Oh, jetzt fahr ich? Mist!",
+          "KRUZADAR"
+        ],
+        [
+          17.9,
+          24.7,
+          "Ich bin nicht richtig abgebogen, wir verpassen das Zeitfenster!",
+          "KRUZADAR"
+        ],
+        [
+          24.7,
+          31.7,
+          "Verdammt! Warum fahr ich?",
+          "KRUZADAR"
+        ],
+        [
+          31.7,
+          45,
+          "Okay, alles gut.",
+          "KRUZADAR"
+        ],
+        [
+          45,
+          53.5,
+          "Langsam und gleichmäßig. Okay, okay.",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kruzadar",
+  "credit": "Clip: Kruzadar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

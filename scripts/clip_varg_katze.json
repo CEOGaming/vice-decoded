@@ -1,0 +1,88 @@
+{
+  "id": "clip_varg_katze",
+  "source": "https://www.twitch.tv/vargskelethor/clip/TalentedArbitraryPassionfruitMau5-b9qX2A0yeT_4whdm",
+  "layout": "fill",
+  "hook": "NICHT DIE KATZE!",
+  "hook_full": true,
+  "title": "Vargskelethor will in GTA 6 eine Katze retten #shorts",
+  "description": "Vargskelethor fleht in GTA 6 um das Leben einer Katze. Es wird nervenaufreibend. Original-Clip: Vargskelethor – https://www.twitch.tv/vargskelethor/clip/TalentedArbitraryPassionfruitMau5-b9qX2A0yeT_4whdm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vargskelethor #katze #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vargskelethor",
+    "katze",
+    "tiere"
+  ],
+  "tiktok": "Rettet die Katze 🐈 #gta6 #gtavi #fyp",
+  "instagram": "Rettet die Katze 🐈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 4.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.9,
+          6.9,
+          "Jetzt ist es deine verrückte Oma.",
+          "VARGSKELETHOR"
+        ],
+        [
+          12.5,
+          20.2,
+          "Heilige Scheiße, nein! Nein, Kätzchen! Nicht kämpfen!",
+          "VARGSKELETHOR"
+        ],
+        [
+          25.5,
+          31.9,
+          "Tu dem Kätzchen nichts! Komm runter, Kätzchen!",
+          "VARGSKELETHOR"
+        ],
+        [
+          33,
+          37,
+          "Sei lieb, sei lieb, sei nett!",
+          "VARGSKELETHOR"
+        ],
+        [
+          38.9,
+          45.3,
+          "Bitte geh von der Straße! Bitte tu dir nicht weh!",
+          "VARGSKELETHOR"
+        ],
+        [
+          45.3,
+          52.2,
+          "Bitte, bitte! Oh mein Gott!",
+          "VARGSKELETHOR"
+        ],
+        [
+          55.6,
+          57.6,
+          "Heilige Scheiße!",
+          "VARGSKELETHOR"
+        ],
+        [
+          57.6,
+          60,
+          "Ich kann nicht hinsehen!",
+          "VARGSKELETHOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vargskelethor",
+  "credit": "Clip: Vargskelethor (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

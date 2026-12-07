@@ -1,0 +1,64 @@
+{
+  "id": "clip_st0rm_messer",
+  "source": "https://www.twitch.tv/st0rm/clip/AthleticDullSlothPeanutButterJellyTime-5WsnunEu_jkJJVzz",
+  "layout": "fill",
+  "hook": "WURFMESSER?!",
+  "hook_full": true,
+  "title": "st0rm testet in GTA 6 das Wurfmesser #shorts",
+  "description": "st0rm probiert in GTA 6 zum ersten Mal ein Wurfmesser aus. Mit Folgen. Original-Clip: st0rm – https://www.twitch.tv/st0rm/clip/AthleticDullSlothPeanutButterJellyTime-5WsnunEu_jkJJVzz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #st0rm #waffe #test",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "st0rm",
+    "waffe",
+    "test"
+  ],
+  "tiktok": "Ich wollte es nur testen 🔪 #gta6 #gtavi #fyp",
+  "instagram": "Ich wollte es nur testen 🔪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          8,
+          "Wurfmesser? Warte.",
+          "ST0RM"
+        ],
+        [
+          8,
+          18,
+          "Ist das krass? Ist das krass?",
+          "ST0RM"
+        ],
+        [
+          18,
+          33.6,
+          "Warte, hat es jemanden getroffen?",
+          "ST0RM"
+        ],
+        [
+          49.8,
+          59.7,
+          "Ich wollte es doch nur ausprobieren!",
+          "ST0RM"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "st0rm",
+  "credit": "Clip: st0rm (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_kacey_schweben",
+  "source": "https://www.twitch.tv/kacey/clip/CleanGrossWerewolfYouWHY-WSvsZoZu7iu7Sv6v",
+  "layout": "fill",
+  "hook": "DER MANN SCHWEBT!",
+  "hook_full": true,
+  "title": "kacey sieht in GTA 6 einen schwebenden NPC #shorts",
+  "description": "kacey überfällt in GTA 6 einen Laden und ein Mann fängt plötzlich an zu schweben. Original-Clip: kacey – https://www.twitch.tv/kacey/clip/CleanGrossWerewolfYouWHY-WSvsZoZu7iu7Sv6v\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kacey #npc #glitch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kacey",
+    "npc",
+    "glitch"
+  ],
+  "tiktok": "Er schwebt einfach 🫨 #gta6 #gtavi #fyp",
+  "instagram": "Er schwebt einfach 🫨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          18,
+          22,
+          "Oh mein Gott, er schwebt! Hört auf!",
+          "KACEY"
+        ],
+        [
+          22,
+          25.4,
+          "Habt ihr das gesehen? Der Mann schwebt!",
+          "KACEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kacey",
+  "credit": "Clip: kacey (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

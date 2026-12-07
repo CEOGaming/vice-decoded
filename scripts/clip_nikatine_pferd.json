@@ -1,0 +1,52 @@
+{
+  "id": "clip_nikatine_pferd",
+  "source": "https://www.twitch.tv/nikatine/clip/ExquisiteCrypticQueleaCclamChamp-hiMywUpBjGtSbEJU",
+  "layout": "fill",
+  "hook": "PFERD IM HIMMEL?!",
+  "hook_full": true,
+  "title": "Nikatine sieht in GTA 6 ein Pferd am Himmel #shorts",
+  "description": "Nikatine sieht in GTA 6 ein Pferd durch die Luft fliegen. Original-Clip: Nikatine – https://www.twitch.tv/nikatine/clip/ExquisiteCrypticQueleaCclamChamp-hiMywUpBjGtSbEJU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nikatine #pferd #glitch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nikatine",
+    "pferd",
+    "glitch"
+  ],
+  "tiktok": "Fliegendes Pferd 🐴 #gta6 #gtavi #fyp",
+  "instagram": "Fliegendes Pferd 🐴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.6,
+          6,
+          "Wo ist das Pferd? Pferd?",
+          "NIKATINE"
+        ],
+        [
+          6,
+          10,
+          "Mein Gott, habt ihr das gesehen?",
+          "NIKATINE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nikatine",
+  "credit": "Clip: Nikatine (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

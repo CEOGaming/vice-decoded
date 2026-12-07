@@ -1,0 +1,106 @@
+{
+  "id": "clip_hanner_oma",
+  "source": "https://www.twitch.tv/hanner/clip/GlamorousBlightedPeafowlDoggo-oRuAhVfFIFuscrfg",
+  "layout": "fill",
+  "hook": "VON EINER OMA VERPRÜGELT",
+  "hook_full": true,
+  "title": "hanner wird in GTA 6 von einer Oma verprügelt #shorts",
+  "description": "hanner legt sich in GTA 6 mit einer Frau mit Bauchtasche an. Er verliert. Original-Clip: hanner – https://www.twitch.tv/hanner/clip/GlamorousBlightedPeafowlDoggo-oRuAhVfFIFuscrfg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hanner #oma #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hanner",
+    "oma",
+    "npc"
+  ],
+  "tiktok": "Oma gewinnt 👵 #gta6 #gtavi #fyp",
+  "instagram": "Oma gewinnt 👵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 31.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh ja. Was geht?",
+          "HANNER"
+        ],
+        [
+          2,
+          4,
+          "Soll ich dir ein Geheimnis verraten?",
+          "HANNER"
+        ],
+        [
+          4,
+          7.3,
+          "Fick dich.",
+          "OMA"
+        ],
+        [
+          7.3,
+          11.6,
+          "Na, wie fühlt sich das an?",
+          "OMA"
+        ],
+        [
+          11.6,
+          13.6,
+          "Und mein Auto!",
+          "HANNER"
+        ],
+        [
+          15.6,
+          17.6,
+          "Oh mein Gott!",
+          "HANNER"
+        ],
+        [
+          17.6,
+          19.6,
+          "Die bringt mich um!",
+          "HANNER"
+        ],
+        [
+          19.6,
+          23.6,
+          "Oh Gott! Nein, nein! Erschieß sie!",
+          "HANNER"
+        ],
+        [
+          23.6,
+          28.1,
+          "Alles gut, alles gut.",
+          "HANNER"
+        ],
+        [
+          28.1,
+          30.1,
+          "Ich wurde gerade von einer Oma vermöbelt.",
+          "HANNER"
+        ],
+        [
+          30.1,
+          31,
+          "WEG DA!",
+          "HANNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hanner",
+  "credit": "Clip: hanner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

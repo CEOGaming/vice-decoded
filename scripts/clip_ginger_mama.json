@@ -1,0 +1,64 @@
+{
+  "id": "clip_ginger_mama",
+  "source": "https://www.twitch.tv/gingerpopcorn12/clip/ImportantBlatantMonitorNerfBlueBlaster-FKduim3HVVsMn_6X",
+  "layout": "fill",
+  "hook": "MEINE MAMA FÄHRT BESSER",
+  "hook_full": true,
+  "title": "gingerpopcorn12 wird in GTA 6 für ihr Fahren beleidigt #shorts",
+  "description": "gingerpopcorn12 baut in GTA 6 einen Crash. Der NPC hat dazu eine klare Meinung. Original-Clip: gingerpopcorn12 – https://www.twitch.tv/gingerpopcorn12/clip/ImportantBlatantMonitorNerfBlueBlaster-FKduim3HVVsMn_6X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gingerpopcorn12 #auto #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gingerpopcorn12",
+    "auto",
+    "npc"
+  ],
+  "tiktok": "Mama fährt besser 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Mama fährt besser 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 20.0,
+      "end": 57.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          23.7,
+          25.7,
+          "Das ist nicht gut.",
+          "GINGERPOPCORN12"
+        ],
+        [
+          30.8,
+          40,
+          "Meine Mama fährt besser als du!",
+          "NPC"
+        ],
+        [
+          40,
+          50,
+          "Und sie ist offiziell blind!",
+          "NPC"
+        ],
+        [
+          50,
+          56.8,
+          "Es reicht, es reicht!",
+          "GINGERPOPCORN12"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gingerpopcorn12",
+  "credit": "Clip: gingerpopcorn12 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

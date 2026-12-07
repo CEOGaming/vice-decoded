@@ -1,0 +1,52 @@
+{
+  "id": "clip_bigpuffer_cops",
+  "source": "https://www.twitch.tv/bigpuffer/clip/HeadstrongDeafJackalJonCarnage-dCTI8ZBrBpxtusMC",
+  "layout": "fill",
+  "hook": "PSYCHO-COPS",
+  "hook_full": true,
+  "title": "Bigpuffer bekommt es in GTA 6 mit Psycho-Cops zu tun #shorts",
+  "description": "Bigpuffer wird in GTA 6 von der Polizei gerammt. Ab jetzt sind sie auf sich allein gestellt. Original-Clip: Bigpuffer – https://www.twitch.tv/bigpuffer/clip/HeadstrongDeafJackalJonCarnage-dCTI8ZBrBpxtusMC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bigpuffer #polizei #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bigpuffer",
+    "polizei",
+    "flucht"
+  ],
+  "tiktok": "Psycho-Cops 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Psycho-Cops 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.1,
+          3.1,
+          "Scheiße!",
+          "BIGPUFFER"
+        ],
+        [
+          7.1,
+          14.8,
+          "Oh mein Gott. Ab jetzt sind wir auf uns allein gestellt.",
+          "BIGPUFFER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bigpuffer",
+  "credit": "Clip: Bigpuffer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

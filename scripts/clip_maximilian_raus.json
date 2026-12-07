@@ -1,0 +1,46 @@
+{
+  "id": "clip_maximilian_raus",
+  "source": "https://www.twitch.tv/maximilian_dood/clip/CrypticPolishedEelAsianGlow-QOhcrFOdwIrcf3fS",
+  "layout": "fill",
+  "hook": "DER IST EINFACH RAUSGESPRUNGEN",
+  "hook_full": true,
+  "title": "Maximilian sieht in GTA 6 einen Fahrer flüchten #shorts",
+  "description": "Bei Maximilian springt in GTA 6 ein Fahrer einfach aus dem Krankenwagen. Original-Clip: Maximilian_DOOD – https://www.twitch.tv/maximilian_dood/clip/CrypticPolishedEelAsianGlow-QOhcrFOdwIrcf3fS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #maximilian #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "maximilian",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Einfach raus 🚑 #gta6 #gtavi #fyp",
+  "instagram": "Einfach raus 🚑\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          2.9,
+          "Der Typ ist einfach rausgesprungen!",
+          "MAXIMILIAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Maximilian_DOOD",
+  "credit": "Clip: Maximilian_DOOD (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

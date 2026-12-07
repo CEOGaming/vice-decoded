@@ -1,0 +1,58 @@
+{
+  "id": "clip_jill_katze",
+  "source": "https://www.twitch.tv/jill/clip/WildDifficultHumanShadyLulu-OUduS8UQudXAfGPL",
+  "layout": "fill",
+  "hook": "ICH WOLLTE NUR DIE KATZE STREICHELN",
+  "hook_full": true,
+  "title": "Jill will in GTA 6 nur eine Katze streicheln #shorts",
+  "description": "Jill will in GTA 6 nur kurz eine Katze streicheln. Dann eskaliert es. Original-Clip: Jill – https://www.twitch.tv/jill/clip/WildDifficultHumanShadyLulu-OUduS8UQudXAfGPL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jill #katze #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jill",
+    "katze",
+    "tiere"
+  ],
+  "tiktok": "Nur kurz streicheln 🐈 #gta6 #gtavi #fyp",
+  "instagram": "Nur kurz streicheln 🐈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 39.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Das Problem ist …",
+          "JILL"
+        ],
+        [
+          22,
+          30,
+          "Nein, nein, nein, nein!",
+          "JILL"
+        ],
+        [
+          30,
+          38.5,
+          "Ich ersticke gleich!",
+          "JILL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jill",
+  "credit": "Clip: Jill (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

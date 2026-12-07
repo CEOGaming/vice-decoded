@@ -1,0 +1,58 @@
+{
+  "id": "clip_chris_unfall",
+  "source": "https://www.twitch.tv/chrismelberger/clip/ObliviousOilyPastaTBTacoRight-8-d9JlJnAvDizrO2",
+  "layout": "fill",
+  "hook": "OH GOTT, SIE IST TOT",
+  "hook_full": true,
+  "title": "chrismelberger baut in GTA 6 einen Unfall auf der Brücke #shorts",
+  "description": "chrismelberger crasht in GTA 6 und sucht danach verzweifelt den Typen. Original-Clip: chrismelberger – https://www.twitch.tv/chrismelberger/clip/ObliviousOilyPastaTBTacoRight-8-d9JlJnAvDizrO2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chrismelberger #unfall #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chrismelberger",
+    "unfall",
+    "chaos"
+  ],
+  "tiktok": "Oh nein 😱 #gta6 #gtavi #fyp",
+  "instagram": "Oh nein 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.1,
+          8,
+          "Oh mein Gott, oh mein Gott, sie ist tot!",
+          "CHRISMELBERGER"
+        ],
+        [
+          8,
+          18.9,
+          "Oh mein Gott, wo zum Teufel ist der Typ hin?",
+          "CHRISMELBERGER"
+        ],
+        [
+          22.6,
+          24.6,
+          "Scheiße!",
+          "CHRISMELBERGER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chrismelberger",
+  "credit": "Clip: chrismelberger (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

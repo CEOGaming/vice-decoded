@@ -1,0 +1,58 @@
+{
+  "id": "clip_repaz_heli",
+  "source": "https://www.twitch.tv/repaz/clip/TriangularSarcasticWatercressNotATK-FTdX5YXIJD_5xd2s",
+  "layout": "fill",
+  "hook": "IST DER HELI KAPUTT?",
+  "hook_full": true,
+  "title": "Repaz scheitert in GTA 6 am Helikopter #shorts",
+  "description": "Repaz will in GTA 6 mit dem Heli los. Der Heli hat andere Pläne. Original-Clip: Repaz – https://www.twitch.tv/repaz/clip/TriangularSarcasticWatercressNotATK-FTdX5YXIJD_5xd2s\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #repaz #heli #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "repaz",
+    "heli",
+    "fail"
+  ],
+  "tiktok": "Heli für den Arsch 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Heli für den Arsch 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.3,
+          7.3,
+          "Kann ich den Motor ausmachen?",
+          "REPAZ"
+        ],
+        [
+          7.8,
+          10,
+          "Jetzt kann er nicht mehr einsteigen. Toll.",
+          "REPAZ"
+        ],
+        [
+          10,
+          12.6,
+          "Ist der Heli auch einfach für den Arsch?",
+          "REPAZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Repaz",
+  "credit": "Clip: Repaz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

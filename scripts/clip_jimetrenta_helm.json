@@ -1,0 +1,39 @@
+{
+  "id": "clip_jimetrenta_helm",
+  "source": "https://www.twitch.tv/jimetrenta/clip/BoredArtisticVulturePlanking-CYrj3SuZLfD2l9Eh",
+  "layout": "fill",
+  "hook": "DER HELM RETTET LEBEN",
+  "hook_full": true,
+  "title": "jimetrenta fliegt in GTA 6 vom Motorrad und steht wieder auf #shorts",
+  "description": "jimetrenta fliegt in GTA 6 vom Motorrad. Dank Helm geht es direkt weiter. Original-Clip: jimetrenta – https://www.twitch.tv/jimetrenta/clip/BoredArtisticVulturePlanking-CYrj3SuZLfD2l9Eh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jimetrenta #motorrad #helm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jimetrenta",
+    "motorrad",
+    "helm"
+  ],
+  "tiktok": "Helm rettet Leben 🪖 #gta6 #gtavi #fyp",
+  "instagram": "Helm rettet Leben 🪖\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.8,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jimetrenta",
+  "credit": "Clip: jimetrenta (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

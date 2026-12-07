@@ -1,0 +1,52 @@
+{
+  "id": "clip_hanner_landung",
+  "source": "https://www.twitch.tv/hanner/clip/WanderingLittleCheesecakePMSTwin-khhAi444eqvXXb6K",
+  "layout": "fill",
+  "hook": "PERFEKT. ODER?",
+  "hook_full": true,
+  "title": "hanner landet in GTA 6 ein Wasserflugzeug #shorts",
+  "description": "hanner richtet in GTA 6 das Wasserflugzeug noch kurz aus. Perfekt. Original-Clip: hanner – https://www.twitch.tv/hanner/clip/WanderingLittleCheesecakePMSTwin-khhAi444eqvXXb6K\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hanner #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hanner",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Perfekte Landung ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Landung ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.7,
+          9,
+          "Und wir richten es nur noch kurz aus …",
+          "HANNER"
+        ],
+        [
+          9,
+          15.9,
+          "Entschuldigung. Perfekt.",
+          "HANNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hanner",
+  "credit": "Clip: hanner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

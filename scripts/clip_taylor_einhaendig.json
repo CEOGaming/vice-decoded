@@ -1,0 +1,58 @@
+{
+  "id": "clip_taylor_einhaendig",
+  "source": "https://www.twitch.tv/taylorgamessz/clip/IntelligentUgliestVultureSMOrc-ccZtviLV4RhDzoDK",
+  "layout": "fill",
+  "hook": "EINHÄNDIG FAHREN",
+  "hook_full": true,
+  "title": "TaylorGamessz flüchtet in GTA 6 einhändig auf dem Motorrad #shorts",
+  "description": "TaylorGamessz flüchtet in GTA 6 mit Tasche in der Hand auf dem Motorrad. Das geht nicht lange gut. Original-Clip: TaylorGamessz – https://www.twitch.tv/taylorgamessz/clip/IntelligentUgliestVultureSMOrc-ccZtviLV4RhDzoDK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #taylorgamessz #motorrad #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "taylorgamessz",
+    "motorrad",
+    "flucht"
+  ],
+  "tiktok": "Einhändig fahren 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Einhändig fahren 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.8,
+          5.5,
+          "Da ist er! Oh mein Gott, hier ist ein Motorrad!",
+          "TAYLORGAMESSZ"
+        ],
+        [
+          6.1,
+          14.3,
+          "Steig aufs Motorrad, steig auf!",
+          "TAYLORGAMESSZ"
+        ],
+        [
+          15.7,
+          19,
+          "Mit einer Hand fahren und in der anderen die Tasche, wild!",
+          "TAYLORGAMESSZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TaylorGamessz",
+  "credit": "Clip: TaylorGamessz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

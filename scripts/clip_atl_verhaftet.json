@@ -1,0 +1,82 @@
+{
+  "id": "clip_atl_verhaftet",
+  "source": "https://www.twitch.tv/atl770er/clip/EnergeticCourteousNewtTebowing-OnEG2-mhZUhD52YB",
+  "layout": "fill",
+  "hook": "ICH KANN NICHT IN DEN KNAST",
+  "hook_full": true,
+  "title": "ATL770ER wird in GTA 6 verhaftet #shorts",
+  "description": "ATL770ER versucht in GTA 6 der Polizei zu entkommen. Am Ende ergibt er sich. Original-Clip: ATL770ER – https://www.twitch.tv/atl770er/clip/EnergeticCourteousNewtTebowing-OnEG2-mhZUhD52YB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #atl770er #polizei #verhaftung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "atl770er",
+    "polizei",
+    "verhaftung"
+  ],
+  "tiktok": "Nicht in den Knast 🚔 #gta6 #gtavi #fyp",
+  "instagram": "Nicht in den Knast 🚔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 52.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.4,
+          4.4,
+          "Ich hab sie, Digga!",
+          "ATL770ER"
+        ],
+        [
+          4.4,
+          24.8,
+          "Nimm deine dummen Hände weg!",
+          "ATL770ER"
+        ],
+        [
+          25.8,
+          31.2,
+          "Ich komm ja, ich geb auf!",
+          "ATL770ER"
+        ],
+        [
+          31.2,
+          39.3,
+          "Ich ergebe mich!",
+          "ATL770ER"
+        ],
+        [
+          40.3,
+          43.5,
+          "Runter!",
+          "POLIZEI"
+        ],
+        [
+          43.5,
+          48.6,
+          "Ab in den Knast!",
+          "POLIZEI"
+        ],
+        [
+          48.6,
+          51.6,
+          "Ich kann nicht in den Knast!",
+          "ATL770ER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ATL770ER",
+  "credit": "Clip: ATL770ER (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
