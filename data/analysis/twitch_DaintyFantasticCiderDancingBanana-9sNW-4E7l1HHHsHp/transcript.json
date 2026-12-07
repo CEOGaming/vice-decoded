@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "do anything about it okay you gonna find me a good one"
+    },
+    {
+      "start": 6.9,
+      "end": 11.2,
+      "text": "let's get it baby"
+    },
+    {
+      "start": 11.2,
+      "end": 17.7,
+      "text": "are you all gonna sleep you're gonna sleep"
+    },
+    {
+      "start": 17.7,
+      "end": 20.6,
+      "text": "you're going to sleep"
+    },
+    {
+      "start": 22.2,
+      "end": 26.8,
+      "text": "uh yeah you're going to sleep"
+    }
+  ]
+}

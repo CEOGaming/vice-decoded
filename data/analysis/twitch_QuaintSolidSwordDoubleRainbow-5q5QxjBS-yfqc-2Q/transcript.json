@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "Also, du hast mich vor Jimmy Bloksenknisch blabieren."
+    },
+    {
+      "start": 8.3,
+      "end": 9.5,
+      "text": "Der hat's gehört."
+    },
+    {
+      "start": 10.2,
+      "end": 11.7,
+      "text": "Voll plagniert, Junge."
+    },
+    {
+      "start": 13.2,
+      "end": 15.7,
+      "text": "Mach die Hände hoch! Mach jetzt die Hände hoch!"
+    },
+    {
+      "start": 16.5,
+      "end": 17.3,
+      "text": "Der denkt sich..."
+    }
+  ]
+}

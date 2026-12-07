@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.7,
+      "text": "We're gonna let them shut the power sky!"
+    },
+    {
+      "start": 5.7,
+      "end": 22.5,
+      "text": "I think the same guy's really hope for grudge, huh?"
+    },
+    {
+      "start": 22.5,
+      "end": 25.5,
+      "text": "Seriously, live and let live, guys?"
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "Yeah."
+    },
+    {
+      "start": 26.5,
+      "end": 27.5,
+      "text": "No."
+    },
+    {
+      "start": 27.5,
+      "end": 28.5,
+      "text": "Heh, yeah."
+    }
+  ]
+}

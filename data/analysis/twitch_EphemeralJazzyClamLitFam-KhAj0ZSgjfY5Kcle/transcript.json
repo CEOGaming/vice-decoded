@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 20.4,
+      "text": "7-0-1, mira, si le quitas 7 rectas, 1-7, digo, si le rectas 7 a 1, no, no, si le rectas 1 a 7, te queda 6-7, no, no, si le rectas 1, o sea, si le rectas 7, no, si le rectas 1 a 7, te queda..."
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "¿Pero que es el Sportstack, eh?"
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "¿Qué es el Sportstack?"
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "67"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "67"
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "67"
+    }
+  ]
+}

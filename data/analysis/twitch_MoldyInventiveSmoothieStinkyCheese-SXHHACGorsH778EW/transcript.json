@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.4,
+      "end": 13.7,
+      "text": "I think I balanced it."
+    },
+    {
+      "start": 13.7,
+      "end": 18.2,
+      "text": "WHAT THE FUCK JUST HAPPENED?!"
+    },
+    {
+      "start": 18.2,
+      "end": 22.6,
+      "text": "I'm the gunner, just put it in the back of your car."
+    },
+    {
+      "start": 22.6,
+      "end": 25.1,
+      "text": "WHAT DID HAPPENED?"
+    },
+    {
+      "start": 25.1,
+      "end": 26.3,
+      "text": "WHAT THE FUCK JUST HAPPENED?!"
+    },
+    {
+      "start": 26.3,
+      "end": 28.8,
+      "text": "I don't know why I tried to clip it, but I can't cause I'm on the stream."
+    },
+    {
+      "start": 28.8,
+      "end": 30.0,
+      "text": "WHAT IN THE FUCK?!"
+    }
+  ]
+}

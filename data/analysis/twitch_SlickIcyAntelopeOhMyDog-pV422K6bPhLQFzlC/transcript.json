@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.6,
+      "text": "Okay, yeah, okay, okay, okay, okay"
+    },
+    {
+      "start": 8.4,
+      "end": 25.8,
+      "text": "Metal metal hook beyond life"
+    },
+    {
+      "start": 27.7,
+      "end": 30.7,
+      "text": "Jesus Christ, I can't even afford gum"
+    },
+    {
+      "start": 31.6,
+      "end": 40.9,
+      "text": "The thing I do for love man. Well, they're playing footloose anyway"
+    },
+    {
+      "start": 42.4,
+      "end": 44.4,
+      "text": "But I wasn't footloose but it sounded like it"
+    }
+  ]
+}

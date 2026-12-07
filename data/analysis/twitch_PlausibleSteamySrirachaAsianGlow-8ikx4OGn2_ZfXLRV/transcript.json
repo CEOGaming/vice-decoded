@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "What's for dinner? I don't know what's for dinner. You probably I don't know what's for dinner yet, but I'm looking forward to it"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "I'll tell you that"
+    },
+    {
+      "start": 6.9,
+      "end": 10.9,
+      "text": "Okay"
+    },
+    {
+      "start": 12.0,
+      "end": 19.0,
+      "text": "You know what this is how I'm feeling today, this is how I'm feeling"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "That's how I'm feeling"
+    },
+    {
+      "start": 22.4,
+      "end": 28.0,
+      "text": "Motherfucker that's that's how I'm feeling bro get the fuck off my car bro get off my car"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "We in the middle of a project right now"
+    }
+  ]
+}

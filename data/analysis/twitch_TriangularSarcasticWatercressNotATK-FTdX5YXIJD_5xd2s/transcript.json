@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Kann ich den Motor ausmachen?"
+    },
+    {
+      "start": 7.8,
+      "end": 12.6,
+      "text": "Kann er nicht mehr einsteigen. Toll. Ist der Heli auch einfach für den Arsch."
+    },
+    {
+      "start": 30.3,
+      "end": 31.8,
+      "text": "Bro!"
+    },
+    {
+      "start": 31.8,
+      "end": 33.3,
+      "text": "Schön, man!"
+    },
+    {
+      "start": 33.3,
+      "end": 35.3,
+      "text": "Hä? Bro!"
+    },
+    {
+      "start": 37.7,
+      "end": 39.7,
+      "text": "Trakilo, oder?"
+    },
+    {
+      "start": 40.4,
+      "end": 42.4,
+      "text": "Mach doch mal locker!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "It's just so crazy what you can learn from a little scrolling on top of that"
+    },
+    {
+      "start": 5.6,
+      "end": 13.0,
+      "text": "Interesting, can we just fucking speed this up? Can we go back to the game? I need to pay my rent"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "I need to pay my rent"
+    },
+    {
+      "start": 15.6,
+      "end": 19.3,
+      "text": "Hurry up. Give me the money. Give me the fucking money"
+    },
+    {
+      "start": 20.0,
+      "end": 25.9,
+      "text": "Give me the fucking money. I think that's called stalking, Andy. Yes, man. This is inappropriate"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "This is inappropriate"
+    }
+  ]
+}

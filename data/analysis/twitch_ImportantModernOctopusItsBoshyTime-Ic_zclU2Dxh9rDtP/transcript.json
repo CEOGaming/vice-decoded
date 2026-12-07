@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 9.3,
+      "text": "You can't clone the key. Oh shoot. Oh my god"
+    },
+    {
+      "start": 11.8,
+      "end": 14.1,
+      "text": "Jason what the fuck you moron? Oh"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "My god get your damn bag"
+    },
+    {
+      "start": 18.0,
+      "end": 22.0,
+      "text": "God damn it Jason Jason keeps on fucking me over"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Oh my god"
+    }
+  ]
+}
