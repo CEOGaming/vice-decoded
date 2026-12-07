@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.0,
+      "text": "Ach, ich umglück dich, ey, es ist nicht mehr weit, ey."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Nein!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.2,
+      "text": "Ah, Scheiße!"
+    },
+    {
+      "start": 6.2,
+      "end": 13.2,
+      "text": "Habt abgezählt!"
+    },
+    {
+      "start": 13.2,
+      "end": 14.8,
+      "text": "Hahaha!"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Er hat gezählt, ey!"
+    },
+    {
+      "start": 16.8,
+      "end": 18.4,
+      "text": "Was ist das denn, ey?"
+    },
+    {
+      "start": 18.4,
+      "end": 19.4,
+      "text": "Boah!"
+    }
+  ]
+}

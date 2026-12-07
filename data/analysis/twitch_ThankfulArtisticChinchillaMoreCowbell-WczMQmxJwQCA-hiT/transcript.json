@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Pistische Penner, Alter!"
+    },
+    {
+      "start": 3.0,
+      "end": 6.3,
+      "text": "Wah, Alter!"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Nix ist da, weißt du, nichts ist da!"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Und der Penner nimmt die Scheiße!"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Was eine Arschkarte!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "Miren, miren como le cuelga, ¿eh?"
+    },
+    {
+      "start": 13.2,
+      "end": 15.5,
+      "text": "¡Lazato está ahí! ¡Estamos buscando la chat!"
+    },
+    {
+      "start": 15.6,
+      "end": 18.0,
+      "text": "Me cago en la puta, qué barbaridad."
+    },
+    {
+      "start": 18.8,
+      "end": 20.5,
+      "text": "¡Qué barbaridad!"
+    },
+    {
+      "start": 22.1,
+      "end": 24.2,
+      "text": "¡Qué barbaridad tú!"
+    },
+    {
+      "start": 25.5,
+      "end": 28.5,
+      "text": "Hostia puta, hermano, vayan a conda."
+    }
+  ]
+}
