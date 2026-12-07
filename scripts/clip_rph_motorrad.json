@@ -19,12 +19,12 @@
   "beats": [
     {
       "original": true,
-      "start": 5.0,
+      "start": 8.0,
       "end": 30.0,
       "focus": 0.5,
       "subs": [
         [
-          5.3,
+          8.0,
           12,
           "Es ist im Gebüsch.",
           "RPH_LIVE76"
