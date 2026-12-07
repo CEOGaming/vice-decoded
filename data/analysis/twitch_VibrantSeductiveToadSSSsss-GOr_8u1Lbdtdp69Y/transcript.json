@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 10.9,
+      "text": "Oh, I cannot exit."
+    },
+    {
+      "start": 10.9,
+      "end": 18.4,
+      "text": "Excuse you."
+    },
+    {
+      "start": 18.4,
+      "end": 19.4,
+      "text": "I'm in town."
+    },
+    {
+      "start": 19.4,
+      "end": 29.8,
+      "text": "Let's go."
+    }
+  ]
+}

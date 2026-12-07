@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "And it's, it's a radio, that's a radio!"
+    },
+    {
+      "start": 8.5,
+      "end": 9.5,
+      "text": "Oh yes!"
+    },
+    {
+      "start": 11.6,
+      "end": 13.1,
+      "text": "Ooh!"
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "Ooh yes!"
+    },
+    {
+      "start": 16.9,
+      "end": 17.6,
+      "text": "Ooh!"
+    }
+  ]
+}

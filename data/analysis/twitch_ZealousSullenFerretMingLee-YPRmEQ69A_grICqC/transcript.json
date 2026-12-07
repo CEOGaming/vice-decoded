@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.1,
+      "end": 24.7,
+      "text": "Fucking crazy!"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "What is she even doing in there? She's just standing?"
+    },
+    {
+      "start": 31.8,
+      "end": 34.3,
+      "text": "She's being creepy! Why is she just standing there?"
+    },
+    {
+      "start": 35.6,
+      "end": 37.3,
+      "text": "A girl can't stand?"
+    },
+    {
+      "start": 37.3,
+      "end": 40.0,
+      "text": "No, literally, why is she just standing in the bathroom?"
+    },
+    {
+      "start": 44.8,
+      "end": 53.0,
+      "text": "Is that a thing? No, I can't. Fuck."
+    }
+  ]
+}

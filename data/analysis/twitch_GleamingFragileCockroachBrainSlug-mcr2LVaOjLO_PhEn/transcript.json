@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 8.8,
+      "text": "Well, keep looking, but the trail is turning cold."
+    },
+    {
+      "start": 8.8,
+      "end": 9.9,
+      "text": "Bye, suckers."
+    },
+    {
+      "start": 9.9,
+      "end": 13.1,
+      "text": "Bye."
+    },
+    {
+      "start": 13.1,
+      "end": 18.9,
+      "text": "Bye, suckers."
+    },
+    {
+      "start": 18.9,
+      "end": 20.7,
+      "text": "Oh, oh, oh, oh, oh."
+    },
+    {
+      "start": 20.7,
+      "end": 24.0,
+      "text": "Oh, my god."
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Shock, shock, shock."
+    },
+    {
+      "start": 26.0,
+      "end": 26.7,
+      "text": "Get out."
+    },
+    {
+      "start": 26.7,
+      "end": 28.3,
+      "text": "Get out."
+    }
+  ]
+}

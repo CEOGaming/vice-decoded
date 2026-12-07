@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.2,
+      "text": "Jason send them down. Sorry Raul. I was just having some fun. Oh"
+    },
+    {
+      "start": 13.7,
+      "end": 24.8,
+      "text": "What? Sorry guys, I'm Brigadier. Oh"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Shit well, you know"
+    }
+  ]
+}

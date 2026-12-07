@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.6,
+      "text": "I actually look tall from this angle. I am not actually tall."
+    },
+    {
+      "start": 5.4,
+      "end": 9.6,
+      "text": "Like, I look like I look strong and tall. Hell yeah."
+    },
+    {
+      "start": 11.5,
+      "end": 15.6,
+      "text": "You want to somebody else? Yes, somebody will show it to me too."
+    },
+    {
+      "start": 16.6,
+      "end": 20.4,
+      "text": "Mm-hmm. I look tall."
+    },
+    {
+      "start": 24.2,
+      "end": 29.6,
+      "text": "Well, what length are you? Eight inches. Oh wait, you're asking me about my height."
+    }
+  ]
+}

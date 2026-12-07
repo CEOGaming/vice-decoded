@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 7.5,
+      "text": "Oh, but that was clearly an accident!"
+    },
+    {
+      "start": 7.5,
+      "end": 12.2,
+      "text": "Start the mission quick before the cops come."
+    },
+    {
+      "start": 12.2,
+      "end": 13.7,
+      "text": "Everyone out of my way."
+    }
+  ]
+}

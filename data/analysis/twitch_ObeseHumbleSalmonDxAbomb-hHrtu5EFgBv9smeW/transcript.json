@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 6.9,
+      "text": "Dobra, spróbujmy ten samoloczyk."
+    },
+    {
+      "start": 6.9,
+      "end": 17.6,
+      "text": "Tego nie chciałem, w sumie."
+    },
+    {
+      "start": 17.6,
+      "end": 22.5,
+      "text": "Znaczy, nie spodziewałem się, może tak."
+    },
+    {
+      "start": 22.5,
+      "end": 26.5,
+      "text": "Tak podmięgnie pierdyknie, nie wiem."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 10.2,
+      "text": "Je connais pas moi, je sais pas c'est quoi l'initiation, j'ai rien du... NON J'LÉFONDTU !"
+    },
+    {
+      "start": 10.2,
+      "end": 14.2,
+      "text": "ZAAAAH ILLA ! J'VOULAIS LA RÉPARER J'LÉFONDTU !"
+    },
+    {
+      "start": 14.2,
+      "end": 24.0,
+      "text": "NON ARRÊTE ! NOOOOOON !"
+    },
+    {
+      "start": 24.0,
+      "end": 29.0,
+      "text": "Putain j'ai trop le seum ! ZAAAAH !"
+    },
+    {
+      "start": 29.0,
+      "end": 35.0,
+      "text": "Les gars je voulais la réparer, j'ai même pas..."
+    },
+    {
+      "start": 35.0,
+      "end": 41.0,
+      "text": "Putain et vas-y frère, je vais tout mélanger ! Vas-y frère !"
+    },
+    {
+      "start": 41.0,
+      "end": 45.0,
+      "text": "En plus je l'ai vendu pour 20 000 balles ouaiiich !"
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "text": "Vas-y !"
+    }
+  ]
+}

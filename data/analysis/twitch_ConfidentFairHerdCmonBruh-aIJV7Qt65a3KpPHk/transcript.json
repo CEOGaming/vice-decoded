@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Jetzt haben wir eine gerade Strecke."
+    },
+    {
+      "start": 2.2,
+      "end": 7.1,
+      "text": "Volles Risiko! Ja!"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Ja, Bande mitnehmen. Falsch Richtung."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Tod, Knochen gebrochen, alles tot."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 5.2,
+      "text": "Everyone in my life is completely threatened by you, looking at you, by the way."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Oh thank goodness!"
+    },
+    {
+      "start": 9.2,
+      "end": 23.8,
+      "text": "Oh my god, thank you, thank you, thank you, thank you, thank you, thank you."
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "Sorry bro, if you can't increase your numbers."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.1,
+      "end": 42.7,
+      "text": "C'est pas gigaminiable quand même. C'est mieux. C'est bon, c'est bon."
+    },
+    {
+      "start": 46.0,
+      "end": 49.0,
+      "text": "Des histoires, merci Madien et merci Mephys pour les follow."
+    },
+    {
+      "start": 49.0,
+      "end": 53.9,
+      "text": "Une chance, mais aucune chance ! Le cut !"
+    },
+    {
+      "start": 53.9,
+      "end": 59.4,
+      "text": "Ok, ok, c'est bon. Il commence de plus."
+    }
+  ]
+}

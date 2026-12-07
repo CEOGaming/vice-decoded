@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Damn, I guess we can't. Okay, I guess we don't need this."
+    },
+    {
+      "start": 8.3,
+      "end": 11.3,
+      "text": "Oh, jeez! I am- I apologize for that, man!"
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "It's not even where I can do that!"
+    },
+    {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "I don't wanna-"
+    }
+  ]
+}

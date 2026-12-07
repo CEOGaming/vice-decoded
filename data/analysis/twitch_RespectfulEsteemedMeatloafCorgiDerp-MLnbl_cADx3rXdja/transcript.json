@@ -3,23 +3,33 @@
   "segments": [
     {
       "start": 5.0,
+      "end": 6.0,
+      "text": "Hey!"
+    },
+    {
+      "start": 6.0,
       "end": 7.0,
-      "text": "Hey, der F..."
+      "text": "Ja!"
     },
     {
       "start": 7.0,
+      "end": 8.0,
+      "text": "Ja!"
+    },
+    {
+      "start": 8.0,
       "end": 9.0,
-      "text": "Jaaaaaaa!"
+      "text": "Ja!"
     },
     {
       "start": 9.0,
       "end": 11.5,
-      "text": "Jaaa!"
+      "text": "Meine Fresse!"
     },
     {
       "start": 11.5,
       "end": 17.4,
-      "text": "Meine Fresse! Alles muss die Frau selber machen!"
+      "text": "Alles muss die Frau selber machen!"
     },
     {
       "start": 17.4,
@@ -27,19 +37,24 @@
       "text": "Mein Gott!"
     },
     {
-      "start": 20.4,
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Okay, okay, hallo!"
+    },
+    {
+      "start": 21.4,
       "end": 22.4,
-      "text": "Okay, okay, hallo. Okay."
+      "text": "Okay!"
     },
     {
       "start": 22.4,
-      "end": 27.3,
-      "text": "Reden, pommes!"
+      "end": 26.3,
+      "text": "Reden Poms!"
     },
     {
-      "start": 27.3,
-      "end": 29.3,
-      "text": "Reden, pommes!"
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Reden Poms!"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Oye, ¡qué lento vas, amigo! Ya conduzco yo."
+    },
+    {
+      "start": 5.2,
+      "end": 15.3,
+      "text": "Ahoros."
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "No, no, he aprendido a conducir, amigos."
+    },
+    {
+      "start": 18.0,
+      "end": 20.2,
+      "text": "Aunque este coche corre mucho, ¿eh? Cuidado."
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "Ahí estaba pasando algo, pero paso."
+    }
+  ]
+}

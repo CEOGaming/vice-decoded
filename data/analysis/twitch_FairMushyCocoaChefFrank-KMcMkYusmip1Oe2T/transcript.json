@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "What the hell?"
+    },
+    {
+      "start": 5.3,
+      "end": 19.9,
+      "text": "It's in the bush."
+    },
+    {
+      "start": 19.9,
+      "end": 26.4,
+      "text": "Bad, bad, bad."
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "What the hell?"
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "He's trying to stab me."
+    }
+  ]
+}

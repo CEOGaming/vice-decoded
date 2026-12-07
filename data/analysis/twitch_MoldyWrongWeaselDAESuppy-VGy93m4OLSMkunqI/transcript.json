@@ -1,0 +1,25 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 42.3,
+      "text": "Vieni vieni vieni andiamo via, macchina di merda, vae, bomba, easy, beh la squadra,"
+    },
+    {
+      "start": 42.3,
+      "end": 49.0,
+      "text": "qua abbiamo fatto la magata eh, qua abbiamo fatto la magata, allora arma leggendaria, arma"
+    },
+    {
+      "start": 49.0,
+      "end": 57.1,
+      "text": "leggendaria, mitraietta leggendaria e macchina super da pappone, questa qua che è orribile"
+    },
+    {
+      "start": 57.1,
+      "end": 58.8,
+      "text": "però se vi piace la trovate qui."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "¿Qué es esto, loco?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "¿No puedo sentar aquí? Me lo da mierda."
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "¡Ah! ¿Y eso que viene ahora, idiota?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Pero tú eres tonto, ¿qué te pasa?"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "¡Poño!"
+    },
+    {
+      "start": 25.1,
+      "end": 26.1,
+      "text": "¡Allazo!"
+    }
+  ]
+}

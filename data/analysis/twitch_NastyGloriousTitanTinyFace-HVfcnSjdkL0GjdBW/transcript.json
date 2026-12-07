@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.4,
+      "end": 11.1,
+      "text": "I'm sorry!"
+    },
+    {
+      "start": 11.1,
+      "end": 12.3,
+      "text": "Ah, fuck."
+    },
+    {
+      "start": 12.3,
+      "end": 13.4,
+      "text": "Sorry!"
+    },
+    {
+      "start": 13.4,
+      "end": 36.5,
+      "text": "Do that!"
+    },
+    {
+      "start": 36.5,
+      "end": 39.0,
+      "text": "Look what you've done."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "Alright sir, get out of the car."
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "No, sir!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "That's my fucking car!"
+    },
+    {
+      "start": 8.5,
+      "end": 13.4,
+      "text": "Get my car!"
+    },
+    {
+      "start": 13.4,
+      "end": 19.0,
+      "text": "That's my car, you piece of shit!"
+    }
+  ]
+}

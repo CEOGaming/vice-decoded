@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 3.0,
+      "end": 11.5,
+      "text": "Shut him up."
+    },
+    {
+      "start": 11.5,
+      "end": 16.7,
+      "text": "Dude, okay, I'm so f-"
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "What is she doing?"
+    },
+    {
+      "start": 18.7,
+      "end": 19.7,
+      "text": "Ha ha ha."
+    }
+  ]
+}

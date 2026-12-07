@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 6.2,
+      "text": "Some races are just capped. My MRS is like a 900 plus. I'd dust these cars in the MRS"
+    },
+    {
+      "start": 6.2,
+      "end": 10.1,
+      "text": "But that's why you can only use a certain rating of a car"
+    },
+    {
+      "start": 10.8,
+      "end": 16.9,
+      "text": "What the fuck is this guy doing?"
+    },
+    {
+      "start": 17.3,
+      "end": 23.4,
+      "text": "He's using nitrous"
+    },
+    {
+      "start": 23.5,
+      "end": 33.1,
+      "text": "Sorry, buddy. This race is fun"
+    },
+    {
+      "start": 35.5,
+      "end": 49.6,
+      "text": "Fucking up some of these cars along the way is pretty fun, too. I am just fucking up every car that comes in my path"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.4,
+      "text": "Oh fuck, I'm so sorry! Are you okay?"
+    },
+    {
+      "start": 3.4,
+      "end": 5.9,
+      "text": "Oh fuck, I just knocked her out!"
+    }
+  ]
+}

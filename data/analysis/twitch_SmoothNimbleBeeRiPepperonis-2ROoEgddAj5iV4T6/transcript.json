@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.9,
+      "text": "O, nie przez nagrodki, nie przez nagrodki!"
+    },
+    {
+      "start": 6.9,
+      "end": 20.5,
+      "text": "Sara Mikoy, cień mi się."
+    },
+    {
+      "start": 20.5,
+      "end": 23.5,
+      "text": "Skoro, że nie odblokowałeś się poruszną aktywność jako aktor..."
+    },
+    {
+      "start": 23.5,
+      "end": 27.5,
+      "text": "No, ja ci dam po prostu aktywność jako aktor."
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "O, lebuje bało."
+    }
+  ]
+}

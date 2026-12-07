@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 4.0,
+      "text": "We did the hurricane mission a long time ago. I haven't seen a hurricane since"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "You know, it lasts about a minute"
+    },
+    {
+      "start": 10.9,
+      "end": 17.6,
+      "text": "Can't see anything. Whoa, that whoa"
+    },
+    {
+      "start": 20.0,
+      "end": 30.1,
+      "text": "That was scary"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "middle one with the other one looks better."
+    },
+    {
+      "start": 3.6,
+      "end": 4.4,
+      "text": "Yes!"
+    },
+    {
+      "start": 5.6,
+      "end": 6.9,
+      "text": "Hi boys."
+    },
+    {
+      "start": 6.9,
+      "end": 16.5,
+      "text": "He he he."
+    },
+    {
+      "start": 16.5,
+      "end": 17.6,
+      "text": "He he he he."
+    },
+    {
+      "start": 20.1,
+      "end": 37.2,
+      "text": "Open buried shoe."
+    },
+    {
+      "start": 37.2,
+      "end": 38.6,
+      "text": "Bro you missed me."
+    }
+  ]
+}

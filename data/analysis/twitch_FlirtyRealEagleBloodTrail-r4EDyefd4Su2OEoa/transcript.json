@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 2.5,
+      "text": "I just really-"
+    },
+    {
+      "start": 2.5,
+      "end": 8.3,
+      "text": "WOAH WOAH WOAH WOAH WOAH WOAH"
+    },
+    {
+      "start": 8.3,
+      "end": 10.8,
+      "text": "I ain't rode this car in a minute, my bad"
+    },
+    {
+      "start": 10.8,
+      "end": 12.3,
+      "text": "My bad, I'm sorry"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "I'm sorry, I already tried to sell it"
+    },
+    {
+      "start": 14.3,
+      "end": 29.7,
+      "text": "Holy shit, this bitch so fast"
+    }
+  ]
+}

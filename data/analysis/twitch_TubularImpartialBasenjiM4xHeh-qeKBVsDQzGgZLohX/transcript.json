@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.0,
+      "text": "Wenn uns das mal nicht umbringt."
+    },
+    {
+      "start": 6.0,
+      "end": 17.9,
+      "text": "Ähm, ja."
+    },
+    {
+      "start": 17.9,
+      "end": 20.9,
+      "text": "Wer hätte gedacht, dass das schief geht?"
+    },
+    {
+      "start": 20.9,
+      "end": 21.9,
+      "text": "Ja, genau, ich."
+    }
+  ]
+}

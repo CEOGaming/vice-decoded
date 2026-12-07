@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "Well, that's too bad because I told Brian he's not getting the rent until he fixes my sink"
+    },
+    {
+      "start": 5.5,
+      "end": 7.7,
+      "text": "So you'll have to come in and take care of that first"
+    },
+    {
+      "start": 9.3,
+      "end": 13.5,
+      "text": "Oh, it's a sink this time, huh? It's not my fault. He gets the worst appliances ever"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Technically a sink is a fixed"
+    },
+    {
+      "start": 17.3,
+      "end": 29.3,
+      "text": "Don't make this weird. Come on. I can't I can't oh my god. I can't"
+    }
+  ]
+}

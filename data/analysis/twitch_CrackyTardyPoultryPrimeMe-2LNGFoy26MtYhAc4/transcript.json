@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "Digger sieht aus, als wenn er am Pisten ist, ne?"
+    },
+    {
+      "start": 5.5,
+      "end": 8.5,
+      "text": "Der Sport sieht aus, als wenn er da gerade am Abstrahlern ist, Digger."
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "Alter, hat der Tor..."
+    },
+    {
+      "start": 12.5,
+      "end": 17.5,
+      "text": "Alter, der haut da ja so die Portion auf die Tauben rauf, ist ja widerlich, Digger."
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "text": "Jason, was soll das?"
+    }
+  ]
+}

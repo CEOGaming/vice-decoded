@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 12.5,
+      "text": "Ło, co się stało z tą grą?"
+    },
+    {
+      "start": 12.5,
+      "end": 16.3,
+      "text": "Zbugowała się, patrz!"
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "text": "Kolejka w kolejkę się zespałnowała."
+    },
+    {
+      "start": 22.1,
+      "end": 26.5,
+      "text": "Co ty gadasz?"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Patrz, patrz, a ludzie w środku są..."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 2.6,
+      "text": "I need the marksman."
+    },
+    {
+      "start": 2.6,
+      "end": 3.6,
+      "text": "Oh, good, but we're good."
+    },
+    {
+      "start": 3.6,
+      "end": 4.6,
+      "text": "We fine."
+    },
+    {
+      "start": 4.6,
+      "end": 6.1,
+      "text": "I need the marksman."
+    },
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "Go!"
+    },
+    {
+      "start": 7.1,
+      "end": 8.1,
+      "text": "You can't eat with the cops on?"
+    },
+    {
+      "start": 8.1,
+      "end": 11.1,
+      "text": "UNC, hold on a second pause the game, please."
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "Good one."
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Who just said that?"
+    }
+  ]
+}
