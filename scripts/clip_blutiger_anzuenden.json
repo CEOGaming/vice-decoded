@@ -1,0 +1,70 @@
+{
+  "id": "clip_blutiger_anzuenden",
+  "source": "https://www.twitch.tv/blutigeranfaenga/clip/OilyFlirtyWalrusRitzMitz-VHxccGKMtoVBCdul",
+  "layout": "fill",
+  "hook": "WELCH EINE ÜBERRASCHUNG",
+  "hook_full": true,
+  "title": "BlutigerAnfaenga zündet in GTA 6 einen Generator an #shorts",
+  "description": "BlutigerAnfaenga will in GTA 6 nur kurz testen, ob man den Generator anzünden kann. Man kann. Original-Clip: BlutigerAnfaenga – https://www.twitch.tv/blutigeranfaenga/clip/OilyFlirtyWalrusRitzMitz-VHxccGKMtoVBCdul\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #blutigeranfaenga #explosion #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "blutigeranfaenga",
+    "explosion",
+    "fail"
+  ],
+  "tiktok": "Welch eine Überraschung 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Welch eine Überraschung 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2.1,
+          "Oder passiert damit nichts?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          2.1,
+          13.7,
+          "Ach, anzünden? Können wir den?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          13.7,
+          17.2,
+          "Oh.",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          17.2,
+          19.2,
+          "Oh, Scheiße.",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          23.2,
+          25.2,
+          "Du musst mir doch nicht immer so dicht folgen!",
+          "BLUTIGERANFAENGA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BlutigerAnfaenga",
+  "credit": "Clip: BlutigerAnfaenga (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

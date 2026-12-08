@@ -1,0 +1,64 @@
+{
+  "id": "clip_vinesauce_geisterlaster",
+  "source": "https://www.twitch.tv/vinesauce/clip/OilyPiliableSparrowDancingBaby-mTqXEk66CQ-Xzzss",
+  "layout": "fill",
+  "hook": "GEISTER-LKW?!",
+  "hook_full": true,
+  "title": "Vinesauce sieht in GTA 6 einen Lkw verschwinden #shorts",
+  "description": "Bei Vinesauce verschwindet in GTA 6 plötzlich ein ganzer Lkw. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/OilyPiliableSparrowDancingBaby-mTqXEk66CQ-Xzzss\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #lkw #glitch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "lkw",
+    "glitch"
+  ],
+  "tiktok": "Geister-Lkw 👻 #gta6 #gtavi #fyp",
+  "instagram": "Geister-Lkw 👻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Hier ist nicht genug Verkehr.",
+          "VINESAUCE"
+        ],
+        [
+          6,
+          12,
+          "Nicht genug, um die Stadt realistisch darzustellen.",
+          "VINESAUCE"
+        ],
+        [
+          22,
+          26,
+          "Ich crashe wahrscheinlich vorher.",
+          "VINESAUCE"
+        ],
+        [
+          26,
+          30,
+          "Geister-Lkw? Kann das jemand clippen?",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

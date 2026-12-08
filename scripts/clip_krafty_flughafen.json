@@ -1,0 +1,76 @@
+{
+  "id": "clip_krafty_flughafen",
+  "source": "https://www.twitch.tv/realkraftyy/clip/ThirstyTangentialHamsterStrawBeary-dmsuzzaj2dEsluQj",
+  "layout": "fill",
+  "hook": "EIN ANDERES FLUGZEUG HAT MICH GETROFFEN",
+  "hook_full": true,
+  "title": "RealKraftyy wird in GTA 6 auf der Landebahn von einem Flugzeug erwischt #shorts",
+  "description": "RealKraftyy fährt in GTA 6 auf die Landebahn. Ein Flugzeug landet. Auf ihm. Original-Clip: RealKraftyy – https://www.twitch.tv/realkraftyy/clip/ThirstyTangentialHamsterStrawBeary-dmsuzzaj2dEsluQj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #realkraftyy #flugzeug #flughafen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "realkraftyy",
+    "flugzeug",
+    "flughafen"
+  ],
+  "tiktok": "Landebahn-Chaos ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Landebahn-Chaos ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 52.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.2,
+          12.8,
+          "Achtung an alle Piloten, ein Fahrzeug ist auf der Landebahn.",
+          "TOWER"
+        ],
+        [
+          12.8,
+          23.2,
+          "An alle Einheiten: Eindringling am Flughafen.",
+          "POLIZEIFUNK"
+        ],
+        [
+          23.2,
+          25.2,
+          "WOAH! SCHEISSE!",
+          "REALKRAFTYY"
+        ],
+        [
+          30.2,
+          32.2,
+          "IST DAS DEIN ERNST?!",
+          "REALKRAFTYY"
+        ],
+        [
+          38.7,
+          41.2,
+          "AUF KEINEN FALL, ALTER!",
+          "REALKRAFTYY"
+        ],
+        [
+          49.9,
+          52.6,
+          "Ein anderes Flugzeug hat mich getroffen!",
+          "REALKRAFTYY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "RealKraftyy",
+  "credit": "Clip: RealKraftyy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

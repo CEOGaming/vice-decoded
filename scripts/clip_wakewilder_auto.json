@@ -1,0 +1,58 @@
+{
+  "id": "clip_wakewilder_auto",
+  "source": "https://www.twitch.tv/wakewilder/clip/ObliviousSpunkyPizzaPoooound-__Z0Whkxho4qbVs6",
+  "layout": "fill",
+  "hook": "ICH WILL DICH NICHT TÖTEN",
+  "hook_full": true,
+  "title": "wakewilder fährt in GTA 6 ein viel zu schnelles Auto #shorts",
+  "description": "wakewilder will in GTA 6 niemanden umfahren. Das Auto hat andere Pläne. Original-Clip: wakewilder – https://www.twitch.tv/wakewilder/clip/ObliviousSpunkyPizzaPoooound-__Z0Whkxho4qbVs6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wakewilder #auto #speed",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wakewilder",
+    "auto",
+    "speed"
+  ],
+  "tiktok": "Viel zu schnell 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Viel zu schnell 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6.7,
+          "Mein Gott, das Ding ist irre!",
+          "WAKEWILDER"
+        ],
+        [
+          13,
+          17.6,
+          "Ich will dich nicht umbringen! Oh nein, sorry!",
+          "WAKEWILDER"
+        ],
+        [
+          19.3,
+          21.3,
+          "Ich dachte, ich fahr verantwortungsvoll.",
+          "WAKEWILDER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "wakewilder",
+  "credit": "Clip: wakewilder (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

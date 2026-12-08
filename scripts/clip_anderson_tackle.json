@@ -1,0 +1,52 @@
+{
+  "id": "clip_anderson_tackle",
+  "source": "https://www.twitch.tv/andersonjph/clip/PrettyTardyDaikonFunRun-Rn6XmdWo494boOov",
+  "layout": "fill",
+  "hook": "WAS WILLST DU MACHEN?",
+  "hook_full": true,
+  "title": "andersonjph legt sich in GTA 6 mit Passanten an #shorts",
+  "description": "andersonjph sucht in GTA 6 sein Auto und landet in einer Rangelei. Original-Clip: andersonjph – https://www.twitch.tv/andersonjph/clip/PrettyTardyDaikonFunRun-Rn6XmdWo494boOov\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #andersonjph #npc #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "andersonjph",
+    "npc",
+    "chaos"
+  ],
+  "tiktok": "Wo ist mein Auto? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist mein Auto? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Was willst du denn wirklich machen?",
+          "ANDERSONJPH"
+        ],
+        [
+          5,
+          9.9,
+          "Okay. Ist das unser Auto? Ich weiß es nicht mehr.",
+          "ANDERSONJPH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "andersonjph",
+  "credit": "Clip: andersonjph (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

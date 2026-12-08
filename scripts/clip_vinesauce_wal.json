@@ -1,0 +1,52 @@
+{
+  "id": "clip_vinesauce_wal",
+  "source": "https://www.twitch.tv/vinesauce/clip/JazzyTangentialWormFUNgineer-R9A7_gnr-wBWTUBn",
+  "layout": "fill",
+  "hook": "DER WAL STINKT",
+  "hook_full": true,
+  "title": "Vinesauce findet in GTA 6 einen gestrandeten Wal #shorts",
+  "description": "Vinesauce untersucht in GTA 6 einen gestrandeten Wal. Mit Folgen. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/JazzyTangentialWormFUNgineer-R9A7_gnr-wBWTUBn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #wal #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "wal",
+    "tiere"
+  ],
+  "tiktok": "Der Wal 🐋 #gta6 #gtavi #fyp",
+  "instagram": "Der Wal 🐋\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Das war das Schlimmste, was je jemand gerochen hat.",
+          "VINESAUCE"
+        ],
+        [
+          10,
+          21,
+          "Du hast nicht gescherzt, da ist Koks im Wal!",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

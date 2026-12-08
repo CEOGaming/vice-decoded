@@ -1,0 +1,52 @@
+{
+  "id": "clip_rubius_kaputt",
+  "source": "https://www.twitch.tv/rubius/clip/ToughImportantSlothVoHiYo-8vvCXRyLFHW0cCD9",
+  "layout": "fill",
+  "hook": "WIR HABEN DAS SPIEL KAPUTT GEMACHT",
+  "hook_full": true,
+  "title": "Rubius bringt GTA 6 zum Absturz #shorts",
+  "description": "Rubius wirft in GTA 6 einen Basketball vom Dach. Das Spiel stürzt ab. Original-Clip: Rubius – https://www.twitch.tv/rubius/clip/ToughImportantSlothVoHiYo-8vvCXRyLFHW0cCD9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rubius #absturz #bug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rubius",
+    "absturz",
+    "bug"
+  ],
+  "tiktok": "Spiel kaputt 💥 #gta6 #gtavi #fyp",
+  "instagram": "Spiel kaputt 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.4,
+          12,
+          "Wow, wir haben das Spiel kaputt gemacht!",
+          "RUBIUS"
+        ],
+        [
+          12,
+          20.3,
+          "Das war's, das war's, es ist so weit.",
+          "RUBIUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Rubius",
+  "credit": "Clip: Rubius (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

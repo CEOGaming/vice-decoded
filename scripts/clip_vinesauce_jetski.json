@@ -1,0 +1,76 @@
+{
+  "id": "clip_vinesauce_jetski",
+  "source": "https://www.twitch.tv/vinesauce/clip/RelentlessBigStingrayHumbleLife-DC-1gf67ApKsgbN2",
+  "layout": "fill",
+  "hook": "WAS IST HIER PASSIERT?",
+  "hook_full": true,
+  "title": "Vinesauce fliegt in GTA 6 mit dem Jetski in den Sumpf #shorts",
+  "description": "Vinesauce findet in GTA 6 einen Jetski. Kurz danach hängt er im Baum. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/RelentlessBigStingrayHumbleLife-DC-1gf67ApKsgbN2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #jetski #alligator",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "jetski",
+    "alligator"
+  ],
+  "tiktok": "Jetski im Sumpf 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Jetski im Sumpf 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          7,
+          "Oh, ein Jetski!",
+          "VINESAUCE"
+        ],
+        [
+          9.6,
+          11.6,
+          "Was zum Teufel ist hier passiert?",
+          "VINESAUCE"
+        ],
+        [
+          27.7,
+          33,
+          "Wow.",
+          "VINESAUCE"
+        ],
+        [
+          34.9,
+          36.9,
+          "Pass auf die Alligatoren auf!",
+          "VINESAUCE"
+        ],
+        [
+          41,
+          45.1,
+          "Nichts, es ist einfach wunderschön.",
+          "VINESAUCE"
+        ],
+        [
+          46.7,
+          48.7,
+          "Klar doch.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

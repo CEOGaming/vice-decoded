@@ -1,0 +1,70 @@
+{
+  "id": "clip_middleditch_lucia",
+  "source": "https://www.twitch.tv/middleditch/clip/ExquisiteCreativeOrangePMSTwin-TdOml4ehE7bdGD3x",
+  "layout": "fill",
+  "hook": "LUCIA!!!",
+  "hook_full": true,
+  "title": "Middleditch rammt in GTA 6 einen Heli auf Lucia #shorts",
+  "description": "Middleditch landet in GTA 6 den Heli. Lucia stand im Weg. Original-Clip: Middleditch – https://www.twitch.tv/middleditch/clip/ExquisiteCreativeOrangePMSTwin-TdOml4ehE7bdGD3x\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #middleditch #lucia #heli",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "middleditch",
+    "lucia",
+    "heli"
+  ],
+  "tiktok": "Lucia!!! 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Lucia!!! 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 32.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          7.8,
+          "Hey, alles gut?",
+          "MIDDLEDITCH"
+        ],
+        [
+          7.8,
+          13.6,
+          "Oh, oh!",
+          "MIDDLEDITCH"
+        ],
+        [
+          13.6,
+          25.3,
+          "Lucia! LUCIA!",
+          "MIDDLEDITCH"
+        ],
+        [
+          25.3,
+          31.2,
+          "Verdammt!",
+          "MIDDLEDITCH"
+        ],
+        [
+          31.2,
+          32.4,
+          "Gott!",
+          "MIDDLEDITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Middleditch",
+  "credit": "Clip: Middleditch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

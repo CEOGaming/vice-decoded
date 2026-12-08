@@ -1,0 +1,58 @@
+{
+  "id": "clip_kyr_kickflip",
+  "source": "https://www.twitch.tv/kyr_sp33dy/clip/HelplessTubularPistachioMau5--fwmfUTvpurLYUzv",
+  "layout": "fill",
+  "hook": "KICKFLIP ÜBER DEN COP",
+  "hook_full": true,
+  "title": "KYR_SP33DY springt in GTA 6 über ein Polizeiauto #shorts",
+  "description": "KYR_SP33DY ist sich in GTA 6 sicher, dass er die Landung schafft. Original-Clip: KYR_SP33DY – https://www.twitch.tv/kyr_sp33dy/clip/HelplessTubularPistachioMau5--fwmfUTvpurLYUzv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kyrsp33dy #stunt #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kyrsp33dy",
+    "stunt",
+    "polizei"
+  ],
+  "tiktok": "Kickflip über den Cop 🛹 #gta6 #gtavi #fyp",
+  "instagram": "Kickflip über den Cop 🛹\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 10.0,
+      "end": 35.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          14.2,
+          20,
+          "Sie sagt: Hände weg und fahr. Mach ich.",
+          "KYR_SP33DY"
+        ],
+        [
+          20,
+          25.9,
+          "Oh, das lande ich, ich seh's schon an der Flugbahn!",
+          "KYR_SP33DY"
+        ],
+        [
+          25.9,
+          30.9,
+          "Ich lande das, ich seh die Zukunft!",
+          "KYR_SP33DY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KYR_SP33DY",
+  "credit": "Clip: KYR_SP33DY (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

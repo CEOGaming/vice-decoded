@@ -1,0 +1,70 @@
+{
+  "id": "clip_waterlynn_alligator",
+  "source": "https://www.twitch.tv/waterlynn/clip/VainCrispyKaleSwiftRage-PdHyIPMO3mtQw2Uy",
+  "layout": "fill",
+  "hook": "ICH DACHTE, DER FRISST MICH",
+  "hook_full": true,
+  "title": "waterlynn begegnet in GTA 6 einem Alligator #shorts",
+  "description": "waterlynn muss in GTA 6 an einem Alligator vorbei. Mit Snack. Original-Clip: waterlynn – https://www.twitch.tv/waterlynn/clip/VainCrispyKaleSwiftRage-PdHyIPMO3mtQw2Uy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #waterlynn #alligator #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "waterlynn",
+    "alligator",
+    "tiere"
+  ],
+  "tiktok": "Alligator-Snack 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Alligator-Snack 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 38.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          14.6,
+          "Oh Scheiße. Warte, die laufen nur vorbei, oder?",
+          "WATERLYNN"
+        ],
+        [
+          14.6,
+          18.6,
+          "Warum ist da der Alligator? Was passiert?",
+          "WATERLYNN"
+        ],
+        [
+          18.6,
+          30,
+          "Ich vergess es vielleicht, hier ist ein kleiner Snack.",
+          "NPC"
+        ],
+        [
+          30,
+          32,
+          "Danke. Iss was.",
+          "NPC"
+        ],
+        [
+          34,
+          38.5,
+          "Ich dachte, der Alligator frisst mich!",
+          "WATERLYNN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "waterlynn",
+  "credit": "Clip: waterlynn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_kyr_roller",
+  "source": "https://www.twitch.tv/kyr_sp33dy/clip/GlutenFreeTubularPterodactylPrimeMe-ZUkBhg13g_8B-Xj_",
+  "layout": "fill",
+  "hook": "JASON, FAHR RICHTIG!",
+  "hook_full": true,
+  "title": "KYR_SP33DY fährt in GTA 6 zum ersten Mal Roller #shorts",
+  "description": "KYR_SP33DY fährt in GTA 6 zum ersten Mal E-Roller. Jason enttäuscht. Original-Clip: KYR_SP33DY – https://www.twitch.tv/kyr_sp33dy/clip/GlutenFreeTubularPterodactylPrimeMe-ZUkBhg13g_8B-Xj_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kyrsp33dy #roller #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kyrsp33dy",
+    "roller",
+    "lustig"
+  ],
+  "tiktok": "Erste Rollerfahrt 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Erste Rollerfahrt 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 41.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.5,
+          4.5,
+          "Gut, ich dachte schon, ich werd dafür verdächtigt.",
+          "KYR_SP33DY"
+        ],
+        [
+          11.5,
+          20,
+          "Jason, du enttäuschst mich! Ich mach das nicht absichtlich!",
+          "KYR_SP33DY"
+        ],
+        [
+          20.2,
+          24.7,
+          "Fahr bitte richtig! Die Leute schauen, Jason!",
+          "KYR_SP33DY"
+        ],
+        [
+          35,
+          37,
+          "Schaut nochmal hin, das war nicht meine Schuld!",
+          "KYR_SP33DY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KYR_SP33DY",
+  "credit": "Clip: KYR_SP33DY (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

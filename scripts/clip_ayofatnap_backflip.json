@@ -1,0 +1,46 @@
+{
+  "id": "clip_ayofatnap_backflip",
+  "source": "https://www.twitch.tv/ayofatnap/clip/FastCrazyArmadilloVoteNay-n_5FqyVry_r6LtKU",
+  "layout": "fill",
+  "hook": "BACKFLIP!",
+  "hook_full": true,
+  "title": "ayofatnap macht in GTA 6 einen Backflip mit dem Motorrad #shorts",
+  "description": "ayofatnap versucht in GTA 6 einen Backflip auf dem Motorrad. Original-Clip: ayofatnap – https://www.twitch.tv/ayofatnap/clip/FastCrazyArmadilloVoteNay-n_5FqyVry_r6LtKU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ayofatnap #motorrad #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ayofatnap",
+    "motorrad",
+    "stunt"
+  ],
+  "tiktok": "Backflip 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Backflip 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.2,
+          11.2,
+          "Backflip!",
+          "AYOFATNAP"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ayofatnap",
+  "credit": "Clip: ayofatnap (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

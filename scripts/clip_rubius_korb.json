@@ -1,0 +1,46 @@
+{
+  "id": "clip_rubius_korb",
+  "source": "https://www.twitch.tv/rubius/clip/SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq",
+  "layout": "fill",
+  "hook": "VOM DACH IN DEN KORB",
+  "hook_full": true,
+  "title": "Rubius wirft in GTA 6 einen Basketball vom Hochhaus #shorts",
+  "description": "Rubius versucht in GTA 6 einen Korb vom Dach eines Hochhauses. Und dann … Original-Clip: Rubius – https://www.twitch.tv/rubius/clip/SpeedyProudSpindleYouWHY-jREfb-ZwES7yCkVq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rubius #basketball #trickshot",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rubius",
+    "basketball",
+    "trickshot"
+  ],
+  "tiktok": "Korb vom Dach 🏀 #gta6 #gtavi #fyp",
+  "instagram": "Korb vom Dach 🏀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          15.7,
+          "Jetzt! Jetzt ohne Hilfe!",
+          "RUBIUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Rubius",
+  "credit": "Clip: Rubius (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
