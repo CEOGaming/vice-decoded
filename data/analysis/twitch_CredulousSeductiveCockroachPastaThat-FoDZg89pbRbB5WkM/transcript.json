@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.4,
+      "text": "Yeah, not gonna happen today. I know"
+    },
+    {
+      "start": 9.5,
+      "end": 19.7,
+      "text": "Just go bro, just keep going"
+    },
+    {
+      "start": 22.9,
+      "end": 32.5,
+      "text": "And I'm out of here. I don't know anything that just happened currently. I'm out of here. Goodbye. See you next time"
+    },
+    {
+      "start": 32.9,
+      "end": 37.6,
+      "text": "All right. Anyway story mister, right?"
+    }
+  ]
+}

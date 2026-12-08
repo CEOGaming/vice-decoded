@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 5.1,
+      "text": "Yo, what mission you want? I am on the one where"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Cordell just met Raul"
+    },
+    {
+      "start": 10.5,
+      "end": 16.4,
+      "text": "Yeah, it's something what the frick where that where that cone spawned from did you guys see like that coach found out of nowhere"
+    },
+    {
+      "start": 16.4,
+      "end": 23.1,
+      "text": "The cone of freaking mystery and despairs, bro. What the frick?"
+    },
+    {
+      "start": 23.8,
+      "end": 26.9,
+      "text": "I'm kind of scared bogey. Why are you scared Pablo? What happened?"
+    }
+  ]
+}

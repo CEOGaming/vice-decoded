@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.7,
+      "text": "My god, dude, this thing is insane. I"
+    },
+    {
+      "start": 13.0,
+      "end": 17.6,
+      "text": "Don't want to kill you. I don't want to kill you. Oh, no, sorry. Sorry. Sorry guys. I"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "Thought it was being responsible"
+    }
+  ]
+}

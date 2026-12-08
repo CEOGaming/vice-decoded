@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 5.8,
+      "text": "We'll see ya."
+    },
+    {
+      "start": 5.8,
+      "end": 8.5,
+      "text": "We'll go."
+    }
+  ]
+}

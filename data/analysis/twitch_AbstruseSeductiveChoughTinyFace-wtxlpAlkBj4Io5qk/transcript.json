@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Actually, how many times is Carmella gonna get married here is the question."
+    },
+    {
+      "start": 5.0,
+      "end": 18.2,
+      "text": "What did I do?"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "What just happened?"
+    },
+    {
+      "start": 20.2,
+      "end": 28.8,
+      "text": "We're walking on water!"
+    }
+  ]
+}

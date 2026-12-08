@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 7.8,
+      "text": "Hey, you good?"
+    },
+    {
+      "start": 7.8,
+      "end": 13.6,
+      "text": "Oh, oh!"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Lucia!"
+    },
+    {
+      "start": 15.6,
+      "end": 25.3,
+      "text": "Lucia!"
+    },
+    {
+      "start": 25.3,
+      "end": 31.2,
+      "text": "God damn it!"
+    },
+    {
+      "start": 31.2,
+      "end": 33.2,
+      "text": "God!"
+    }
+  ]
+}

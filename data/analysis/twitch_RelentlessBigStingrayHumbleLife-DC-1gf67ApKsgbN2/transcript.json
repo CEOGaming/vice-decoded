@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Ooh, a jet ski!"
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Oh"
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "What the fuck happened here?"
+    },
+    {
+      "start": 27.7,
+      "end": 33.0,
+      "text": "Wow"
+    },
+    {
+      "start": 34.9,
+      "end": 36.9,
+      "text": "Watch out for the gators"
+    },
+    {
+      "start": 41.0,
+      "end": 45.1,
+      "text": "What nothing it's just it's fucking beautiful"
+    },
+    {
+      "start": 46.7,
+      "end": 48.7,
+      "text": "Sure is loop sure is"
+    }
+  ]
+}

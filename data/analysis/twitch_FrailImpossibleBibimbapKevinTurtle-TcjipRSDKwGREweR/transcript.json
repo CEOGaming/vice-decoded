@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "This looks so cool"
+    },
+    {
+      "start": 3.6,
+      "end": 13.2,
+      "text": "This is so beautiful you guys"
+    },
+    {
+      "start": 14.7,
+      "end": 18.0,
+      "text": "Wow"
+    },
+    {
+      "start": 18.0,
+      "end": 23.8,
+      "text": "What the fuck?"
+    }
+  ]
+}

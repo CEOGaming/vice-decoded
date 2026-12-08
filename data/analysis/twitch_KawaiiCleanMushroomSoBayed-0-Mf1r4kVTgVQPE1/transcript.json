@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Oh"
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "I knew that was coming"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "I knew that was coming"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "I knew that was coming"
+    },
+    {
+      "start": 11.1,
+      "end": 16.1,
+      "text": "No twitch please please twitch please please twitch please please please"
+    },
+    {
+      "start": 17.1,
+      "end": 19.1,
+      "text": "Please please"
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "Please please"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "Wait a minute"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "I didn't know"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Is it streamer mode?"
+    },
+    {
+      "start": 30.6,
+      "end": 32.6,
+      "text": "Hold on"
+    }
+  ]
+}

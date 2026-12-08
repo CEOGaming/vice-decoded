@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Perfecto, está ahí. Ok."
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Claro, la cosa es que está un poco lejos, ¿eh?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Y ahora sí cambio."
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Ya tengo que hacer lo mismo de antes."
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Uau, ¿dónde estaba la marca, gente?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "¿Dónde había dejado la marca?"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Ah, pero esto es bueno, ¿eh?"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Esto es bueno, porque está abajo."
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Es cosa que no habíamos conseguido hacer antes."
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Claro, si cambia Lucía ahora, ya hizo se va a tirar, seguramente."
+    }
+  ]
+}

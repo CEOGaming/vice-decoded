@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Hey! You're good!"
+    },
+    {
+      "start": 4.3,
+      "end": 15.1,
+      "text": "Oh! Oh!"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Lucia!"
+    },
+    {
+      "start": 17.1,
+      "end": 26.7,
+      "text": "Lucia!"
+    }
+  ]
+}

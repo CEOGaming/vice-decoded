@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Muy floja creo"
+    },
+    {
+      "start": 3.3,
+      "end": 10.2,
+      "text": "Muy floja, muy floja, muy floja, efectivamente"
+    },
+    {
+      "start": 10.9,
+      "end": 14.2,
+      "text": "más fuerza"
+    },
+    {
+      "start": 14.2,
+      "end": 15.7,
+      "text": "Lucio ha ido"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "No, está ahí, está chill"
+    }
+  ]
+}

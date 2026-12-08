@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Ha ha ! On était sûr !"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Ha ha ha !"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "Ha ha ! On était sûr !"
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "Wesh !"
+    },
+    {
+      "start": 22.8,
+      "end": 27.1,
+      "text": "Oh, y'a un..."
+    },
+    {
+      "start": 27.1,
+      "end": 30.7,
+      "text": "Oh, c'était bon !"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 10.6,
+      "text": "What are you doing now?"
+    },
+    {
+      "start": 10.6,
+      "end": 13.9,
+      "text": "H-2-T-T-O-G-O"
+    },
+    {
+      "start": 13.9,
+      "end": 17.6,
+      "text": "I just fell hot dog in your head"
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Do-do-do-do-do-do-do-do-do-do"
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "Do-do-do-do-do-do-do-do-do-do-do"
+    }
+  ]
+}

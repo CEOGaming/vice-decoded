@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "I"
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Feel like bro"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Dude, oh my gosh"
+    },
+    {
+      "start": 21.3,
+      "end": 27.2,
+      "text": "All right last time last time that's where I was last time last time"
+    },
+    {
+      "start": 27.2,
+      "end": 46.4,
+      "text": "Oh my god"
+    }
+  ]
+}

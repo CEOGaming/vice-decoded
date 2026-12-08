@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 7.4,
+      "end": 10.4,
+      "text": "¡No! ¡Ahora sí! ¡Ahora sí no ayuda!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "¡Ahora sí no ayuda!"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "¡Ahora!"
+    }
+  ]
+}

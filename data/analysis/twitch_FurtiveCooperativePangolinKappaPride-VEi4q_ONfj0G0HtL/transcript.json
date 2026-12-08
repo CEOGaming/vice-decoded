@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.9,
+      "end": 15.5,
+      "text": "I knew someone was gonna get in my way and this is my getaway card please stop"
+    },
+    {
+      "start": 15.5,
+      "end": 22.5,
+      "text": "Jason get in the car! Jason get in the car! Jason get in the car! What is he doing over here?"
+    },
+    {
+      "start": 22.5,
+      "end": 34.5,
+      "text": "Just shut up! Damn city! Oh my god no! Here we go! No Jason no! No no!"
+    },
+    {
+      "start": 34.5,
+      "end": 42.5,
+      "text": "No! Slow down! Slow down! I'm doing this alone! You literally just killed my dad! Jason slow down!"
+    }
+  ]
+}

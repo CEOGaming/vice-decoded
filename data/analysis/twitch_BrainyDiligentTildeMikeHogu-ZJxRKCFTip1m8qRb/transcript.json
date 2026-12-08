@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "All yours, sugar snap."
+    },
+    {
+      "start": 2.0,
+      "end": 5.6,
+      "text": "Let's give you five."
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "I don't even know where that thing came from."
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "A cat! It's over a cat!"
+    },
+    {
+      "start": 9.6,
+      "end": 12.9,
+      "text": "It's over a cat!"
+    },
+    {
+      "start": 12.9,
+      "end": 19.8,
+      "text": "Oh, we gotta go back to the Earth when Morgan would."
+    },
+    {
+      "start": 19.8,
+      "end": 20.8,
+      "text": "I'll get this hat."
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "It'll look good on you."
+    }
+  ]
+}

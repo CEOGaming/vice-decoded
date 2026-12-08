@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "What's up?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "What's up?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "What's up?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "What?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "What?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "What?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Crazy white?"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Crazy white?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Crazy white?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Yo pull up everybody pull up"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "What are you walking away on?"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Ace where you at?"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Are you running?"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "He's making it"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Get on the bike"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 12.8,
+      "text": "Judge it all pilots, we have a trespassing vehicle on the runway. Please hold."
+    },
+    {
+      "start": 12.8,
+      "end": 23.2,
+      "text": "All units, please be advised. We have received a report to trespassing in BC International Airport. Subject is on a trespassing vehicle."
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "WHOA! SHIT!"
+    },
+    {
+      "start": 30.2,
+      "end": 32.2,
+      "text": "ARE YOU FUCKING KIDDING ME?!"
+    },
+    {
+      "start": 38.7,
+      "end": 41.2,
+      "text": "NO WAY, DUDE!"
+    },
+    {
+      "start": 49.9,
+      "end": 52.9,
+      "text": "What happened? A fucking other plane hit me, bro. You'll keep-"
+    }
+  ]
+}

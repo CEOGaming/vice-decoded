@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 5.5,
+      "text": "More- more death."
+    },
+    {
+      "start": 5.5,
+      "end": 9.7,
+      "text": "There's just a blood cloud."
+    },
+    {
+      "start": 9.7,
+      "end": 14.7,
+      "text": "How the fuck are you supposed to do this without pulping, like, dozens of animals?"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "There's no fucking way."
+    }
+  ]
+}

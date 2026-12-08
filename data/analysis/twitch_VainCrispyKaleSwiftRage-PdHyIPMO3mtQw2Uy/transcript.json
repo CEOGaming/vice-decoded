@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.6,
+      "text": "Oh shit. Wait, they're just passing by, right? Yeah."
+    },
+    {
+      "start": 14.6,
+      "end": 18.6,
+      "text": "Ah, why the alligator's there? What happens? Oh, what happens?"
+    },
+    {
+      "start": 18.6,
+      "end": 30.0,
+      "text": "I might forget, so here's a little snack, okay?"
+    },
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "text": "Thank you."
+    },
+    {
+      "start": 31.0,
+      "end": 32.0,
+      "text": "Be sure to eat something."
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Sure you want to be here."
+    },
+    {
+      "start": 34.0,
+      "end": 39.0,
+      "text": "Dude, I thought I'm gonna get eaten by the freaking alligator."
+    }
+  ]
+}

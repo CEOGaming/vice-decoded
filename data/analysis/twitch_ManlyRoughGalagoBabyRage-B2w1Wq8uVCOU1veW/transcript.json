@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "What the fuck is this? Come on, dude."
+    },
+    {
+      "start": 2.6,
+      "end": 8.3,
+      "text": "Fuck it. They had him in there last night, man."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Here, here, here."
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Ah!"
+    },
+    {
+      "start": 11.3,
+      "end": 17.5,
+      "text": "Ah!"
+    },
+    {
+      "start": 17.5,
+      "end": 22.6,
+      "text": "Damn it! Super bomb, one move!"
+    }
+  ]
+}

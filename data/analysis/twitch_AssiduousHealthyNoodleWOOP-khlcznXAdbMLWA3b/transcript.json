@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 15.7,
+      "text": "mon fils je veux réussir les gars je veux réussir je réussir les gars je"
+    },
+    {
+      "start": 15.7,
+      "end": 20.9,
+      "text": "réussir je sais que je réussir arrête de m'en regarder toi"
+    },
+    {
+      "start": 20.9,
+      "end": 31.4,
+      "text": "arrête il m'a mal regardé allez allez allez on va réussir on va"
+    },
+    {
+      "start": 31.4,
+      "end": 50.1,
+      "text": "réussir on va réussir je peux monter dans le train ou pas"
+    }
+  ]
+}

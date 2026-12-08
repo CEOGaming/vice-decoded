@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 10.8,
+      "text": "Uh-oh, uh-oh, uh-oh, uh-oh, uh-oh."
+    },
+    {
+      "start": 10.8,
+      "end": 13.1,
+      "text": "What do you mean, fuel critically low?"
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "You know what I mean?"
+    },
+    {
+      "start": 14.1,
+      "end": 15.8,
+      "text": "It's good that the fuel is low."
+    },
+    {
+      "start": 15.8,
+      "end": 19.0,
+      "text": "Yeah, that's called— we have to call."
+    },
+    {
+      "start": 19.0,
+      "end": 29.4,
+      "text": "We have to call."
+    },
+    {
+      "start": 29.4,
+      "end": 30.9,
+      "text": "Yeah."
+    },
+    {
+      "start": 30.9,
+      "end": 32.2,
+      "text": "Yeah, hello."
+    },
+    {
+      "start": 32.2,
+      "end": 35.9,
+      "text": "Mrs. Joey."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.0,
+      "text": "It's not enough traffic. It's just not enough traffic for this to be an accurate representation of the city."
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "text": "No, I'm gonna crash probably before then."
+    },
+    {
+      "start": 26.0,
+      "end": 30.0,
+      "text": "Ghost Truck? Can you clip that?"
+    }
+  ]
+}

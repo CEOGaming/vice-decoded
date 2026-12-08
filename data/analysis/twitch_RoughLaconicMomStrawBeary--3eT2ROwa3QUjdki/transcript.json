@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.7,
+      "end": 13.5,
+      "text": "I got the rare part already."
+    },
+    {
+      "start": 13.5,
+      "end": 15.3,
+      "text": "This is not good."
+    },
+    {
+      "start": 15.3,
+      "end": 16.9,
+      "text": "This is not good."
+    },
+    {
+      "start": 16.9,
+      "end": 26.1,
+      "text": "Oh!"
+    },
+    {
+      "start": 26.1,
+      "end": 29.0,
+      "text": "Pops are fuckin' trash."
+    },
+    {
+      "start": 29.0,
+      "end": 29.8,
+      "text": "No!"
+    }
+  ]
+}

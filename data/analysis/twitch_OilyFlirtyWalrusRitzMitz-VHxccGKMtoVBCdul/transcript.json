@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Oder passiert nichts damit?"
+    },
+    {
+      "start": 2.1,
+      "end": 13.7,
+      "text": "Ach, anzünden? Können wir den?"
+    },
+    {
+      "start": 13.7,
+      "end": 17.2,
+      "text": "Oh."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Oh, shit."
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Scheiße, ja du musst mir doch nicht immer so dicht folgen."
+    }
+  ]
+}

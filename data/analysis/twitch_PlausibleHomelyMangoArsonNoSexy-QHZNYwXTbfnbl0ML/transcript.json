@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "See, it doesn't add up."
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Mind if I drive?"
+    },
+    {
+      "start": 15.7,
+      "end": 18.7,
+      "text": "Let me take a look for you."
+    },
+    {
+      "start": 18.7,
+      "end": 22.7,
+      "text": "Software can be kind of tricky if you don't know what you're doing."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "I know what I'm doing."
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "We all had to learn."
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "Can I help you?"
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "Can you help me start an account?"
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Oh yeah."
+    },
+    {
+      "start": 29.7,
+      "end": 30.7,
+      "text": "Just go."
+    }
+  ]
+}

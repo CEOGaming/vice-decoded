@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.1,
+      "text": "Yeah, they killed him. This actually didn't happen the first time I did this mission. Can I pick him up?"
+    },
+    {
+      "start": 5.1,
+      "end": 14.5,
+      "text": "I can actually pick him up. Oh, he kills me! You actually die if you try to pick him up. What?"
+    },
+    {
+      "start": 17.1,
+      "end": 20.4,
+      "text": "I didn't know that happened. What the fuck?"
+    }
+  ]
+}

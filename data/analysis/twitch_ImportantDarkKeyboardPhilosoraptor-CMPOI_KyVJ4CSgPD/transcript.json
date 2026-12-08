@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 21.3,
+      "text": "I can't believe I have a low rider."
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "Paul, we see you at home."
+    },
+    {
+      "start": 25.3,
+      "end": 30.7,
+      "text": "Hold on a second."
+    }
+  ]
+}

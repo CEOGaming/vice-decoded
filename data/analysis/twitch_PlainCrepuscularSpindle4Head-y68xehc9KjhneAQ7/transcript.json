@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "el que pan piensa"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "fuck"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "el que el que come"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "el que piensa en"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "el que piensa en"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "cabrón"
+    },
+    {
+      "start": 15.3,
+      "end": 20.8,
+      "text": "el que ay como era ese"
+    },
+    {
+      "start": 20.8,
+      "end": 24.1,
+      "text": "el que"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Eso creo que confirma que ha entrado."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "¿Quieres decir?"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "¿No?"
+    }
+  ]
+}
