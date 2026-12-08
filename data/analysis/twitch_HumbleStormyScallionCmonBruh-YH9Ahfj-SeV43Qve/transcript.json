@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 8.8,
+      "text": "Good morning, what's 15 more minutes, right? That's cheap"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Catch around oh"
+    }
+  ]
+}

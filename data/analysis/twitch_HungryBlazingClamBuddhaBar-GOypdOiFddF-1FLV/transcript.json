@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "This one"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Kind of want to see what it's like over here"
+    },
+    {
+      "start": 12.6,
+      "end": 20.0,
+      "text": "Yeah, let's do it. No, this can't be it. Oh my god"
+    },
+    {
+      "start": 21.3,
+      "end": 22.8,
+      "text": "There's no way"
+    },
+    {
+      "start": 22.8,
+      "end": 27.1,
+      "text": "Hey, what's that in here? Oh my god. Oh Jesus"
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "Have what's in the"
+    }
+  ]
+}

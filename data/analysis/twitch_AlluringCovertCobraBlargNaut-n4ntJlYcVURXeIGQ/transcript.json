@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Raul?"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Oh shit."
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "Oh no."
+    },
+    {
+      "start": 38.3,
+      "end": 44.3,
+      "text": "Come on. I look for me, man."
+    },
+    {
+      "start": 54.5,
+      "end": 56.5,
+      "text": "Shit. We gotta go."
+    },
+    {
+      "start": 57.5,
+      "end": 59.5,
+      "text": "Sorry, Raul. Absolute chaperoole, everybody."
+    }
+  ]
+}

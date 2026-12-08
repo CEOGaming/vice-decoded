@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "So on my television"
+    },
+    {
+      "start": 3.5,
+      "end": 6.6,
+      "text": "I'm gonna make me some food while watching the TV"
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "protein shake"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "I'm a grabby"
+    },
+    {
+      "start": 17.2,
+      "end": 19.9,
+      "text": "Why don't niggas never have food in the fridge?"
+    }
+  ]
+}

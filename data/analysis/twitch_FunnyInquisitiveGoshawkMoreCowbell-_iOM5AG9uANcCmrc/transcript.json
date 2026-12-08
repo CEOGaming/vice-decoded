@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 10.0,
+      "text": "Why are you in the hallway? Why are you in the fucking hallway? I called you! I don't give a fuck about making a fucking scene!"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "I'm upstairs with clean!"
+    },
+    {
+      "start": 16.6,
+      "end": 19.6,
+      "text": "I missed you. You're my baby, come on."
+    }
+  ]
+}

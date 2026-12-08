@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Drop it! Drop the gun!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "No where to go!"
+    },
+    {
+      "start": 3.0,
+      "end": 24.2,
+      "text": "Think so!"
+    },
+    {
+      "start": 24.2,
+      "end": 28.6,
+      "text": "I give up all that!"
+    }
+  ]
+}

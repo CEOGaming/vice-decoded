@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "I got 50 goddamn bullets, I gotta fix something here."
+    },
+    {
+      "start": 7.0,
+      "end": 30.7,
+      "text": "Damn, I got 50 bullets, and each one killed like that with like one shot."
+    },
+    {
+      "start": 32.2,
+      "end": 33.2,
+      "text": "I was using the wrong..."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hitler no hizo nada malo."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "¿Llámate así?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Claro, a mí me encanta."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "¿Sabe lo que te digo?"
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Entonces se puede descontrolar hasta un punto que..."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "¡Sólo no te digo!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Was muss ich denn da machen?"
+    },
+    {
+      "start": 5.5,
+      "end": 15.6,
+      "text": "Williard spielen?"
+    },
+    {
+      "start": 15.6,
+      "end": 20.7,
+      "text": "Nein! Oh Gott, du bist mich fertig, Junge!"
+    }
+  ]
+}

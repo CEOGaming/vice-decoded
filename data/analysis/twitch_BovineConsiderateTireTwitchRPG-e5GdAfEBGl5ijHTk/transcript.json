@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Let me repair this shit"
+    },
+    {
+      "start": 2.2,
+      "end": 4.4,
+      "text": "Because this car needs some"
+    },
+    {
+      "start": 6.3,
+      "end": 14.3,
+      "text": "Reparation all right, let's repair that shit"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Man are you all right"
+    }
+  ]
+}

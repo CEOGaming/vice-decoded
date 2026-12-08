@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Ich muss ein bisschen rauszummen."
+    },
+    {
+      "start": 3.0,
+      "end": 8.8,
+      "text": "Ach, guck mal die da."
+    },
+    {
+      "start": 8.8,
+      "end": 13.6,
+      "text": "Hast du noch ein Mitarbeiter, den schießen wir nicht ab?"
+    },
+    {
+      "start": 13.6,
+      "end": 17.4,
+      "text": "Hat er gesagt, es ist clear, ja, ne?"
+    },
+    {
+      "start": 17.4,
+      "end": 20.3,
+      "text": "Okay."
+    },
+    {
+      "start": 20.3,
+      "end": 26.7,
+      "text": "Ach da!"
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "Ah, decker."
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Ich dachte, ich muss auf den Kran."
+    }
+  ]
+}

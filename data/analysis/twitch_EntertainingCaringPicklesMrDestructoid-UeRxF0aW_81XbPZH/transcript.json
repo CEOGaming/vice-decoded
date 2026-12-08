@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "¡Mira como con tu collar! ¡Ya lo he pillado!"
+    },
+    {
+      "start": 3.9,
+      "end": 4.9,
+      "text": "¡Espera!"
+    }
+  ]
+}

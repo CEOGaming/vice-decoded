@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "You have Shinrae, just please..."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "AHHHHHHHHHH"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Give me that. Give me that."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "No please."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "I'm dead."
+    }
+  ]
+}

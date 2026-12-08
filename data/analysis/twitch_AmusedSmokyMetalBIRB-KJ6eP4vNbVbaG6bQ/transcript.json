@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.1,
+      "text": "Hello Kitty Island Adventure."
+    },
+    {
+      "start": 8.1,
+      "end": 9.2,
+      "text": "Dang, oh fuck."
+    },
+    {
+      "start": 9.2,
+      "end": 10.9,
+      "text": "Do I have a mod that can raid Olive's Crossing?"
+    },
+    {
+      "start": 10.9,
+      "end": 12.8,
+      "text": "Ollie, will you do it?"
+    },
+    {
+      "start": 12.8,
+      "end": 14.5,
+      "text": "Thank you for being, oh wait, can I do it here?"
+    },
+    {
+      "start": 14.5,
+      "end": 16.0,
+      "text": "I can, I got it, I'm a liar."
+    },
+    {
+      "start": 16.9,
+      "end": 19.0,
+      "text": "I don't have my mom this week."
+    },
+    {
+      "start": 21.5,
+      "end": 22.5,
+      "text": "Again, because she's sticky,"
+    },
+    {
+      "start": 22.5,
+      "end": 25.3,
+      "text": "so I'll be back normal hours tomorrow morning."
+    },
+    {
+      "start": 25.3,
+      "end": 26.5,
+      "text": "And if he goes to sleep okay,"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "then I'll be back tonight, which he should."
+    },
+    {
+      "start": 28.5,
+      "end": 30.1,
+      "text": "I got it, I did, I'm sorry."
+    }
+  ]
+}

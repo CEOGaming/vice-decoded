@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.8,
+      "text": "Kurwa, wszystko jest Wasza wina, rozjebaliście mi psychikę, pierdoleniem typu"
+    },
+    {
+      "start": 5.8,
+      "end": 8.7,
+      "text": "Nie należycie wolne, nigdy ci nie należy"
+    },
+    {
+      "start": 8.7,
+      "end": 12.4,
+      "text": "Bądź codziennie tylko streamować, nic więcej nie robić, tylko stream, stream, stream"
+    },
+    {
+      "start": 12.4,
+      "end": 18.0,
+      "text": "Nie należycie nic, kurwa, nic ci nie należy, jesteś niewolnikiem, robotem"
+    }
+  ]
+}

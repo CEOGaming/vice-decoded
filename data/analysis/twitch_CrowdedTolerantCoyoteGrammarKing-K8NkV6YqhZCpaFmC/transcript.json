@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Oh god."
+    },
+    {
+      "start": 1.0,
+      "end": 17.9,
+      "text": "What?"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "It is the bed I know where."
+    }
+  ]
+}

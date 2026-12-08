@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 9.9,
+      "text": "Lucia move. I'm gonna eat as many hot dogs as humanly possible. I would like to buy"
+    },
+    {
+      "start": 10.4,
+      "end": 17.7,
+      "text": "Two hot dogs. I still have this beer. Where did I get it?"
+    },
+    {
+      "start": 19.0,
+      "end": 21.8,
+      "text": "They don't even serve beer around here. I"
+    },
+    {
+      "start": 28.5,
+      "end": 33.5,
+      "text": "Didn't mean to do that honest to God. It just auto it. I have auto"
+    },
+    {
+      "start": 37.1,
+      "end": 39.1,
+      "text": "Automatically didn't it locked on"
+    },
+    {
+      "start": 44.4,
+      "end": 47.6,
+      "text": "And you're right to"
+    }
+  ]
+}

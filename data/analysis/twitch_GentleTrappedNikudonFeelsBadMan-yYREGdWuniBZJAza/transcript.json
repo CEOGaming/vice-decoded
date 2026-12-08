@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Yes !"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Ah je suis un sang de chèque vu intérieur !"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Ah mais non mais c'est trop !"
+    },
+    {
+      "start": 11.0,
+      "end": 16.5,
+      "text": "Oh my god !"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "hu",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Fújtó, helyfik jamb, bárny..."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Ertrahoj mújtó."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Na mindegy."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Oh yeah, someone's going to get their ass beat right now."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Let's see if someone's going to get their ass beat."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Um."
+    }
+  ]
+}

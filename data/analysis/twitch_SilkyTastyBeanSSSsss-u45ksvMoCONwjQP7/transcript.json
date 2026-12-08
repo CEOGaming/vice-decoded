@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.2,
+      "text": "Everything else is off, off, off, off, off, off."
+    },
+    {
+      "start": 3.2,
+      "end": 7.1,
+      "text": "Down the bottom, I've got remove duplicate frames turned on,"
+    },
+    {
+      "start": 7.1,
+      "end": 8.3,
+      "text": "60 to 30."
+    },
+    {
+      "start": 10.3,
+      "end": 13.0,
+      "text": "Optical flow is NVIDIA NVOF."
+    },
+    {
+      "start": 14.0,
+      "end": 17.5,
+      "text": "Color, I actually did alter the color slightly."
+    },
+    {
+      "start": 17.5,
+      "end": 20.5,
+      "text": "It's on 60, sorry, 0.6 exposure"
+    },
+    {
+      "start": 20.5,
+      "end": 22.1,
+      "text": "because it's really, really dark."
+    },
+    {
+      "start": 23.1,
+      "end": 25.1,
+      "text": "I also increased shadows to three"
+    },
+    {
+      "start": 25.1,
+      "end": 27.5,
+      "text": "just to brighten the shadows just slightly."
+    },
+    {
+      "start": 30.7,
+      "end": 34.5,
+      "text": "Audio, nothing, display,"
+    },
+    {
+      "start": 34.5,
+      "end": 38.5,
+      "text": "I don't think I touched anything in here."
+    },
+    {
+      "start": 38.5,
+      "end": 41.2,
+      "text": "That's all the same, just how it comes."
+    },
+    {
+      "start": 41.2,
+      "end": 43.5,
+      "text": "The main thing I think is just the frame gen"
+    },
+    {
+      "start": 43.5,
+      "end": 46.2,
+      "text": "being turned on, but it's pretty cool."
+    },
+    {
+      "start": 46.2,
+      "end": 47.8,
+      "text": "Like you can play around with it."
+    },
+    {
+      "start": 47.8,
+      "end": 57.0,
+      "text": "I mean, you can turn on some crazy stuff."
+    }
+  ]
+}

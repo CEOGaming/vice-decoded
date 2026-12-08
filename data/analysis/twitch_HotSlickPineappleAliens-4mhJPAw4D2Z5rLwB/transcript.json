@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 3.9,
+      "text": "Let's take this shot, another 2-0-5."
+    },
+    {
+      "start": 3.9,
+      "end": 4.9,
+      "text": "That cardiac."
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "That cardiac."
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Oh, we got some bra moves for the machine."
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Oh, I kind of want to wait until we get the piece in."
+    }
+  ]
+}

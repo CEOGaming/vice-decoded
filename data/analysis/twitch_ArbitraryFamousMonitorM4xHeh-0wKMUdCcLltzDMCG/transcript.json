@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 12.8,
+      "text": "I didn't like it."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Poppy!"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Let's ghost him out."
+    },
+    {
+      "start": 16.8,
+      "end": 21.3,
+      "text": "Wait, I have to get..."
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "He didn't give me my money."
+    }
+  ]
+}

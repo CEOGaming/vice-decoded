@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "half sick"
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "actually give her half sick what do i want"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "maybe this is"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "very nice"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "please see him"
+    },
+    {
+      "start": 10.5,
+      "end": 15.2,
+      "text": "fuck"
+    },
+    {
+      "start": 15.2,
+      "end": 17.1,
+      "text": "run"
+    }
+  ]
+}

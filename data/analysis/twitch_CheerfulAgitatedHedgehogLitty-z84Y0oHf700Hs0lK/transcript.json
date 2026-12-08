@@ -1,0 +1,65 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "¡Muchas gracias!"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "¡Muchas gracias!"
+    },
+    {
+      "start": 6.4,
+      "end": 10.3,
+      "text": "¡Hola de ser buenas noches!"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "¡Ay, ay, ay, ay!"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "La verdad, si se veía bien sabroso es eso, wey."
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "¡Ay, ay, ay!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "¡No! Ya otra vez el localizador."
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "Es que, pues claro,"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "como no van a encontrar este auto,"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "si está bien fácil, mirad todo el verde mojo"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "de este auto."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Y bueno, está muy bonito."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Mit den Horst-Tieren."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Aber erst einmal würde ich gern..."
+    },
+    {
+      "start": 5.2,
+      "end": 16.4,
+      "text": "Was war das?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.4,
+      "text": "Was war das?"
+    },
+    {
+      "start": 17.4,
+      "end": 27.4,
+      "text": "Habt ihr das gesehen?"
+    }
+  ]
+}

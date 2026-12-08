@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "Hello kitty cat! Come here, come here, come here."
+    },
+    {
+      "start": 3.3,
+      "end": 5.5,
+      "text": "No, please come back."
+    },
+    {
+      "start": 5.5,
+      "end": 7.2,
+      "text": "Come here, I'll give you a treat."
+    },
+    {
+      "start": 7.2,
+      "end": 14.3,
+      "text": "No! Oh my god, it gets out."
+    },
+    {
+      "start": 14.3,
+      "end": 16.2,
+      "text": "Is that cat just fucking dying?"
+    },
+    {
+      "start": 16.2,
+      "end": 35.4,
+      "text": "Oh, oh my fucking god, no!"
+    },
+    {
+      "start": 35.4,
+      "end": 37.2,
+      "text": "Please wake up."
+    },
+    {
+      "start": 37.2,
+      "end": 38.4,
+      "text": "Wake up."
+    },
+    {
+      "start": 39.8,
+      "end": 42.0,
+      "text": "Oh my god, the blood tied mark."
+    },
+    {
+      "start": 42.0,
+      "end": 46.0,
+      "text": "Oh my fucking god, why am I holding it like that?"
+    },
+    {
+      "start": 46.0,
+      "end": 47.4,
+      "text": "Oh my god, I actually could cry."
+    },
+    {
+      "start": 47.4,
+      "end": 48.6,
+      "text": "That's coming with me."
+    },
+    {
+      "start": 48.6,
+      "end": 50.2,
+      "text": "I'm gonna bury it somewhere."
+    },
+    {
+      "start": 50.2,
+      "end": 53.2,
+      "text": "Oh my fucking god."
+    }
+  ]
+}

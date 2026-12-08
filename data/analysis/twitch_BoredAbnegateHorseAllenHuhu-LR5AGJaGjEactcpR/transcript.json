@@ -1,0 +1,35 @@
+{
+  "language": "nl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.4,
+      "text": "Ja"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "We gaan wel eens kijken hoe het gaat"
+    },
+    {
+      "start": 9.4,
+      "end": 13.0,
+      "text": "Oh oh"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Oei yo"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Dit is een chickie spijer"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Kijk man"
+    }
+  ]
+}
