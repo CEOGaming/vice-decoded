@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Ach du Scheiße, ziegst du sie!"
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Oh, kann ich dir nicht besser ausweichen?"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Oh, du Scheiße!"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Ich glaube, ich bin tot."
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "Was sagst du mit X, da war wohl nix."
+    }
+  ]
+}

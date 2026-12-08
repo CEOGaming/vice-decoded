@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 7.7,
+      "text": "Das ist extra, wenn ich nur noch sechs Leute hier bin, dann bin ich an der Kürze da."
+    },
+    {
+      "start": 7.7,
+      "end": 11.3,
+      "text": "Kann ich noch wieder auch noch hinterlassen?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Ich will nicht mehr."
+    },
+    {
+      "start": 13.3,
+      "end": 21.9,
+      "text": "Ich kann noch nicht mehr."
+    },
+    {
+      "start": 21.9,
+      "end": 22.9,
+      "text": "Ich hab mich voll gefilmt."
+    },
+    {
+      "start": 22.9,
+      "end": 28.5,
+      "text": "Ich hab Bande weg gemacht!"
+    },
+    {
+      "start": 28.5,
+      "end": 29.5,
+      "text": "Der Rassort, bitte!"
+    }
+  ]
+}

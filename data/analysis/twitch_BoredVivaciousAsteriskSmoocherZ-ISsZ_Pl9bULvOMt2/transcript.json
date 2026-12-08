@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Sieht so gut aus."
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Oh, ich habe mich voll erschrocken."
+    },
+    {
+      "start": 13.9,
+      "end": 21.9,
+      "text": "Mein Herz ist stehen geblieben."
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "Ist doch verlaut plötzlich, ne?"
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "Ich habe halt gerade immer ihr Outfit drehen."
+    }
+  ]
+}

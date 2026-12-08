@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 7.3,
+      "text": "Jetzt ist der T-Shirt, ich muss den wegpicken von irgendwie vorm..."
+    },
+    {
+      "start": 7.3,
+      "end": 10.6,
+      "text": "Wer ist immer der..."
+    },
+    {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Wie schreie ich?"
+    },
+    {
+      "start": 11.6,
+      "end": 14.6,
+      "text": "Das hab ich ja noch nie geschehen, das hab ich nervig."
+    },
+    {
+      "start": 14.6,
+      "end": 17.6,
+      "text": "Du hast noch nie richtig ein nerviger Schrei."
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Du musst da immer mal raussetzen."
+    },
+    {
+      "start": 19.6,
+      "end": 27.4,
+      "text": "Also wenn du dich hier am Anfang..."
+    }
+  ]
+}
