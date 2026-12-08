@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 1.1,
+      "text": "Ah!"
+    },
+    {
+      "start": 14.6,
+      "end": 15.5,
+      "text": "Is it in you?"
+    },
+    {
+      "start": 30.5,
+      "end": 31.5,
+      "text": "Ah!"
+    },
+    {
+      "start": 36.9,
+      "end": 37.9,
+      "text": "Can we have a sec?"
+    },
+    {
+      "start": 38.3,
+      "end": 39.3,
+      "text": "Yes, I'll, er..."
+    },
+    {
+      "start": 41.1,
+      "end": 42.9,
+      "text": "One moment, my dear."
+    },
+    {
+      "start": 45.4,
+      "end": 46.9,
+      "text": "This is all I need, appropriate!"
+    },
+    {
+      "start": 46.9,
+      "end": 48.3,
+      "text": "You haven't been answering your phone."
+    },
+    {
+      "start": 48.3,
+      "end": 50.5,
+      "text": "I think that's pretty fucking highly inappropriate."
+    },
+    {
+      "start": 50.5,
+      "end": 51.7,
+      "text": "My apologies."
+    },
+    {
+      "start": 51.9,
+      "end": 53.1,
+      "text": "Okay, I've been busy."
+    },
+    {
+      "start": 53.1,
+      "end": 54.9,
+      "text": "Too many irons in the fire."
+    },
+    {
+      "start": 54.9,
+      "end": 55.9,
+      "text": "Where's the statue?"
+    }
+  ]
+}

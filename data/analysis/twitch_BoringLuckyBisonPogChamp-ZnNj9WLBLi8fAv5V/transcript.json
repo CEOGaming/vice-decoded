@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Ein Hundi!"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Kann ich sie streichen?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Kann ich sie streichen?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Ähm..."
+    }
+  ]
+}
