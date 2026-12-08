@@ -1,0 +1,76 @@
+{
+  "id": "clip_samwitch_bier",
+  "source": "https://www.twitch.tv/samwitch/clip/LaconicPhilanthropicCatSSSsss-Fww35sfVzdI1KwGB",
+  "layout": "fill",
+  "hook": "DAS WAR AUTOMATISCH!",
+  "hook_full": true,
+  "title": "Samwitch wirft in GTA 6 aus Versehen eine Bierdose #shorts",
+  "description": "Samwitch will in GTA 6 nur Hotdogs kaufen. Dann fliegt die Bierdose. Original-Clip: Samwitch – https://www.twitch.tv/samwitch/clip/LaconicPhilanthropicCatSSSsss-Fww35sfVzdI1KwGB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #samwitch #bier #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "samwitch",
+    "bier",
+    "lustig"
+  ],
+  "tiktok": "Das war automatisch 🍺 #gta6 #gtavi #fyp",
+  "instagram": "Das war automatisch 🍺\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 48.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.6,
+          6,
+          "Lucia, geh weg. Ich esse so viele Hotdogs wie menschenmöglich.",
+          "SAMWITCH"
+        ],
+        [
+          6,
+          9.9,
+          "Ich hätte gern …",
+          "SAMWITCH"
+        ],
+        [
+          10.4,
+          17.7,
+          "Zwei Hotdogs. Ich hab noch dieses Bier. Woher hab ich das?",
+          "SAMWITCH"
+        ],
+        [
+          19,
+          21.8,
+          "Die verkaufen hier nicht mal Bier.",
+          "SAMWITCH"
+        ],
+        [
+          28.5,
+          33.5,
+          "Das wollte ich nicht, ich schwöre! Das ging automatisch!",
+          "SAMWITCH"
+        ],
+        [
+          37.1,
+          39.1,
+          "Es hat automatisch anvisiert!",
+          "SAMWITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Samwitch",
+  "credit": "Clip: Samwitch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

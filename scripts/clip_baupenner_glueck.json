@@ -1,0 +1,58 @@
+{
+  "id": "clip_baupenner_glueck",
+  "source": "https://www.twitch.tv/baupenner/clip/RealEagerFerretKeyboardCat-vK-MCggts3GasabJ",
+  "layout": "fill",
+  "hook": "MEHR GLÜCK ALS KÖNNEN",
+  "hook_full": true,
+  "title": "BauPenner gewinnt in GTA 6 ein Rennen mit purem Glück #shorts",
+  "description": "BauPenner kann im GTA 6 Rennen nicht mehr. Dann passiert das hier. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/RealEagerFerretKeyboardCat-vK-MCggts3GasabJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #rennen #glueck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "rennen",
+    "glueck"
+  ],
+  "tiktok": "Mehr Glück als Können 🍀 #gta6 #gtavi #fyp",
+  "instagram": "Mehr Glück als Können 🍀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich kann das alles nicht mehr!",
+          "BAUPENNER"
+        ],
+        [
+          2,
+          9.4,
+          "Ach du heilige Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          9.4,
+          21.8,
+          "Sag mal, das ist doch nicht normal!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

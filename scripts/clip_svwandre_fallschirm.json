@@ -1,0 +1,52 @@
+{
+  "id": "clip_svwandre_fallschirm",
+  "source": "https://www.twitch.tv/svwandre_/clip/FaintOriginalShrimpJonCarnage-fWjwdnRTURbDbHy1",
+  "layout": "fill",
+  "hook": "LET'S GO! … NEIN!",
+  "hook_full": true,
+  "title": "svwandre_ springt in GTA 6 vom Berg und vergisst den Fallschirm #shorts",
+  "description": "svwandre_ springt in GTA 6 vom Berg. Mutig. Vielleicht zu mutig. Original-Clip: svwandre_ – https://www.twitch.tv/svwandre_/clip/FaintOriginalShrimpJonCarnage-fWjwdnRTURbDbHy1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #svwandre #fallschirm #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "svwandre",
+    "fallschirm",
+    "fail"
+  ],
+  "tiktok": "Let's go … nein! 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Let's go … nein! 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5.3,
+          "Willst du das selbst so machen?",
+          "SVWANDRE_"
+        ],
+        [
+          6.3,
+          7.3,
+          "Let's go!",
+          "SVWANDRE_"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "svwandre_",
+  "credit": "Clip: svwandre_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

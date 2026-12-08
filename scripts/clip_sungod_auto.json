@@ -1,0 +1,64 @@
+{
+  "id": "clip_sungod_auto",
+  "source": "https://www.twitch.tv/sungodpr56/clip/UgliestCredulousShrewSMOrc-O5_6cviUygrn8y0p",
+  "layout": "fill",
+  "hook": "DU KLAUST NICHT MEIN AUTO",
+  "hook_full": true,
+  "title": "sungodpr56 wird in GTA 6 von der Polizei gestellt #shorts",
+  "description": "sungodpr56 verteidigt in GTA 6 sein Auto. Bis die Polizei kommt. Original-Clip: sungodpr56 – https://www.twitch.tv/sungodpr56/clip/UgliestCredulousShrewSMOrc-O5_6cviUygrn8y0p\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sungodpr56 #polizei #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sungodpr56",
+    "polizei",
+    "auto"
+  ],
+  "tiktok": "Nicht mein Auto 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Nicht mein Auto 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2,
+          "Waffe runter! Lass die Waffe fallen!",
+          "POLIZEI"
+        ],
+        [
+          2,
+          3,
+          "Kein Ausweg!",
+          "POLIZEI"
+        ],
+        [
+          3,
+          10,
+          "Denkst du!",
+          "SUNGODPR56"
+        ],
+        [
+          24.2,
+          28.6,
+          "Ich gebe auf!",
+          "SUNGODPR56"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sungodpr56",
+  "credit": "Clip: sungodpr56 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_cohh_kordell",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/HungrySteamyStinkbugGivePLZ-jNwI5H-RT8rZT9eW",
+  "layout": "fill",
+  "hook": "KORDELL IST NICHT SO HART",
+  "hook_full": true,
+  "title": "CohhCarnage verliert in GTA 6 sofort die Mission #shorts",
+  "description": "CohhCarnage will in GTA 6 mit Kordell angreifen. Das geht schnell schief. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/HungrySteamyStinkbugGivePLZ-jNwI5H-RT8rZT9eW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #mission #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "mission",
+    "fail"
+  ],
+  "tiktok": "Kordell ist nicht so hart 💀 #gta6 #gtavi #fyp",
+  "instagram": "Kordell ist nicht so hart 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Deckung, wir knallen die ab!",
+          "COHHCARNAGE"
+        ],
+        [
+          6,
+          7.9,
+          "Ach ja?",
+          "KORDELL"
+        ],
+        [
+          7.9,
+          8.5,
+          "Kordell …",
+          "COHHCARNAGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

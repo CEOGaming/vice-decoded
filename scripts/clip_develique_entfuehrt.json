@@ -1,0 +1,58 @@
+{
+  "id": "clip_develique_entfuehrt",
+  "source": "https://www.twitch.tv/develique/clip/PreciousAbstruseDoveStrawBeary--rOexNVmL6qoXnc7",
+  "layout": "fill",
+  "hook": "JASON WURDE ENTFÜHRT",
+  "hook_full": true,
+  "title": "Develique wird in GTA 6 von Aliens entführt #shorts",
+  "description": "Develique wacht in GTA 6 nach einer Alien-Entführung am Strand auf. Original-Clip: Develique – https://www.twitch.tv/develique/clip/PreciousAbstruseDoveStrawBeary--rOexNVmL6qoXnc7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #develique #alien #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "develique",
+    "alien",
+    "easteregg"
+  ],
+  "tiktok": "Von Aliens entführt 👽 #gta6 #gtavi #fyp",
+  "instagram": "Von Aliens entführt 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          3.7,
+          "Sorry. Das ist einfach zum Brüllen.",
+          "DEVELIQUE"
+        ],
+        [
+          10.4,
+          20,
+          "Was ist gerade passiert?",
+          "DEVELIQUE"
+        ],
+        [
+          20,
+          29.3,
+          "Wo bin ich?",
+          "DEVELIQUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Develique",
+  "credit": "Clip: Develique (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_bonjwa_crash",
+  "source": "https://www.twitch.tv/bonjwa/clip/KitschyFreezingPineappleRickroll-crTXAPZ404_Vppbi",
+  "layout": "fill",
+  "hook": "NOTIZ: KEIN CRASH",
+  "hook_full": true,
+  "title": "Bonjwa will in GTA 6 nicht crashen #shorts",
+  "description": "Bonjwa nimmt sich in GTA 6 vor, nicht zu crashen. Kurz danach … Original-Clip: Bonjwa – https://www.twitch.tv/bonjwa/clip/KitschyFreezingPineappleRickroll-crTXAPZ404_Vppbi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bonjwa #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bonjwa",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Notiz: kein Crash 📝 #gta6 #gtavi #fyp",
+  "instagram": "Notiz: kein Crash 📝\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.7,
+          9.2,
+          "Wir müssen aufpassen, dass wir nicht selbst irgendwo reinfliegen oder crashen.",
+          "BONJWA"
+        ],
+        [
+          9.2,
+          18.9,
+          "Äh, wie war das gerade? Hallo?",
+          "BONJWA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bonjwa",
+  "credit": "Clip: Bonjwa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

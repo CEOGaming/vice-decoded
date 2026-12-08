@@ -1,0 +1,70 @@
+{
+  "id": "clip_murxi_fahrer",
+  "source": "https://www.twitch.tv/murxi27/clip/SolidPatientCurlewMau5-VtLwPgCPgDiTemML",
+  "layout": "fill",
+  "hook": "SCHLECHTESTER FAHRER DER WELT",
+  "hook_full": true,
+  "title": "Murxi27 crasht in GTA 6 in die Leitplanke #shorts",
+  "description": "Murxi27 ist nach eigener Aussage der schlechteste Fahrer der Welt. Er hat recht. Original-Clip: Murxi27 – https://www.twitch.tv/murxi27/clip/SolidPatientCurlewMau5-VtLwPgCPgDiTemML\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #murxi27 #auto #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "murxi27",
+    "auto",
+    "crash"
+  ],
+  "tiktok": "Schlechtester Fahrer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Schlechtester Fahrer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.7,
+          6.7,
+          "Boah, Alter, war das knapp!",
+          "MURXI27"
+        ],
+        [
+          7.9,
+          14,
+          "Ich guck schon wieder überall anders hin.",
+          "MURXI27"
+        ],
+        [
+          14,
+          20.9,
+          "Ich bin der schlechteste Fahrer der Welt, Digga.",
+          "MURXI27"
+        ],
+        [
+          21.4,
+          24.9,
+          "Wie willst du die Karre da rauskriegen? Geht nicht.",
+          "MURXI27"
+        ],
+        [
+          25.6,
+          28.5,
+          "Kann ich wieder eine neue Karre bestellen. Fuck!",
+          "MURXI27"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Murxi27",
+  "credit": "Clip: Murxi27 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

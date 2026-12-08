@@ -1,0 +1,52 @@
+{
+  "id": "clip_stengert_fallschirm",
+  "source": "https://www.twitch.tv/stengert/clip/IntelligentSilkyTeaKippa-I2q1fkvlfFfaXJrs",
+  "layout": "fill",
+  "hook": "OH GOTT, DU MACHST MICH FERTIG",
+  "hook_full": true,
+  "title": "STENGERT springt in GTA 6 mit dem Fallschirm vom Dach #shorts",
+  "description": "STENGERT springt in GTA 6 vom Dach und segelt über die Stadt. Original-Clip: STENGERT – https://www.twitch.tv/stengert/clip/IntelligentSilkyTeaKippa-I2q1fkvlfFfaXJrs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stengert #fallschirm #nacht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stengert",
+    "fallschirm",
+    "nacht"
+  ],
+  "tiktok": "Fallschirm in der Nacht 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Fallschirm in der Nacht 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.2,
+          4.2,
+          "Was muss ich denn da machen?",
+          "STENGERT"
+        ],
+        [
+          15.6,
+          20.7,
+          "Nein! Oh Gott, du machst mich fertig, Junge!",
+          "STENGERT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "STENGERT",
+  "credit": "Clip: STENGERT (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_sunglitters_atm",
+  "source": "https://www.twitch.tv/sunglitters/clip/ObliqueSlickNewt4Head-La7tfj9uhdQzjoJl",
+  "layout": "fill",
+  "hook": "ICH HAB DEN GELDAUTOMATEN GEKLAUT",
+  "hook_full": true,
+  "title": "sunglitters klaut in GTA 6 einen ganzen Geldautomaten #shorts",
+  "description": "sunglitters reißt in GTA 6 einen Geldautomaten heraus. Und jetzt? Original-Clip: sunglitters – https://www.twitch.tv/sunglitters/clip/ObliqueSlickNewt4Head-La7tfj9uhdQzjoJl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sunglitters #raub #geldautomat",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sunglitters",
+    "raub",
+    "geldautomat"
+  ],
+  "tiktok": "Ganzen Automaten geklaut 🏧 #gta6 #gtavi #fyp",
+  "instagram": "Ganzen Automaten geklaut 🏧\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.7,
+          9,
+          "Wie nehmen wir den mit?",
+          "SUNGLITTERS"
+        ],
+        [
+          9,
+          15.6,
+          "Oh mein Gott, was mach ich mit dem Geld?",
+          "SUNGLITTERS"
+        ],
+        [
+          32.1,
+          34.1,
+          "Ich …",
+          "SUNGLITTERS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sunglitters",
+  "credit": "Clip: sunglitters (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

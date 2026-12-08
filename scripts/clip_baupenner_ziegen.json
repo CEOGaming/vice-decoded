@@ -1,0 +1,70 @@
+{
+  "id": "clip_baupenner_ziegen",
+  "source": "https://www.twitch.tv/baupenner/clip/BlitheSmoggyClipsdadHotPokket-aOj8p9C1uGKMP9ZP",
+  "layout": "fill",
+  "hook": "DIE ZIEGEN SIND LOS",
+  "hook_full": true,
+  "title": "BauPenner wird in GTA 6 von Ziegen überrannt #shorts",
+  "description": "Bei BauPenner explodiert in GTA 6 alles. Dann kommen die Ziegen. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/BlitheSmoggyClipsdadHotPokket-aOj8p9C1uGKMP9ZP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #ziegen #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "ziegen",
+    "tiere"
+  ],
+  "tiktok": "Die Ziegen sind los 🐐 #gta6 #gtavi #fyp",
+  "instagram": "Die Ziegen sind los 🐐\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ach du Scheiße, die Ziegen!",
+          "BAUPENNER"
+        ],
+        [
+          4,
+          7,
+          "Kann ich dir nicht besser ausweichen?",
+          "BAUPENNER"
+        ],
+        [
+          7,
+          9,
+          "Oh, du Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          9,
+          10,
+          "Ich glaub, ich bin tot.",
+          "BAUPENNER"
+        ],
+        [
+          11,
+          14,
+          "Da war wohl nix.",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

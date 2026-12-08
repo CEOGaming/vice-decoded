@@ -1,0 +1,52 @@
+{
+  "id": "clip_weaksauze_bier",
+  "source": "https://www.twitch.tv/weaksauze937/clip/GiantTenuousCoyoteTwitchRPG-p60ZxJsIXZs7QqWn",
+  "layout": "fill",
+  "hook": "BIERFLASCHE AUF NPC",
+  "hook_full": true,
+  "title": "Weaksauze937 wirft in GTA 6 eine Bierflasche auf einen NPC #shorts",
+  "description": "Weaksauze937 trinkt in GTA 6 ein Bier und wirft die Flasche. Mal sehen, was passiert. Original-Clip: Weaksauze937 – https://www.twitch.tv/weaksauze937/clip/GiantTenuousCoyoteTwitchRPG-p60ZxJsIXZs7QqWn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #weaksauze937 #bier #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "weaksauze937",
+    "bier",
+    "npc"
+  ],
+  "tiktok": "Mal sehen, was passiert 🍺 #gta6 #gtavi #fyp",
+  "instagram": "Mal sehen, was passiert 🍺\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          2.2,
+          "Erst mal schnell das Bier exen.",
+          "WEAKSAUZE937"
+        ],
+        [
+          16.9,
+          19.2,
+          "Jetzt werfen wir die mal auf jemanden und schauen, was passiert.",
+          "WEAKSAUZE937"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Weaksauze937",
+  "credit": "Clip: Weaksauze937 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_smasher_tresor",
+  "source": "https://www.twitch.tv/smasherpottw/clip/TransparentSmilingMagpieResidentSleeper-Kqry5Tr39xj4Ehbb",
+  "layout": "fill",
+  "hook": "NIMM NICHT DEN TRESOR",
+  "hook_full": true,
+  "title": "SmasherPotTW raubt in GTA 6 eine Bank aus #shorts",
+  "description": "SmasherPotTW plant in GTA 6 einen einfachen Banküberfall. Der Tresor macht Probleme. Original-Clip: SmasherPotTW – https://www.twitch.tv/smasherpottw/clip/TransparentSmilingMagpieResidentSleeper-Kqry5Tr39xj4Ehbb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #smasherpot #bank #raub",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "smasherpot",
+    "bank",
+    "raub"
+  ],
+  "tiktok": "Einfacher Banküberfall 💰 #gta6 #gtavi #fyp",
+  "instagram": "Einfacher Banküberfall 💰\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          8,
+          "Komm, warte, hör zu, Kassierer.",
+          "SMASHERPOTTW"
+        ],
+        [
+          8,
+          16.6,
+          "Nimm nicht den Tresor. Es ist ein Tresor!",
+          "SMASHERPOTTW"
+        ],
+        [
+          17.9,
+          31.3,
+          "Komm schon. Kommen wir irgendwie durch den Tresor?",
+          "SMASHERPOTTW"
+        ],
+        [
+          32.9,
+          35.4,
+          "Okay, raus hier, raus jetzt, komm!",
+          "SMASHERPOTTW"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SmasherPotTW",
+  "credit": "Clip: SmasherPotTW (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_iblali_was",
+  "source": "https://www.twitch.tv/iblali/clip/MushyEmpathicChamoisSpicyBoy-stsy3HmE8w2enaxG",
+  "layout": "fill",
+  "hook": "WAS WAR DAS?!",
+  "hook_full": true,
+  "title": "iBlali sieht in GTA 6 nachts etwas Seltsames #shorts",
+  "description": "iBlali fährt in GTA 6 nachts durch den Wald. Plötzlich: Was war das? Original-Clip: iBlali – https://www.twitch.tv/iblali/clip/MushyEmpathicChamoisSpicyBoy-stsy3HmE8w2enaxG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #iblali #easteregg #nacht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "iblali",
+    "easteregg",
+    "nacht"
+  ],
+  "tiktok": "Was war das? 👀 #gta6 #gtavi #fyp",
+  "instagram": "Was war das? 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.2,
+          5.2,
+          "Aber erst mal würde ich gern …",
+          "IBLALI"
+        ],
+        [
+          5.2,
+          16.4,
+          "Was war das?",
+          "IBLALI"
+        ],
+        [
+          16.4,
+          17.4,
+          "Was war das?!",
+          "IBLALI"
+        ],
+        [
+          17.4,
+          27.4,
+          "Habt ihr das gesehen?",
+          "IBLALI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "iBlali",
+  "credit": "Clip: iBlali (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

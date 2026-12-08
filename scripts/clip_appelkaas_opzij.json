@@ -1,0 +1,52 @@
+{
+  "id": "clip_appelkaas_opzij",
+  "source": "https://www.twitch.tv/appelkaas/clip/GlamorousCogentCockroachDatSheffy-vwbgOQc-KdeO_6Ni",
+  "layout": "fill",
+  "hook": "AUS DEM WEG!",
+  "hook_full": true,
+  "title": "APPELKAAS schreit in GTA 6 einen Fahrer an #shorts",
+  "description": "APPELKAAS hat in GTA 6 keine Geduld mit dem Verkehr. Original-Clip: APPELKAAS – https://www.twitch.tv/appelkaas/clip/GlamorousCogentCockroachDatSheffy-vwbgOQc-KdeO_6Ni\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #appelkaas #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "appelkaas",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Aus dem Weg! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Aus dem Weg! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          8.5,
+          "Was machst du da?",
+          "APPELKAAS"
+        ],
+        [
+          8.5,
+          10.5,
+          "Aus dem Weg!",
+          "APPELKAAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "APPELKAAS",
+  "credit": "Clip: APPELKAAS (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

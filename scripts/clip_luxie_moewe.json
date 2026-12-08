@@ -1,0 +1,58 @@
+{
+  "id": "clip_luxie_moewe",
+  "source": "https://www.twitch.tv/luxiegames/clip/SmoggyWrongBurritoHeyGirl-We2til4BKimj5MA3",
+  "layout": "fill",
+  "hook": "KANN ICH DEN VOGEL BESTIMMEN?",
+  "hook_full": true,
+  "title": "LuxieGames will in GTA 6 eine Möwe bestimmen #shorts",
+  "description": "LuxieGames will in GTA 6 nur kurz eine Möwe fotografieren. R.I.P. Möwe. Original-Clip: LuxieGames – https://www.twitch.tv/luxiegames/clip/SmoggyWrongBurritoHeyGirl-We2til4BKimj5MA3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #luxiegames #moewe #tiere",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "luxiegames",
+    "moewe",
+    "tiere"
+  ],
+  "tiktok": "R.I.P. Möwe 🐦 #gta6 #gtavi #fyp",
+  "instagram": "R.I.P. Möwe 🐦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          5.3,
+          "Wartet, Leute. Wir machen eine lange Fahrt.",
+          "LUXIEGAMES"
+        ],
+        [
+          13.2,
+          30,
+          "Kann ich den Vogel bestimmen?",
+          "LUXIEGAMES"
+        ],
+        [
+          30,
+          45,
+          "Silbermöwe.",
+          "LUXIEGAMES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LuxieGames",
+  "credit": "Clip: LuxieGames (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
