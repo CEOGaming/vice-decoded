@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "Willst du ihn mit selbst so machen?"
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "Le..."
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Let's go!"
+    },
+    {
+      "start": 29.8,
+      "end": 31.8,
+      "text": "Hey, nein!"
+    },
+    {
+      "start": 31.8,
+      "end": 32.8,
+      "text": "Wirklich!"
+    },
+    {
+      "start": 32.8,
+      "end": 34.8,
+      "text": "Kannst du auch mehr ziehen?"
+    }
+  ]
+}

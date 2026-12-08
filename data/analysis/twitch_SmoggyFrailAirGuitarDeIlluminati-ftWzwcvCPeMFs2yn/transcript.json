@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Ah, sí? Sí me he dejado. No, no, no."
+    },
+    {
+      "start": 10.4,
+      "end": 11.6,
+      "text": "Hostia, ¿me han visto?"
+    },
+    {
+      "start": 13.6,
+      "end": 17.1,
+      "text": "Sí, da coño. Vas a llamar ahora por teléfono, hostia. Vas de estondo."
+    }
+  ]
+}

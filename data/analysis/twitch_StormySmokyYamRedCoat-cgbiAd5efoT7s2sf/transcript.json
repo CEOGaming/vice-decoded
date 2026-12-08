@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.4,
+      "text": "Wait, why is that locked? Current hair is too short. What?"
+    },
+    {
+      "start": 6.4,
+      "end": 12.3,
+      "text": "No!"
+    },
+    {
+      "start": 12.3,
+      "end": 21.1,
+      "text": "Are you actually kidding me?"
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "That I've given her a buzz cut now, I can't..."
+    },
+    {
+      "start": 24.2,
+      "end": 36.3,
+      "text": "This is a sick joke. I can't... No, I can't believe that. What?"
+    },
+    {
+      "start": 37.4,
+      "end": 43.6,
+      "text": "What, so she's just stuck with a buzz cut now? Oh my god!"
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": "What the hell?"
+    }
+  ]
+}

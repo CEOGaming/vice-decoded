@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "It seems like you made a mistake when filling out your address."
+    },
+    {
+      "start": 7.0,
+      "end": 13.0,
+      "text": "I would find out your address for you, but I wouldn't want to reveal that to all your fans."
+    },
+    {
+      "start": 13.0,
+      "end": 19.0,
+      "text": "But just so you know, I could."
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "text": "Alright, all this info seems to be great."
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "text": "I will now just send this over to the server so it can register you."
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "This might take a few seconds."
+    }
+  ]
+}

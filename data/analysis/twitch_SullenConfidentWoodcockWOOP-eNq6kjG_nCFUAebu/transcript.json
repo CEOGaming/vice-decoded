@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 13.0,
+      "end": 21.4,
+      "text": "Bueno, gente, el zorro... el zorro ha muerto."
+    },
+    {
+      "start": 21.4,
+      "end": 24.2,
+      "text": "¿Y yo qué cojones, tío?"
+    },
+    {
+      "start": 24.2,
+      "end": 26.9,
+      "text": "Juan, hazle clivo algo, tío."
+    },
+    {
+      "start": 26.9,
+      "end": 29.5,
+      "text": "Poné... lo quieres."
+    },
+    {
+      "start": 29.5,
+      "end": 30.5,
+      "text": "Yo que ya..."
+    }
+  ]
+}
