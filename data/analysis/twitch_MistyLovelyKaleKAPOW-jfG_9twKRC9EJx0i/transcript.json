@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "tout de suite, ok, je vais faire chérie, on va se rembourser"
+    },
+    {
+      "start": 3.7,
+      "end": 8.0,
+      "text": "je vais te dire, ils ont mis le beurre-garde trop cher"
+    },
+    {
+      "start": 8.0,
+      "end": 14.3,
+      "text": "à terre, tout le monde à terre"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "tout le monde à terre, tout le monde à terre"
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "text": "personne parle, personne parle"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "personne rentre, personne parle, tout le monde à terre"
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "tout le monde à terre"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "tout le monde, tout le monde"
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "oui je l'ai affilé là-bas"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "à terre, à terre toi"
+    }
+  ]
+}

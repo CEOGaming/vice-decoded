@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 4.3,
+      "text": "Oh fuck, that's why we brought the switchy."
+    },
+    {
+      "start": 4.3,
+      "end": 43.1,
+      "text": "The whole reason we brought the switchy."
+    }
+  ]
+}

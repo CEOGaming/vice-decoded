@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Hook up the winch, tear it out the wall."
+    },
+    {
+      "start": 2.3,
+      "end": 4.8,
+      "text": "It's gonna be messy, but once we get back,"
+    },
+    {
+      "start": 4.8,
+      "end": 6.6,
+      "text": "I learn how to crack bolts."
+    },
+    {
+      "start": 6.6,
+      "end": 9.2,
+      "text": "Okay, but then I guess after this,"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "we get sent into the Union of the Past stories."
+    },
+    {
+      "start": 11.2,
+      "end": 12.9,
+      "text": "Mm-hmm, let's do it."
+    }
+  ]
+}

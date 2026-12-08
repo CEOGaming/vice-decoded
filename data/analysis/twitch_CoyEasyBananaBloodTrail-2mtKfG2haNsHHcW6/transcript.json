@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Why is he opening the door? Close the door Jason."
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "I'm not about to have this car impounded again. Close the door."
+    },
+    {
+      "start": 6.0,
+      "end": 13.9,
+      "text": "Do we have a door?"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Why did he open the fucking door?"
+    },
+    {
+      "start": 25.0,
+      "end": 27.5,
+      "text": "I'm pissed."
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "This is gonna cost me every single-"
+    }
+  ]
+}

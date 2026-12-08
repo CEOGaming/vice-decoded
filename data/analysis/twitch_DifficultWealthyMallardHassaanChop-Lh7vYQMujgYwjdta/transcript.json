@@ -1,0 +1,30 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 19.2,
+      "text": "forza"
+    },
+    {
+      "start": 19.5,
+      "end": 31.9,
+      "text": "cosa sticca ma susciamo di parta ma non fai niente ma non avete visto qua"
+    },
+    {
+      "start": 31.9,
+      "end": 32.9,
+      "text": "Ehi!"
+    },
+    {
+      "start": 32.9,
+      "end": 36.5,
+      "text": "Ehi!"
+    },
+    {
+      "start": 36.5,
+      "end": 37.5,
+      "text": "Buon..."
+    }
+  ]
+}

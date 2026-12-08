@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "It might be worse than everything else."
+    },
+    {
+      "start": 16.4,
+      "end": 23.5,
+      "text": "Oh my god, I suck at this driving stuff."
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "I don't even know what to say."
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Like that's just insane."
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "Maybe don't let me drive."
+    }
+  ]
+}

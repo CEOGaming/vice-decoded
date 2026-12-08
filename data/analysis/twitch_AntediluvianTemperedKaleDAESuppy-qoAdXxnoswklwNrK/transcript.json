@@ -1,0 +1,75 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 7.5,
+      "text": "O que é isso?"
+    },
+    {
+      "start": 7.5,
+      "end": 10.9,
+      "text": "Você se retorna!"
+    },
+    {
+      "start": 10.9,
+      "end": 14.6,
+      "text": "Não, não, não! Nesse continued!"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Ok, vamos ajudar!"
+    },
+    {
+      "start": 16.6,
+      "end": 21.7,
+      "text": "Oh, porra, eu vou morrer!"
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "Você salvou a minha vida!"
+    },
+    {
+      "start": 23.7,
+      "end": 28.7,
+      "text": "Mas você achou um ferrocínio?"
+    },
+    {
+      "start": 28.7,
+      "end": 32.4,
+      "text": "Oh, porra!"
+    },
+    {
+      "start": 32.4,
+      "end": 46.8,
+      "text": "Você... Você quer ideia de quanto dinheiro o Sahara tem?"
+    },
+    {
+      "start": 46.8,
+      "end": 48.8,
+      "text": "Você salvou minha vida!"
+    },
+    {
+      "start": 48.8,
+      "end": 50.8,
+      "text": "O que é isso?"
+    },
+    {
+      "start": 50.8,
+      "end": 52.8,
+      "text": "Oh, porra!"
+    },
+    {
+      "start": 52.8,
+      "end": 54.8,
+      "text": "Você tem ideia de quanto dinheiro o Sahara tem?"
+    },
+    {
+      "start": 54.8,
+      "end": 56.8,
+      "text": "Como muito dinheiro você tem, Sahara?"
+    }
+  ]
+}

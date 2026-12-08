@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Du musst dich an den Ruhm fahren!"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Jo, du willst mich oder die Welt?"
+    },
+    {
+      "start": 12.3,
+      "end": 16.3,
+      "text": "Ich glaube, es ist der Fickste der Welt!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Ich muss jetzt auf die Bühne!"
+    },
+    {
+      "start": 20.3,
+      "end": 24.1,
+      "text": "Ohohohohoho!"
+    },
+    {
+      "start": 24.1,
+      "end": 26.1,
+      "text": "Ich muss das klippen!"
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "text": "Ich muss das klippen!"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Ich muss das klippen!"
+    }
+  ]
+}

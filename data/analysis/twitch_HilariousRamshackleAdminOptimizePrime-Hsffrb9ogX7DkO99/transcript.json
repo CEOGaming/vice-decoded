@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 7.1,
+      "text": "Llevo"
+    },
+    {
+      "start": 7.1,
+      "end": 10.9,
+      "text": "A la..."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "Mira"
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "¿Está idiota?"
+    }
+  ]
+}
