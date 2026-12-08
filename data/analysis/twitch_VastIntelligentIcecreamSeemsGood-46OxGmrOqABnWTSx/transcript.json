@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.6,
+      "text": "Los chitarones clavan mi nombre"
+    },
+    {
+      "start": 7.0,
+      "end": 8.3,
+      "text": "Casi"
+    },
+    {
+      "start": 12.0,
+      "end": 13.4,
+      "text": "Por eso lo lo hago"
+    },
+    {
+      "start": 13.6,
+      "end": 14.4,
+      "text": "Por eso no lo hago"
+    },
+    {
+      "start": 23.8,
+      "end": 24.6,
+      "text": "Otra vez"
+    },
+    {
+      "start": 43.9,
+      "end": 45.1,
+      "text": "Ya cabrón"
+    },
+    {
+      "start": 47.6,
+      "end": 48.1,
+      "text": "Ay"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "twitch_ChillyPeacefulCucumberBigBrother-tmj80jzIe9uUsafd",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/fibii/clip/ChillyPeacefulCucumberBigBrother-tmj80jzIe9uUsafd",
+  "title": "crashout",
+  "creator": "Fibii",
+  "creator_login": "fibii",
+  "creator_url": "https://twitch.tv/Fibii",
+  "views": 209,
+  "duration": 30,
+  "language": "de",
+  "created_at": "2026-12-08T00:00:56Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/93153dbe-565a-4992-8e16-c66a4731b688/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": true,
+  "kind": "clip",
+  "score": 18.51,
+  "facecam": [
+    0.7275,
+    0.2451,
+    0.2725,
+    0.4274
+  ]
+}
