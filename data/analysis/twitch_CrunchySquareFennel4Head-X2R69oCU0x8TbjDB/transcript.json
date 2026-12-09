@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 7.7,
+      "text": "Good lord, what happened? I ran someone over I"
+    },
+    {
+      "start": 10.4,
+      "end": 22.5,
+      "text": "Ran someone over a disturbance. What did I do? Oh, was that the disturbance? I'm so sorry"
+    },
+    {
+      "start": 23.3,
+      "end": 30.5,
+      "text": "No"
+    },
+    {
+      "start": 30.5,
+      "end": 33.4,
+      "text": "Well, I'm sorry. Oh my god"
+    }
+  ]
+}

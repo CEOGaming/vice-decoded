@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.3,
+      "text": "fíjate me chocó me chocó voy a tomarle foto y está huyendo"
+    },
+    {
+      "start": 9.1,
+      "end": 15.5,
+      "text": "me me pegó me pegó con el barco"
+    },
+    {
+      "start": 18.3,
+      "end": 28.4,
+      "text": "me rayó todo ven vida"
+    }
+  ]
+}

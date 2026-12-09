@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "This is the one that I got spoiled on that I did look at."
+    },
+    {
+      "start": 3.5,
+      "end": 4.7,
+      "text": "I love this shit."
+    },
+    {
+      "start": 5.7,
+      "end": 8.5,
+      "text": "All right, let's do this all quiet, like, yeah."
+    },
+    {
+      "start": 8.5,
+      "end": 9.8,
+      "text": "Knock them out."
+    },
+    {
+      "start": 9.8,
+      "end": 10.7,
+      "text": "Good job."
+    },
+    {
+      "start": 10.7,
+      "end": 11.6,
+      "text": "Hell yeah."
+    },
+    {
+      "start": 11.6,
+      "end": 15.1,
+      "text": "Oh!"
+    },
+    {
+      "start": 15.1,
+      "end": 16.2,
+      "text": "Oh my God."
+    }
+  ]
+}

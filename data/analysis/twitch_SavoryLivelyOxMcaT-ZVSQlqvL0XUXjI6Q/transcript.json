@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Ah"
+    },
+    {
+      "start": 3.7,
+      "end": 16.4,
+      "text": "Okay, let's see. Oh my god"
+    },
+    {
+      "start": 18.3,
+      "end": 25.7,
+      "text": "That is oh goodness gracious, that's not good at all, huh"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.2,
+      "text": "The hog house? I'm gonna go eat at the hog house, damn."
+    },
+    {
+      "start": 5.2,
+      "end": 9.2,
+      "text": "Let's go. Get some dinner. Get some steaks."
+    },
+    {
+      "start": 9.2,
+      "end": 15.2,
+      "text": "What do you think you're going?"
+    }
+  ]
+}

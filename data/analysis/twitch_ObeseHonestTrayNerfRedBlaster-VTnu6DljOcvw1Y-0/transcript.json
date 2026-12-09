@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.7,
+      "text": "Ih, isso foi fortaleu o que, mano?"
+    },
+    {
+      "start": 3.6,
+      "end": 4.4,
+      "text": "Tá porra!"
+    },
+    {
+      "start": 7.4,
+      "end": 8.2,
+      "text": "Vai, Conan!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.6,
+      "text": "Ai, que falou que luxo seu colar."
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "Conan tá no ritmo."
+    },
+    {
+      "start": 25.2,
+      "end": 25.9,
+      "text": "Já cola."
+    }
+  ]
+}

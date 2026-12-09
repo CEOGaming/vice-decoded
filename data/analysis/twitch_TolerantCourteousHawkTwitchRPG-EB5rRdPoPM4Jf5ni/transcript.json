@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Mein Gott, Lucia, raff dich."
+    },
+    {
+      "start": 3.3,
+      "end": 6.7,
+      "text": "Die muss immer rennen."
+    },
+    {
+      "start": 6.8,
+      "end": 9.4,
+      "text": "Guck mal so, so, sagt erlich."
+    },
+    {
+      "start": 9.5,
+      "end": 14.4,
+      "text": "Oh!"
+    },
+    {
+      "start": 14.5,
+      "end": 18.8,
+      "text": "Wie viel Plus-Aura hat sie, wenn sie so zum Club geht?"
+    },
+    {
+      "start": 19.5,
+      "end": 20.5,
+      "text": "Mit Roller."
+    }
+  ]
+}

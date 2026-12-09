@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Si tienes lana."
+    },
+    {
+      "start": 1.0,
+      "end": 3.3,
+      "text": "Sí."
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "Y ahí Rockstar dirá."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Si no hacía esto Rockstar dirá"
+    },
+    {
+      "start": 6.3,
+      "end": 9.3,
+      "text": "Oye mira un jugador se pasó todo el juego sin mejorar un solo vehículo."
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Oh."
+    },
+    {
+      "start": 10.3,
+      "end": 14.1,
+      "text": "¿Por qué?"
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "Porque he visto que puedes..."
+    },
+    {
+      "start": 15.1,
+      "end": 16.1,
+      "text": "¡Ala!"
+    },
+    {
+      "start": 16.1,
+      "end": 17.1,
+      "text": "¡Ala!"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "He's crazy."
+    },
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "He's crazy."
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "He's crazy."
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Oh."
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Oh."
+    },
+    {
+      "start": 11.6,
+      "end": 25.2,
+      "text": "Pack it up, Ted."
+    },
+    {
+      "start": 25.2,
+      "end": 27.2,
+      "text": "Pack this shit up."
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "Pack this shit up, bro."
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "I'm tired."
+    }
+  ]
+}

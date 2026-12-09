@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 13.7,
+      "text": "Ah, mano, mas daí fudeu com tudo, como é que eu vou roubar essa porra desse jeito, mano?"
+    },
+    {
+      "start": 13.7,
+      "end": 18.9,
+      "text": "Tem como empurrar o bagulho?"
+    },
+    {
+      "start": 18.9,
+      "end": 27.7,
+      "text": "Não tem como empurrar o carro?"
+    },
+    {
+      "start": 27.7,
+      "end": 31.0,
+      "text": "Acreditável, mano."
+    },
+    {
+      "start": 31.0,
+      "end": 33.0,
+      "text": "Os tiros vão vim aí, chegaram já."
+    }
+  ]
+}

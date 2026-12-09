@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "It's been a delight."
+    },
+    {
+      "start": 1.0,
+      "end": 2.5,
+      "text": "Come find me sometime."
+    },
+    {
+      "start": 2.5,
+      "end": 3.2,
+      "text": "Quit it."
+    },
+    {
+      "start": 3.2,
+      "end": 5.4,
+      "text": "Call it a problem."
+    },
+    {
+      "start": 5.4,
+      "end": 7.6,
+      "text": "You hate me."
+    },
+    {
+      "start": 7.6,
+      "end": 10.5,
+      "text": "OK, fuck this."
+    },
+    {
+      "start": 10.5,
+      "end": 13.4,
+      "text": "No, what happens to people?"
+    },
+    {
+      "start": 13.4,
+      "end": 15.7,
+      "text": "Why does everybody have a fucking gun?"
+    },
+    {
+      "start": 15.7,
+      "end": 16.2,
+      "text": "What?"
+    },
+    {
+      "start": 16.2,
+      "end": 17.7,
+      "text": "No, motherfucker."
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "I love him."
+    }
+  ]
+}

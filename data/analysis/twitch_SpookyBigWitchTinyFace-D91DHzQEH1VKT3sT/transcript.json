@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm gonna do it at hand for sure man."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "She said come to my shop whenever you like and we'll talk."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "He's in the clear, he threw up."
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "Don't say that, I'm scared."
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "I really just want to go to SeaWorld to be honest."
+    },
+    {
+      "start": 17.4,
+      "end": 21.4,
+      "text": "That's like the part I'm most excited for the whales."
+    },
+    {
+      "start": 21.4,
+      "end": 26.1,
+      "text": "Wait!"
+    },
+    {
+      "start": 26.1,
+      "end": 35.9,
+      "text": "I'm a mess, mess, mess, mess."
+    },
+    {
+      "start": 35.9,
+      "end": 36.9,
+      "text": "I'm gonna be the boss."
+    }
+  ]
+}

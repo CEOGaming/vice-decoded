@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 11.3,
+      "text": "10 seconds 10 seconds 10 seconds"
+    },
+    {
+      "start": 13.3,
+      "end": 18.7,
+      "text": "Three two one"
+    },
+    {
+      "start": 18.7,
+      "end": 30.0,
+      "text": "Ready to play. I know I'm playing it. It's right here screen narration off continue square to enables"
+    }
+  ]
+}

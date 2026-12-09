@@ -69,7 +69,7 @@
     {
       "start": 19.5,
       "end": 21.5,
-      "text": "Oh, guy on his phone."
+      "text": "Oh, a guy on his phone."
     },
     {
       "start": 21.5,
@@ -104,7 +104,7 @@
     {
       "start": 27.5,
       "end": 28.5,
-      "text": "Now his fucking heads disappeared."
+      "text": "Now his fucking head's disappeared."
     },
     {
       "start": 28.5,
@@ -164,7 +164,7 @@
     {
       "start": 45.5,
       "end": 47.5,
-      "text": "Fucking heads missing."
+      "text": "Fucking head's missing."
     },
     {
       "start": 47.5,
@@ -190,6 +190,11 @@
       "start": 56.5,
       "end": 59.5,
       "text": "Oh, shit's gonna get more popping in a minute."
+    },
+    {
+      "start": 59.5,
+      "end": 60.5,
+      "text": "What was this?"
     }
   ]
 }

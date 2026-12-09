@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "no es tan chido"
+    },
+    {
+      "start": 7.9,
+      "end": 22.2,
+      "text": "13 años"
+    }
+  ]
+}

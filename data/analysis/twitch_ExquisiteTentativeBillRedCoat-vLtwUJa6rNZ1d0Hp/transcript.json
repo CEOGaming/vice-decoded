@@ -3,18 +3,33 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 2.0,
-      "text": "I thought this sounded like TLC Oh"
-    },
-    {
-      "start": 4.3,
       "end": 6.6,
-      "text": "Fuck me. Oh, oh God"
+      "text": "I thought this sounded like TLC."
     },
     {
-      "start": 8.7,
-      "end": 10.7,
-      "text": "Jesus Christ"
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Oooh fuck me!"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Oh, oh god!"
+    },
+    {
+      "start": 13.5,
+      "end": 15.7,
+      "text": "Jesus Christ!"
+    },
+    {
+      "start": 19.5,
+      "end": 25.3,
+      "text": "Hahaha!"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Hahahaha!"
     }
   ]
 }

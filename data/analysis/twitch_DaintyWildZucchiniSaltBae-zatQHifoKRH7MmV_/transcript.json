@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Can't catch you though"
+    },
+    {
+      "start": 4.0,
+      "end": 8.7,
+      "text": "Can't catch me. I'm gonna get away child told you I told you I'm gonna get away"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Oh"
+    },
+    {
+      "start": 13.7,
+      "end": 16.4,
+      "text": "The dirt the dirt's doing me dirty"
+    },
+    {
+      "start": 18.7,
+      "end": 29.1,
+      "text": "I got away. I got away. Let's fucking go"
+    }
+  ]
+}

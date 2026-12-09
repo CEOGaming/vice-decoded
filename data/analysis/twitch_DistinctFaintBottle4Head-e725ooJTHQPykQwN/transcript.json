@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "You guys are getting on my fucking nerves!"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "And I ain't seen shit from you yet!"
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "AHHHHH!"
+    },
+    {
+      "start": 13.2,
+      "end": 14.7,
+      "text": "Tomorrow everybody!"
+    },
+    {
+      "start": 27.9,
+      "end": 28.9,
+      "text": "We're back."
+    }
+  ]
+}

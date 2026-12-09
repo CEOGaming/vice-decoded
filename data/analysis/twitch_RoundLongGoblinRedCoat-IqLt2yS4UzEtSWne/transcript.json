@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "No"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "I'm really curious"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "I'm really curious how long"
+    },
+    {
+      "start": 12.3,
+      "end": 15.4,
+      "text": "How long Emily"
+    },
+    {
+      "start": 15.4,
+      "end": 18.7,
+      "text": "We need wet feels like second nature to drive this car"
+    }
+  ]
+}

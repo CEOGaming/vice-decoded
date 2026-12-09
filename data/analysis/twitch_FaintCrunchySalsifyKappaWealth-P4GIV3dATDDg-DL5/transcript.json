@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¡Creative!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¡A huevo, a huevo!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "¡A huevo, a huevo!"
+    },
+    {
+      "start": 6.0,
+      "end": 9.9,
+      "text": "¡A huevo, a huevo!"
+    },
+    {
+      "start": 9.9,
+      "end": 15.3,
+      "text": "Pues bueno, gente, nos vamos a descansar, porque sí, como que ando valiendo madre, ¿eh?"
+    },
+    {
+      "start": 15.3,
+      "end": 19.9,
+      "text": "El es de volvajito y todo."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "¿Y Jason en el tacón, dice?"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "A ver, que vea dónde está Jason, no, güey, no me estaré engañando."
+    }
+  ]
+}

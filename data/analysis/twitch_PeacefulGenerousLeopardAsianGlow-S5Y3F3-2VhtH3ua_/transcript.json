@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Like Ready Player One, exactly."
+    },
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "I've got it turned up to 200"
+    },
+    {
+      "start": 3.6,
+      "end": 7.2,
+      "text": "and I have sandpaper in there, hypothetical sandpaper."
+    },
+    {
+      "start": 8.2,
+      "end": 11.7,
+      "text": "There's a conceptual sandpaper."
+    },
+    {
+      "start": 14.7,
+      "end": 16.4,
+      "text": "And if you guys are wondering,"
+    },
+    {
+      "start": 16.4,
+      "end": 17.5,
+      "text": "I've already beat the game."
+    },
+    {
+      "start": 17.5,
+      "end": 19.3,
+      "text": "I don't know why I fucking did that."
+    }
+  ]
+}

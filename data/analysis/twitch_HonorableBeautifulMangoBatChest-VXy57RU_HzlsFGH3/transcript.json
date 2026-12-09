@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Okay"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Fantastic. All right, here we go. So"
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "text": "All right, here we go"
+    },
+    {
+      "start": 32.5,
+      "end": 36.5,
+      "text": "All right, let's take a look here. Oh, no another screenshot. Here we go"
+    },
+    {
+      "start": 40.1,
+      "end": 45.9,
+      "text": "Let's see Nate will be in touch. Okay, we just have to wait for a call. Okay, so we're back to playing the waiting game"
+    },
+    {
+      "start": 46.6,
+      "end": 50.2,
+      "text": "Let's go. Let's go do the Salerica mission. Yeah, might as well"
+    },
+    {
+      "start": 55.4,
+      "end": 57.4,
+      "text": "Let's do this. Okay, I need a car"
+    }
+  ]
+}

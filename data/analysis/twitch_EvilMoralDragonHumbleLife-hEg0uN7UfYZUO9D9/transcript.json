@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.4,
+      "text": "I like that one wheel isn't even on the ground"
+    },
+    {
+      "start": 7.2,
+      "end": 9.6,
+      "text": "Actually two wheels aren't on the ground I"
+    },
+    {
+      "start": 14.2,
+      "end": 18.1,
+      "text": "Think well now the back right wheel is kind of barely touching the ground"
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "Oh this thing got fucked up"
+    },
+    {
+      "start": 31.4,
+      "end": 32.8,
+      "text": "We'll get there"
+    },
+    {
+      "start": 32.8,
+      "end": 34.1,
+      "text": "We'll get there"
+    },
+    {
+      "start": 36.1,
+      "end": 47.8,
+      "text": "We'll get there. It's not far. We'll get there. Can we walk?"
+    }
+  ]
+}
