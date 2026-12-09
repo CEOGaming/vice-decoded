@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "This is going to be slow!"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "No, no, no, no, on the bike!"
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "Oh, fuck!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "No!"
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "No!"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "Okay."
+    }
+  ]
+}

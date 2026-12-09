@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Es könnte, es könnte, es könnte wirklich..."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Oh, oh, das wird nix."
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "Ne, das wird nix, obwohl..."
+    },
+    {
+      "start": 9.0,
+      "end": 12.5,
+      "text": "Hab doch perfekt gelandet."
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Top."
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Besten Land um meines Lebens."
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "text": "Siehst du, ich lebte."
+    },
+    {
+      "start": 16.5,
+      "end": 26.0,
+      "text": "Ja, gut."
+    },
+    {
+      "start": 26.0,
+      "end": 30.0,
+      "text": "Aber ich gesagt, dass das die beste Land um meines Lebens war."
+    }
+  ]
+}

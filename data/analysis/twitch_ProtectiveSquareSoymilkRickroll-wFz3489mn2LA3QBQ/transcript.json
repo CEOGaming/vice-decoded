@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 13.5,
+      "end": 18.4,
+      "text": "Claudio 1356 acaba de donar 25 euros,"
+    },
+    {
+      "start": 18.4,
+      "end": 20.9,
+      "text": "mujer en pepela y clara."
+    },
+    {
+      "start": 20.9,
+      "end": 23.9,
+      "text": "Arrancarte los ojos puer de librar."
+    },
+    {
+      "start": 23.9,
+      "end": 26.9,
+      "text": "Arrancarte los ojos puer de librarte lo que aún no has visto,"
+    },
+    {
+      "start": 26.9,
+      "end": 30.4,
+      "text": "pero jamás de aquello que ya habita en tu memoria,"
+    },
+    {
+      "start": 30.4,
+      "end": 32.4,
+      "text": "bueno, ¿quién tiene hambre?"
+    }
+  ]
+}

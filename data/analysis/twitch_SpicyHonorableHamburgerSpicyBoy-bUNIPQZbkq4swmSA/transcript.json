@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "Boah, ey, guck mal, ey, das sieht auch mal wieder so, das sieht wieder zu, zu verführerisch für mich."
+    },
+    {
+      "start": 4.8,
+      "end": 6.0,
+      "text": "Zu verführerisch."
+    },
+    {
+      "start": 6.5,
+      "end": 7.3,
+      "text": "Guckst du?"
+    },
+    {
+      "start": 8.2,
+      "end": 10.8,
+      "text": "Granate, guckst du, guck mal, guck mal, wie die gucken."
+    },
+    {
+      "start": 11.4,
+      "end": 12.3,
+      "text": "BAM!"
+    },
+    {
+      "start": 14.3,
+      "end": 16.1,
+      "text": "Oh, kacke, wer war das?"
+    }
+  ]
+}

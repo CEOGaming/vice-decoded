@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "que va a hacer el pico"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "ahí viene el maré con culiada que va"
+    },
+    {
+      "start": 24.7,
+      "end": 25.7,
+      "text": "coche tu mare"
+    },
+    {
+      "start": 25.7,
+      "end": 29.6,
+      "text": "vamo no tóxica"
+    }
+  ]
+}

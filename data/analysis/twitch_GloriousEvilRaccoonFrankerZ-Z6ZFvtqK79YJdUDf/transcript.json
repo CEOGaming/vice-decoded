@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "I'm sorry that I'm on a full screen. I need to set up the gaming and everything. Hi, I'm starting on a banger of a song again. I'm so happy."
+    },
+    {
+      "start": 10.0,
+      "end": 18.0,
+      "text": "Hi, hello, hello, hello, hello. How are we doing you guys? Hello, hello, hello. One second. I just need to like prepare everything. Hold on. Excuse me."
+    },
+    {
+      "start": 18.0,
+      "end": 29.0,
+      "text": "Is everything okay here? All right. All right. I think everything is fine. I just have to prepare like the game before I start very properly. Hi, hello, hello, hello."
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "text": "I didn't know that Christmas was early. Why? Thank you. I appreciate it. Thank you. Thank you. I'm a little reindeer. Hi, hello."
+    },
+    {
+      "start": 38.0,
+      "end": 42.0,
+      "text": "I listen to this song daily. Timon, I saw that you're boiling."
+    }
+  ]
+}

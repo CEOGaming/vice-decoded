@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Alright, you want to say that again?"
+    },
+    {
+      "start": 9.3,
+      "end": 14.2,
+      "text": "I need a clip that should actually..."
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Oh, fuck!"
+    },
+    {
+      "start": 17.2,
+      "end": 24.2,
+      "text": "Oh, fuck! Well, for now I'm gonna take these and I'm gonna take a loot."
+    },
+    {
+      "start": 26.2,
+      "end": 30.6,
+      "text": "Alright, I have to..."
+    }
+  ]
+}

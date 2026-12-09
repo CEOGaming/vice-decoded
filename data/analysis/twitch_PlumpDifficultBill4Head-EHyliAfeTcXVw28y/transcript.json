@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 24.2,
+      "end": 27.2,
+      "text": "I just want to take the money I need to shoot."
+    },
+    {
+      "start": 27.2,
+      "end": 46.9,
+      "text": "I meant to shoot, I just wanted to take the money."
+    },
+    {
+      "start": 46.9,
+      "end": 50.8,
+      "text": "I'm going, I'm going."
+    },
+    {
+      "start": 50.8,
+      "end": 51.8,
+      "text": "I'm leaving."
+    }
+  ]
+}

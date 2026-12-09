@@ -1,0 +1,45 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "że ma tego"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "nie będzie taki wywrotny"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "bo ten co mamy to on"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "zawadzi o coś i gleba"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "żółwia"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "żółwia"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Szuszziak 1250 zł"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "to masz drobny narrat"
+    }
+  ]
+}

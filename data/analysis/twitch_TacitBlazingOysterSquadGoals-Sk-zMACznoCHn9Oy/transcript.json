@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "text": "I thought I got jumpscared"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Don't do that! Don't do that!"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "You terrified Vivo!"
+    },
+    {
+      "start": 13.1,
+      "end": 17.7,
+      "text": "He just came out of nowhere!"
+    }
+  ]
+}

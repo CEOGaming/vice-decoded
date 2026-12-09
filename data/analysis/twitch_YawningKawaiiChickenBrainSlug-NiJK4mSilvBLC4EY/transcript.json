@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 2.0,
+      "text": "Excuse me."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "I just don't get it."
+    },
+    {
+      "start": 3.0,
+      "end": 3.5,
+      "text": "Get it."
+    },
+    {
+      "start": 3.5,
+      "end": 5.6,
+      "text": "Get it."
+    },
+    {
+      "start": 5.6,
+      "end": 6.1,
+      "text": "Get it."
+    },
+    {
+      "start": 6.1,
+      "end": 6.6,
+      "text": "Oh."
+    },
+    {
+      "start": 6.6,
+      "end": 10.6,
+      "text": "One, two, three, grab it."
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "That sounded that man-made."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "I'm going to need to see that new clip."
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "It reminds me of Randy from South Park."
+    },
+    {
+      "start": 30.9,
+      "end": 32.4,
+      "text": "Love it, dude."
+    }
+  ]
+}

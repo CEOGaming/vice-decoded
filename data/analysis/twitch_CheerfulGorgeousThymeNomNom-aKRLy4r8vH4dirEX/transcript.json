@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Wo hab ich dich gerade rausgebracht, guck ich, genau."
+    },
+    {
+      "start": 2.8,
+      "end": 4.0,
+      "text": "Was meinst du da, na?"
+    },
+    {
+      "start": 4.0,
+      "end": 11.6,
+      "text": "Fährt der rückwärts, okay."
+    },
+    {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "Wow!"
+    },
+    {
+      "start": 12.6,
+      "end": 39.9,
+      "text": "Kühlige Gewalt, ich war das doch nicht!"
+    },
+    {
+      "start": 39.9,
+      "end": 41.9,
+      "text": "Die hat mich angegriffen!"
+    }
+  ]
+}

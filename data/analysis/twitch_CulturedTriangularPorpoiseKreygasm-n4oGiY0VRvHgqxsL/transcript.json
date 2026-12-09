@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "the zone. Hold on. We're on recovery mission right now."
+    },
+    {
+      "start": 5.0,
+      "end": 15.7,
+      "text": "Move. Move. Move. Move. Move."
+    },
+    {
+      "start": 15.7,
+      "end": 26.5,
+      "text": "Excuse me. Excuse me. Excuse me."
+    },
+    {
+      "start": 26.5,
+      "end": 37.1,
+      "text": "Bro, why is this thing so hard to drive? Don't call the cops. No one call the cops, please."
+    },
+    {
+      "start": 37.1,
+      "end": 40.1,
+      "text": "No one call the police."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.4,
+      "text": "Are you playing in the game Guns of Escaton again?"
+    },
+    {
+      "start": 2.4,
+      "end": 4.0,
+      "text": "We're playing more GTA."
+    },
+    {
+      "start": 4.0,
+      "end": 5.1,
+      "text": "I'm just obsessed."
+    },
+    {
+      "start": 5.1,
+      "end": 6.4,
+      "text": "Ah, GTA!"
+    },
+    {
+      "start": 6.4,
+      "end": 10.1,
+      "text": "Ah!"
+    },
+    {
+      "start": 10.1,
+      "end": 10.9,
+      "text": "What can I say?"
+    }
+  ]
+}

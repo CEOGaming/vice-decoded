@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 7.5,
+      "text": "It took forever, but we're doing it."
+    },
+    {
+      "start": 7.5,
+      "end": 11.4,
+      "text": "Oh, he's showing off!"
+    },
+    {
+      "start": 11.4,
+      "end": 14.4,
+      "text": "Okay, Donna, I see you."
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Who's Jason?"
+    },
+    {
+      "start": 16.4,
+      "end": 25.2,
+      "text": "I don't know him."
+    }
+  ]
+}

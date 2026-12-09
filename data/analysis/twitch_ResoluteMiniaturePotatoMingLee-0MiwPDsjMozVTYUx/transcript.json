@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "All good"
+    },
+    {
+      "start": 5.0,
+      "end": 11.1,
+      "text": "Don't give up now"
+    }
+  ]
+}

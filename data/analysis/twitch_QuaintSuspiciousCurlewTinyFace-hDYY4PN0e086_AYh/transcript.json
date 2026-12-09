@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "That's it. That's a really good point"
+    },
+    {
+      "start": 5.2,
+      "end": 23.4,
+      "text": "Shit with arms, what oh, oh"
+    },
+    {
+      "start": 30.4,
+      "end": 36.0,
+      "text": "You just phase on the road, that's awesome, okay, let's go"
+    }
+  ]
+}

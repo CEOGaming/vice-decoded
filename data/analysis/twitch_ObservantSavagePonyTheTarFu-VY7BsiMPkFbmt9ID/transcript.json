@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.7,
+      "end": 9.5,
+      "text": "M organized"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Alors"
+    },
+    {
+      "start": 17.1,
+      "end": 18.6,
+      "text": "ую"
+    },
+    {
+      "start": 20.3,
+      "end": 24.1,
+      "text": "Régolé c'était une vanne"
+    },
+    {
+      "start": 24.1,
+      "end": 27.1,
+      "text": "on jouait au chat et à la souris"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Lucy, what are you doing?"
+    },
+    {
+      "start": 1.2,
+      "end": 2.5,
+      "text": "I don't know, I just turned up and hope"
+    },
+    {
+      "start": 2.5,
+      "end": 3.7,
+      "text": "that everything goes okay."
+    },
+    {
+      "start": 3.7,
+      "end": 4.5,
+      "text": "Fingers crossed."
+    }
+  ]
+}

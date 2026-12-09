@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.3,
+      "text": "Maybe he was on his way"
+    },
+    {
+      "start": 7.1,
+      "end": 14.6,
+      "text": "It was my oh my gosh"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "You'll be alright"
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Come on come on"
+    },
+    {
+      "start": 23.0,
+      "end": 26.8,
+      "text": "He's NPCs and I have to try"
+    }
+  ]
+}

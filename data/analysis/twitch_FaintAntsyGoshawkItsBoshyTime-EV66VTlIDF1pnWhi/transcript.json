@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Non, j'suis désolée !"
+    },
+    {
+      "start": 25.2,
+      "end": 27.2,
+      "text": "Vous en fais beaucoup là, non ?"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Non, il a mis ma caisse !"
+    }
+  ]
+}

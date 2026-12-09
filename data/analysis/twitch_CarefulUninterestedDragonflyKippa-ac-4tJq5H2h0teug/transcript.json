@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Why are they so mean?"
+    },
+    {
+      "start": 3.4,
+      "end": 18.4,
+      "text": "Dude, I'm really good at driving if you guys couldn't tell I'm like super good at driving"
+    },
+    {
+      "start": 36.5,
+      "end": 56.0,
+      "text": "Super good at driving. Yeah, you can't drive an oncoming traffic. I know I get a frickin"
+    },
+    {
+      "start": 58.0,
+      "end": 60.0,
+      "text": "Oh"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Give up, now!"
+    },
+    {
+      "start": 1.6,
+      "end": 6.4,
+      "text": "Drop it! Drop the weapon!"
+    },
+    {
+      "start": 6.4,
+      "end": 9.3,
+      "text": "Drop the gun! Drop it!"
+    },
+    {
+      "start": 9.3,
+      "end": 14.6,
+      "text": "Put the gun down!"
+    },
+    {
+      "start": 14.6,
+      "end": 18.6,
+      "text": "The gun!"
+    },
+    {
+      "start": 18.6,
+      "end": 24.9,
+      "text": "Gun on the ground!"
+    },
+    {
+      "start": 24.9,
+      "end": 26.5,
+      "text": "Right now!"
+    }
+  ]
+}

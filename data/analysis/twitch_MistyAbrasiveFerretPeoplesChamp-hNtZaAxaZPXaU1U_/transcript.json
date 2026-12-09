@@ -1,0 +1,75 @@
+{
+  "language": "nl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Wat de fuck?"
+    },
+    {
+      "start": 2.8,
+      "end": 4.3,
+      "text": "Hoe gaat die auto in?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Houd die chicken af!"
+    },
+    {
+      "start": 6.3,
+      "end": 7.8,
+      "text": "Oh he?"
+    },
+    {
+      "start": 7.8,
+      "end": 19.3,
+      "text": "Wat?"
+    },
+    {
+      "start": 19.3,
+      "end": 25.2,
+      "text": "Wat is deze shit?"
+    },
+    {
+      "start": 25.2,
+      "end": 27.6,
+      "text": "Oké."
+    },
+    {
+      "start": 27.6,
+      "end": 33.3,
+      "text": "Is dit..."
+    },
+    {
+      "start": 33.3,
+      "end": 37.6,
+      "text": "Gaat ze nog uit bij auto?"
+    },
+    {
+      "start": 37.6,
+      "end": 39.9,
+      "text": "Hallo?"
+    },
+    {
+      "start": 39.9,
+      "end": 52.0,
+      "text": "Waarop blijft zij hier in?"
+    },
+    {
+      "start": 52.0,
+      "end": 53.0,
+      "text": "Nou oké."
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "text": "Ga lekker mee zou ik zeggen."
+    },
+    {
+      "start": 54.0,
+      "end": 55.0,
+      "text": "Nu er meer..."
+    }
+  ]
+}

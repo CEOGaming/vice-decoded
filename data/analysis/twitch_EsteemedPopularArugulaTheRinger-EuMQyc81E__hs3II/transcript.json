@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 13.4,
+      "text": "Ehh, un segundo chat"
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "text": "Gente, voy a saludar a mi abuela, ¿vale?"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Cogete las zapatillas"
+    },
+    {
+      "start": 19.4,
+      "end": 23.4,
+      "text": "Un segundo, ¿en?"
+    },
+    {
+      "start": 23.4,
+      "end": 24.4,
+      "text": "Voy a ser, gente"
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "Eh, ha venido mi tío"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Y ha visto que es que es que..."
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "Mi tío y mi madre, por cierto"
+    }
+  ]
+}

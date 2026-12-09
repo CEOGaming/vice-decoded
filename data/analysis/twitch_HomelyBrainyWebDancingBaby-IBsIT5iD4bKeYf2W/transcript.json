@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.7,
+      "end": 15.7,
+      "text": "I don't know why I did that, but it looked just like that."
+    },
+    {
+      "start": 15.7,
+      "end": 18.7,
+      "text": "He was like, he wants some same grease."
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "There he is!"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Jason, my boy, Lori, let me talk to you."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Hey, I love you so much."
+    },
+    {
+      "start": 24.7,
+      "end": 25.7,
+      "text": "I love you, bud."
+    },
+    {
+      "start": 25.7,
+      "end": 26.7,
+      "text": "Come on."
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "I love you so much."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "What now?"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ja, aufs Dachspringen sieht irgendwie so aus, ne?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Nicht richtig, oh Gott, da ist immer weit weg."
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "Der klassiker Sprung vom Bombernall!"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Boah, bin ich scheiße!"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Alter!"
+    }
+  ]
+}

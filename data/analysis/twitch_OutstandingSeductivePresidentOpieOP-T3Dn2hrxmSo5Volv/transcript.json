@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "So, weiß..."
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Waaah!"
+    },
+    {
+      "start": 5.9,
+      "end": 8.9,
+      "text": "Verfucking fuckfick, Scheiße, Alter!"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Verflucht, Alter!"
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Bin schon gleich nach, wer das war."
+    }
+  ]
+}

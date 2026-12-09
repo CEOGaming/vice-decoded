@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Oh, shut up."
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Whoa!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Fuck!"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "You lost."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Bear on over."
+    },
+    {
+      "start": 5.0,
+      "end": 5.5,
+      "text": "You lost."
+    }
+  ]
+}

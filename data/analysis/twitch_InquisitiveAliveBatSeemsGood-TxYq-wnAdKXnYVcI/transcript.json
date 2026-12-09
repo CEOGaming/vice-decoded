@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "He's a wallet."
+    },
+    {
+      "start": 1.0,
+      "end": 5.3,
+      "text": "Thanks, buddy."
+    },
+    {
+      "start": 5.3,
+      "end": 12.3,
+      "text": "Yeah, that's a good book."
+    },
+    {
+      "start": 12.3,
+      "end": 26.8,
+      "text": "Oh my god."
+    }
+  ]
+}

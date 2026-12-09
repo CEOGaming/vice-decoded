@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 6.4,
+      "text": "It's being banned. Still trying to get a description of our social sector."
+    },
+    {
+      "start": 6.4,
+      "end": 13.2,
+      "text": "Why?"
+    },
+    {
+      "start": 13.2,
+      "end": 22.0,
+      "text": "No!"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Trait! It's dead!"
+    },
+    {
+      "start": 24.0,
+      "end": 26.6,
+      "text": "Why does this year keep stopping?"
+    },
+    {
+      "start": 26.6,
+      "end": 30.0,
+      "text": "Oh my god!"
+    }
+  ]
+}

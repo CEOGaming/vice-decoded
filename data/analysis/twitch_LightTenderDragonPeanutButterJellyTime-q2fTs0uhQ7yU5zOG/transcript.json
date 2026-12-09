@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Why is everybody so..."
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Why is everybody so..."
+    },
+    {
+      "start": 5.5,
+      "end": 9.5,
+      "text": "Why is everybody so... I'm birdwatching! I'm birdwatching! You don't even fucking know me!"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "I'm literally watching the birds!"
+    },
+    {
+      "start": 12.5,
+      "end": 17.9,
+      "text": "This ain't me! They're testing me! They're testing me! What?"
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "Freaks!"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Freak, babe! You're a freak!"
+    },
+    {
+      "start": 20.9,
+      "end": 23.9,
+      "text": "Freak! Freak! Freak! Freak! You don't even know me!"
+    }
+  ]
+}

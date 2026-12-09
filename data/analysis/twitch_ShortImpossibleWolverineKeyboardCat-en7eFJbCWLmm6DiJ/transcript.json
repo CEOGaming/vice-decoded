@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Yeah, I just decided"
+    },
+    {
+      "start": 12.7,
+      "end": 20.9,
+      "text": "Oh god, no, I can't get all this right"
+    },
+    {
+      "start": 31.9,
+      "end": 33.9,
+      "text": "How much did we get I didn't even see me pick it up"
+    },
+    {
+      "start": 37.3,
+      "end": 39.3,
+      "text": "Is it worth it"
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "What"
+    },
+    {
+      "start": 56.7,
+      "end": 60.0,
+      "text": "Okay, you know what you can have it you can have it my dude"
+    }
+  ]
+}
