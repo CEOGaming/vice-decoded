@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Now looking good here"
+    },
+    {
+      "start": 5.9,
+      "end": 13.5,
+      "text": "Oh, all right Peter that's sure Lord"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.1,
+      "text": "Well, Lee and I, that wild white Tom, is that a real type of bird?"
+    },
+    {
+      "start": 7.1,
+      "end": 11.3,
+      "text": "Can I have a tour of the dairy factory, please?"
+    },
+    {
+      "start": 11.3,
+      "end": 19.5,
+      "text": "Me when I go to GameStop and I see the big boobla gosh mommy working at the cashier."
+    },
+    {
+      "start": 19.5,
+      "end": 24.4,
+      "text": "What's up, mommy?"
+    },
+    {
+      "start": 24.4,
+      "end": 28.2,
+      "text": "Let me see, let me see!"
+    },
+    {
+      "start": 28.2,
+      "end": 29.3,
+      "text": "Twitch, clip that."
+    }
+  ]
+}

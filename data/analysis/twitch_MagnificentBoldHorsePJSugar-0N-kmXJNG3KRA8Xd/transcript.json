@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Why hit me? Why are you backing up?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Come on!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Why are you doing the Cotton Eye Joe?"
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "It ain't been Cotton Eye Joe, I've been buried a long time ago."
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "Where did you come from? Where did you go?"
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "Why are you swinging you bitch ass hoe?"
+    },
+    {
+      "start": 14.0,
+      "end": 17.2,
+      "text": "What are you doing?"
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Dude, you're embarrassing me."
+    }
+  ]
+}

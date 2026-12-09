@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "En la carrera lo voy a chocar mucho, chicos."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Antes de la carrera."
+    }
+  ]
+}

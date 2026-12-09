@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 2.6,
+      "end": 5.6,
+      "text": "Didn't do it man. Don't suspend me. No"
+    },
+    {
+      "start": 13.5,
+      "end": 20.9,
+      "text": "Taxi help see how can we be of service?"
+    },
+    {
+      "start": 20.9,
+      "end": 26.0,
+      "text": "Hey, I need a ride. Thank you for choosing paradise a taxi will be right with you. Okay"
+    },
+    {
+      "start": 26.7,
+      "end": 31.0,
+      "text": "Thank you"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Need a lift I do"
+    },
+    {
+      "start": 34.7,
+      "end": 39.7,
+      "text": "We need to go"
+    },
+    {
+      "start": 40.4,
+      "end": 51.8,
+      "text": "No, I don't have the money. I had to accept the ride then"
+    },
+    {
+      "start": 51.8,
+      "end": 60.0,
+      "text": "Hold our to impress triangle the fast row. Why would I call?"
+    }
+  ]
+}

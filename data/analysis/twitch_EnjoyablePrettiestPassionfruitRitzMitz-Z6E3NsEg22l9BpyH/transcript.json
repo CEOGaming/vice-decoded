@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.6,
+      "end": 12.4,
+      "text": "I think we're clear."
+    },
+    {
+      "start": 12.4,
+      "end": 14.2,
+      "text": "We're gonna push up through the stairwell."
+    },
+    {
+      "start": 14.2,
+      "end": 15.1,
+      "text": "Move up with me."
+    },
+    {
+      "start": 15.1,
+      "end": 16.2,
+      "text": "Come on up, come on up from downstairs."
+    },
+    {
+      "start": 16.2,
+      "end": 18.5,
+      "text": "Get in here before they get your ass."
+    },
+    {
+      "start": 18.5,
+      "end": 19.3,
+      "text": "Thanks, man."
+    },
+    {
+      "start": 19.3,
+      "end": 20.2,
+      "text": "Come here."
+    }
+  ]
+}

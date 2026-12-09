@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 5.0,
+      "text": "I want y'all to see how glitch in this garage like it put me underneath the house"
+    },
+    {
+      "start": 5.8,
+      "end": 12.5,
+      "text": "Like it put me under oh"
+    },
+    {
+      "start": 13.3,
+      "end": 25.9,
+      "text": "Hey, they lie. They lie. They lie. Hey, I got the boogaloo. They lie. I drove out this bitch"
+    },
+    {
+      "start": 25.9,
+      "end": 33.6,
+      "text": "Wait, hold on have the boogaloo ain't glitch. They didn't pack shit. Let me off this motherfucker"
+    },
+    {
+      "start": 34.1,
+      "end": 36.1,
+      "text": "bad bitch"
+    }
+  ]
+}
