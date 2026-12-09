@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Grena, coño, no veo lo que estoy haciendo."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Grena."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Tranquilos, tranquilos."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Por favor, te lo pido."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "¡Qué puta locura!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "¡Esto es una puta locura!"
+    }
+  ]
+}

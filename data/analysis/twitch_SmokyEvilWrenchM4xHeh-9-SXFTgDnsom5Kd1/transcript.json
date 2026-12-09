@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 6.5,
+      "text": "unknown vehicle on the runways repeat unknown vehicle on the runways"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "whoo!"
+    },
+    {
+      "start": 8.5,
+      "end": 11.0,
+      "text": "red pod delta"
+    },
+    {
+      "start": 11.0,
+      "end": 13.5,
+      "text": "oh shit, it's so crazy"
+    },
+    {
+      "start": 21.7,
+      "end": 25.2,
+      "text": "oh my god, it's so nice to see her, it's crazy"
+    },
+    {
+      "start": 33.8,
+      "end": 40.6,
+      "text": "I don't think you can actually get away with it though, can you?"
+    },
+    {
+      "start": 40.6,
+      "end": 51.8,
+      "text": "five stars?"
+    },
+    {
+      "start": 51.8,
+      "end": 58.0,
+      "text": "I think I was going down"
+    }
+  ]
+}

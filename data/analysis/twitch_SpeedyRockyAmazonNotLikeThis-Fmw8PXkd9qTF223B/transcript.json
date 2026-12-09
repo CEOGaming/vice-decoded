@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 5.6,
+      "text": "Oh mein Gott, halb dein Maul, ein Katzenkampf, wie lustig."
+    },
+    {
+      "start": 8.7,
+      "end": 11.9,
+      "text": "Das ist kein... was?"
+    },
+    {
+      "start": 12.8,
+      "end": 16.4,
+      "text": "Das... Digger, ich hab..."
+    },
+    {
+      "start": 17.2,
+      "end": 18.4,
+      "text": "Das kann nicht sein."
+    },
+    {
+      "start": 18.4,
+      "end": 22.5,
+      "text": "Ich dachte, das war so ein lustiger Katzenkampf, wo die so sind."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Digger, die besteigen sich."
+    }
+  ]
+}
