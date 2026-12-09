@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.2,
+      "text": "I gotta put the lid down now because I think she's just really..."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "This guy's mugging me."
+    },
+    {
+      "start": 4.2,
+      "end": 11.1,
+      "text": "Thank you."
+    },
+    {
+      "start": 11.1,
+      "end": 14.1,
+      "text": "Oh!"
+    },
+    {
+      "start": 14.1,
+      "end": 19.3,
+      "text": "It just got fucked up!"
+    },
+    {
+      "start": 19.3,
+      "end": 20.3,
+      "text": "I only got 245."
+    },
+    {
+      "start": 20.3,
+      "end": 21.3,
+      "text": "Yeah, but he was trying to mug me."
+    },
+    {
+      "start": 21.3,
+      "end": 22.3,
+      "text": "He was trying to steal all my money."
+    },
+    {
+      "start": 22.3,
+      "end": 23.3,
+      "text": "He was gonna shoot me."
+    },
+    {
+      "start": 23.3,
+      "end": 28.6,
+      "text": "You don't need to see that that long."
+    },
+    {
+      "start": 28.6,
+      "end": 28.6,
+      "text": "Yeah."
+    }
+  ]
+}

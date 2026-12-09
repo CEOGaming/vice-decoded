@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 10.6,
+      "end": 16.3,
+      "text": "Oh, il y a un mec à 30."
+    },
+    {
+      "start": 17.3,
+      "end": 21.2,
+      "text": "Il faut le faire sortir, il faut le sortir."
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "Il faut le sortir, il faut le sortir."
+    }
+  ]
+}

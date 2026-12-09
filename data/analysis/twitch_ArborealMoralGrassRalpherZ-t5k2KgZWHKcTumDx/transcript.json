@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ey, wir haben das Katzending."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Hahaha, ist das geil!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Scheiß Katze!"
+    },
+    {
+      "start": 6.0,
+      "end": 15.0,
+      "text": "Katzen aus so ne Arschlöch, ja?"
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "text": "Ich sag ehrlich, Katzen sind Narzisten."
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Katzen sind..."
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "text": "Also weiß ich nicht, wie man Katzen lieber mag als Hunde."
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Hunde sind so schöne Tiere."
+    },
+    {
+      "start": 27.0,
+      "end": 30.0,
+      "text": "Und Katzen sind so ne Arschgeigen."
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "He, ja, ja, ja, ja."
+    }
+  ]
+}

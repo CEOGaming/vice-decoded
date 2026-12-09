@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Bin ich glücklich."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Sieh wieder in den Flecken, ich glaube."
+    }
+  ]
+}
