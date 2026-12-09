@@ -1,0 +1,82 @@
+{
+  "id": "clip_navetune_katzen",
+  "source": "https://www.twitch.tv/navetune98/clip/ArborealMoralGrassRalpherZ-t5k2KgZWHKcTumDx",
+  "layout": "fill",
+  "hook": "KATZEN SIND NARZISSTEN",
+  "hook_full": true,
+  "title": "navetune98 erklärt in GTA 6, warum Hunde besser sind #shorts",
+  "description": "Das Katzending ist da, und navetune98 hat eine klare Meinung. Original-Clip: navetune98 – https://www.twitch.tv/navetune98/clip/ArborealMoralGrassRalpherZ-t5k2KgZWHKcTumDx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #navetune98 #katzen #hunde",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "navetune98",
+    "katzen",
+    "hunde"
+  ],
+  "tiktok": "Katzen sind Narzissten 🐱 #gta6 #gtavi #fyp",
+  "instagram": "Katzen sind Narzissten 🐱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ey, wir haben das Katzending.",
+          "NAVETUNE"
+        ],
+        [
+          2,
+          4,
+          "Hahaha, ist das geil!",
+          "NAVETUNE"
+        ],
+        [
+          4,
+          6,
+          "Blöde Katze!",
+          "NAVETUNE"
+        ],
+        [
+          15,
+          19,
+          "Ich sag ehrlich, Katzen sind Narzissten.",
+          "NAVETUNE"
+        ],
+        [
+          21,
+          25,
+          "Wie kann man Katzen lieber mögen als Hunde?",
+          "NAVETUNE"
+        ],
+        [
+          25,
+          27,
+          "Hunde sind so schöne Tiere.",
+          "NAVETUNE"
+        ],
+        [
+          27,
+          30,
+          "Und Katzen sind so Arschgeigen.",
+          "NAVETUNE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "navetune98",
+  "credit": "Clip: navetune98 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

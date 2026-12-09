@@ -1,0 +1,70 @@
+{
+  "id": "clip_jordycat_jetski",
+  "source": "https://www.twitch.tv/jordycat88/clip/SourWrongReindeerHumbleLife--oZ2fAEBDjnib6Hz",
+  "layout": "fill",
+  "hook": "WER IST JASON",
+  "hook_full": true,
+  "title": "Lucia fährt in GTA 6 allein Jetski #shorts",
+  "description": "Wer ist Jason? Kenn ich nicht. Original-Clip: jordycat88 – https://www.twitch.tv/jordycat88/clip/SourWrongReindeerHumbleLife--oZ2fAEBDjnib6Hz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jordycat88 #jetski #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jordycat88",
+    "jetski",
+    "lucia"
+  ],
+  "tiktok": "Wer ist Jason 😆 #gta6 #gtavi #fyp",
+  "instagram": "Wer ist Jason 😆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          8,
+          "Hat ewig gedauert, aber wir machen's.",
+          "JORDY"
+        ],
+        [
+          8,
+          11,
+          "Oh, er gibt an!",
+          "JORDY"
+        ],
+        [
+          11,
+          14,
+          "Okay, ich seh dich.",
+          "JORDY"
+        ],
+        [
+          14,
+          16,
+          "Wer ist Jason?",
+          "JORDY"
+        ],
+        [
+          16,
+          25,
+          "Kenn ich nicht.",
+          "JORDY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jordycat88",
+  "credit": "Clip: jordycat88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

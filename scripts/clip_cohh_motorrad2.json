@@ -1,0 +1,58 @@
+{
+  "id": "clip_cohh_motorrad2",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/SaltySaltyMoonBloodTrail-_1D_Niwk4kBx91JS",
+  "layout": "fill",
+  "hook": "DAS AUTO HÄTTE NICHT",
+  "hook_full": true,
+  "title": "CohhCarnage verliert in GTA 6 sein Motorrad an einen NPC #shorts",
+  "description": "Das Auto hätte da nicht sein dürfen. Sagt Cohh. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/SaltySaltyMoonBloodTrail-_1D_Niwk4kBx91JS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #motorrad #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "motorrad",
+    "npc"
+  ],
+  "tiktok": "Das Auto hätte nicht 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Das Auto hätte nicht 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Okay, okay, schau, das Auto da",
+          "COHH"
+        ],
+        [
+          6,
+          8,
+          "hätte",
+          "COHH"
+        ],
+        [
+          12,
+          14,
+          "definitiv nicht da sein dürfen.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

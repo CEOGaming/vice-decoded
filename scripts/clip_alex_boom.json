@@ -1,0 +1,46 @@
+{
+  "id": "clip_alex_boom",
+  "source": "https://www.twitch.tv/alexg2g/clip/SmallCrowdedGalagoVoteNay-4CMYtw_h75oQBGVr",
+  "layout": "fill",
+  "hook": "WO IST ER HIN",
+  "hook_full": true,
+  "title": "Ein NPC in GTA 6 verschwindet plötzlich #shorts",
+  "description": "Eben war er noch da. Original-Clip: alexg2g – https://www.twitch.tv/alexg2g/clip/SmallCrowdedGalagoVoteNay-4CMYtw_h75oQBGVr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alexg2g #npc #boom",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alexg2g",
+    "npc",
+    "boom"
+  ],
+  "tiktok": "Wo ist er hin 💥 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist er hin 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Wo ist er hin?",
+          "ALEX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alexg2g",
+  "credit": "Clip: alexg2g (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

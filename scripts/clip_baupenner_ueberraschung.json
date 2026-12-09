@@ -1,0 +1,76 @@
+{
+  "id": "clip_baupenner_ueberraschung",
+  "source": "https://www.twitch.tv/baupenner/clip/SpicyHonorableHamburgerSpicyBoy-bUNIPQZbkq4swmSA",
+  "layout": "fill",
+  "hook": "ZU VERFÜHRERISCH",
+  "hook_full": true,
+  "title": "BauPenner kann in GTA 6 der Granate nicht widerstehen #shorts",
+  "description": "Die stehen da so schön zusammen. Zu verführerisch für BauPenner. Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/SpicyHonorableHamburgerSpicyBoy-bUNIPQZbkq4swmSA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #granate #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "granate",
+    "npc"
+  ],
+  "tiktok": "Zu verführerisch 💣 #gta6 #gtavi #fyp",
+  "instagram": "Zu verführerisch 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.5,
+      "end": 16.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.5,
+          5,
+          "Das sieht zu verführerisch aus.",
+          "BAUPENNER"
+        ],
+        [
+          5,
+          6,
+          "Zu verführerisch.",
+          "BAUPENNER"
+        ],
+        [
+          6,
+          7.5,
+          "Guckst du?",
+          "BAUPENNER"
+        ],
+        [
+          8,
+          11,
+          "Granate, guck mal, wie die gucken.",
+          "BAUPENNER"
+        ],
+        [
+          11,
+          12.5,
+          "BAM!",
+          "BAUPENNER"
+        ],
+        [
+          14,
+          16.7,
+          "Oh, Mist, wer war das?",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

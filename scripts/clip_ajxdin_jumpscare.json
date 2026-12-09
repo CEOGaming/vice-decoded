@@ -1,0 +1,76 @@
+{
+  "id": "clip_ajxdin_jumpscare",
+  "source": "https://www.twitch.tv/ajxdin/clip/AmorphousArborealDiscDogFace-s5bKPro4f-muroNk",
+  "layout": "fill",
+  "hook": "WAS PASSIERT HIER",
+  "hook_full": true,
+  "title": "ajxdin bekommt in GTA 6 einen Jumpscare in der Garage #shorts",
+  "description": "Ruhige Garage, dann taucht das hier auf. Original-Clip: ajxdin – https://www.twitch.tv/ajxdin/clip/AmorphousArborealDiscDogFace-s5bKPro4f-muroNk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ajxdin #jumpscare #garage",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ajxdin",
+    "jumpscare",
+    "garage"
+  ],
+  "tiktok": "Was passiert hier 😱 #gta6 #gtavi #fyp",
+  "instagram": "Was passiert hier 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          7,
+          "Alter!",
+          "AJXDIN"
+        ],
+        [
+          7,
+          11,
+          "Oh mein Gott, oh mein Gott!",
+          "AJXDIN"
+        ],
+        [
+          11,
+          13,
+          "Alter!",
+          "AJXDIN"
+        ],
+        [
+          13,
+          22,
+          "Was zum... was passiert hier?",
+          "AJXDIN"
+        ],
+        [
+          22,
+          29,
+          "Alter, Alter.",
+          "AJXDIN"
+        ],
+        [
+          29,
+          35.5,
+          "Junge. Jungs.",
+          "AJXDIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ajxdin",
+  "credit": "Clip: ajxdin (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

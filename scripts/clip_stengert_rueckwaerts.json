@@ -1,0 +1,70 @@
+{
+  "id": "clip_stengert_rueckwaerts",
+  "source": "https://www.twitch.tv/stengert/clip/CheerfulGorgeousThymeNomNom-aKRLy4r8vH4dirEX",
+  "layout": "fill",
+  "hook": "WARUM FÄHRT DER RÜCKWÄRTS",
+  "hook_full": true,
+  "title": "stengert versteht in GTA 6 den Fahrer nicht #shorts",
+  "description": "Fährt der rückwärts? Okay. Dann eskaliert es. Original-Clip: stengert – https://www.twitch.tv/stengert/clip/CheerfulGorgeousThymeNomNom-aKRLy4r8vH4dirEX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stengert #npc #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stengert",
+    "npc",
+    "auto"
+  ],
+  "tiktok": "Warum fährt der rückwärts 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Warum fährt der rückwärts 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Wo hab ich dich gerade rausgeholt?",
+          "STENGERT"
+        ],
+        [
+          3,
+          4,
+          "Was meinst du, na?",
+          "STENGERT"
+        ],
+        [
+          4,
+          12,
+          "Fährt der rückwärts? Okay.",
+          "STENGERT"
+        ],
+        [
+          12,
+          13,
+          "Wow!",
+          "STENGERT"
+        ],
+        [
+          13,
+          20,
+          "Ich war das doch nicht!",
+          "STENGERT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "stengert",
+  "credit": "Clip: stengert (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

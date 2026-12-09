@@ -1,0 +1,58 @@
+{
+  "id": "clip_cohh_himmel",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/QuaintSuspiciousCurlewTinyFace-hDYY4PN0e086_AYh",
+  "layout": "fill",
+  "hook": "COHH FINDET DEN HIMMEL",
+  "hook_full": true,
+  "title": "CohhCarnage fliegt in GTA 6 durch einen Glitch in den Himmel #shorts",
+  "description": "Ein Sprung, ein Glitch, und plötzlich ist Cohh woanders. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/QuaintSuspiciousCurlewTinyFace-hDYY4PN0e086_AYh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #glitch #himmel",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "glitch",
+    "himmel"
+  ],
+  "tiktok": "Cohh findet den Himmel ☁️ #gta6 #gtavi #fyp",
+  "instagram": "Cohh findet den Himmel ☁️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 38.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Das ist es. Guter Punkt.",
+          "COHH"
+        ],
+        [
+          5,
+          23,
+          "Oh, oh!",
+          "COHH"
+        ],
+        [
+          30,
+          36,
+          "Einfach auf die Straße gebeamt, wie geil, los geht's.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

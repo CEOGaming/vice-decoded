@@ -1,0 +1,64 @@
+{
+  "id": "clip_bebahan_bike",
+  "source": "https://www.twitch.tv/bebahan/clip/TenderStrongCarrotKAPOW-4UpqywvzxEK4bep9",
+  "layout": "fill",
+  "hook": "RUNTER VON DER STRASSE",
+  "hook_full": true,
+  "title": "Ein Radfahrer in GTA 6 steht im Weg #shorts",
+  "description": "Das wird langsam. Nein, nicht auf dem Rad! Original-Clip: bebahan – https://www.twitch.tv/bebahan/clip/TenderStrongCarrotKAPOW-4UpqywvzxEK4bep9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bebahan #fahrrad #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bebahan",
+    "fahrrad",
+    "npc"
+  ],
+  "tiktok": "Runter von der Straße 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Runter von der Straße 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Das wird langsam!",
+          "BEBAHAN"
+        ],
+        [
+          2,
+          5,
+          "Nein, nein, nicht auf dem Rad!",
+          "BEBAHAN"
+        ],
+        [
+          5,
+          7,
+          "Oh nein!",
+          "BEBAHAN"
+        ],
+        [
+          7,
+          10,
+          "Nein! Okay.",
+          "BEBAHAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bebahan",
+  "credit": "Clip: bebahan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

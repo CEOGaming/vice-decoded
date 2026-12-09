@@ -1,0 +1,64 @@
+{
+  "id": "clip_jordycat_hunde",
+  "source": "https://www.twitch.tv/jordycat88/clip/InquisitiveAliveBatSeemsGood-TxYq-wnAdKXnYVcI",
+  "layout": "fill",
+  "hook": "DER HUND BRINGT WAS",
+  "hook_full": true,
+  "title": "Ein Hund in GTA 6 bringt Lucia ein Geschenk #shorts",
+  "description": "Der Hund bringt eine Brieftasche. Guter Junge. Original-Clip: jordycat88 – https://www.twitch.tv/jordycat88/clip/InquisitiveAliveBatSeemsGood-TxYq-wnAdKXnYVcI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jordycat88 #hund #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jordycat88",
+    "hund",
+    "tier"
+  ],
+  "tiktok": "Der Hund bringt was 🐶 #gta6 #gtavi #fyp",
+  "instagram": "Der Hund bringt was 🐶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1,
+          "Eine Brieftasche!",
+          "JORDY"
+        ],
+        [
+          1,
+          5,
+          "Danke, Kumpel.",
+          "JORDY"
+        ],
+        [
+          5,
+          12,
+          "Ja, guter Junge.",
+          "JORDY"
+        ],
+        [
+          12,
+          27,
+          "Oh mein Gott.",
+          "JORDY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jordycat88",
+  "credit": "Clip: jordycat88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

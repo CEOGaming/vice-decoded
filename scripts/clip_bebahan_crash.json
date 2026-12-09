@@ -1,0 +1,70 @@
+{
+  "id": "clip_bebahan_crash",
+  "source": "https://www.twitch.tv/bebahan/clip/CalmFantasticHamburgerPanicVis-VACXvpFBVkMGDAE4",
+  "layout": "fill",
+  "hook": "MEIN ARMES AUTO",
+  "hook_full": true,
+  "title": "bebahan baut in GTA 6 einen Unfall und tröstet den NPC #shorts",
+  "description": "Erst Crash, dann Mitleid mit dem NPC. Original-Clip: bebahan – https://www.twitch.tv/bebahan/clip/CalmFantasticHamburgerPanicVis-VACXvpFBVkMGDAE4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bebahan #unfall #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bebahan",
+    "unfall",
+    "npc"
+  ],
+  "tiktok": "Mein armes Auto 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Mein armes Auto 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Vielleicht war er auf dem Weg...",
+          "BEBAHAN"
+        ],
+        [
+          7,
+          15,
+          "Das war meins, oh mein Gott!",
+          "BEBAHAN"
+        ],
+        [
+          18,
+          20,
+          "Wird schon wieder.",
+          "BEBAHAN"
+        ],
+        [
+          20,
+          22,
+          "Komm schon, komm schon.",
+          "BEBAHAN"
+        ],
+        [
+          23,
+          27,
+          "Das sind NPCs, ich muss es versuchen.",
+          "BEBAHAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bebahan",
+  "credit": "Clip: bebahan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

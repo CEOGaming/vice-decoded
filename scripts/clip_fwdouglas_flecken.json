@@ -1,0 +1,52 @@
+{
+  "id": "clip_fwdouglas_flecken",
+  "source": "https://www.twitch.tv/fwdouglas/clip/TentativeKathishAlmondTBTacoLeft-qK-YX25RZTeJqxTy",
+  "layout": "fill",
+  "hook": "NUR NOCH FLECKEN",
+  "hook_full": true,
+  "title": "fwdouglas sieht in GTA 6 beim Schießen nur noch Flecken #shorts",
+  "description": "Bin ich glücklich. Ich seh nur noch Flecken. Original-Clip: fwdouglas – https://www.twitch.tv/fwdouglas/clip/TentativeKathishAlmondTBTacoLeft-qK-YX25RZTeJqxTy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fwdouglas #schiessen #gta6",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fwdouglas",
+    "schiessen",
+    "gta6"
+  ],
+  "tiktok": "Nur noch Flecken 🔫 #gta6 #gtavi #fyp",
+  "instagram": "Nur noch Flecken 🔫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 7.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Bin ich glücklich.",
+          "FWDOUGLAS"
+        ],
+        [
+          3,
+          7,
+          "Ich seh wieder nur Flecken, glaub ich.",
+          "FWDOUGLAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fwdouglas",
+  "credit": "Clip: fwdouglas (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

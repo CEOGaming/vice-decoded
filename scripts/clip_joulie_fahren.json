@@ -1,0 +1,52 @@
+{
+  "id": "clip_joulie_fahren",
+  "source": "https://www.twitch.tv/mllejoulie/clip/TastyBlindingDonkeyMau5-cKmvvoCDW00DLmLV",
+  "layout": "fill",
+  "hook": "LUCIA KANN NICHT FAHREN",
+  "hook_full": true,
+  "title": "Lucia fährt in GTA 6 gegen einen Mast #shorts",
+  "description": "Lucia, du kannst nicht fahren! Original-Clip: mllejoulie – https://www.twitch.tv/mllejoulie/clip/TastyBlindingDonkeyMau5-cKmvvoCDW00DLmLV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mllejoulie #lucia #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mllejoulie",
+    "lucia",
+    "unfall"
+  ],
+  "tiktok": "Lucia kann nicht fahren 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Lucia kann nicht fahren 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          7,
+          "Was?",
+          "JOULIE"
+        ],
+        [
+          7,
+          8.5,
+          "Mist!",
+          "JOULIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mllejoulie",
+  "credit": "Clip: mllejoulie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_arrav_bruecke",
+  "source": "https://www.twitch.tv/arrav/clip/FreezingRefinedZebraPraiseIt-F94QqmBa9xF6AoBy",
+  "layout": "fill",
+  "hook": "OHNE HELM",
+  "hook_full": true,
+  "title": "arrav nimmt in GTA 6 die Brücke als Abkürzung #shorts",
+  "description": "Easy Brücken-Skip. Nur der Helm fehlt. Original-Clip: arrav – https://www.twitch.tv/arrav/clip/FreezingRefinedZebraPraiseIt-F94QqmBa9xF6AoBy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #arrav #bruecke #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "arrav",
+    "bruecke",
+    "motorrad"
+  ],
+  "tiktok": "Ohne Helm 🪖 #gta6 #gtavi #fyp",
+  "instagram": "Ohne Helm 🪖\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 44.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          18,
+          24,
+          "JT, warum hast du keinen Helm getragen?",
+          "ARRAV"
+        ],
+        [
+          25,
+          27,
+          "Warum trägst du keinen Helm?",
+          "ARRAV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "arrav",
+  "credit": "Clip: arrav (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

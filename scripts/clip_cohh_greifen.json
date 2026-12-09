@@ -1,0 +1,76 @@
+{
+  "id": "clip_cohh_greifen",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/YawningKawaiiChickenBrainSlug-NiJK4mSilvBLC4EY",
+  "layout": "fill",
+  "hook": "EINS ZWEI DREI GREIFEN",
+  "hook_full": true,
+  "title": "CohhCarnage versucht in GTA 6 etwas vom Motorrad zu greifen #shorts",
+  "description": "Eins, zwei, drei, greifen. Klingt einfach. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/YawningKawaiiChickenBrainSlug-NiJK4mSilvBLC4EY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #motorrad #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "motorrad",
+    "fail"
+  ],
+  "tiktok": "Eins zwei drei greifen 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Eins zwei drei greifen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 32.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          3,
+          "Ich versteh's einfach nicht.",
+          "COHH"
+        ],
+        [
+          3,
+          7,
+          "Schnapp's dir. Schnapp's dir.",
+          "COHH"
+        ],
+        [
+          7,
+          11,
+          "Eins, zwei, drei, greifen.",
+          "COHH"
+        ],
+        [
+          11,
+          13,
+          "Das klang so menschlich.",
+          "COHH"
+        ],
+        [
+          22,
+          24,
+          "Erinnert mich an Randy aus South Park.",
+          "COHH"
+        ],
+        [
+          31,
+          32.1,
+          "Lieb ich, Alter.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_murxi_landung",
+  "source": "https://www.twitch.tv/murxi27/clip/FineNeighborlyBeanImGlitch-F30XIhZ9QgWKhcN4",
+  "layout": "fill",
+  "hook": "BESTE LANDUNG EVER",
+  "hook_full": true,
+  "title": "murxi27 landet in GTA 6 ein Flugzeug auf der Straße #shorts",
+  "description": "Das wird nix. Oder doch? Die beste Landung seines Lebens. Original-Clip: murxi27 – https://www.twitch.tv/murxi27/clip/FineNeighborlyBeanImGlitch-F30XIhZ9QgWKhcN4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #murxi27 #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "murxi27",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Beste Landung ever ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Beste Landung ever ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Es könnte, es könnte wirklich...",
+          "MURXI"
+        ],
+        [
+          4,
+          6,
+          "Oh, oh, das wird nix.",
+          "MURXI"
+        ],
+        [
+          6,
+          9,
+          "Ne, das wird nix, obwohl...",
+          "MURXI"
+        ],
+        [
+          9,
+          12,
+          "Hab doch perfekt gelandet.",
+          "MURXI"
+        ],
+        [
+          12,
+          14,
+          "Top.",
+          "MURXI"
+        ],
+        [
+          14,
+          16,
+          "Beste Landung meines Lebens.",
+          "MURXI"
+        ],
+        [
+          16,
+          18,
+          "Siehst du, ich lebe.",
+          "MURXI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "murxi27",
+  "credit": "Clip: murxi27 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
