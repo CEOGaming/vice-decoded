@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Ist die Brücke hier rechts?"
+    },
+    {
+      "start": 2.2,
+      "end": 12.7,
+      "text": "Ja, was ist das hier?"
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "Bild das als Klappbrücke?"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Oh mein Gott, ich bin geknallt."
+    },
+    {
+      "start": 15.7,
+      "end": 22.2,
+      "text": "Ich finde, gut geparkt."
+    }
+  ]
+}

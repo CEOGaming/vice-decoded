@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "All right, I think I'm done here."
+    },
+    {
+      "start": 2.8,
+      "end": 3.9,
+      "text": "I should work fine now."
+    },
+    {
+      "start": 3.9,
+      "end": 5.0,
+      "text": "These are my dad's, but."
+    },
+    {
+      "start": 5.0,
+      "end": 5.5,
+      "text": "Hey."
+    }
+  ]
+}

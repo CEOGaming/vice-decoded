@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.8,
+      "text": "Eso también es un temazo pero tenemos mucha hora otro día"
+    },
+    {
+      "start": 2.8,
+      "end": 14.1,
+      "text": "¡Oh, por Nariana Grande, Juan!"
+    },
+    {
+      "start": 14.1,
+      "end": 18.2,
+      "text": "¡Ej, ej, ej!"
+    },
+    {
+      "start": 18.2,
+      "end": 18.9,
+      "text": "¡Pues éste!"
+    }
+  ]
+}
