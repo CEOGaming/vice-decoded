@@ -1,0 +1,64 @@
+{
+  "id": "clip_itzduvet_flucht",
+  "source": "https://www.twitch.tv/itzduvet/clip/BoldHelplessMagpieHeyGuys-kzguhyWUD22ihbEE",
+  "layout": "fill",
+  "hook": "SCHLECHTESTE FLUCHT",
+  "hook_full": true,
+  "title": "itzduvet flüchtet in GTA 6 mit dem langsamsten Laster #shorts",
+  "description": "Fluchtwagen: ein Laster. Was kann schiefgehen? Original-Clip: itzduvet – https://www.twitch.tv/itzduvet/clip/BoldHelplessMagpieHeyGuys-kzguhyWUD22ihbEE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #itzduvet #flucht #laster",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "itzduvet",
+    "flucht",
+    "laster"
+  ],
+  "tiktok": "Schlechteste Flucht 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Schlechteste Flucht 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Wir hauen im Laster ab, mich kriegt keiner.",
+          "ITZDUVET"
+        ],
+        [
+          6,
+          8,
+          "Was ist denn jetzt los?",
+          "ITZDUVET"
+        ],
+        [
+          19,
+          22,
+          "Wir fahren einfach querfeldein.",
+          "ITZDUVET"
+        ],
+        [
+          27,
+          28.1,
+          "Über den Müll kommst du drüber!",
+          "ITZDUVET"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "itzduvet",
+  "credit": "Clip: itzduvet (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

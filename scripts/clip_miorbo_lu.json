@@ -1,0 +1,39 @@
+{
+  "id": "clip_miorbo_lu",
+  "source": "https://www.twitch.tv/miorbo/clip/BombasticWittyIguanaPhilosoraptor-Bmd39G2M6O-3pPxK",
+  "layout": "fill",
+  "hook": "LU KOMM ZURÜCK",
+  "hook_full": true,
+  "title": "Lucia fährt in GTA 6 einfach weg #shorts",
+  "description": "miorbo ruft noch, aber das Auto ist weg. Original-Clip: miorbo – https://www.twitch.tv/miorbo/clip/BombasticWittyIguanaPhilosoraptor-Bmd39G2M6O-3pPxK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #miorbo #lucia #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "miorbo",
+    "lucia",
+    "auto"
+  ],
+  "tiktok": "Lu komm zurück 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Lu komm zurück 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.0,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "miorbo",
+  "credit": "Clip: miorbo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_coney_flash",
+  "source": "https://www.twitch.tv/coney/clip/InquisitiveObedientMelonTwitchRaid-Zu_dlCu9te_Le9qc",
+  "layout": "fill",
+  "hook": "NPC WIE FLASH",
+  "hook_full": true,
+  "title": "Ein NPC in GTA 6 ist schneller als Flash #shorts",
+  "description": "coney wird von einem NPC erwischt, bevor er reagieren kann. Original-Clip: coney – https://www.twitch.tv/coney/clip/InquisitiveObedientMelonTwitchRaid-Zu_dlCu9te_Le9qc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #coney #npc #schnell",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "coney",
+    "npc",
+    "schnell"
+  ],
+  "tiktok": "NPC wie Flash ⚡ #gta6 #gtavi #fyp",
+  "instagram": "NPC wie Flash ⚡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Okay, ja... was?",
+          "CONEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "coney",
+  "credit": "Clip: coney (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

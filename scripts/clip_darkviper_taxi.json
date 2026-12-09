@@ -1,0 +1,76 @@
+{
+  "id": "clip_darkviper_taxi",
+  "source": "https://www.twitch.tv/darkviperau/clip/ProtectiveDifficultDotterelCmonBruh-umVziC0_03W8H9O8",
+  "layout": "fill",
+  "hook": "KEIN GELD FÜRS TAXI",
+  "hook_full": true,
+  "title": "DarkViperAU will in GTA 6 ein Taxi rufen #shorts",
+  "description": "Taxi gerufen, kein Geld dabei. Was jetzt? Original-Clip: DarkViperAU – https://www.twitch.tv/darkviperau/clip/ProtectiveDifficultDotterelCmonBruh-umVziC0_03W8H9O8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #darkviperau #taxi #geld",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "darkviperau",
+    "taxi",
+    "geld"
+  ],
+  "tiktok": "Kein Geld fürs Taxi 🚕 #gta6 #gtavi #fyp",
+  "instagram": "Kein Geld fürs Taxi 🚕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 59.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Ich war's nicht, Mann. Sperr mich nicht.",
+          "DARKVIPER"
+        ],
+        [
+          14,
+          21,
+          "Taxi-Hilfe, wie können wir helfen?",
+          "TELEFON"
+        ],
+        [
+          21,
+          27,
+          "Ich brauch eine Fahrt. Ein Taxi ist unterwegs.",
+          "TELEFON"
+        ],
+        [
+          32,
+          34,
+          "Brauchen Sie eine Fahrt? Ja.",
+          "FAHRER"
+        ],
+        [
+          40,
+          52,
+          "Nein, ich hab kein Geld. Ich musste die Fahrt annehmen.",
+          "DARKVIPER"
+        ],
+        [
+          52,
+          59.9,
+          "Warum hab ich überhaupt angerufen?",
+          "DARKVIPER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DarkViperAU",
+  "credit": "Clip: DarkViperAU (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

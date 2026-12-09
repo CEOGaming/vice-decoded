@@ -1,0 +1,58 @@
+{
+  "id": "clip_penny_sandwich",
+  "source": "https://www.twitch.tv/pennyofastora/clip/DignifiedGiftedFloofPRChase-uDS6bccTvc24c37D",
+  "layout": "fill",
+  "hook": "DANKE ZUCKER",
+  "hook_full": true,
+  "title": "In GTA 6 wirft ein NPC sein Sandwich weg #shorts",
+  "description": "Erst nett, dann fliegt das Sandwich. Original-Clip: pennyofastora – https://www.twitch.tv/pennyofastora/clip/DignifiedGiftedFloofPRChase-uDS6bccTvc24c37D\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pennyofastora #npc #sandwich",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pennyofastora",
+    "npc",
+    "sandwich"
+  ],
+  "tiktok": "Danke Zucker 🥪 #gta6 #gtavi #fyp",
+  "instagram": "Danke Zucker 🥪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Lass es dir schmecken, Zucker.",
+          "NPC"
+        ],
+        [
+          4,
+          6,
+          "Danke, Zucker.",
+          "PENNY"
+        ],
+        [
+          6,
+          10,
+          "Oh nein! Mein Sandwich ist runtergefallen!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pennyofastora",
+  "credit": "Clip: pennyofastora (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

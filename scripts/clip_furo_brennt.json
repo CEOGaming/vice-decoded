@@ -1,0 +1,58 @@
+{
+  "id": "clip_furo_brennt",
+  "source": "https://www.twitch.tv/furo99/clip/RepleteTsundereSamosaEagleEye-BFxp2SnhLEv79vxT",
+  "layout": "fill",
+  "hook": "AUTO BRENNT GLEICH",
+  "hook_full": true,
+  "title": "furo99 fährt in GTA 6 ein brennendes Auto bis zum Ende #shorts",
+  "description": "Das Auto brennt, furo99 fährt trotzdem weiter. Wie lange geht das gut? Original-Clip: furo99 – https://www.twitch.tv/furo99/clip/RepleteTsundereSamosaEagleEye-BFxp2SnhLEv79vxT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #furo99 #auto #brennt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "furo99",
+    "auto",
+    "brennt"
+  ],
+  "tiktok": "Auto brennt gleich 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Auto brennt gleich 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 31.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Auto brennt gleich, Auto brennt gleich!",
+          "FURO"
+        ],
+        [
+          8,
+          16,
+          "Auto zieht nach links, Auto zieht nach rechts!",
+          "FURO"
+        ],
+        [
+          20,
+          26,
+          "Alles im Eimer, Auto brennt!",
+          "FURO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "furo99",
+  "credit": "Clip: furo99 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

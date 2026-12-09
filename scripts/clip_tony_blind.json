@@ -1,0 +1,58 @@
+{
+  "id": "clip_tony_blind",
+  "source": "https://www.twitch.tv/tonystatovci/clip/ThankfulHelplessEggnogFreakinStinkin-mT_8RJDfznxOMPkc",
+  "layout": "fill",
+  "hook": "ER SIEHT NICHTS",
+  "hook_full": true,
+  "title": "Tony fliegt in GTA 6 im Sonnenuntergang blind #shorts",
+  "description": "Die Sonne blendet, Tony fliegt trotzdem weiter. Original-Clip: Tony Statovci – https://www.twitch.tv/tonystatovci/clip/ThankfulHelplessEggnogFreakinStinkin-mT_8RJDfznxOMPkc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tonystatovci #sonne #fliegen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tonystatovci",
+    "sonne",
+    "fliegen"
+  ],
+  "tiktok": "Er sieht nichts ☀️ #gta6 #gtavi #fyp",
+  "instagram": "Er sieht nichts ☀️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          14,
+          "Tony, lass mal kurz Pause machen.",
+          "CHAT"
+        ],
+        [
+          14,
+          18,
+          "Nein, ich seh nichts!",
+          "TONY"
+        ],
+        [
+          18,
+          21,
+          "Ich seh nichts... da!",
+          "TONY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tonystatovci",
+  "credit": "Clip: Tony Statovci (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

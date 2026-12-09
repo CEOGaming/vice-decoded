@@ -1,0 +1,46 @@
+{
+  "id": "clip_julien_zwerg",
+  "source": "https://www.twitch.tv/julien/clip/CrowdedMoistVelociraptorRedCoat-Zu48_LesuZXyl5D1",
+  "layout": "fill",
+  "hook": "WAS MACHT DER ZWERG",
+  "hook_full": true,
+  "title": "Julien findet in GTA 6 einen seltsamen Gartenzwerg #shorts",
+  "description": "Was macht der Gartenzwerg da auf dem Dach? Original-Clip: Julien – https://www.twitch.tv/julien/clip/CrowdedMoistVelociraptorRedCoat-Zu48_LesuZXyl5D1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #julien #gartenzwerg #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "julien",
+    "gartenzwerg",
+    "easteregg"
+  ],
+  "tiktok": "Was macht der Zwerg 🧙 #gta6 #gtavi #fyp",
+  "instagram": "Was macht der Zwerg 🧙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          11,
+          "Hä?",
+          "JULIEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "julien",
+  "credit": "Clip: Julien (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

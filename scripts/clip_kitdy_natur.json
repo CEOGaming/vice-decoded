@@ -1,0 +1,58 @@
+{
+  "id": "clip_kitdy_natur",
+  "source": "https://www.twitch.tv/kitdy/clip/SuccessfulObedientPassionfruitDerp-Hhvs9E_kYPkE2U66",
+  "layout": "fill",
+  "hook": "MUTTER NATUR",
+  "hook_full": true,
+  "title": "kitdy sieht in GTA 6 die Natur in Aktion #shorts",
+  "description": "Erst süß, dann Mutter Natur. Original-Clip: kitdy – https://www.twitch.tv/kitdy/clip/SuccessfulObedientPassionfruitDerp-Hhvs9E_kYPkE2U66\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kitdy #tiere #natur",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kitdy",
+    "tiere",
+    "natur"
+  ],
+  "tiktok": "Mutter Natur 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Mutter Natur 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          20,
+          "Oh mein Gott, die sind so...",
+          "KITDY"
+        ],
+        [
+          20,
+          29,
+          "Weißt du was?",
+          "KITDY"
+        ],
+        [
+          29,
+          30.6,
+          "Ist schon okay.",
+          "KITDY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kitdy",
+  "credit": "Clip: kitdy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

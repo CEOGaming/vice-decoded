@@ -1,0 +1,58 @@
+{
+  "id": "clip_mert_security",
+  "source": "https://www.twitch.tv/mertabimula/clip/PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz",
+  "layout": "fill",
+  "hook": "MERT VS SECURITY",
+  "hook_full": true,
+  "title": "Mert legt sich in GTA 6 mit dem Security an #shorts",
+  "description": "Mert will rein, der Security hat andere Pläne. Original-Clip: mertabimula – https://www.twitch.tv/mertabimula/clip/PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mertabimula #security #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mertabimula",
+    "security",
+    "npc"
+  ],
+  "tiktok": "Mert vs Security 😅 #gta6 #gtavi #fyp",
+  "instagram": "Mert vs Security 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          14,
+          "Hier wurden Pillen verteilt,",
+          "SECURITY"
+        ],
+        [
+          14,
+          27,
+          "also müssen wir den Laden dichtmachen.",
+          "SECURITY"
+        ],
+        [
+          27,
+          29.5,
+          "Hier, bitte. Kleiner.",
+          "SECURITY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mertabimula",
+  "credit": "Clip: mertabimula (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

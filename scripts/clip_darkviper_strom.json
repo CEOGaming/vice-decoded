@@ -1,0 +1,52 @@
+{
+  "id": "clip_darkviper_strom",
+  "source": "https://www.twitch.tv/darkviperau/clip/DirtyMotionlessPonyRlyTho-gLzytN-9bgcU74lx",
+  "layout": "fill",
+  "hook": "SEHR SCHLAU",
+  "hook_full": true,
+  "title": "DarkViperAU knackt in GTA 6 den Strom #shorts",
+  "description": "Computer brauchen Strom. DarkViperAU denkt mit. Original-Clip: DarkViperAU – https://www.twitch.tv/darkviperau/clip/DirtyMotionlessPonyRlyTho-gLzytN-9bgcU74lx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #darkviperau #strom #schlau",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "darkviperau",
+    "strom",
+    "schlau"
+  ],
+  "tiktok": "Sehr schlau 🧠 #gta6 #gtavi #fyp",
+  "instagram": "Sehr schlau 🧠\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Computer brauchen nämlich Strom, um zu laufen.",
+          "DARKVIPER"
+        ],
+        [
+          8,
+          10.6,
+          "Verdammt schlau.",
+          "DARKVIPER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DarkViperAU",
+  "credit": "Clip: DarkViperAU (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

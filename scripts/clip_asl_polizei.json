@@ -1,0 +1,46 @@
+{
+  "id": "clip_asl_polizei",
+  "source": "https://www.twitch.tv/its_asl/clip/DistinctDullHawkDendiFace-QKO066JDVcLhG1_c",
+  "layout": "fill",
+  "hook": "SIE RUFEN DIE COPS",
+  "hook_full": true,
+  "title": "In GTA 6 drohen die Kunden mit der Polizei #shorts",
+  "description": "its_asl ist im Lager, die NPCs drehen durch. Original-Clip: its_asl – https://www.twitch.tv/its_asl/clip/DistinctDullHawkDendiFace-QKO066JDVcLhG1_c\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #itsasl #polizei #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "itsasl",
+    "polizei",
+    "npc"
+  ],
+  "tiktok": "Sie rufen die Cops 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Sie rufen die Cops 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Oh, ja.",
+          "ASL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "its_asl",
+  "credit": "Clip: its_asl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

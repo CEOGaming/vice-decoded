@@ -1,0 +1,46 @@
+{
+  "id": "clip_julien_rippen",
+  "source": "https://www.twitch.tv/julien/clip/EagerCourteousChinchillaAsianGlow-pARmN0vF-XhhLkic",
+  "layout": "fill",
+  "hook": "PERFEKTE LANDUNG",
+  "hook_full": true,
+  "title": "Julien landet in GTA 6 mit dem Fallschirm perfekt #shorts",
+  "description": "Fallschirm auf, Rippen ab. Perfekte Landung. Original-Clip: Julien – https://www.twitch.tv/julien/clip/EagerCourteousChinchillaAsianGlow-pARmN0vF-XhhLkic\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #julien #fallschirm #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "julien",
+    "fallschirm",
+    "landung"
+  ],
+  "tiktok": "Perfekte Landung 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Landung 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          9.3,
+          "Perfekt gelandet.",
+          "JULIEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "julien",
+  "credit": "Clip: Julien (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

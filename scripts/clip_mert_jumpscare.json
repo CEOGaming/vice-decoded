@@ -1,0 +1,52 @@
+{
+  "id": "clip_mert_jumpscare",
+  "source": "https://www.twitch.tv/mertabimula/clip/GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH",
+  "layout": "fill",
+  "hook": "MERT ERSCHRICKT SICH",
+  "hook_full": true,
+  "title": "Mert bekommt in GTA 6 den Schreck seines Lebens #shorts",
+  "description": "Dunkle Gasse, Stille, dann das hier. Mert ist fertig. Original-Clip: mertabimula – https://www.twitch.tv/mertabimula/clip/GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mertabimula #jumpscare #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mertabimula",
+    "jumpscare",
+    "schreck"
+  ],
+  "tiktok": "Mert erschrickt sich 😱 #gta6 #gtavi #fyp",
+  "instagram": "Mert erschrickt sich 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 14.0,
+      "end": 45.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          23,
+          31,
+          "AAAAH!",
+          "MERT"
+        ],
+        [
+          31,
+          45,
+          "Oh mein Gott!",
+          "MERT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mertabimula",
+  "credit": "Clip: mertabimula (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_nicopokie_tierfreund",
+  "source": "https://www.twitch.tv/nicopokie/clip/RudeHardFennelSpicyBoy--VFkiRM99CCB3ccN",
+  "layout": "fill",
+  "hook": "WIE STREICHELT MAN",
+  "hook_full": true,
+  "title": "nicopokie will in GTA 6 einen Hund streicheln #shorts",
+  "description": "Warum stehen hier 50 Leute? Egal, erst den Hund streicheln. Original-Clip: nicopokie – https://www.twitch.tv/nicopokie/clip/RudeHardFennelSpicyBoy--VFkiRM99CCB3ccN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nicopokie #hund #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nicopokie",
+    "hund",
+    "tier"
+  ],
+  "tiktok": "Wie streichelt man 🐶 #gta6 #gtavi #fyp",
+  "instagram": "Wie streichelt man 🐶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Warum stehen hier 50 Leute auf der Seite?",
+          "NICO"
+        ],
+        [
+          3,
+          18,
+          "Wie streichel ich den?",
+          "NICO"
+        ],
+        [
+          18,
+          21,
+          "Loben. Studieren.",
+          "NICO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nicopokie",
+  "credit": "Clip: nicopokie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

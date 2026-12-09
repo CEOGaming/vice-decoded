@@ -1,0 +1,52 @@
+{
+  "id": "clip_kittyrawr_wasted",
+  "source": "https://www.twitch.tv/kittyrawr/clip/WittyAnimatedTurnipOMGScoots-YJ8dmDSSyX2g1ooF",
+  "layout": "fill",
+  "hook": "LUCIA IST WASTED",
+  "hook_full": true,
+  "title": "Lucia stirbt in GTA 6 bei einer Schießerei #shorts",
+  "description": "kittyrawr wollte nur auf die Reifen zielen. Original-Clip: kittyrawr – https://www.twitch.tv/kittyrawr/clip/WittyAnimatedTurnipOMGScoots-YJ8dmDSSyX2g1ooF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kittyrawr #lucia #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kittyrawr",
+    "lucia",
+    "wasted"
+  ],
+  "tiktok": "Lucia ist wasted 💀 #gta6 #gtavi #fyp",
+  "instagram": "Lucia ist wasted 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Okay, das ist gut. Danke.",
+          "KITTY"
+        ],
+        [
+          15,
+          24,
+          "Ich wollte die nicht töten, nur die Reifen treffen.",
+          "KITTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kittyrawr",
+  "credit": "Clip: kittyrawr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "clip_khyclout_rausgeflogen",
+  "source": "https://www.twitch.tv/khyclout/clip/BlitheIncredulousTomatoFloof-83FkDedi2CNJwkMq",
+  "layout": "fill",
+  "hook": "AUS DEM AUTO GEFLOGEN",
+  "hook_full": true,
+  "title": "khyclout fliegt in GTA 6 aus dem Auto #shorts",
+  "description": "Zu schnell in die Kurve, und raus ist er. Original-Clip: khyclout – https://www.twitch.tv/khyclout/clip/BlitheIncredulousTomatoFloof-83FkDedi2CNJwkMq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #khyclout #auto #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "khyclout",
+    "auto",
+    "crash"
+  ],
+  "tiktok": "Aus dem Auto geflogen 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Aus dem Auto geflogen 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 20.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "khyclout",
+  "credit": "Clip: khyclout (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

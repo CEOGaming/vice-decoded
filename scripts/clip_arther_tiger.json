@@ -1,0 +1,52 @@
+{
+  "id": "clip_arther_tiger",
+  "source": "https://www.twitch.tv/misterarther/clip/LachrymoseNiceStingrayAMPTropPunch-yyhy5X2hYqfZ-oI_",
+  "layout": "fill",
+  "hook": "TIGER STREICHELN?",
+  "hook_full": true,
+  "title": "misterarther will in GTA 6 einen Tiger streicheln #shorts",
+  "description": "Kann man den Tiger streicheln? Kurze Antwort: nein. Original-Clip: misterarther – https://www.twitch.tv/misterarther/clip/LachrymoseNiceStingrayAMPTropPunch-yyhy5X2hYqfZ-oI_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #misterarther #tiger #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "misterarther",
+    "tiger",
+    "tier"
+  ],
+  "tiktok": "Tiger streicheln? 🐯 #gta6 #gtavi #fyp",
+  "instagram": "Tiger streicheln? 🐯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Kann ich den Tiger streicheln?",
+          "ARTHER"
+        ],
+        [
+          13,
+          20.5,
+          "BUUUH! Ich dachte, ich kann ihn streicheln!",
+          "ARTHER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "misterarther",
+  "credit": "Clip: misterarther (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
