@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Ich kann auf Boot fahren ohne Wasser, du Pfanne!"
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "Da bin ich schon wieder heil."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Ach, das ist wirklich scheiße im Körper, wie schnell."
+    }
+  ]
+}

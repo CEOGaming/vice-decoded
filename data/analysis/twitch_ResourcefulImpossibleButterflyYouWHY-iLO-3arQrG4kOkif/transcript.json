@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 5.1,
+      "text": "Okay, fine, second you win then."
+    },
+    {
+      "start": 9.5,
+      "end": 12.5,
+      "text": "Oh, das ist selten."
+    }
+  ]
+}
