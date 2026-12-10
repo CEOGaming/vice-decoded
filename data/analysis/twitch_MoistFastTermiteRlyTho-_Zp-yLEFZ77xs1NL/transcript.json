@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Do you want to treat Toto?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Do you want to treat Toto?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "No reaction."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "No reaction. What the hell is he?"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "Are you geometry? Because you look good at every angle."
+    },
+    {
+      "start": 12.0,
+      "end": 15.9,
+      "text": "Oh my god."
+    },
+    {
+      "start": 15.9,
+      "end": 22.7,
+      "text": "I think when I'm back, we'll do challenges, you guys."
+    },
+    {
+      "start": 22.7,
+      "end": 25.7,
+      "text": "The plane was destroyed."
+    },
+    {
+      "start": 25.7,
+      "end": 29.9,
+      "text": "Far out."
+    }
+  ]
+}

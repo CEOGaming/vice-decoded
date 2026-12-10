@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.8,
+      "text": "Please stay back! This is for your own safety!"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "I'm not wasting my time."
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "Nowhere to go! Give up! Now!"
+    },
+    {
+      "start": 9.8,
+      "end": 13.4,
+      "text": "Oh, what's the fucking Hulk?"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Oh my god! Oh my god!"
+    },
+    {
+      "start": 16.4,
+      "end": 44.7,
+      "text": "Stay out of here!"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "J'ai eu trop peur !"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh la pute de merde !"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Oh mon dieu j'ai eu peur !"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "J'ai eu trop peur gros !"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Ça va faire un ciboucan dans mon casque !"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 10.5,
+      "text": "Look at this. It's got nasty."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Let me see these bands."
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "text": "LMG."
+    },
+    {
+      "start": 31.2,
+      "end": 33.2,
+      "text": "Let me see these bands."
+    },
+    {
+      "start": 35.9,
+      "end": 39.4,
+      "text": "Man, this shit nasty."
+    },
+    {
+      "start": 40.4,
+      "end": 42.9,
+      "text": "Alright, I'm about to write this down as shit."
+    },
+    {
+      "start": 43.9,
+      "end": 56.5,
+      "text": "So, we can get to the nearest spray shop."
+    }
+  ]
+}

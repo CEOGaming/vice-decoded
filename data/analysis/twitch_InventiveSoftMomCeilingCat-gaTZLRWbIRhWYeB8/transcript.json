@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "We still got a fuckin' mile to go, dude."
+    },
+    {
+      "start": 3.2,
+      "end": 4.5,
+      "text": "I can't believe this."
+    },
+    {
+      "start": 6.4,
+      "end": 9.4,
+      "text": "I'm not feeling lazy, though. I'm not feeling lazy, which is good."
+    },
+    {
+      "start": 9.4,
+      "end": 11.6,
+      "text": "Wait, what the fuck was that? What the fuck happened?"
+    },
+    {
+      "start": 16.7,
+      "end": 18.3,
+      "text": "What the fuck happened there?"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "nl",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Oh, dat is..."
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "En ik vies dat brok nu zelf ook, hè?"
+    },
+    {
+      "start": 5.3,
+      "end": 8.3,
+      "text": "Op voetbouw, waarom lach ik toch altijd met een ander?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Dat is karma, hè?"
+    },
+    {
+      "start": 11.3,
+      "end": 16.7,
+      "text": "En hij heeft dus op rood langs geen kloten, hè?"
+    },
+    {
+      "start": 16.7,
+      "end": 22.0,
+      "text": "Oké, so what do we need?"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "Dankzij zo."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "Oh s**t!"
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "You see him?"
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "Oh, that's messy!"
+    },
+    {
+      "start": 5.2,
+      "end": 11.7,
+      "text": "L'ho fatto, l'ho fatto, ragazzi, l'ho fatto!"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "È lui, è lui!"
+    },
+    {
+      "start": 13.7,
+      "end": 16.7,
+      "text": "L'ho fatto, ragazzi, l'ho fatto!"
+    },
+    {
+      "start": 17.7,
+      "end": 18.7,
+      "text": "Bellissimo!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 9.3,
+      "text": "Oh girl. Oh girl. I'm so sorry, but I do think that was your fault and not my fault."
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "I do think that was your fault."
+    },
+    {
+      "start": 13.5,
+      "end": 16.8,
+      "text": "Dadbots and drop shots just subscribed for eight months."
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "I'm so sorry."
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "Um, hey."
+    },
+    {
+      "start": 20.8,
+      "end": 25.2,
+      "text": "Thank you for the eight months, Dadbots. How are you doing? Where's my bike?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "no, no puede ser"
+    },
+    {
+      "start": 2.2,
+      "end": 5.7,
+      "text": "no mano"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "que loco"
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "que loco"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "vamos a traer el carro a la chica"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "mirálo como esta"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "no"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "no no no"
+    }
+  ]
+}

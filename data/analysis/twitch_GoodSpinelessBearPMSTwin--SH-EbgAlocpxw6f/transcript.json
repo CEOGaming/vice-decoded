@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "got the adrenaline."
+    },
+    {
+      "start": 0.9,
+      "end": 1.7,
+      "text": "I only need the water."
+    },
+    {
+      "start": 1.7,
+      "end": 14.5,
+      "text": "We're just going to go and drink the water here."
+    },
+    {
+      "start": 14.5,
+      "end": 16.3,
+      "text": "It's not what I meant to do, bro."
+    }
+  ]
+}

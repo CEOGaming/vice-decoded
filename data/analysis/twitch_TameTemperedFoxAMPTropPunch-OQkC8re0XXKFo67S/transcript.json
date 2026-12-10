@@ -4,42 +4,47 @@
     {
       "start": 3.6,
       "end": 5.6,
-      "text": "Oh, cibai!"
+      "text": "Oh, cibai, jangan!"
     },
     {
       "start": 5.6,
       "end": 9.2,
-      "text": "Tidak!"
+      "text": "My money!"
     },
     {
       "start": 10.2,
       "end": 12.2,
-      "text": "Saya tolong!"
+      "text": "I took too long."
     },
     {
       "start": 12.2,
       "end": 15.2,
-      "text": "Tunggu, instruksi sangat tidak jelas."
+      "text": "Wait, instructions freaking unclear chat."
     },
     {
       "start": 16.2,
       "end": 19.2,
-      "text": "Instruksi sangat tidak jelas."
+      "text": "Instructions freaking unclear."
     },
     {
       "start": 19.2,
       "end": 21.2,
-      "text": "Ya Tuhan!"
+      "text": "Oh my goodness."
     },
     {
       "start": 23.2,
       "end": 25.2,
-      "text": "Okey, kita buat satu lagi."
+      "text": "Okay, okay, okay. We do another one."
+    },
+    {
+      "start": 25.2,
+      "end": 27.2,
+      "text": "We do another one."
     },
     {
       "start": 27.2,
       "end": 29.2,
-      "text": "Kamu semua..."
+      "text": "You guys..."
     }
   ]
 }

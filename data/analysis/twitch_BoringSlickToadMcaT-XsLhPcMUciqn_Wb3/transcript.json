@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 20.0,
+      "end": 33.0,
+      "text": "I can't get out. I literally can't get out. I was hitting triangle. I couldn't get out. It would not let me leave the car"
+    },
+    {
+      "start": 33.5,
+      "end": 45.1,
+      "text": "Wow, we've got a lot of bugs today. I guess the doors are cheap"
+    },
+    {
+      "start": 45.1,
+      "end": 50.2,
+      "text": "I don't know maybe the doors are too damaged or something like I I don't know but that that that was weird man"
+    },
+    {
+      "start": 50.2,
+      "end": 55.4,
+      "text": "That didn't feel good. Did they did they steal our stuff? Is it somewhere or did I just lose all that shit?"
+    },
+    {
+      "start": 55.7,
+      "end": 60.3,
+      "text": "It's still in the car"
+    }
+  ]
+}

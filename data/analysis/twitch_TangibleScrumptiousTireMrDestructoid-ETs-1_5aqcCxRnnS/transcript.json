@@ -1,0 +1,25 @@
+{
+  "language": "zh",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 3.6,
+      "text": "嗯?"
+    },
+    {
+      "start": 3.6,
+      "end": 7.2,
+      "text": "滑"
+    },
+    {
+      "start": 8.2,
+      "end": 14.7,
+      "text": "呵呵呵"
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "欸不是"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Ah non, on est réjouer un signe park, je te jure."
+    },
+    {
+      "start": 13.0,
+      "end": 16.8,
+      "text": "On a connu pire comme situation."
+    },
+    {
+      "start": 16.8,
+      "end": 20.3,
+      "text": "Je peux pas le dire d'attendre."
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "Attends, ça fait quoi si je dis à vendre ?"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "Vas-y, vas vendre."
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Oh le bâtard, il a réussi à..."
+    }
+  ]
+}

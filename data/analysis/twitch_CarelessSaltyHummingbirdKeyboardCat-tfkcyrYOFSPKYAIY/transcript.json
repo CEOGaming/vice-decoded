@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 6.1,
+      "text": "Hey, this is a fuckin' robbery! You get raped, you get shot!"
+    },
+    {
+      "start": 6.1,
+      "end": 9.1,
+      "text": "Open the register! Empty that shit!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "You wanna make it- Oh!"
+    },
+    {
+      "start": 13.1,
+      "end": 19.4,
+      "text": "Thanks. To hell with this job, though."
+    },
+    {
+      "start": 19.4,
+      "end": 22.4,
+      "text": "I'm out. Take whatever the hell you want."
+    },
+    {
+      "start": 22.4,
+      "end": 25.4,
+      "text": "You think I'm paid enough for this shit? Uh-uh."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "What's happening, Sky? I can't get it up."
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Sky! I can't get it down, I mean. I can't get it down."
+    }
+  ]
+}

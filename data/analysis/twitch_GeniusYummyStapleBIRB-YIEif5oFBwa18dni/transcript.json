@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "M'attends ils se font courre"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ils sont en train de bouffer un mec là"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Wesh"
+    },
+    {
+      "start": 6.0,
+      "end": 12.9,
+      "text": "Ils ont fumé Donny"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Non"
+    },
+    {
+      "start": 14.9,
+      "end": 19.6,
+      "text": "Ah bah adieu mais tu n'es non"
+    },
+    {
+      "start": 19.6,
+      "end": 24.6,
+      "text": "C'est pas ça l'arme que je veux"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "Le raccord c'est le ponte qu'il me faut"
+    }
+  ]
+}

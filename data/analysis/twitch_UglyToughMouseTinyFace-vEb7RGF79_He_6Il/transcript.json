@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 7.4,
+      "text": "Why is she there when you're meant to be here? It's dangerous. I'll give you a hand."
+    },
+    {
+      "start": 7.4,
+      "end": 13.4,
+      "text": "Here we see a wild Cajun in her natural habitat. It will be long before she dies,"
+    },
+    {
+      "start": 13.4,
+      "end": 15.8,
+      "text": "as she does every 10 minutes herself."
+    },
+    {
+      "start": 15.8,
+      "end": 21.9,
+      "text": "Help! I just can't answer her destination quicker. Do you know what I'm just going to..."
+    }
+  ]
+}

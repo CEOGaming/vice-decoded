@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Wait a second"
+    },
+    {
+      "start": 2.8,
+      "end": 19.6,
+      "text": "What the fuck is he what the fuck is he fuck fuck me?"
+    },
+    {
+      "start": 20.4,
+      "end": 24.7,
+      "text": "There he is. Can we go over here?"
+    },
+    {
+      "start": 28.4,
+      "end": 35.3,
+      "text": "We go he scared the shit out of me"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm not gonna crash. Fuck you, chalk!"
+    },
+    {
+      "start": 2.0,
+      "end": 7.1,
+      "text": "Why are those things in my way?"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Are they flashing lights in my eyes?"
+    },
+    {
+      "start": 18.3,
+      "end": 19.3,
+      "text": "God damn it."
+    },
+    {
+      "start": 19.3,
+      "end": 31.9,
+      "text": "Retry."
+    }
+  ]
+}

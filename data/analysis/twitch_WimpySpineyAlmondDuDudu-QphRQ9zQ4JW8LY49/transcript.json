@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.3,
+      "text": "No, no, no, what, no not the bag, what are you doing, don't throw the sticky bomb, what"
+    },
+    {
+      "start": 28.3,
+      "end": 34.0,
+      "text": "are you doing okay why would you pick up the same button why would that be the same"
+    },
+    {
+      "start": 34.0,
+      "end": 41.6,
+      "text": "button is pick up blue oh my god oh my god okay we're going up this way oh this is"
+    },
+    {
+      "start": 41.6,
+      "end": 46.5,
+      "text": "so bad this is so bad"
+    },
+    {
+      "start": 47.2,
+      "end": 52.0,
+      "text": "we're just okay you're gonna run"
+    }
+  ]
+}

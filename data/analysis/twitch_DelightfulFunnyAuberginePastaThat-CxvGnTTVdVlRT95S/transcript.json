@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "On peut faire la course"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Je fais la course"
+    },
+    {
+      "start": 10.0,
+      "end": 17.5,
+      "text": "Sorti deux, ok"
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "Ok le bâtard"
+    },
+    {
+      "start": 26.7,
+      "end": 28.1,
+      "text": "Ok le bâtard"
+    },
+    {
+      "start": 28.1,
+      "end": 36.9,
+      "text": "Ca a 1 km 500, ok"
+    },
+    {
+      "start": 37.1,
+      "end": 43.6,
+      "text": "Je vais réussir, je vais réussir, je vais réussir à le battre"
+    },
+    {
+      "start": 44.7,
+      "end": 46.7,
+      "text": "Croyez-moi bien"
+    }
+  ]
+}

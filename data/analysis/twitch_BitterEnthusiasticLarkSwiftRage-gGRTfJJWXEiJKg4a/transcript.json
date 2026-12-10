@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "What would you like to play on Spotify?"
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Play my DJ, I don't know."
+    },
+    {
+      "start": 7.3,
+      "end": 8.8,
+      "text": "I don't know."
+    },
+    {
+      "start": 8.8,
+      "end": 18.9,
+      "text": "Put something on."
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Looking for music?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "No, now you've done it."
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Now you've done it."
+    },
+    {
+      "start": 24.9,
+      "end": 29.0,
+      "text": "How do you fucking do this?"
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "No, you're next to me."
+    }
+  ]
+}

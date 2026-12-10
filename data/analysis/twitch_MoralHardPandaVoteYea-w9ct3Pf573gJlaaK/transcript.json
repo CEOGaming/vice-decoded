@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Okay, it's in."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "That's the weekly guy, better be there."
+    },
+    {
+      "start": 9.2,
+      "end": 16.0,
+      "text": "More security."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.5,
+      "end": 9.1,
+      "text": "So, I got everyone's attention?"
+    },
+    {
+      "start": 9.1,
+      "end": 9.6,
+      "text": "Hmm?"
+    },
+    {
+      "start": 9.6,
+      "end": 13.7,
+      "text": "So, yeah, KG's at the upper security checkpoint right now."
+    },
+    {
+      "start": 13.7,
+      "end": 14.7,
+      "text": "They lose..."
+    }
+  ]
+}

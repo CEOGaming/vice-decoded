@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.1,
+      "text": "Arrête de regarder pourquoi je reviens, je te rends bien à l'amour avec ma reine."
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "Arrête de regarder."
+    },
+    {
+      "start": 15.1,
+      "end": 17.6,
+      "text": "Tu vais s'attendre ?"
+    },
+    {
+      "start": 17.6,
+      "end": 18.6,
+      "text": "Oui."
+    },
+    {
+      "start": 18.6,
+      "end": 24.8,
+      "text": "Je vais essayer ma panse."
+    },
+    {
+      "start": 24.8,
+      "end": 29.1,
+      "text": "Je fais ça un petit peu."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "TAP TAP TAP TAP TAP"
+    },
+    {
+      "start": 4.1,
+      "end": 10.5,
+      "text": "Stoffry m'a enlevé la moitié de ma vie, hein."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Et chez les Coriacins."
+    },
+    {
+      "start": 12.5,
+      "end": 15.5,
+      "text": "Hop là, dans les lises."
+    },
+    {
+      "start": 16.5,
+      "end": 17.5,
+      "text": "Dans les lises."
+    }
+  ]
+}
