@@ -1,0 +1,76 @@
+{
+  "id": "clip_samwitch_geisterauto",
+  "source": "https://www.twitch.tv/samwitch/clip/RelentlessHonestLemurPrimeMe-mNGSx0sECTudBt6X",
+  "layout": "fill",
+  "hook": "GEISTERAUTO JAGT SIE",
+  "hook_full": true,
+  "title": "In GTA 6 jagt ein leeres Auto samwitch #shorts",
+  "description": "Ein Hund will sie beißen, ein Auto ohne Fahrer will sie überfahren. Original-Clip: samwitch – https://www.twitch.tv/samwitch/clip/RelentlessHonestLemurPrimeMe-mNGSx0sECTudBt6X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #samwitch #geisterauto #hund",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "samwitch",
+    "geisterauto",
+    "hund"
+  ],
+  "tiktok": "Geisterauto jagt sie 👻 #gta6 #gtavi #fyp",
+  "instagram": "Geisterauto jagt sie 👻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 47.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Hey, hey, nein, nein, ich hab Leckerlis!",
+          "SAMWITCH"
+        ],
+        [
+          8,
+          17,
+          "Das Auto will mich überfahren! Was ist hier los?",
+          "SAMWITCH"
+        ],
+        [
+          17,
+          22,
+          "Ein Hund will mich töten und ein Auto ohne Fahrer überfährt mich.",
+          "SAMWITCH"
+        ],
+        [
+          22,
+          38,
+          "Was passiert hier? Halt, was ist mit dem Auto los?",
+          "SAMWITCH"
+        ],
+        [
+          38,
+          41,
+          "Okay, ich geh einfach...",
+          "SAMWITCH"
+        ],
+        [
+          42,
+          47.9,
+          "Warum jagst du mich?",
+          "SAMWITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "samwitch",
+  "credit": "Clip: samwitch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

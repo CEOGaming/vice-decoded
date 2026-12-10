@@ -1,0 +1,46 @@
+{
+  "id": "clip_hanner_okay",
+  "source": "https://www.twitch.tv/hanner/clip/HonestPhilanthropicAppleFutureMan-vqArvml2wMHmzRws",
+  "layout": "fill",
+  "hook": "ER IST OKAY",
+  "hook_full": true,
+  "title": "hanner fährt in GTA 6 jemanden mit dem Fahrrad an #shorts",
+  "description": "Er ist okay. Er ist okay. Ganz bestimmt. Original-Clip: hanner – https://www.twitch.tv/hanner/clip/HonestPhilanthropicAppleFutureMan-vqArvml2wMHmzRws\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hanner #fahrrad #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hanner",
+    "fahrrad",
+    "npc"
+  ],
+  "tiktok": "Er ist okay 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Er ist okay 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          20,
+          "Er ist okay. Er ist okay. Er ist okay.",
+          "HANNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hanner",
+  "credit": "Clip: hanner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

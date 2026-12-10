@@ -1,0 +1,46 @@
+{
+  "id": "clip_daddydimmu_flug",
+  "source": "https://www.twitch.tv/daddydimmutv/clip/FunFantasticLadiesTTours-BOT8Q91J35q6E9p8",
+  "layout": "fill",
+  "hook": "FLIEG MIT MIR",
+  "hook_full": true,
+  "title": "daddydimmutv fliegt in GTA 6 durch die Wolken #shorts",
+  "description": "Flieg mit mir... oder auch nicht. Original-Clip: daddydimmutv – https://www.twitch.tv/daddydimmutv/clip/FunFantasticLadiesTTours-BOT8Q91J35q6E9p8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #daddydimmutv #flugzeug #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "daddydimmutv",
+    "flugzeug",
+    "crash"
+  ],
+  "tiktok": "Flieg mit mir ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Flieg mit mir ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          8,
+          "Fühlt sich gut an hier.",
+          "DIMMU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "daddydimmutv",
+  "credit": "Clip: daddydimmutv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_carmen_stunt",
+  "source": "https://www.twitch.tv/carmen/clip/YawningAdventurousDaikonEleGiggle-2jkiU9-8Q_5zeAzK",
+  "layout": "fill",
+  "hook": "IST DAS EIN STUNT",
+  "hook_full": true,
+  "title": "carmen findet in GTA 6 einen Stunt-Sprung #shorts",
+  "description": "Ist das ein Stunt-Sprung? Moment mal... Original-Clip: carmen – https://www.twitch.tv/carmen/clip/YawningAdventurousDaikonEleGiggle-2jkiU9-8Q_5zeAzK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #carmen #stunt #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "carmen",
+    "stunt",
+    "motorrad"
+  ],
+  "tiktok": "Ist das ein Stunt 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Ist das ein Stunt 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Ist das ein Stunt-Sprung? Moment mal.",
+          "CARMEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "carmen",
+  "credit": "Clip: carmen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

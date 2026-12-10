@@ -1,0 +1,52 @@
+{
+  "id": "clip_carmen_sauer",
+  "source": "https://www.twitch.tv/carmen/clip/OddIgnorantSalsifyFreakinStinkin-sCe77oMh3BpAVPqw",
+  "layout": "fill",
+  "hook": "BIST DU SAUER",
+  "hook_full": true,
+  "title": "carmen erteilt in GTA 6 eine Lektion #shorts",
+  "description": "Wir haben heute alle was gelernt, oder? Original-Clip: carmen – https://www.twitch.tv/carmen/clip/OddIgnorantSalsifyFreakinStinkin-sCe77oMh3BpAVPqw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #carmen #npc #lektion",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "carmen",
+    "npc",
+    "lektion"
+  ],
+  "tiktok": "Bist du sauer 😏 #gta6 #gtavi #fyp",
+  "instagram": "Bist du sauer 😏\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 31.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Wir haben heute was gelernt. Nächstes Mal benimmst du dich wie ein Erwachsener.",
+          "CARMEN"
+        ],
+        [
+          22,
+          27,
+          "Bist du sauer?",
+          "CARMEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "carmen",
+  "credit": "Clip: carmen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

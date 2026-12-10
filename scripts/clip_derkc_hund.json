@@ -1,0 +1,46 @@
+{
+  "id": "clip_derkc_hund",
+  "source": "https://www.twitch.tv/derkc/clip/ShinyFlirtyLasagnaBuddhaBar-3wVaMJaI_qpkYY45",
+  "layout": "fill",
+  "hook": "DER GTA HUND",
+  "hook_full": true,
+  "title": "derkc legt sich in GTA 6 mit einem Hund an #shorts",
+  "description": "Der Hund will Stress. derkc auch. Original-Clip: derkc – https://www.twitch.tv/derkc/clip/ShinyFlirtyLasagnaBuddhaBar-3wVaMJaI_qpkYY45\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #derkc #hund #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "derkc",
+    "hund",
+    "tier"
+  ],
+  "tiktok": "Der GTA Hund 🐕 #gta6 #gtavi #fyp",
+  "instagram": "Der GTA Hund 🐕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4.5,
+          "Ich fress dich, du Mistvieh!",
+          "DERKC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "derkc",
+  "credit": "Clip: derkc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

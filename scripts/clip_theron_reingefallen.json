@@ -1,0 +1,70 @@
+{
+  "id": "clip_theron_reingefallen",
+  "source": "https://www.twitch.tv/theronpuyot/clip/GracefulYawningLorisNotATK-SJKpUYCjs2RAycV7",
+  "layout": "fill",
+  "hook": "DRAUF REINGEFALLEN",
+  "hook_full": true,
+  "title": "theronpuyot fällt in GTA 6 auf eine Falle rein #shorts",
+  "description": "Auf Instagram gesehen und trotzdem reingefallen. Original-Clip: theronpuyot – https://www.twitch.tv/theronpuyot/clip/GracefulYawningLorisNotATK-SJKpUYCjs2RAycV7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #theronpuyot #falle #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "theronpuyot",
+    "falle",
+    "motorrad"
+  ],
+  "tiktok": "Drauf reingefallen 🤦 #gta6 #gtavi #fyp",
+  "instagram": "Drauf reingefallen 🤦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Was zum... was zum?",
+          "THERON"
+        ],
+        [
+          8,
+          9,
+          "Ich hab's echt getroffen.",
+          "THERON"
+        ],
+        [
+          10,
+          11,
+          "Das hab ich auf Instagram gesehen.",
+          "THERON"
+        ],
+        [
+          12,
+          13,
+          "Hab's erst gemerkt, als ich da war.",
+          "THERON"
+        ],
+        [
+          14,
+          16,
+          "Verdammt.",
+          "THERON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "theronpuyot",
+  "credit": "Clip: theronpuyot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

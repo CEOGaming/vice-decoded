@@ -1,0 +1,82 @@
+{
+  "id": "clip_darkviper_visionaer",
+  "source": "https://www.twitch.tv/darkviperau/clip/OptimisticElegantShrewThunBeast--K436fjkkIw_4RqM",
+  "layout": "fill",
+  "hook": "DU BIST EIN VISIONÄR",
+  "hook_full": true,
+  "title": "Ein NPC in GTA 6 lobt DarkViperAU übertrieben #shorts",
+  "description": "Du triffst das Ziel. Du bist ein Visionär! Original-Clip: DarkViperAU – https://www.twitch.tv/darkviperau/clip/OptimisticElegantShrewThunBeast--K436fjkkIw_4RqM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #darkviperau #npc #lob",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "darkviperau",
+    "npc",
+    "lob"
+  ],
+  "tiktok": "Du bist ein Visionär 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Du bist ein Visionär 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Wow! Bam! Du weißt, was du tust!",
+          "NPC"
+        ],
+        [
+          4,
+          5,
+          "Äh, danke.",
+          "DARKVIPER"
+        ],
+        [
+          5,
+          7,
+          "Du schießt großartig!",
+          "NPC"
+        ],
+        [
+          7,
+          9,
+          "Du siehst das Ziel, du triffst es!",
+          "NPC"
+        ],
+        [
+          9,
+          10,
+          "Du bist ein Visionär.",
+          "NPC"
+        ],
+        [
+          10,
+          15,
+          "Fokussiert, zielstrebig, risikofreudig wie ich.",
+          "NPC"
+        ],
+        [
+          15,
+          16.2,
+          "Whoa! Hey! Hey!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DarkViperAU",
+  "credit": "Clip: DarkViperAU (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

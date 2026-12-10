@@ -1,0 +1,70 @@
+{
+  "id": "clip_gerbrowny_wasser",
+  "source": "https://www.twitch.tv/gerbrowny/clip/LongTenderChamoisEagleEye-pLceCYT4BjgJlft7",
+  "layout": "fill",
+  "hook": "DA IST WASSER",
+  "hook_full": true,
+  "title": "gerbrowny springt in GTA 6 vom Zug ins Wasser. Oder daneben. #shorts",
+  "description": "Wie lange fährt der Zug noch? Egal, da ist Wasser. Original-Clip: gerbrowny – https://www.twitch.tv/gerbrowny/clip/LongTenderChamoisEagleEye-pLceCYT4BjgJlft7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gerbrowny #zug #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gerbrowny",
+    "zug",
+    "sprung"
+  ],
+  "tiktok": "Da ist Wasser 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Da ist Wasser 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Wie lange fährt der denn noch?",
+          "GERBROWNY"
+        ],
+        [
+          2,
+          6,
+          "Ah, da ist Wasser. Okay, okay.",
+          "GERBROWNY"
+        ],
+        [
+          6,
+          11,
+          "Hat nicht ganz funktioniert.",
+          "GERBROWNY"
+        ],
+        [
+          11,
+          22,
+          "Ah, ernsthaft.",
+          "GERBROWNY"
+        ],
+        [
+          24,
+          26.5,
+          "Genick gebrochen.",
+          "GERBROWNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gerbrowny",
+  "credit": "Clip: gerbrowny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

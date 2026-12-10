@@ -1,0 +1,46 @@
+{
+  "id": "clip_voodoosh_salto",
+  "source": "https://www.twitch.tv/voodoosh/clip/RelentlessTriumphantMinkPlanking-sYsURJW05VjCg_OC",
+  "layout": "fill",
+  "hook": "SALTO MIT MOTORRAD",
+  "hook_full": true,
+  "title": "voodoosh macht in GTA 6 einen Salto mit dem Motorrad #shorts",
+  "description": "Erst Polizei, dann Salto. Original-Clip: voodoosh – https://www.twitch.tv/voodoosh/clip/RelentlessTriumphantMinkPlanking-sYsURJW05VjCg_OC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #voodoosh #salto #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "voodoosh",
+    "salto",
+    "motorrad"
+  ],
+  "tiktok": "Salto mit Motorrad 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Salto mit Motorrad 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Hände hoch!",
+          "POLIZEI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "voodoosh",
+  "credit": "Clip: voodoosh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

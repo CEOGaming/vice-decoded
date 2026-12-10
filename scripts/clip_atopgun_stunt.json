@@ -1,0 +1,58 @@
+{
+  "id": "clip_atopgun_stunt",
+  "source": "https://www.twitch.tv/atopgun/clip/GloriousProductiveLeopardBabyRage-pAbY4gJAn--RdKmf",
+  "layout": "fill",
+  "hook": "DER PERFEKTE STUNT",
+  "hook_full": true,
+  "title": "Ein Stuntman in GTA 6 versucht den perfekten Sprung #shorts",
+  "description": "Viel Glück, Mann. Hat er gerade...? Original-Clip: atopgun – https://www.twitch.tv/atopgun/clip/GloriousProductiveLeopardBabyRage-pAbY4gJAn--RdKmf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #atopgun #stunt #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "atopgun",
+    "stunt",
+    "npc"
+  ],
+  "tiktok": "Der perfekte Stunt 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Der perfekte Stunt 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Sie haben Angst, dass ich klage, wenn was schiefgeht.",
+          "NPC"
+        ],
+        [
+          13,
+          15,
+          "Na dann viel Glück, Mann.",
+          "ATOPGUN"
+        ],
+        [
+          22,
+          33,
+          "Hat er gerade...",
+          "ATOPGUN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "atopgun",
+  "credit": "Clip: atopgun (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

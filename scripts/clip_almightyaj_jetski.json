@@ -1,0 +1,64 @@
+{
+  "id": "clip_almightyaj_jetski",
+  "source": "https://www.twitch.tv/almightyaj360/clip/AverageHardMinkDansGame-PoiCs7wwxk-usRff",
+  "layout": "fill",
+  "hook": "FESTGEFAHREN",
+  "hook_full": true,
+  "title": "almightyaj360 bleibt in GTA 6 bei der Verfolgung stecken #shorts",
+  "description": "Jetski-Jagd, und dann steckt er fest. Original-Clip: almightyaj360 – https://www.twitch.tv/almightyaj360/clip/AverageHardMinkDansGame-PoiCs7wwxk-usRff\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #almightyaj360 #jetski #verfolgung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "almightyaj360",
+    "jetski",
+    "verfolgung"
+  ],
+  "tiktok": "Festgefahren 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Festgefahren 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          9,
+          "Hast du Todessehnsucht?",
+          "AJ"
+        ],
+        [
+          9,
+          12,
+          "Offensichtlich nicht.",
+          "AJ"
+        ],
+        [
+          23,
+          25,
+          "Es ist vorbei, Mann.",
+          "AJ"
+        ],
+        [
+          25,
+          28,
+          "Oh Mist!",
+          "AJ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "almightyaj360",
+  "credit": "Clip: almightyaj360 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

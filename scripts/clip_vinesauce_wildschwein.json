@@ -1,0 +1,46 @@
+{
+  "id": "clip_vinesauce_wildschwein",
+  "source": "https://www.twitch.tv/vinesauce/clip/ChillyBillowingBeeAliens-1Enr9cofnhuPwcse",
+  "layout": "fill",
+  "hook": "NOCH NICHT GELANGWEILT",
+  "hook_full": true,
+  "title": "Vinesauce trifft in GTA 6 ein Wildschwein #shorts",
+  "description": "Das Spiel wird einfach nicht langweilig. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/ChillyBillowingBeeAliens-1Enr9cofnhuPwcse\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #wildschwein #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "wildschwein",
+    "tier"
+  ],
+  "tiktok": "Noch nicht gelangweilt 🐗 #gta6 #gtavi #fyp",
+  "instagram": "Noch nicht gelangweilt 🐗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          7,
+          "Mir ist das Spiel immer noch nicht langweilig.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

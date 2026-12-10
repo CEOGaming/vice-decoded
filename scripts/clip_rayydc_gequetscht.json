@@ -1,0 +1,46 @@
+{
+  "id": "clip_rayydc_gequetscht",
+  "source": "https://www.twitch.tv/rayydc/clip/IcyInterestingDelicataCorgiDerp-murZZtgUeqONRfYi",
+  "layout": "fill",
+  "hook": "ZUSAMMENGEQUETSCHT",
+  "hook_full": true,
+  "title": "rayydc wird in GTA 6 zwischen zwei Autos zerquetscht #shorts",
+  "description": "Ein Jeep, ein Baum, und rayydc mittendrin. Original-Clip: rayydc – https://www.twitch.tv/rayydc/clip/IcyInterestingDelicataCorgiDerp-murZZtgUeqONRfYi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rayydc #unfall #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rayydc",
+    "unfall",
+    "fail"
+  ],
+  "tiktok": "Zusammengequetscht 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Zusammengequetscht 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          20.5,
+          "Ich wurde zusammengequetscht.",
+          "RAYYDC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rayydc",
+  "credit": "Clip: rayydc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

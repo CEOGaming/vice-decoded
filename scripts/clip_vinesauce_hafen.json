@@ -1,0 +1,46 @@
+{
+  "id": "clip_vinesauce_hafen",
+  "source": "https://www.twitch.tv/vinesauce/clip/SoftSparklyPuddingKevinTurtle-44XqHFeZxF_bJ5Il",
+  "layout": "fill",
+  "hook": "HATTE ES VERDIENT",
+  "hook_full": true,
+  "title": "Vinesauce fliegt in GTA 6 vom Jetski #shorts",
+  "description": "Jetski, Hafen, ein Hindernis. Das hatte er verdient. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/SoftSparklyPuddingKevinTurtle-44XqHFeZxF_bJ5Il\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #jetski #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "jetski",
+    "fail"
+  ],
+  "tiktok": "Hatte es verdient 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Hatte es verdient 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          19,
+          "Heilige Scheiße.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

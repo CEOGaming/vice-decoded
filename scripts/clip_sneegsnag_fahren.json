@@ -1,0 +1,46 @@
+{
+  "id": "clip_sneegsnag_fahren",
+  "source": "https://www.twitch.tv/sneegsnag/clip/WealthyRespectfulCourgetteDxAbomb-nlVGJGpsB0o7XaTv",
+  "layout": "fill",
+  "hook": "FAHREN IST SCHWER",
+  "hook_full": true,
+  "title": "sneegsnag kämpft in GTA 6 mit dem Verkehr #shorts",
+  "description": "Fahren ist schwer. Vor allem auf der falschen Spur. Original-Clip: sneegsnag – https://www.twitch.tv/sneegsnag/clip/WealthyRespectfulCourgetteDxAbomb-nlVGJGpsB0o7XaTv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sneegsnag #auto #verkehr",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sneegsnag",
+    "auto",
+    "verkehr"
+  ],
+  "tiktok": "Fahren ist schwer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Fahren ist schwer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          9,
+          "Du fährst einfach auf die Gegenspur.",
+          "SNEEGSNAG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sneegsnag",
+  "credit": "Clip: sneegsnag (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

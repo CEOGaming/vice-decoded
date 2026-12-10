@@ -1,0 +1,52 @@
+{
+  "id": "clip_vinesauce_raeder",
+  "source": "https://www.twitch.tv/vinesauce/clip/CovertSpoopyTroutFrankerZ-vzJyoXKRPtpybf5S",
+  "layout": "fill",
+  "hook": "NEUE RÄDER",
+  "hook_full": true,
+  "title": "Vinesauce fliegt in GTA 6 mit dem Heli über die Stadt #shorts",
+  "description": "Neue Räder, große Pläne, kurzer Flug. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/CovertSpoopyTroutFrankerZ-vzJyoXKRPtpybf5S\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #heli #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "heli",
+    "wasted"
+  ],
+  "tiktok": "Neue Räder 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Neue Räder 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Ich kenn mich mit Metallica aus.",
+          "VINESAUCE"
+        ],
+        [
+          5,
+          7,
+          "Nur die Alben kenn ich nicht so.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

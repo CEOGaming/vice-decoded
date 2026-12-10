@@ -1,0 +1,52 @@
+{
+  "id": "clip_marisoki_salto",
+  "source": "https://www.twitch.tv/marisoki/clip/EphemeralAntsyVultureCopyThis-HpgG7jzx3-xY6RES",
+  "layout": "fill",
+  "hook": "ICH HAB'S GESAGT",
+  "hook_full": true,
+  "title": "marisoki schafft in GTA 6 den Rückwärtssalto #shorts",
+  "description": "Wer hat gezweifelt? Irgendwer hat gezweifelt. Original-Clip: marisoki – https://www.twitch.tv/marisoki/clip/EphemeralAntsyVultureCopyThis-HpgG7jzx3-xY6RES\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #marisoki #salto #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "marisoki",
+    "salto",
+    "motorrad"
+  ],
+  "tiktok": "Ich hab's gesagt 🤸 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab's gesagt 🤸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          8,
+          "BOOM! Ich hab gesagt, ich schaff das!",
+          "MARISOKI"
+        ],
+        [
+          9,
+          12,
+          "Wer hat gezweifelt? Irgendwer bestimmt.",
+          "MARISOKI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "marisoki",
+  "credit": "Clip: marisoki (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

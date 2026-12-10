@@ -1,0 +1,46 @@
+{
+  "id": "clip_anderson_zeus",
+  "source": "https://www.twitch.tv/andersonjph/clip/ToughSecretiveBadgerImGlitch-sLKGNdAM7S3W0hk_",
+  "layout": "fill",
+  "hook": "UND DANN KAM ZEUS",
+  "hook_full": true,
+  "title": "andersonjph will in GTA 6 einen Krankenwagen anzünden #shorts",
+  "description": "Er wollte nur Feuer legen. Dann kam der Blitz. Original-Clip: andersonjph – https://www.twitch.tv/andersonjph/clip/ToughSecretiveBadgerImGlitch-sLKGNdAM7S3W0hk_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #andersonjph #blitz #krankenwagen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "andersonjph",
+    "blitz",
+    "krankenwagen"
+  ],
+  "tiktok": "Und dann kam Zeus ⚡ #gta6 #gtavi #fyp",
+  "instagram": "Und dann kam Zeus ⚡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          7,
+          "Na gut, anzünden ist... oh Mist!",
+          "ANDERSON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "andersonjph",
+  "credit": "Clip: andersonjph (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
