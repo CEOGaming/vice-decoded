@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm here to see the Navarro"
+    },
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "one moment"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "All right, I"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Think I'm supposed to be like"
+    },
+    {
+      "start": 11.4,
+      "end": 13.7,
+      "text": "You're going out. Okay. Sure. Oh"
+    },
+    {
+      "start": 17.6,
+      "end": 20.2,
+      "text": "Oh my god, what the car in the cutscene?"
+    },
+    {
+      "start": 22.0,
+      "end": 24.2,
+      "text": "What the fuck was that man?"
+    }
+  ]
+}

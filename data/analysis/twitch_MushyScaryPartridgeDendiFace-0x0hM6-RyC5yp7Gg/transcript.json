@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 8.2,
+      "text": "He's my friend again, I don't even know what that shit is."
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "What's up?"
+    },
+    {
+      "start": 9.2,
+      "end": 14.4,
+      "text": "Dang it."
+    },
+    {
+      "start": 14.4,
+      "end": 17.5,
+      "text": "What's up, stupid?"
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "text": "Hey, Jason."
+    },
+    {
+      "start": 18.5,
+      "end": 19.5,
+      "text": "Hey, uh..."
+    },
+    {
+      "start": 19.5,
+      "end": 22.1,
+      "text": "Hey, uh..."
+    },
+    {
+      "start": 22.1,
+      "end": 26.1,
+      "text": "He was not not long right there."
+    },
+    {
+      "start": 26.1,
+      "end": 27.1,
+      "text": "That bro was..."
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "Bro was..."
+    },
+    {
+      "start": 28.1,
+      "end": 29.1,
+      "text": "Serious."
+    },
+    {
+      "start": 29.1,
+      "end": 30.1,
+      "text": "He's Serious."
+    }
+  ]
+}

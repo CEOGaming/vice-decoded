@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.8,
+      "text": "What the fuck happened?"
+    },
+    {
+      "start": 12.8,
+      "end": 15.7,
+      "text": "Rosie stumbled and it's knocked out?"
+    },
+    {
+      "start": 15.7,
+      "end": 30.0,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 30.0,
+      "end": 33.1,
+      "text": "That's for a school project."
+    },
+    {
+      "start": 33.1,
+      "end": 39.7,
+      "text": "Go away, Lucia."
+    },
+    {
+      "start": 39.7,
+      "end": 44.1,
+      "text": "Yeah, yeah, she wants to be on that too."
+    },
+    {
+      "start": 44.1,
+      "end": 45.9,
+      "text": "But what is she doing?"
+    },
+    {
+      "start": 45.9,
+      "end": 49.6,
+      "text": "Is she acting dead or?"
+    },
+    {
+      "start": 49.6,
+      "end": 56.0,
+      "text": "The fuck?"
+    },
+    {
+      "start": 56.0,
+      "end": 56.9,
+      "text": "Get up, bro."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Yeah"
+    },
+    {
+      "start": 4.5,
+      "end": 7.6,
+      "text": "You better not be one of them niggas on a bike. Oh, no"
+    },
+    {
+      "start": 32.2,
+      "end": 41.0,
+      "text": "That bike that bike nigga what I said"
+    },
+    {
+      "start": 43.7,
+      "end": 49.4,
+      "text": "Watch back"
+    },
+    {
+      "start": 54.4,
+      "end": 58.1,
+      "text": "Walkin live"
+    }
+  ]
+}
