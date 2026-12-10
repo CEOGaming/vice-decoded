@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 11.3,
+      "text": "We got some traffic tonight."
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "That's so unfair!"
+    }
+  ]
+}

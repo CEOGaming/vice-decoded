@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "And then I found out he was Agent Chet Desmond."
+    },
+    {
+      "start": 5.5,
+      "end": 10.9,
+      "text": "Why is everyone..."
+    },
+    {
+      "start": 10.9,
+      "end": 24.7,
+      "text": "Do you hear what's happening?"
+    },
+    {
+      "start": 24.7,
+      "end": 27.2,
+      "text": "Why is everyone saying horrible things?"
+    },
+    {
+      "start": 27.2,
+      "end": 46.1,
+      "text": "Happening!"
+    }
+  ]
+}

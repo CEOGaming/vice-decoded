@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Tom Petty songs yet. No. Zero."
+    },
+    {
+      "start": 14.9,
+      "end": 16.4,
+      "text": "I know there's a ton of them in the game."
+    },
+    {
+      "start": 16.4,
+      "end": 27.1,
+      "text": "I just, I have not had the pleasure of hearing a single fucking Tom Petty song."
+    },
+    {
+      "start": 27.1,
+      "end": 38.3,
+      "text": "Whoop."
+    },
+    {
+      "start": 38.3,
+      "end": 49.2,
+      "text": "Another happy landing."
+    },
+    {
+      "start": 49.2,
+      "end": 50.2,
+      "text": "No idea."
+    }
+  ]
+}

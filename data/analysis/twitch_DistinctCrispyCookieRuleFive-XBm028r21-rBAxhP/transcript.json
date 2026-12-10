@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 22.0,
+      "text": "I can do this. I'm not gonna cry."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "It's trying so hard to help Gary."
+    },
+    {
+      "start": 24.0,
+      "end": 27.7,
+      "text": "He's right there."
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "I've got him."
+    }
+  ]
+}

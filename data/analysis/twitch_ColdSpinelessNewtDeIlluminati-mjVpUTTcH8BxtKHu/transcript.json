@@ -1,0 +1,90 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "It's a pleasure."
+    },
+    {
+      "start": 0.9,
+      "end": 1.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 1.9,
+      "end": 2.4,
+      "text": "Okay."
+    },
+    {
+      "start": 2.4,
+      "end": 2.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 2.9,
+      "end": 3.9,
+      "text": "Fuck, oh no!"
+    },
+    {
+      "start": 3.9,
+      "end": 4.4,
+      "text": "Ah!"
+    },
+    {
+      "start": 4.4,
+      "end": 4.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 4.9,
+      "end": 5.4,
+      "text": "Shit."
+    },
+    {
+      "start": 5.4,
+      "end": 5.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 5.9,
+      "end": 6.4,
+      "text": "Ah!"
+    },
+    {
+      "start": 6.4,
+      "end": 6.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 6.9,
+      "end": 7.4,
+      "text": "Ah!"
+    },
+    {
+      "start": 7.4,
+      "end": 7.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 7.9,
+      "end": 8.4,
+      "text": "Ah!"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "I'm genuinely impressed though."
+    },
+    {
+      "start": 9.9,
+      "end": 10.4,
+      "text": "Oh!"
+    },
+    {
+      "start": 10.4,
+      "end": 13.7,
+      "text": "Oh, you're okay."
+    }
+  ]
+}

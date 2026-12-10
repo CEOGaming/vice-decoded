@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 30.0,
+      "text": "Bro, like you're not even talking. Say something. What? He's broken. He's a little bit broken."
+    },
+    {
+      "start": 30.0,
+      "end": 41.8,
+      "text": "I don't think he can get me from over here. He can't get me? He can't pass this. Get"
+    },
+    {
+      "start": 41.8,
+      "end": 53.9,
+      "text": "me then. What the? Oh! Okay, okay, okay. But you can't get me from here, right? There's"
+    },
+    {
+      "start": 53.9,
+      "end": 56.9,
+      "text": "like a barrier here."
+    }
+  ]
+}

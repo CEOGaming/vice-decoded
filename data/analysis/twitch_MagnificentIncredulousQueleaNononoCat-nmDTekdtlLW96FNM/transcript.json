@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Oh well, look at it. It's Lord Monsimodio."
+    },
+    {
+      "start": 3.1,
+      "end": 8.4,
+      "text": "Monsimodio? I combined Maudius and Moto."
+    },
+    {
+      "start": 8.4,
+      "end": 9.9,
+      "text": "That was a weird one."
+    }
+  ]
+}

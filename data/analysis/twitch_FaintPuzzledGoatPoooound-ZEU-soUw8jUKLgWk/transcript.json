@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.1,
+      "text": "Muchas gracias, ¿eh?"
+    },
+    {
+      "start": 4.1,
+      "end": 5.5,
+      "text": "Muchas gracias."
+    },
+    {
+      "start": 5.5,
+      "end": 6.6,
+      "text": "Mucha gracias."
+    },
+    {
+      "start": 6.6,
+      "end": 8.5,
+      "text": "¡Un saludo a la grasa!"
+    },
+    {
+      "start": 20.2,
+      "end": 22.8,
+      "text": "Lilithaher 112 dice un saludo a la grasa."
+    },
+    {
+      "start": 29.1,
+      "end": 30.0,
+      "text": "¡Sólo a la grasa!"
+    }
+  ]
+}

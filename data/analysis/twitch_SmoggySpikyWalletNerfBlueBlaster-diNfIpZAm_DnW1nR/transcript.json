@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 3.3,
+      "text": "THAT COUNTS!"
+    },
+    {
+      "start": 3.3,
+      "end": 3.9,
+      "text": "Counting it."
+    },
+    {
+      "start": 3.9,
+      "end": 4.8,
+      "text": "Fucking counting it."
+    },
+    {
+      "start": 6.1,
+      "end": 6.6,
+      "text": "Okay."
+    },
+    {
+      "start": 8.9,
+      "end": 10.6,
+      "text": "Maybe use the shallow end, but I'm counting it."
+    },
+    {
+      "start": 10.6,
+      "end": 12.7,
+      "text": "I'm not even gonna read chat because I know it's gonna piss me off."
+    },
+    {
+      "start": 12.7,
+      "end": 13.6,
+      "text": "I'm not even gonna go over."
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "I'm- I'm- I'm- I'm actually gonna be a genius here."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 5.3,
+      "text": "What the f**k is this?"
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "What's this?"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "What's this?"
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "text": "F**king buses, man."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "They really are problematic."
+    },
+    {
+      "start": 21.5,
+      "end": 22.5,
+      "text": "Get engine."
+    },
+    {
+      "start": 25.9,
+      "end": 26.9,
+      "text": "What the?"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "What do you mean the suspects?"
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "What do you mean the suspects?"
+    },
+    {
+      "start": 31.9,
+      "end": 33.9,
+      "text": "Hey, I saw some other things."
+    },
+    {
+      "start": 34.9,
+      "end": 35.9,
+      "text": "What the?"
+    },
+    {
+      "start": 37.9,
+      "end": 38.9,
+      "text": "It's not me."
+    },
+    {
+      "start": 43.5,
+      "end": 44.5,
+      "text": "Wait!"
+    },
+    {
+      "start": 44.5,
+      "end": 46.5,
+      "text": "Lou, you need to stop shooting."
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "Wait, that's f**king Jay."
+    },
+    {
+      "start": 48.5,
+      "end": 49.5,
+      "text": "Jay, what the f**k?"
+    },
+    {
+      "start": 49.5,
+      "end": 51.5,
+      "text": "Jay, I can't take you anywhere."
+    },
+    {
+      "start": 51.5,
+      "end": 53.5,
+      "text": "Can you relax?"
+    },
+    {
+      "start": 53.5,
+      "end": 54.5,
+      "text": "Jay, stop."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "At a point."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh, I'm such a good boy."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "I'm so thoughtful."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Alright, let's-"
+    }
+  ]
+}

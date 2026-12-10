@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.3,
+      "text": "Hey, hey, hey, can I, can I like, hey, hey, hey, no no no no, no no no, I have treats, I have treats, I have treats, I have treats, I have treats, I have treats, this car is trying to run me over, this car is trying to run me over, what the hell is going on?"
+    },
+    {
+      "start": 17.3,
+      "end": 22.3,
+      "text": "There's a dog trying to kill me and there's a car trying to run me over with nobody driving it."
+    },
+    {
+      "start": 22.3,
+      "end": 37.7,
+      "text": "What's happening? Stop, fuck is up with this car, stop it."
+    },
+    {
+      "start": 37.7,
+      "end": 40.7,
+      "text": "Okay, I'm just going to, I'm just going to go..."
+    },
+    {
+      "start": 41.7,
+      "end": 47.4,
+      "text": "What the hell are you chasing me?"
+    }
+  ]
+}

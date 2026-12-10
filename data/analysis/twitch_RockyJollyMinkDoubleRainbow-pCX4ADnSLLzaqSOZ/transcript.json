@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 5.1,
+      "text": "I was trying to turn the plane like I hit the wrong button."
+    },
+    {
+      "start": 8.2,
+      "end": 14.2,
+      "text": "Okay, okay, no it's fine. It's fine. It's fine. It's fine. We got this."
+    },
+    {
+      "start": 14.2,
+      "end": 15.7,
+      "text": "We're gonna get this one."
+    },
+    {
+      "start": 22.5,
+      "end": 23.1,
+      "text": "Here we go."
+    },
+    {
+      "start": 26.6,
+      "end": 27.0,
+      "text": "Shit."
+    },
+    {
+      "start": 29.0,
+      "end": 29.7,
+      "text": "I love it."
+    }
+  ]
+}

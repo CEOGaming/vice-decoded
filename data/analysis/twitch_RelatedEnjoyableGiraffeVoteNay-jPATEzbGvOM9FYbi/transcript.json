@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "Oh"
+    },
+    {
+      "start": 26.6,
+      "end": 33.3,
+      "text": "No"
+    },
+    {
+      "start": 33.3,
+      "end": 36.3,
+      "text": "Rolling on the floor laughing, rolling on the floor laughing."
+    },
+    {
+      "start": 36.3,
+      "end": 38.3,
+      "text": "Rolling on the floor laughing."
+    },
+    {
+      "start": 38.3,
+      "end": 44.6,
+      "text": "I'm turning the beard to a fucking beard."
+    }
+  ]
+}

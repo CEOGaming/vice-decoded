@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 8.0,
+      "text": "BOOM! I told you I could do it!"
+    },
+    {
+      "start": 9.2,
+      "end": 12.0,
+      "text": "Who doubted? Someone definitely doubted."
+    }
+  ]
+}

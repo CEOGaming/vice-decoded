@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 4.2,
+      "text": "Tu vas voir, moi en moto, on est à la maison, on n'a rien de temps."
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Je suis un putain de professionnel, d'accord ?"
+    },
+    {
+      "start": 6.9,
+      "end": 8.2,
+      "text": "Je m'en vais les faire maintenant."
+    },
+    {
+      "start": 8.2,
+      "end": 9.7,
+      "text": "Euh, c'est quoi ? C'est ça ?"
+    },
+    {
+      "start": 9.7,
+      "end": 16.0,
+      "text": "QUOI ?!"
+    }
+  ]
+}

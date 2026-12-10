@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.5,
+      "text": "I have my fun outfits, but what the fuck? What the fuck?"
+    },
+    {
+      "start": 7.7,
+      "end": 8.9,
+      "text": "I can't believe I actually hit it."
+    },
+    {
+      "start": 9.6,
+      "end": 11.1,
+      "text": "I've seen this before on Instagram."
+    },
+    {
+      "start": 11.8,
+      "end": 13.3,
+      "text": "I did not notice it until I was right there."
+    },
+    {
+      "start": 13.6,
+      "end": 16.1,
+      "text": "Son of a bitch."
+    }
+  ]
+}

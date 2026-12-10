@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Wie lange fährt er denn noch?"
+    },
+    {
+      "start": 2.1,
+      "end": 6.1,
+      "text": "Ah, ist Wasser. Okay. Okay. Okay."
+    },
+    {
+      "start": 6.1,
+      "end": 10.9,
+      "text": "Nicht ganz funktioniert."
+    },
+    {
+      "start": 10.9,
+      "end": 24.8,
+      "text": "Ah, ernsthaft."
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "Genick gebrochen."
+    }
+  ]
+}

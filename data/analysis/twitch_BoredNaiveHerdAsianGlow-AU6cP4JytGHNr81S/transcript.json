@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.2,
+      "text": "Oh mein Gott sei leise! Niemals! Niemals! Niemals!"
+    },
+    {
+      "start": 9.2,
+      "end": 12.2,
+      "text": "Das kann nicht sein. Also das ist krass."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Wir treffen uns jetzt also mit Ivan."
+    },
+    {
+      "start": 14.2,
+      "end": 18.2,
+      "text": "Mr. Manstahl! Wir sind auf dem Wilcock, he?"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Ivan kommt."
+    }
+  ]
+}

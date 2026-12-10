@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Man, I'ma miss you guys."
+    },
+    {
+      "start": 2.2,
+      "end": 3.4,
+      "text": "Well, we're not darned."
+    },
+    {
+      "start": 3.4,
+      "end": 5.0,
+      "text": "Yeah, we'll be around."
+    },
+    {
+      "start": 5.0,
+      "end": 6.2,
+      "text": "You better be."
+    },
+    {
+      "start": 6.2,
+      "end": 7.6,
+      "text": "I want to meet my little nephew, too."
+    },
+    {
+      "start": 9.4,
+      "end": 10.9,
+      "text": "That's a rule."
+    }
+  ]
+}

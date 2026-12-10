@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Now what can we just set on fire or no?"
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Yeah, we just set on fire"
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "What if we drive it into the ocean?"
+    },
+    {
+      "start": 13.0,
+      "end": 32.5,
+      "text": "All right, we'll setting on fire"
+    }
+  ]
+}

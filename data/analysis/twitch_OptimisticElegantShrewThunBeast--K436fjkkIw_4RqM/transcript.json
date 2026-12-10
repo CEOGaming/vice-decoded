@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.0,
+      "text": "Wow! Bam! You know what you're doing!"
+    },
+    {
+      "start": 4.0,
+      "end": 5.2,
+      "text": "Err, thanks."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Yeah, you shoot great!"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "You see the target, you hit it!"
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "You're a visionary."
+    },
+    {
+      "start": 10.2,
+      "end": 15.2,
+      "text": "You're hyper-focus, results-oriented, a risk-taker like me."
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Whoa! Hey! Hey!"
+    }
+  ]
+}

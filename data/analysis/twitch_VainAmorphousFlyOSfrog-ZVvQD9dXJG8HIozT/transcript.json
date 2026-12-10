@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "I don't have enough money. I just spent 10 grand on this paint job."
+    },
+    {
+      "start": 2.9,
+      "end": 6.4,
+      "text": "I have 186 bucks in my account right now, so we gotta go do some criminal shit."
+    }
+  ]
+}

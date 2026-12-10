@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 7.2,
+      "text": "Terrorism, I just want to see if it works. I just want to see if it works"
+    },
+    {
+      "start": 10.0,
+      "end": 13.8,
+      "text": "Okay, so I'm gonna go for that street corner where all those people are"
+    },
+    {
+      "start": 23.3,
+      "end": 29.7,
+      "text": "Okay, okay, so it didn't work as I expected it to but it's okay"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "You're on speaker"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "What do you want to say"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Okay, buddy bye-bye"
+    }
+  ]
+}
