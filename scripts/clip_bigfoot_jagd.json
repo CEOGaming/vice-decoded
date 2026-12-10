@@ -1,0 +1,64 @@
+{
+  "id": "clip_bigfoot_jagd",
+  "source": "https://www.twitch.tv/beyondzushi/clip/ChillyHealthyHabaneroGrammarKing-m7Ur8WrXj5P7HCyZ",
+  "layout": "fill",
+  "hook": "BIGFOOT JAGD",
+  "hook_full": true,
+  "title": "beyondzushi jagt in GTA 6 Bigfoot im Wald #shorts",
+  "description": "Nachts im Wald auf Bigfoot-Jagd. Was ist das? Original-Clip: beyondzushi – https://www.twitch.tv/beyondzushi/clip/ChillyHealthyHabaneroGrammarKing-m7Ur8WrXj5P7HCyZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #beyondzushi #bigfoot #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "beyondzushi",
+    "bigfoot",
+    "easteregg"
+  ],
+  "tiktok": "Bigfoot Jagd 🦶 #gta6 #gtavi #fyp",
+  "instagram": "Bigfoot Jagd 🦶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Moment mal.",
+          "ZUSHI"
+        ],
+        [
+          3,
+          20,
+          "Was zum... was ist das?",
+          "ZUSHI"
+        ],
+        [
+          20,
+          25,
+          "Da ist er. Können wir da rüber?",
+          "ZUSHI"
+        ],
+        [
+          28,
+          35,
+          "Der hat mich zu Tode erschreckt.",
+          "ZUSHI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "beyondzushi",
+  "credit": "Clip: beyondzushi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

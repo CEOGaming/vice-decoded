@@ -1,0 +1,76 @@
+{
+  "id": "clip_bings_anleitung",
+  "source": "https://www.twitch.tv/bings/clip/TameTemperedFoxAMPTropPunch-OQkC8re0XXKFo67S",
+  "layout": "fill",
+  "hook": "ANLEITUNG UNKLAR",
+  "hook_full": true,
+  "title": "bings versteht in GTA 6 die Mission falsch #shorts",
+  "description": "Die Anleitung war unklar. Sehr unklar. Original-Clip: bings – https://www.twitch.tv/bings/clip/TameTemperedFoxAMPTropPunch-OQkC8re0XXKFo67S\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bings #mission #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bings",
+    "mission",
+    "fail"
+  ],
+  "tiktok": "Anleitung unklar 🤷 #gta6 #gtavi #fyp",
+  "instagram": "Anleitung unklar 🤷\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Oh nein, nicht!",
+          "BINGS"
+        ],
+        [
+          6,
+          9,
+          "Mein Geld!",
+          "BINGS"
+        ],
+        [
+          10,
+          12,
+          "Ich hab zu lange gebraucht.",
+          "BINGS"
+        ],
+        [
+          12,
+          19,
+          "Die Anleitung war echt unklar, Chat.",
+          "BINGS"
+        ],
+        [
+          19,
+          21,
+          "Oh meine Güte.",
+          "BINGS"
+        ],
+        [
+          23,
+          25,
+          "Okay, wir machen noch einen.",
+          "BINGS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bings",
+  "credit": "Clip: bings (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

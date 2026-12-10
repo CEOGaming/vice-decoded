@@ -1,0 +1,52 @@
+{
+  "id": "clip_paterjudas_officer",
+  "source": "https://www.twitch.tv/paterjudas/clip/HappyCallousWalletJebaited-946gHrdze9XTc-XF",
+  "layout": "fill",
+  "hook": "WARUM SO ANGESPANNT",
+  "hook_full": true,
+  "title": "paterjudas fragt in GTA 6 einen Polizisten, warum er so angespannt ist #shorts",
+  "description": "Officer, warum sind Sie so angespannt? Original-Clip: paterjudas – https://www.twitch.tv/paterjudas/clip/HappyCallousWalletJebaited-946gHrdze9XTc-XF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #paterjudas #polizei #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "paterjudas",
+    "polizei",
+    "npc"
+  ],
+  "tiktok": "Warum so angespannt 👮 #gta6 #gtavi #fyp",
+  "instagram": "Warum so angespannt 👮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 36.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Guckt ihn euch an.",
+          "PATER"
+        ],
+        [
+          13,
+          15,
+          "Warum sind die immer so angespannt?",
+          "PATER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "paterjudas",
+  "credit": "Clip: paterjudas (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

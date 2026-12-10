@@ -1,0 +1,64 @@
+{
+  "id": "clip_stalesnails_crash",
+  "source": "https://www.twitch.tv/stalesnails/clip/TiredTardyPepperJebaited-jqPb2vgygMWeTVLg",
+  "layout": "fill",
+  "hook": "ICH CRASHE NICHT",
+  "hook_full": true,
+  "title": "stalesnails schwört in GTA 6, nicht zu crashen #shorts",
+  "description": "Ich crashe nicht. Ganz sicher nicht. Original-Clip: stalesnails – https://www.twitch.tv/stalesnails/clip/TiredTardyPepperJebaited-jqPb2vgygMWeTVLg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stalesnails #auto #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stalesnails",
+    "auto",
+    "crash"
+  ],
+  "tiktok": "Ich crashe nicht 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Ich crashe nicht 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich crashe nicht. Verpiss dich, Kreide!",
+          "STALESNAILS"
+        ],
+        [
+          2,
+          7,
+          "Warum ist das Zeug im Weg?",
+          "STALESNAILS"
+        ],
+        [
+          12,
+          14,
+          "Blenden die mich mit Lichtern?",
+          "STALESNAILS"
+        ],
+        [
+          18,
+          20,
+          "Verdammt.",
+          "STALESNAILS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "stalesnails",
+  "credit": "Clip: stalesnails (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "clip_ssohpkc_granate",
+  "source": "https://www.twitch.tv/ssohpkc/clip/FineSleepyCobblerFailFish-EmQ4MYnQYhCLJaFo",
+  "layout": "fill",
+  "hook": "GRANATE RAUS",
+  "hook_full": true,
+  "title": "ssohpkc wirft in GTA 6 die perfekte Granate #shorts",
+  "description": "Bist du bereit? Granate raus! Original-Clip: ssohpkc – https://www.twitch.tv/ssohpkc/clip/FineSleepyCobblerFailFish-EmQ4MYnQYhCLJaFo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ssohpkc #granate #wurf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ssohpkc",
+    "granate",
+    "wurf"
+  ],
+  "tiktok": "Granate raus 💣 #gta6 #gtavi #fyp",
+  "instagram": "Granate raus 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Siehst du, ich kann... oh ja!",
+          "SSOHPKC"
+        ],
+        [
+          6,
+          7,
+          "Heb das auf.",
+          "SSOHPKC"
+        ],
+        [
+          11,
+          12,
+          "Bist du bereit?",
+          "SSOHPKC"
+        ],
+        [
+          13,
+          15,
+          "Los geht's.",
+          "SSOHPKC"
+        ],
+        [
+          15,
+          16,
+          "GRANATE RAUS!",
+          "SSOHPKC"
+        ],
+        [
+          16,
+          20,
+          "Oh ja, das war ein guter!",
+          "SSOHPKC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ssohpkc",
+  "credit": "Clip: ssohpkc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

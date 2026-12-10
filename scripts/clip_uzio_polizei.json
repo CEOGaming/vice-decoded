@@ -1,0 +1,52 @@
+{
+  "id": "clip_uzio_polizei",
+  "source": "https://www.twitch.tv/uziocris/clip/FaintFuriousGoatHumbleLife-ONwr9974ZXLw5sPC",
+  "layout": "fill",
+  "hook": "VIER POLIZISTEN",
+  "hook_full": true,
+  "title": "uziocris wird in GTA 6 von vier Polizisten mit Ball verfolgt #shorts",
+  "description": "Vier Polizisten jagen ihn. Er hat einen Ball. Original-Clip: uziocris – https://www.twitch.tv/uziocris/clip/FaintFuriousGoatHumbleLife-ONwr9974ZXLw5sPC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #uziocris #polizei #ball",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "uziocris",
+    "polizei",
+    "ball"
+  ],
+  "tiktok": "Vier Polizisten 🏀 #gta6 #gtavi #fyp",
+  "instagram": "Vier Polizisten 🏀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          9,
+          "Vier Polizisten...",
+          "UZIOCRIS"
+        ],
+        [
+          9,
+          15,
+          "Vier Polizisten jagen mich!",
+          "UZIOCRIS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "uziocris",
+  "credit": "Clip: uziocris (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

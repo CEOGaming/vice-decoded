@@ -1,0 +1,46 @@
+{
+  "id": "clip_cohh_basejump",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/CrowdedCourteousPelicanGivePLZ-R_P-OouZ4BH0XeYr",
+  "layout": "fill",
+  "hook": "COHH SPRINGT",
+  "hook_full": true,
+  "title": "CohhCarnage macht in GTA 6 einen Basejump vom Hochhaus #shorts",
+  "description": "Oh, das liebe ich so sehr. Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/CrowdedCourteousPelicanGivePLZ-R_P-OouZ4BH0XeYr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #basejump #fallschirm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "basejump",
+    "fallschirm"
+  ],
+  "tiktok": "Cohh springt 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Cohh springt 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          17,
+          "Oh, das liebe ich so sehr.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

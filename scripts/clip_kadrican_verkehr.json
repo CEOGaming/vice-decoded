@@ -1,0 +1,58 @@
+{
+  "id": "clip_kadrican_verkehr",
+  "source": "https://www.twitch.tv/kadrican71/clip/QuaintLaconicTardigradeDatSheffy-eBt-iL-4ljP7sXOT",
+  "layout": "fill",
+  "hook": "WIE IM ECHTEN LEBEN",
+  "hook_full": true,
+  "title": "kadrican71 regt sich in GTA 6 über den Verkehr auf #shorts",
+  "description": "Der Verkehr in GTA 6 ist genau wie in echt. Original-Clip: kadrican71 – https://www.twitch.tv/kadrican71/clip/QuaintLaconicTardigradeDatSheffy-eBt-iL-4ljP7sXOT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kadrican71 #verkehr #stau",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kadrican71",
+    "verkehr",
+    "stau"
+  ],
+  "tiktok": "Wie im echten Leben 🚦 #gta6 #gtavi #fyp",
+  "instagram": "Wie im echten Leben 🚦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Guck dir mal den Verkehr an, wie im echten Leben!",
+          "KADRICAN"
+        ],
+        [
+          13,
+          18,
+          "In echt reg ich mich schon auf, wenn der Verkehr katastrophal ist.",
+          "KADRICAN"
+        ],
+        [
+          19,
+          22,
+          "Und hier muss ich auch noch mit krassem Verkehr rechnen.",
+          "KADRICAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kadrican71",
+  "credit": "Clip: kadrican71 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_zumi_afk",
+  "source": "https://www.twitch.tv/zumi/clip/DeliciousSlipperyMomBrokeBack-w8JRzUnCTwHdNip-",
+  "layout": "fill",
+  "hook": "SO NICHT AFK GEHEN",
+  "hook_full": true,
+  "title": "zumi geht in GTA 6 kurz AFK und wird verhaftet #shorts",
+  "description": "Kurz weg vom Controller. Die Polizei wartet nicht. Original-Clip: zumi – https://www.twitch.tv/zumi/clip/DeliciousSlipperyMomBrokeBack-w8JRzUnCTwHdNip-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zumi #afk #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zumi",
+    "afk",
+    "polizei"
+  ],
+  "tiktok": "So nicht AFK gehen 🚓 #gta6 #gtavi #fyp",
+  "instagram": "So nicht AFK gehen 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          7,
+          "Okay, mir reicht's. Aussteigen, Motor aus!",
+          "POLIZEI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zumi",
+  "credit": "Clip: zumi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

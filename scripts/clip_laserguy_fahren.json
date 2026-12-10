@@ -1,0 +1,46 @@
+{
+  "id": "clip_laserguy_fahren",
+  "source": "https://www.twitch.tv/laserguy_live/clip/BusyCheerfulClintMikeHogu-HF84MIkWiAVBPIUa",
+  "layout": "fill",
+  "hook": "KEINE FAHRSKILLS",
+  "hook_full": true,
+  "title": "laserguy_live zeigt in GTA 6 seine Fahrkünste #shorts",
+  "description": "Bro hat keine Fahrskills. Überzeug dich selbst. Original-Clip: laserguy_live – https://www.twitch.tv/laserguy_live/clip/BusyCheerfulClintMikeHogu-HF84MIkWiAVBPIUa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #laserguy #auto #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "laserguy",
+    "auto",
+    "fail"
+  ],
+  "tiktok": "Keine Fahrskills 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Keine Fahrskills 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "So, oder? Wir haben was vor uns.",
+          "LASERGUY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "laserguy_live",
+  "credit": "Clip: laserguy_live (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_uzio_scarface",
+  "source": "https://www.twitch.tv/uziocris/clip/StormyProtectiveChamoisBleedPurple-7PO_Ndx2gUVlW1j2",
+  "layout": "fill",
+  "hook": "SCARFACE EASTER EGG",
+  "hook_full": true,
+  "title": "uziocris findet in GTA 6 das Scarface Easter Egg #shorts",
+  "description": "Er hat es geschafft! Das Scarface Easter Egg. Original-Clip: uziocris – https://www.twitch.tv/uziocris/clip/StormyProtectiveChamoisBleedPurple-7PO_Ndx2gUVlW1j2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #uziocris #easteregg #scarface",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "uziocris",
+    "easteregg",
+    "scarface"
+  ],
+  "tiktok": "Scarface Easter Egg 🎬 #gta6 #gtavi #fyp",
+  "instagram": "Scarface Easter Egg 🎬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          3,
+          "Oh Mist!",
+          "UZIOCRIS"
+        ],
+        [
+          3,
+          4,
+          "Siehst du ihn?",
+          "UZIOCRIS"
+        ],
+        [
+          4,
+          5,
+          "Oh, das ist heftig!",
+          "UZIOCRIS"
+        ],
+        [
+          5,
+          12,
+          "Ich hab's geschafft, Leute!",
+          "UZIOCRIS"
+        ],
+        [
+          12,
+          14,
+          "Er ist es, er ist es!",
+          "UZIOCRIS"
+        ],
+        [
+          14,
+          17,
+          "Ich hab's geschafft!",
+          "UZIOCRIS"
+        ],
+        [
+          18,
+          18.8,
+          "Wunderschön!",
+          "UZIOCRIS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "uziocris",
+  "credit": "Clip: uziocris (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_ssohpkc_rennen",
+  "source": "https://www.twitch.tv/ssohpkc/clip/InventiveSoftMomCeilingCat-gaTZLRWbIRhWYeB8",
+  "layout": "fill",
+  "hook": "WAS WAR DAS",
+  "hook_full": true,
+  "title": "ssohpkc trifft in GTA 6 auf Straßenrenner #shorts",
+  "description": "Noch eine Meile, und dann das. Original-Clip: ssohpkc – https://www.twitch.tv/ssohpkc/clip/InventiveSoftMomCeilingCat-gaTZLRWbIRhWYeB8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ssohpkc #rennen #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ssohpkc",
+    "rennen",
+    "crash"
+  ],
+  "tiktok": "Was war das 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Was war das 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Noch eine Meile vor uns.",
+          "SSOHPKC"
+        ],
+        [
+          3,
+          4,
+          "Ich glaub's nicht.",
+          "SSOHPKC"
+        ],
+        [
+          9,
+          12,
+          "Moment, was war das? Was ist passiert?",
+          "SSOHPKC"
+        ],
+        [
+          17,
+          18.4,
+          "Was ist da passiert?",
+          "SSOHPKC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ssohpkc",
+  "credit": "Clip: ssohpkc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

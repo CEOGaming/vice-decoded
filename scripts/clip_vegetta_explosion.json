@@ -1,0 +1,52 @@
+{
+  "id": "clip_vegetta_explosion",
+  "source": "https://www.twitch.tv/vegetta777/clip/SincereBrainyGalagoAllenHuhu-L5Y8k0MVtZDLv0Oh",
+  "layout": "fill",
+  "hook": "ZWEI METER DANEBEN",
+  "hook_full": true,
+  "title": "Neben Lucia explodiert in GTA 6 etwas #shorts",
+  "description": "Was für ein Schreck. Zwei Meter neben Lucia. Original-Clip: vegetta777 – https://www.twitch.tv/vegetta777/clip/SincereBrainyGalagoAllenHuhu-L5Y8k0MVtZDLv0Oh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vegetta777 #explosion #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vegetta777",
+    "explosion",
+    "lucia"
+  ],
+  "tiktok": "Zwei Meter daneben 💥 #gta6 #gtavi #fyp",
+  "instagram": "Zwei Meter daneben 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Was für ein Schreck!",
+          "VEGETTA"
+        ],
+        [
+          7,
+          16,
+          "Steh auf, schrei nicht, Lucia! Das ist zwei Meter neben mir explodiert!",
+          "VEGETTA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vegetta777",
+  "credit": "Clip: vegetta777 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

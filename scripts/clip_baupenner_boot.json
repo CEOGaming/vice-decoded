@@ -1,0 +1,64 @@
+{
+  "id": "clip_baupenner_boot",
+  "source": "https://www.twitch.tv/baupenner/clip/JoyousPeppyTardigradePeoplesChamp-KzMsp1Q5ILzzcsNg",
+  "layout": "fill",
+  "hook": "BOOT OHNE WASSER",
+  "hook_full": true,
+  "title": "BauPenner fährt in GTA 6 mit dem Boot in die Militärbasis #shorts",
+  "description": "Ich kann auch ohne Wasser Boot fahren! Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/JoyousPeppyTardigradePeoplesChamp-KzMsp1Q5ILzzcsNg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #boot #militaerbasis",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "boot",
+    "militaerbasis"
+  ],
+  "tiktok": "Boot ohne Wasser 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Boot ohne Wasser 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Ich kann Boot fahren ohne Wasser, du Penner!",
+          "BAUPENNER"
+        ],
+        [
+          5,
+          6,
+          "Mist!",
+          "BAUPENNER"
+        ],
+        [
+          7,
+          8.5,
+          "Da ist er schon wieder, ey!",
+          "BAUPENNER"
+        ],
+        [
+          9,
+          11,
+          "Ah, wie schnell der ist!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

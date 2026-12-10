@@ -1,0 +1,64 @@
+{
+  "id": "clip_cohh_tasche",
+  "source": "https://www.twitch.tv/cohhcarnage/clip/WimpySpineyAlmondDuDudu-QphRQ9zQ4JW8LY49",
+  "layout": "fill",
+  "hook": "NICHT DIE TASCHE",
+  "hook_full": true,
+  "title": "CohhCarnage wirft in GTA 6 die Beute statt der Haftbombe #shorts",
+  "description": "Gleiche Taste für Aufheben und Werfen. Was soll schiefgehen? Original-Clip: CohhCarnage – https://www.twitch.tv/cohhcarnage/clip/WimpySpineyAlmondDuDudu-QphRQ9zQ4JW8LY49\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cohhcarnage #raub #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cohhcarnage",
+    "raub",
+    "fail"
+  ],
+  "tiktok": "Nicht die Tasche 💰 #gta6 #gtavi #fyp",
+  "instagram": "Nicht die Tasche 💰\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          14,
+          "Nein, nein, nicht die Tasche, was machst du?",
+          "COHH"
+        ],
+        [
+          14,
+          28,
+          "Wirf nicht die Haftbombe, was?",
+          "COHH"
+        ],
+        [
+          28,
+          34,
+          "Warum ist Aufheben die gleiche Taste?",
+          "COHH"
+        ],
+        [
+          34,
+          40,
+          "Oh mein Gott, oh mein Gott.",
+          "COHH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CohhCarnage",
+  "credit": "Clip: CohhCarnage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

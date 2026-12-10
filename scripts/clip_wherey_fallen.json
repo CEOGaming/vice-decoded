@@ -1,0 +1,39 @@
+{
+  "id": "clip_wherey_fallen",
+  "source": "https://www.twitch.tv/whereyafatheratt/clip/SavageComfortableMosquitoOptimizePrime-vCUHUK_rfA2R2bVg",
+  "layout": "fill",
+  "hook": "SCHON WIEDER GEFALLEN",
+  "hook_full": true,
+  "title": "Jason fällt in GTA 6 schon wieder vom Motorrad #shorts",
+  "description": "Hinfallen, aufstehen, hinfallen. Original-Clip: whereyafatheratt – https://www.twitch.tv/whereyafatheratt/clip/SavageComfortableMosquitoOptimizePrime-vCUHUK_rfA2R2bVg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #whereyafatheratt #motorrad #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "whereyafatheratt",
+    "motorrad",
+    "fail"
+  ],
+  "tiktok": "Schon wieder gefallen 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Schon wieder gefallen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.6,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "whereyafatheratt",
+  "credit": "Clip: whereyafatheratt (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
