@@ -1,0 +1,23 @@
+{
+  "id": "twitch_SpineySeductiveDonutDxCat-VWC25xt2gyNsDGB0",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/swagg/clip/SpineySeductiveDonutDxCat-VWC25xt2gyNsDGB0",
+  "title": "crashout1",
+  "creator": "Swagg",
+  "creator_login": "swagg",
+  "creator_url": "https://twitch.tv/Swagg",
+  "views": 628,
+  "duration": 60,
+  "language": "en",
+  "created_at": "2026-12-09T23:11:06Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/adc6069a-d5df-4a88-996a-f7e5e6dbb952/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 16.68,
+  "facecam": [
+    0.6977,
+    0.3198,
+    0.1913,
+    0.3
+  ]
+}
