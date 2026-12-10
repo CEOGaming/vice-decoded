@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.1,
+      "text": "Oh oh"
+    },
+    {
+      "start": 1.1,
+      "end": 2.0,
+      "text": "Ah!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Ah Scheiße!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.7,
+      "text": "Pammer!"
+    },
+    {
+      "start": 5.7,
+      "end": 6.7,
+      "text": "Ah Scheiße!"
+    }
+  ]
+}
