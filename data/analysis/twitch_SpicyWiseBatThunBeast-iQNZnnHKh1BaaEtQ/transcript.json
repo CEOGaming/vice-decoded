@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "I'm gonna back up, I'm gonna back up."
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "I'm gonna back up."
+    },
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "Oh, buddy!"
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "Oh, yeah, let's go."
+    },
+    {
+      "start": 6.3,
+      "end": 8.6,
+      "text": "Okay, okay."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 3.9,
+      "text": "The path when I say I don't want ya"
+    },
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "text": "I'm stronger than I've been before"
+    },
+    {
+      "start": 6.9,
+      "end": 8.4,
+      "text": "POOSE!"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 3.6,
+      "text": "Hey, you did that in really good time."
+    },
+    {
+      "start": 3.6,
+      "end": 4.1,
+      "text": "Nice."
+    },
+    {
+      "start": 4.1,
+      "end": 6.2,
+      "text": "OK, next up, of course, remember, we're"
+    },
+    {
+      "start": 6.2,
+      "end": 9.1,
+      "text": "secure in the cables, sometimes we'll walk the mechanism."
+    },
+    {
+      "start": 9.1,
+      "end": 12.2,
+      "text": "Once you find it, pull it to where it's tied off, then hook it."
+    },
+    {
+      "start": 12.2,
+      "end": 12.7,
+      "text": "Uh-huh."
+    },
+    {
+      "start": 12.7,
+      "end": 14.4,
+      "text": "Remember, sensors everywhere."
+    },
+    {
+      "start": 14.4,
+      "end": 15.8,
+      "text": "Don't be bumpin' into shit."
+    },
+    {
+      "start": 15.8,
+      "end": 16.3,
+      "text": "I remember."
+    }
+  ]
+}

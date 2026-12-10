@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "¿Y cómo bailo?"
+    },
+    {
+      "start": 1.0,
+      "end": 5.7,
+      "text": "¿Y cómo bailo, hueco? ¿Bailo?"
+    },
+    {
+      "start": 5.7,
+      "end": 11.9,
+      "text": "¡Six, siete!"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "¿Ah, sí? ¿Baila sola?"
+    },
+    {
+      "start": 13.9,
+      "end": 22.6,
+      "text": "¿Cómo te vayan en una puta manzana?"
+    }
+  ]
+}

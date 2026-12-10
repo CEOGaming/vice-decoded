@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.4,
+      "end": 15.4,
+      "text": "I think my engine is smoking. Let's call Scooter Bros. Scooter Bros. Scooter Bros."
+    },
+    {
+      "start": 15.4,
+      "end": 23.4,
+      "text": "Let's call Scooter Bros. Scooter Bros. Scooter Bros. Let's call Scooter Bros."
+    },
+    {
+      "start": 23.4,
+      "end": 29.4,
+      "text": "Did it actually clip that? Does it really clip every time I say Twitch clip that?"
+    }
+  ]
+}

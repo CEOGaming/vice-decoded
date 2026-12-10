@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 19.9,
+      "text": "Hey you guys want a party? Why? I ain't going nowhere. Oh shit. Oh what's up. What do"
+    },
+    {
+      "start": 19.9,
+      "end": 30.9,
+      "text": "you do? Oh shit. Calm down lady. She's trying to be friendly. I'm just fucking you too."
+    },
+    {
+      "start": 31.7,
+      "end": 40.8,
+      "text": "You touch me first. Oh my god. I didn't mean to do that. Oh shit. Let's get the fuck out of"
+    },
+    {
+      "start": 40.8,
+      "end": 46.4,
+      "text": "here. I didn't mean to do that. Let me take your scooter. Take this scooter and get the"
+    },
+    {
+      "start": 46.4,
+      "end": 57.3,
+      "text": "fuck out. Thanks for the scooter ladies. I'm sorry I did that. Let's get the fuck out of here."
+    }
+  ]
+}

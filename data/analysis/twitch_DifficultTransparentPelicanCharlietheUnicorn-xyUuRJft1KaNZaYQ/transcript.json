@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Ones by a swamp with a tree in it."
+    },
+    {
+      "start": 6.0,
+      "end": 6.7,
+      "text": "Can you think?"
+    },
+    {
+      "start": 6.7,
+      "end": 10.2,
+      "text": "Oh, god."
+    },
+    {
+      "start": 10.2,
+      "end": 11.3,
+      "text": "Can I look closer?"
+    },
+    {
+      "start": 22.2,
+      "end": 24.1,
+      "text": "I got to go."
+    },
+    {
+      "start": 24.1,
+      "end": 24.7,
+      "text": "I got to go."
+    },
+    {
+      "start": 24.7,
+      "end": 29.1,
+      "text": "I got to go."
+    },
+    {
+      "start": 29.1,
+      "end": 31.2,
+      "text": "Please clip that."
+    }
+  ]
+}

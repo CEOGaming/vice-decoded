@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Quién es ahora?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Uh-huh."
+    },
+    {
+      "start": 3.0,
+      "end": 7.0,
+      "text": "Tal vez estés en un show privado de mi."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Oh, ¿si?"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "No te pones."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Voy a hacer esto para ti."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Tal vez podras hacer algo para mi."
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Ok."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Ahora pensé sobre eso."
+    }
+  ]
+}

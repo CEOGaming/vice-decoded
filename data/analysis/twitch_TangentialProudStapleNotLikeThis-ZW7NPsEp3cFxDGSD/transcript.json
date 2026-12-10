@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Fuck it though."
+    },
+    {
+      "start": 2.5,
+      "end": 8.1,
+      "text": "Now we go get away from that other fucking parking lot."
+    },
+    {
+      "start": 8.1,
+      "end": 9.1,
+      "text": "At least we're on time."
+    },
+    {
+      "start": 15.9,
+      "end": 25.9,
+      "text": "Excuse me."
+    },
+    {
+      "start": 25.9,
+      "end": 26.9,
+      "text": "Oh he's hitting the bridge!"
+    }
+  ]
+}

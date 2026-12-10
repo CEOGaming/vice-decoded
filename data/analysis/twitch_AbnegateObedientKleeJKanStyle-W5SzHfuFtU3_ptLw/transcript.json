@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 5.4,
+      "text": "Are you good?"
+    },
+    {
+      "start": 5.4,
+      "end": 14.2,
+      "text": "Yeah. Thanks Scooter Bro."
+    },
+    {
+      "start": 14.2,
+      "end": 21.9,
+      "text": "Let's do this."
+    }
+  ]
+}

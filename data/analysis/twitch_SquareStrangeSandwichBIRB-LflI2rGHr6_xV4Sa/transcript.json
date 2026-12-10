@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Chargers"
+    },
+    {
+      "start": 6.8,
+      "end": 8.9,
+      "text": "Everything black"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "Right-checking me over"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "You watch the road"
+    },
+    {
+      "start": 31.4,
+      "end": 33.4,
+      "text": "I"
+    },
+    {
+      "start": 35.1,
+      "end": 37.5,
+      "text": "Don't need to be me and don't be me"
+    },
+    {
+      "start": 39.8,
+      "end": 42.7,
+      "text": "Particularly for her and nobody in front of me"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Sir, copy that."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "Wait here for my supervisor."
+    }
+  ]
+}
