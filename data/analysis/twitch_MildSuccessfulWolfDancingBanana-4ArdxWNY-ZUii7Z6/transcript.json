@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Oh my god, I'm fucking frying him right now."
+    },
+    {
+      "start": 5.1,
+      "end": 15.7,
+      "text": "Brother!"
+    }
+  ]
+}

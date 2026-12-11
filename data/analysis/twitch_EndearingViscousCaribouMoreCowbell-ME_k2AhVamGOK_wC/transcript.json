@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "jajaja"
+    },
+    {
+      "start": 8.9,
+      "end": 11.9,
+      "text": "hey, eso es campeado"
+    },
+    {
+      "start": 13.0,
+      "end": 15.2,
+      "text": "ay no puedo dejarme de mi auto"
+    },
+    {
+      "start": 18.0,
+      "end": 19.1,
+      "text": "chuy tapame"
+    },
+    {
+      "start": 20.1,
+      "end": 22.6,
+      "text": "mierda mierda 400"
+    }
+  ]
+}

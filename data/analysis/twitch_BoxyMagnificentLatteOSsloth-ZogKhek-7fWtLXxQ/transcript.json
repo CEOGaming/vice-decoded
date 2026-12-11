@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Oh fuck, oh fuck."
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Oh fuck, oh fuck, oh fuck."
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "How am I missing?"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "How am I missing?"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "How am I missing?"
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "How am I missing?"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "No, no, just run, just run."
+    }
+  ]
+}

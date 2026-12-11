@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 5.1,
+      "text": "Bruder, hast du Höhenangst? Komm runter!"
+    },
+    {
+      "start": 6.8,
+      "end": 16.4,
+      "text": "Was machst du da? Ehe, ich hab Höhenangst!"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "Bei mir hat es auch geregelt den ganzen Abend lang."
+    }
+  ]
+}

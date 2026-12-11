@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh, our party."
+    },
+    {
+      "start": 2.0,
+      "end": 9.7,
+      "text": "It's gross."
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "Oh, no."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "He's gonna die."
+    }
+  ]
+}

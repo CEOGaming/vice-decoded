@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Hedede!"
+    },
+    {
+      "start": 1.7,
+      "end": 2.8,
+      "text": "Hedede!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.2,
+      "text": "HEDEDE!"
+    },
+    {
+      "start": 7.9,
+      "end": 8.6,
+      "text": "HEDEDE!"
+    },
+    {
+      "start": 10.1,
+      "end": 10.9,
+      "text": "HEDE!"
+    },
+    {
+      "start": 11.6,
+      "end": 12.5,
+      "text": "HEDECTEDE!"
+    },
+    {
+      "start": 13.5,
+      "end": 14.1,
+      "text": "HEDE!"
+    },
+    {
+      "start": 14.1,
+      "end": 30.0,
+      "text": "Thank you for watching!"
+    }
+  ]
+}

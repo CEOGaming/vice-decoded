@@ -1,0 +1,55 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Tak, dobra, jak to zrobić?"
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Co to znaczy?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Mówiłaś, że dziewczynka zjeżdżał za tę dębą?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "O, wow!"
+    },
+    {
+      "start": 11.3,
+      "end": 14.8,
+      "text": "Czy musisz się coś zrobić?"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Nie, już nie."
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "Chodź, chodź, chodź."
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "O, ja wiesz, że chodzę do mojego pieniędzy."
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "Tak, dobra."
+    },
+    {
+      "start": 31.9,
+      "end": 32.9,
+      "text": "O nie!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Look at how pretty"
+    },
+    {
+      "start": 5.8,
+      "end": 14.1,
+      "text": "Okay, Jason. Okay, Jason. Okay, Jason. I'll have you. I am not driving right now"
+    },
+    {
+      "start": 15.8,
+      "end": 18.3,
+      "text": "Jason is driving right now. This is not me"
+    },
+    {
+      "start": 22.8,
+      "end": 26.1,
+      "text": "Look what he has one hand on the wheel. That's why we're crashing"
+    },
+    {
+      "start": 26.8,
+      "end": 28.8,
+      "text": "my hood"
+    },
+    {
+      "start": 28.8,
+      "end": 32.0,
+      "text": "The car is talking right now. It's saying help me"
+    }
+  ]
+}

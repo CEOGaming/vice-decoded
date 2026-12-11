@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Só no judo, só no judo!"
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "Grande da lua!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Este vamos dar para casa,"
+    },
+    {
+      "start": 8.5,
+      "end": 12.2,
+      "text": "vamos levar ao EPS tendo para o gajo comer,"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "qual o meio deve estar cheio da fo..."
+    }
+  ]
+}

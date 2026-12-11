@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Do it right Arthur would be very disappointed in you"
+    },
+    {
+      "start": 17.2,
+      "end": 23.5,
+      "text": "Boy, I'm hitting the wrong button. Okay. I'm sorry Jason. That's my fault. I'm the idiot but still"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "All right, I want to take all the"
+    }
+  ]
+}

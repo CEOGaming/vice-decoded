@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "Say we- go chill over those bikes for a little bit and cool down."
+    },
+    {
+      "start": 3.7,
+      "end": 6.0,
+      "text": "I'm gonna do this again real soon, alright?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "If you think you can handle it."
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Use the exercise bike."
+    },
+    {
+      "start": 17.1,
+      "end": 19.9,
+      "text": "Where's the bike?"
+    },
+    {
+      "start": 19.9,
+      "end": 31.4,
+      "text": "Can I jump over this?"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Whoa, I thought those were his legs."
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "text": "I was like, damn, he got a tan!"
+    },
+    {
+      "start": 40.2,
+      "end": 42.2,
+      "text": "I'm pissed!"
+    }
+  ]
+}

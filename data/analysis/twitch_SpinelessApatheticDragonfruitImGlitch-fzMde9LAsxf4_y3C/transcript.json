@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "C'est une nouvelle façon, bébé ?"
+    },
+    {
+      "start": 1.6,
+      "end": 2.4,
+      "text": "Poublé."
+    },
+    {
+      "start": 2.4,
+      "end": 3.9,
+      "text": "Attends, mec, je n'ai pas fini."
+    },
+    {
+      "start": 4.5,
+      "end": 5.9,
+      "text": "C'est pas que ton voiture ?"
+    },
+    {
+      "start": 5.9,
+      "end": 7.4,
+      "text": "Mon petit mec !"
+    },
+    {
+      "start": 7.9,
+      "end": 9.2,
+      "text": "Pas que tu sais ?"
+    },
+    {
+      "start": 37.8,
+      "end": 39.0,
+      "text": "Hey, yo !"
+    },
+    {
+      "start": 40.3,
+      "end": 41.3,
+      "text": "Qu'est-ce que t'as fait ?"
+    },
+    {
+      "start": 41.3,
+      "end": 45.3,
+      "text": "Oh mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu, mon dieu."
+    }
+  ]
+}

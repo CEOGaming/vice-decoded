@@ -1,0 +1,20 @@
+{
+  "language": "ro",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Chiar ea ma te-a coșuat"
+    },
+    {
+      "start": 5.2,
+      "end": 8.0,
+      "text": "A coșuat recuada, e ca o vizu că se coșuam de-a"
+    },
+    {
+      "start": 9.7,
+      "end": 17.5,
+      "text": "Ce au? Depe se ca așa-o v-ar apunto"
+    }
+  ]
+}

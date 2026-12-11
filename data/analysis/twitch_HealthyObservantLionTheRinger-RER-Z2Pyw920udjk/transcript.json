@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Come on"
+    },
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "text": "Yes, sir. No, I like it"
+    },
+    {
+      "start": 10.3,
+      "end": 12.5,
+      "text": "Whoa, what happened? It's fine"
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "Say hello trusty"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "That's as good as it's gonna get"
+    },
+    {
+      "start": 20.6,
+      "end": 25.8,
+      "text": "I love it. It's not as good as yours. Oh, no, it's fucking ugly"
+    },
+    {
+      "start": 26.9,
+      "end": 29.1,
+      "text": "Wow, come on side-by-side"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "I love it"
+    },
+    {
+      "start": 35.7,
+      "end": 49.2,
+      "text": "You're kind of similar. This is like the ugly step-sister of mine. Yeah, I agree with that"
+    },
+    {
+      "start": 50.9,
+      "end": 52.9,
+      "text": "You wanna go? Yeah"
+    },
+    {
+      "start": 54.4,
+      "end": 56.4,
+      "text": "He's all tired. That's him"
+    },
+    {
+      "start": 57.7,
+      "end": 59.7,
+      "text": "He doesn't want to bed the aliens"
+    }
+  ]
+}

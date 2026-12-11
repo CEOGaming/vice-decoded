@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "How's the weather?"
+    },
+    {
+      "start": 2.9,
+      "end": 13.2,
+      "text": "92 degrees. We'll see if it's a bullshit. Oh, excuse us. Oh, sorry, that weather really threw me off, we'll see ya."
+    }
+  ]
+}

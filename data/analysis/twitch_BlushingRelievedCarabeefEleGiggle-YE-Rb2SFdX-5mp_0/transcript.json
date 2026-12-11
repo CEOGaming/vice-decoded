@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "He won't talk to us"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Will you"
+    },
+    {
+      "start": 13.2,
+      "end": 16.8,
+      "text": "Let's get the show on the road fire it up"
+    }
+  ]
+}
