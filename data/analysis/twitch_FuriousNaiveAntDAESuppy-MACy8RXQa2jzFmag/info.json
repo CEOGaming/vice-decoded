@@ -1,0 +1,23 @@
+{
+  "id": "twitch_FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/samwitch/clip/FuriousNaiveAntDAESuppy-MACy8RXQa2jzFmag",
+  "title": "killer haunted truck",
+  "creator": "Samwitch",
+  "creator_login": "samwitch",
+  "creator_url": "https://twitch.tv/Samwitch",
+  "views": 506,
+  "duration": 60,
+  "language": "en",
+  "created_at": "2026-12-10T21:04:07Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8cbdf2ec-49ed-4399-8931-f8adef7f12c3/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 15.2,
+  "facecam": [
+    0.7214,
+    0.1543,
+    0.2786,
+    0.437
+  ]
+}
