@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "No, no, no, no, no, no, no, I have treats, I have treats, I have treats, I have treats, I have treats, I have treats"
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "This car's trying to run me over and there's nobody inside of it!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "This car keeps trying to run me over!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "What the hell is going on?!"
+    },
+    {
+      "start": 13.0,
+      "end": 17.0,
+      "text": "There's a dog trying to kill me and there's a car trying to run me over with nobody driving it"
+    },
+    {
+      "start": 17.0,
+      "end": 21.5,
+      "text": "What's happening?!"
+    },
+    {
+      "start": 21.5,
+      "end": 30.9,
+      "text": "No, stop!"
+    },
+    {
+      "start": 30.9,
+      "end": 31.9,
+      "text": "What the fuck is up with this car?"
+    },
+    {
+      "start": 31.9,
+      "end": 32.9,
+      "text": "Stop it!"
+    },
+    {
+      "start": 32.9,
+      "end": 35.9,
+      "text": "Okay, I'm just gonna, I'm just gonna go..."
+    },
+    {
+      "start": 35.9,
+      "end": 50.0,
+      "text": "I'm gonna tank the hits"
+    },
+    {
+      "start": 50.0,
+      "end": 51.0,
+      "text": "Cause I'm a good guy!"
+    },
+    {
+      "start": 51.0,
+      "end": 54.0,
+      "text": "Stop! Please stop! Please stop attacking me!"
+    },
+    {
+      "start": 54.0,
+      "end": 57.0,
+      "text": "Please, I'm scared that I'll accidentally hit a button!"
+    },
+    {
+      "start": 57.0,
+      "end": 60.0,
+      "text": "Please, please stop, please stop, please stop"
+    }
+  ]
+}
