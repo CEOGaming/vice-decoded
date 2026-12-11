@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Was ist mit dem... was ist mit dem..."
+    },
+    {
+      "start": 2.0,
+      "end": 7.7,
+      "text": "Warum guckt diese Jenny nicht die ganze Zeit an Bo?"
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "Oder warum guckt diese Jenny nicht die ganze Zeit an Bo?"
+    },
+    {
+      "start": 9.7,
+      "end": 12.9,
+      "text": "Hallo?"
+    },
+    {
+      "start": 12.9,
+      "end": 18.3,
+      "text": "Oh mein Gott..."
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "Der kommt einfach gleich..."
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "Oh mein Gott..."
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Der hat auch irgendwas gesagt, ne?"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Der hat glaube ich gemeint, der hat ihm einfach blockiert."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Oder?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Liga, die Länge war da!"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Roha, da war schon sieg, die Löhne!"
+    },
+    {
+      "start": 15.5,
+      "end": 17.0,
+      "text": "C.Y."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "C.Y."
+    }
+  ]
+}

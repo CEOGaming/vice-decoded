@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Neut versuchen."
+    },
+    {
+      "start": 2.0,
+      "end": 9.0,
+      "text": "Nein, nein, nein, das geht ja so, ich hab, ich hab, ich hab, ich hab, Alter."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Style das Geld."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Ich hab grad so Sprachfehler."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Ich bin halt so verballert, Alter."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Das Geist ist krank, wirklich."
+    }
+  ]
+}
