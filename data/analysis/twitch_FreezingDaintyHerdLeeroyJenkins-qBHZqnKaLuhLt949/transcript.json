@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.5,
+      "text": "Good morning."
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Hey."
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Slept good, huh?"
+    },
+    {
+      "start": 7.5,
+      "end": 9.6,
+      "text": "Hell yeah."
+    },
+    {
+      "start": 9.6,
+      "end": 30.6,
+      "text": "You."
+    }
+  ]
+}

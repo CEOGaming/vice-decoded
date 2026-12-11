@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.5,
+      "text": "I'm tough, but I will do my best."
+    },
+    {
+      "start": 3.5,
+      "end": 4.0,
+      "text": "B!"
+    },
+    {
+      "start": 4.0,
+      "end": 4.5,
+      "text": "Damn!"
+    }
+  ]
+}

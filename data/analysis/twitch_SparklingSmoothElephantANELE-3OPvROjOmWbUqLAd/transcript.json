@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 7.3,
+      "text": "Shit, I was gonna do it. Shit, that was fucked up. What the fuck, Lou?"
+    },
+    {
+      "start": 8.0,
+      "end": 15.3,
+      "text": "Okay, uh, okay, oh fuck. Those must be the guys Raph's gonna sell to you."
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Hey Raph, rise and shine, motherfucker."
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Okay, fuck it, Lou. I'm gonna do this, Dion."
+    },
+    {
+      "start": 24.6,
+      "end": 41.5,
+      "text": "This is state 7-1 responding."
+    }
+  ]
+}

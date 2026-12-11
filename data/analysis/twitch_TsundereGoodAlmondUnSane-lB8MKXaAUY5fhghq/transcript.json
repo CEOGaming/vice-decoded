@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yep, j'ai une laine."
+    },
+    {
+      "start": 5.5,
+      "end": 8.5,
+      "text": "Les gars, j'ai mon taxi! Ils ont retourné!"
+    },
+    {
+      "start": 8.5,
+      "end": 13.9,
+      "text": "Les gars, mon taxi! Il y a un petit problème, là!"
+    },
+    {
+      "start": 14.9,
+      "end": 17.9,
+      "text": "Coursonnulé! Ils ont retourné, là-bas!"
+    },
+    {
+      "start": 17.9,
+      "end": 25.6,
+      "text": "Ma cheffe! Puis ce bar, ils s'en fout!"
+    },
+    {
+      "start": 25.6,
+      "end": 30.2,
+      "text": "Mais vas-y!"
+    }
+  ]
+}

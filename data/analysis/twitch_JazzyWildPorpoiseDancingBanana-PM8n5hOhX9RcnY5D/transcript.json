@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "un"
+    },
+    {
+      "start": 2.5,
+      "end": 9.2,
+      "text": "un"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "un"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "un"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "un"
+    },
+    {
+      "start": 15.2,
+      "end": 18.4,
+      "text": "un"
+    },
+    {
+      "start": 18.4,
+      "end": 25.4,
+      "text": "un"
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "un"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "un"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "un"
+    }
+  ]
+}

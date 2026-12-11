@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh my god, he's trying to hit me"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Haha, I bet you can't now, frick!"
+    },
+    {
+      "start": 35.6,
+      "end": 36.6,
+      "text": "I'm mad"
+    },
+    {
+      "start": 37.6,
+      "end": 39.6,
+      "text": "I literally just got that fix"
+    },
+    {
+      "start": 39.6,
+      "end": 41.6,
+      "text": "I just got my hellfire fix"
+    },
+    {
+      "start": 42.6,
+      "end": 45.6,
+      "text": "The whole city is angry, I just got my hellfire fix"
+    },
+    {
+      "start": 46.6,
+      "end": 48.6,
+      "text": "I'm gonna loot you also, frick you"
+    },
+    {
+      "start": 48.6,
+      "end": 50.6,
+      "text": "You know what? Come here"
+    }
+  ]
+}

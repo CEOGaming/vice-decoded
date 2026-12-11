@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Toma. Toma!"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Toma, te duermo."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Dale."
+    },
+    {
+      "start": 15.9,
+      "end": 19.5,
+      "text": "Así voy a ir."
+    },
+    {
+      "start": 19.5,
+      "end": 33.7,
+      "text": "Ya me porté más."
+    },
+    {
+      "start": 33.7,
+      "end": 34.7,
+      "text": "Toma."
+    },
+    {
+      "start": 35.7,
+      "end": 36.7,
+      "text": "Sí."
+    },
+    {
+      "start": 36.7,
+      "end": 43.2,
+      "text": "No."
+    }
+  ]
+}

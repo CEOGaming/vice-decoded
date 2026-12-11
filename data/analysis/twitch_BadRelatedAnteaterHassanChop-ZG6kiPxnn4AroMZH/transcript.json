@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "Mais qu'est-ce qu'il fait ?"
+    },
+    {
+      "start": 15.1,
+      "end": 17.5,
+      "text": "Tu fais de tes hommes ?"
+    },
+    {
+      "start": 17.5,
+      "end": 20.9,
+      "text": "Il est en train de se faire piquer ?"
+    },
+    {
+      "start": 20.9,
+      "end": 25.7,
+      "text": "Oh ! Arrête !"
+    },
+    {
+      "start": 25.7,
+      "end": 40.8,
+      "text": "Qu'est-ce qu'il fait ?"
+    },
+    {
+      "start": 40.8,
+      "end": 41.8,
+      "text": "Le branleur foule !"
+    },
+    {
+      "start": 42.8,
+      "end": 53.3,
+      "text": "Arrête !"
+    },
+    {
+      "start": 53.3,
+      "end": 56.3,
+      "text": "Je pense que c'est à la vidéo de monsieur Poulpe avec le bras et tout."
+    }
+  ]
+}

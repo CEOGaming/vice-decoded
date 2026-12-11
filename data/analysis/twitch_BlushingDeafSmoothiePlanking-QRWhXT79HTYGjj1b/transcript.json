@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.7,
+      "text": "Oh, et si je te chate, est-ce que tu sates ?"
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "Vas-y, viens."
+    },
+    {
+      "start": 9.7,
+      "end": 19.7,
+      "text": "Ah, j'en peux plus, ce jeu."
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Franchement, j'en peux plus, quoi."
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "Franchement, j'en ai trop marre."
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "On a l'air qu'... et comment elle va revenir ?"
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "Non, mais regarde."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Elle va road-pop, hein."
+    }
+  ]
+}

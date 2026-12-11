@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Wir müssen jetzt beobachten. Was machst du?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Wie beobachtest du?"
+    },
+    {
+      "start": 9.0,
+      "end": 13.8,
+      "text": "So küssen wir uns hier immer und wer sagt ja?"
+    }
+  ]
+}

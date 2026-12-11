@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 7.3,
+      "text": "Hey that radio tower still giving you problems. That's some serious hardware"
+    },
+    {
+      "start": 7.7,
+      "end": 11.8,
+      "text": "Think about it. I could probably get it tuned up for you while I'm here. No charge of course"
+    }
+  ]
+}

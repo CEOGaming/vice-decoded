@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "Mais là je ne peux plus le prendre en fait les icots."
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "C'est fou de bug."
+    },
+    {
+      "start": 7.4,
+      "end": 10.5,
+      "text": "Oh !"
+    },
+    {
+      "start": 10.5,
+      "end": 23.1,
+      "text": "Pourquoi il fait ce bruit ?"
+    },
+    {
+      "start": 23.1,
+      "end": 24.1,
+      "text": "Il est fou hein !"
+    },
+    {
+      "start": 24.1,
+      "end": 27.6,
+      "text": "Il est avec Lucia, bon ça serait pareil."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "We're gonna catch a polywield!"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Come to this shop so we can toast!"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Yeah, good shit, man."
+    }
+  ]
+}

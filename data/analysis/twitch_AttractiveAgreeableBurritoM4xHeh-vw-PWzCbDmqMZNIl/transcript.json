@@ -1,0 +1,65 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 2.7,
+      "end": 14.7,
+      "text": "Oh nein, ich habe die Kuh getötet!"
+    },
+    {
+      "start": 14.7,
+      "end": 18.8,
+      "text": "Ich habe die Kuh getötet!"
+    },
+    {
+      "start": 18.8,
+      "end": 29.6,
+      "text": "Es war safe in der SideQuest."
+    },
+    {
+      "start": 29.6,
+      "end": 30.6,
+      "text": "Außerdem."
+    },
+    {
+      "start": 30.6,
+      "end": 31.6,
+      "text": "Nein!"
+    },
+    {
+      "start": 31.6,
+      "end": 33.6,
+      "text": "Warum jetzt?"
+    },
+    {
+      "start": 33.6,
+      "end": 37.5,
+      "text": "Oh nein!"
+    },
+    {
+      "start": 37.5,
+      "end": 47.7,
+      "text": "War das eine coole SideQuest?"
+    },
+    {
+      "start": 47.7,
+      "end": 49.7,
+      "text": "Das war ein Easter Egg."
+    },
+    {
+      "start": 49.7,
+      "end": 51.7,
+      "text": "Ja, 100% ich war das ein Easter Egg."
+    },
+    {
+      "start": 51.7,
+      "end": 53.7,
+      "text": "Oh, ich habe eine Idee."
+    }
+  ]
+}

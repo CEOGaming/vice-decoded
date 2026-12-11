@@ -1,0 +1,55 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "oh mio tia"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "oh mio tia"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "oh mio tia"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "come cazzo ha fatto?"
+    },
+    {
+      "start": 8.2,
+      "end": 14.3,
+      "text": "è inciampato, cazzo ha fatto"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "come? come?"
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "merda se si vuole un panico"
+    },
+    {
+      "start": 18.3,
+      "end": 24.9,
+      "text": "ma no, non ho fatto"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "ok"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "let's go"
+    }
+  ]
+}

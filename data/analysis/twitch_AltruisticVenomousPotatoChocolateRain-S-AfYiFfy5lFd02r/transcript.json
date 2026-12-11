@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "Hey, what can I get you?"
+    },
+    {
+      "start": 1.1,
+      "end": 5.6,
+      "text": "Hey, can I get, uh, three rooster burgers and three sprunks?"
+    },
+    {
+      "start": 5.6,
+      "end": 7.4,
+      "text": "You wanna make those cluckless?"
+    },
+    {
+      "start": 7.4,
+      "end": 9.2,
+      "text": "No, I do not."
+    },
+    {
+      "start": 9.2,
+      "end": 10.7,
+      "text": "And two fries."
+    },
+    {
+      "start": 10.7,
+      "end": 12.9,
+      "text": "Sure, anything else with that?"
+    },
+    {
+      "start": 12.9,
+      "end": 16.8,
+      "text": "Yo, Luke, make mine two juniors with extra fries."
+    },
+    {
+      "start": 16.8,
+      "end": 18.6,
+      "text": "Why don't you just get a dash?"
+    },
+    {
+      "start": 18.6,
+      "end": 20.1,
+      "text": "Who wants a daddy rooster?"
+    },
+    {
+      "start": 20.1,
+      "end": 24.0,
+      "text": "No, no, two juniors."
+    },
+    {
+      "start": 24.0,
+      "end": 26.4,
+      "text": "Could you make one of those two juniors, please,"
+    },
+    {
+      "start": 26.4,
+      "end": 28.0,
+      "text": "with extra fries?"
+    },
+    {
+      "start": 28.0,
+      "end": 29.7,
+      "text": "You got it."
+    }
+  ]
+}

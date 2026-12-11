@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "Where is it?"
+    },
+    {
+      "start": 3.1,
+      "end": 9.7,
+      "text": "Oh, where is it?"
+    },
+    {
+      "start": 9.7,
+      "end": 12.4,
+      "text": "Here it is."
+    },
+    {
+      "start": 12.4,
+      "end": 24.9,
+      "text": "You like that?"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "You like that?"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "I can't remember where I got it."
+    }
+  ]
+}

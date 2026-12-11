@@ -1,0 +1,75 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.3,
+      "text": "¿Me ayudas con el favor?"
+    },
+    {
+      "start": 1.3,
+      "end": 3.0,
+      "text": "No te preocupes, no te preocupes."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "¡Sí! ¡Sí!"
+    },
+    {
+      "start": 5.0,
+      "end": 8.7,
+      "text": "¿Puedes bailar?"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Sí o no, amigo."
+    },
+    {
+      "start": 30.1,
+      "end": 32.1,
+      "text": "¡Sí! ¡Sí!"
+    },
+    {
+      "start": 32.1,
+      "end": 34.1,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 34.1,
+      "end": 36.1,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 39.1,
+      "end": 42.1,
+      "text": "¡Odio! ¡El sí más fácil de mi vida!"
+    },
+    {
+      "start": 43.1,
+      "end": 45.1,
+      "text": "¡No, no!"
+    },
+    {
+      "start": 45.1,
+      "end": 46.1,
+      "text": "¡No, no!"
+    },
+    {
+      "start": 46.1,
+      "end": 48.1,
+      "text": "¡Me muero, me muero!"
+    },
+    {
+      "start": 48.1,
+      "end": 49.1,
+      "text": "¡Y este otro está ahí tirado!"
+    },
+    {
+      "start": 49.1,
+      "end": 51.1,
+      "text": "¡Por Dios! ¡Gracias, amigos!"
+    }
+  ]
+}

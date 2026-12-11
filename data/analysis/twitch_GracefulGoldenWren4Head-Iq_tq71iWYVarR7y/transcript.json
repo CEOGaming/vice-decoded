@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 10.6,
+      "text": "T'es où ?"
+    },
+    {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Ah ça peut plus !"
+    },
+    {
+      "start": 14.2,
+      "end": 15.2,
+      "text": "Je n'en peux plus !"
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Ah putain, je n'en peux plus !"
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "Mec, qu'est-ce que je vois quoi !"
+    },
+    {
+      "start": 30.7,
+      "end": 31.7,
+      "text": "Mais Jason !"
+    },
+    {
+      "start": 31.7,
+      "end": 40.0,
+      "text": "Je n'en peux plus !"
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "text": "Mais les gars, il va mourir au bout d'un moment !"
+    },
+    {
+      "start": 43.0,
+      "end": 47.0,
+      "text": "Ah là là là là !"
+    },
+    {
+      "start": 49.6,
+      "end": 51.6,
+      "text": "Si je lui donne du champagne, ça va faire quoi ?"
+    }
+  ]
+}

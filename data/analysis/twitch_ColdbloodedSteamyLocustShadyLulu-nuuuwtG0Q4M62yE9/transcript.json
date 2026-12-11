@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 44.2,
+      "text": "I'm like, wow that's weird."
+    },
+    {
+      "start": 44.2,
+      "end": 46.1,
+      "text": "Girl, I thought that was the boost."
+    },
+    {
+      "start": 46.1,
+      "end": 49.5,
+      "text": "I thought that was the boost."
+    },
+    {
+      "start": 49.5,
+      "end": 51.3,
+      "text": "Ha ha ha ha ha."
+    }
+  ]
+}

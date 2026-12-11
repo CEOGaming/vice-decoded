@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yo, Dylan!"
+    },
+    {
+      "start": 2.0,
+      "end": 8.0,
+      "text": "Oh, you're Dylan always going stupid!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "And it said get there!"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Thank you so much, Dylan."
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Yo, that was a chat for Dylan."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Holy shit, thank you, bro."
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "What they got?"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Thank you, bro."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "I think he had $100 on him."
+    }
+  ]
+}

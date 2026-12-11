@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.7,
+      "text": "Oh my god, this is Panera bread. Oh my god, I love Panera."
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Y'all got that cheese broccoli shit?"
+    },
+    {
+      "start": 8.7,
+      "end": 11.7,
+      "text": "Man, I'm leaving. Are you fucking crazy?"
+    },
+    {
+      "start": 11.7,
+      "end": 15.7,
+      "text": "They don't have the soup. They don't have the fucking soup. Let's go."
+    }
+  ]
+}

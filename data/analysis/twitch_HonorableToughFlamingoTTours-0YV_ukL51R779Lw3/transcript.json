@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Listen, you think that'd be wasting my time with some bomb?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "You're bad at it."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Probably."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Oh, really?"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Did no one tell you that?"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "No."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "I don't know what's going on."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Jason's got self-esteem issues."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Can you see that?"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Oh, fuck!"
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Hold on, Lucy!"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Whee!"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Nice."
+    }
+  ]
+}

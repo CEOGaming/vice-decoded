@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "I don't know where I thought I was"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Okay, I thought I was going up to the motel a"
+    },
+    {
+      "start": 8.5,
+      "end": 12.1,
+      "text": "Maybe I can jump from this sign back up over to the motel a"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "What"
+    }
+  ]
+}

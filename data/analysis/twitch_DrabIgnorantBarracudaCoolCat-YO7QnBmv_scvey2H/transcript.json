@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "1200 Burger fressen? Ja, good one. Ich glaub auch."
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "Ich sag, du könntest auch 12 Burger essen."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Nur weil du spielst? Ja, will ich."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Jetzt ist es aus."
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Ja."
+    }
+  ]
+}

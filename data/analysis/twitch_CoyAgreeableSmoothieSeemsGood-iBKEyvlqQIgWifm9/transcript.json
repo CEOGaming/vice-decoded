@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.1,
+      "end": 9.5,
+      "text": "Ah, magnifique, le timing est super, quoi."
+    },
+    {
+      "start": 9.5,
+      "end": 12.3,
+      "text": "Ah oui, super timing."
+    },
+    {
+      "start": 12.3,
+      "end": 18.5,
+      "text": "J'ai un limbo."
+    },
+    {
+      "start": 18.5,
+      "end": 22.9,
+      "text": "What am I doing ?"
+    }
+  ]
+}
