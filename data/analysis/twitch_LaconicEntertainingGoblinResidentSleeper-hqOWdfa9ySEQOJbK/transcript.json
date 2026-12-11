@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 8.2,
+      "text": "Hey wir sind die besten"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Wir sind nämlich gute Fahrer"
+    },
+    {
+      "start": 10.4,
+      "end": 14.9,
+      "text": "Da werden wir heute keine Clips erstellen müssen, wo wir einen Unfall bauen"
+    },
+    {
+      "start": 15.6,
+      "end": 20.6,
+      "text": "Hallo"
+    },
+    {
+      "start": 20.6,
+      "end": 24.8,
+      "text": "Ey, sag mir jetzt nicht, dass ich nicht auf mein Motorrad rankomme"
+    }
+  ]
+}
