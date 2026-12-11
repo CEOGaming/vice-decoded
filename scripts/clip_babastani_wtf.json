@@ -1,0 +1,52 @@
+{
+  "id": "clip_babastani_wtf",
+  "source": "https://www.twitch.tv/babastani/clip/BlazingFastAirGuitarPartyTime-p_kCrnl3P6SnbgiO",
+  "layout": "fill",
+  "hook": "DER IST GESTORBEN",
+  "hook_full": true,
+  "title": "babastani crasht in GTA 6 nachts bei Vollgas #shorts",
+  "description": "Der ist gerade gestorben, Digga. Kann ich das clippen? Original-Clip: babastani – https://www.twitch.tv/babastani/clip/BlazingFastAirGuitarPartyTime-p_kCrnl3P6SnbgiO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #babastani #crash #nacht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "babastani",
+    "crash",
+    "nacht"
+  ],
+  "tiktok": "Der ist gestorben 💀 #gta6 #gtavi #fyp",
+  "instagram": "Der ist gestorben 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Der ist gerade gestorben, Digga, he?",
+          "BABASTANI"
+        ],
+        [
+          2,
+          23,
+          "Oh mein Gott, was? Kann ich das clippen?",
+          "BABASTANI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "babastani",
+  "credit": "Clip: babastani (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_emmo_unfall",
+  "source": "https://www.twitch.tv/emmo/clip/SmilingSolidWheelFutureMan-MuUxg9ZdOTQ5AMyv",
+  "layout": "fill",
+  "hook": "JEDES MAL UNFALL",
+  "hook_full": true,
+  "title": "emmo baut in GTA 6 jedes Mal einen Unfall #shorts",
+  "description": "Ich fahr so, das Auto so, Unfall. Jedes Mal. Original-Clip: emmo – https://www.twitch.tv/emmo/clip/SmilingSolidWheelFutureMan-MuUxg9ZdOTQ5AMyv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #emmo #unfall #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "emmo",
+    "unfall",
+    "auto"
+  ],
+  "tiktok": "Jedes Mal Unfall 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Jedes Mal Unfall 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Wuppa!",
+          "EMMO"
+        ],
+        [
+          3,
+          5,
+          "Komplette Verwirrung, ja, ja.",
+          "EMMO"
+        ],
+        [
+          14,
+          24,
+          "Das kann doch alles nicht sein. Immer wieder!",
+          "EMMO"
+        ],
+        [
+          25,
+          30,
+          "Junge, jedes Mal.",
+          "EMMO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "emmo",
+  "credit": "Clip: emmo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_pinkfae_welpe",
+  "source": "https://www.twitch.tv/5ftpinkfae/clip/BadAthleticCakeMVGame-Vf2kQGpzidP2NesY",
+  "layout": "fill",
+  "hook": "NICHT DER WELPE",
+  "hook_full": true,
+  "title": "5ftpinkfae muss in GTA 6 einen Welpen zurücklassen #shorts",
+  "description": "Ich will den Welpen nicht zurücklassen! Original-Clip: 5ftpinkfae – https://www.twitch.tv/5ftpinkfae/clip/BadAthleticCakeMVGame-Vf2kQGpzidP2NesY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #5ftpinkfae #welpe #hund",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "5ftpinkfae",
+    "welpe",
+    "hund"
+  ],
+  "tiktok": "Nicht der Welpe 🐶 #gta6 #gtavi #fyp",
+  "instagram": "Nicht der Welpe 🐶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Hör auf, mich dazu zu zwingen. Ich hasse das.",
+          "PINKFAE"
+        ],
+        [
+          5,
+          10,
+          "Das ist unfair. Ich will den Welpen nicht zurücklassen.",
+          "PINKFAE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "5ftpinkfae",
+  "credit": "Clip: 5ftpinkfae (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_luke_hammer",
+  "source": "https://www.twitch.tv/lukedalelive/clip/EphemeralBombasticToothUnSane-HgQe_mni2R43EryB",
+  "layout": "fill",
+  "hook": "DER HAMMERWURF",
+  "hook_full": true,
+  "title": "lukedalelive wirft in GTA 6 einen Hammer #shorts",
+  "description": "Ich halte einen Hammer. Und jetzt nicht mehr. Original-Clip: lukedalelive – https://www.twitch.tv/lukedalelive/clip/EphemeralBombasticToothUnSane-HgQe_mni2R43EryB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lukedalelive #hammer #wurf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lukedalelive",
+    "hammer",
+    "wurf"
+  ],
+  "tiktok": "Der Hammerwurf 🔨 #gta6 #gtavi #fyp",
+  "instagram": "Der Hammerwurf 🔨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Ich halte einen Hammer.",
+          "LUKE"
+        ],
+        [
+          4,
+          12,
+          "Oh, ich hab den Hammer auf den Typen geworfen.",
+          "LUKE"
+        ],
+        [
+          12,
+          18.4,
+          "Meine Güte. Das war brutal.",
+          "LUKE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lukedalelive",
+  "credit": "Clip: lukedalelive (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

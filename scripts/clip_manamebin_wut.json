@@ -1,0 +1,76 @@
+{
+  "id": "clip_manamebin_wut",
+  "source": "https://www.twitch.tv/manamebin/clip/RelentlessCorrectMushroomSquadGoals-rdccMAgQLDEAOI91",
+  "layout": "fill",
+  "hook": "DIE GANZE STADT IST SAUER",
+  "hook_full": true,
+  "title": "In GTA 6 ist die ganze Stadt sauer auf manamebin #shorts",
+  "description": "Er will mich überfahren! Jetzt ist die ganze Stadt sauer. Original-Clip: manamebin – https://www.twitch.tv/manamebin/clip/RelentlessCorrectMushroomSquadGoals-rdccMAgQLDEAOI91\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #manamebin #npc #wut",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "manamebin",
+    "npc",
+    "wut"
+  ],
+  "tiktok": "Die ganze Stadt ist sauer 😡 #gta6 #gtavi #fyp",
+  "instagram": "Die ganze Stadt ist sauer 😡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 52.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh Gott, er will mich überfahren!",
+          "MANAMEBIN"
+        ],
+        [
+          2,
+          5,
+          "Haha, jetzt nicht mehr, Mist!",
+          "MANAMEBIN"
+        ],
+        [
+          36,
+          37,
+          "Ich bin sauer.",
+          "MANAMEBIN"
+        ],
+        [
+          38,
+          42,
+          "Ich hab das gerade erst reparieren lassen!",
+          "MANAMEBIN"
+        ],
+        [
+          43,
+          46,
+          "Die ganze Stadt ist sauer.",
+          "MANAMEBIN"
+        ],
+        [
+          47,
+          52,
+          "Ich plünder dich auch. Komm her!",
+          "MANAMEBIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "manamebin",
+  "credit": "Clip: manamebin (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

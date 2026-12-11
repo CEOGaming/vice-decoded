@@ -1,0 +1,58 @@
+{
+  "id": "clip_loochy_boot",
+  "source": "https://www.twitch.tv/loochytv/clip/EnjoyableSullenWeaselAsianGlow-ZqqQZV2_m126fwPj",
+  "layout": "fill",
+  "hook": "ZURÜCK INS WASSER",
+  "hook_full": true,
+  "title": "loochytv will in GTA 6 ein Boot klauen #shorts",
+  "description": "Ich brauch das Boot. Zurück ins Wasser! Original-Clip: loochytv – https://www.twitch.tv/loochytv/clip/EnjoyableSullenWeaselAsianGlow-ZqqQZV2_m126fwPj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loochytv #boot #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loochytv",
+    "boot",
+    "crash"
+  ],
+  "tiktok": "Zurück ins Wasser 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Zurück ins Wasser 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Oh Mist. Nein, nein, der nimmt es mit!",
+          "LOOCHY"
+        ],
+        [
+          10,
+          15,
+          "Ich brauch das Boot. Zurück ins Wasser!",
+          "LOOCHY"
+        ],
+        [
+          17,
+          20.5,
+          "Nein, einfach rückwärts. Heilige...!",
+          "LOOCHY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "loochytv",
+  "credit": "Clip: loochytv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

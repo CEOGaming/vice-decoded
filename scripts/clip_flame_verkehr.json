@@ -1,0 +1,64 @@
+{
+  "id": "clip_flame_verkehr",
+  "source": "https://www.twitch.tv/704flame/clip/ExuberantHeartlessClipzDancingBanana-dskTC16KGb4y_N1t",
+  "layout": "fill",
+  "hook": "FALSCHE LEUTE ERWISCHT",
+  "hook_full": true,
+  "title": "704flame wird in GTA 6 im Verkehr angegriffen #shorts",
+  "description": "Die haben sich heute die Falschen ausgesucht. Original-Clip: 704flame – https://www.twitch.tv/704flame/clip/ExuberantHeartlessClipzDancingBanana-dskTC16KGb4y_N1t\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #704flame #verkehr #schiesserei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "704flame",
+    "verkehr",
+    "schiesserei"
+  ],
+  "tiktok": "Falsche Leute erwischt 🔫 #gta6 #gtavi #fyp",
+  "instagram": "Falsche Leute erwischt 🔫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          9,
+          "Direkt vor uns.",
+          "FLAME"
+        ],
+        [
+          9,
+          11,
+          "Die haben sich heute die Falschen ausgesucht.",
+          "FLAME"
+        ],
+        [
+          11,
+          17,
+          "Keine Sorge.",
+          "FLAME"
+        ],
+        [
+          17,
+          25,
+          "Los, los, hol mehr Munition!",
+          "FLAME"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "704flame",
+  "credit": "Clip: 704flame (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

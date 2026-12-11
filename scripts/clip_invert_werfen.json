@@ -1,0 +1,46 @@
+{
+  "id": "clip_invert_werfen",
+  "source": "https://www.twitch.tv/invertmaster/clip/MushyAbstruseBulgogiYee-qpeaPt-rIt1yDdSL",
+  "layout": "fill",
+  "hook": "EINFACH BEWORFEN",
+  "hook_full": true,
+  "title": "In GTA 6 bewirft ein NPC einfach die Leute #shorts",
+  "description": "Ernsthaft? Der bewirft einfach die Leute. Original-Clip: invertmaster – https://www.twitch.tv/invertmaster/clip/MushyAbstruseBulgogiYee-qpeaPt-rIt1yDdSL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #invertmaster #npc #werfen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "invertmaster",
+    "npc",
+    "werfen"
+  ],
+  "tiktok": "Einfach beworfen 😳 #gta6 #gtavi #fyp",
+  "instagram": "Einfach beworfen 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.5,
+          "Das muss man zugeben, der wirft echt.",
+          "INVERT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "invertmaster",
+  "credit": "Clip: invertmaster (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

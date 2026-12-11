@@ -1,0 +1,64 @@
+{
+  "id": "clip_murxi_leuchtturm",
+  "source": "https://www.twitch.tv/murxi27/clip/PoliteDreamyLorisBuddhaBar-O8EiYjHBAoy3lfm_",
+  "layout": "fill",
+  "hook": "DAS WAR DÄMLICH",
+  "hook_full": true,
+  "title": "murxi27 springt in GTA 6 vom Leuchtturm #shorts",
+  "description": "Das war jetzt richtig dämlich. Ich wusste es. Original-Clip: murxi27 – https://www.twitch.tv/murxi27/clip/PoliteDreamyLorisBuddhaBar-O8EiYjHBAoy3lfm_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #murxi27 #leuchtturm #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "murxi27",
+    "leuchtturm",
+    "sprung"
+  ],
+  "tiktok": "Das war dämlich 🗼 #gta6 #gtavi #fyp",
+  "instagram": "Das war dämlich 🗼\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Wir sollen wohl nicht immer mit dem gleichen Partner spielen.",
+          "MURXI"
+        ],
+        [
+          8,
+          16,
+          "Weißt du, was ich mein?",
+          "MURXI"
+        ],
+        [
+          16,
+          21,
+          "Das war jetzt richtig dämlich. Oh nein!",
+          "MURXI"
+        ],
+        [
+          21,
+          25.5,
+          "Ich wusste es, ich wusste es.",
+          "MURXI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "murxi27",
+  "credit": "Clip: murxi27 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

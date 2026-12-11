@@ -1,0 +1,76 @@
+{
+  "id": "clip_lizz_style",
+  "source": "https://www.twitch.tv/x3lizz/clip/KawaiiTiredFungusKeyboardCat-cGauDO0V45bNR4ln",
+  "layout": "fill",
+  "hook": "STYLE UND GELD",
+  "hook_full": true,
+  "title": "x3lizz macht in GTA 6 ein Dirtbike-Rennen #shorts",
+  "description": "Lizz hat Style und das Geld. Original-Clip: x3lizz – https://www.twitch.tv/x3lizz/clip/KawaiiTiredFungusKeyboardCat-cGauDO0V45bNR4ln\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #x3lizz #dirtbike #rennen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "x3lizz",
+    "dirtbike",
+    "rennen"
+  ],
+  "tiktok": "Style und Geld 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Style und Geld 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Neu versuchen.",
+          "LIZZ"
+        ],
+        [
+          2,
+          9,
+          "Nein, nein, so geht das, ich hab, Alter.",
+          "LIZZ"
+        ],
+        [
+          9,
+          11,
+          "Style, das Geld.",
+          "LIZZ"
+        ],
+        [
+          11,
+          13,
+          "Ich hab gerade so Sprachfehler.",
+          "LIZZ"
+        ],
+        [
+          13,
+          15,
+          "Ich bin so durch, Alter.",
+          "LIZZ"
+        ],
+        [
+          15,
+          16.4,
+          "Das ist echt krank.",
+          "LIZZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "x3lizz",
+  "credit": "Clip: x3lizz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

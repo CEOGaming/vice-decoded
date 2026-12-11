@@ -1,0 +1,52 @@
+{
+  "id": "clip_bart_regenbogen",
+  "source": "https://www.twitch.tv/bartscherer/clip/PeppyCuriousManateeDBstyle-vZYrXslq-wX27WvA",
+  "layout": "fill",
+  "hook": "DURCH DEN REGENBOGEN",
+  "hook_full": true,
+  "title": "bartscherer fliegt in GTA 6 durch einen Regenbogen #shorts",
+  "description": "Ach Gott, ist das schön. Original-Clip: bartscherer – https://www.twitch.tv/bartscherer/clip/PeppyCuriousManateeDBstyle-vZYrXslq-wX27WvA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bartscherer #regenbogen #flugzeug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bartscherer",
+    "regenbogen",
+    "flugzeug"
+  ],
+  "tiktok": "Durch den Regenbogen 🌈 #gta6 #gtavi #fyp",
+  "instagram": "Durch den Regenbogen 🌈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ach Gott, ist das schön, durch den Regenbogen fliegen.",
+          "BART"
+        ],
+        [
+          6,
+          8.7,
+          "Ach Gott, ist das schön.",
+          "BART"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bartscherer",
+  "credit": "Clip: bartscherer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

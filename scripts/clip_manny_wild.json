@@ -1,0 +1,58 @@
+{
+  "id": "clip_manny_wild",
+  "source": "https://www.twitch.tv/manny_der_stecher/clip/DaintySteamyHamsterNononoCat-PRvk50-W_msv4Dpl",
+  "layout": "fill",
+  "hook": "ZU WILD",
+  "hook_full": true,
+  "title": "manny_der_stecher fährt in GTA 6 durch Vice City #shorts",
+  "description": "Die sind verbraucht. Woher haben wir schon sieben? Original-Clip: manny_der_stecher – https://www.twitch.tv/manny_der_stecher/clip/DaintySteamyHamsterNononoCat-PRvk50-W_msv4Dpl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #manny #auto #vicecity",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "manny",
+    "auto",
+    "vicecity"
+  ],
+  "tiktok": "Zu wild 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Zu wild 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          9,
+          "Die sind verbraucht.",
+          "MANNY"
+        ],
+        [
+          9,
+          13,
+          "Woher haben wir schon sieben?",
+          "MANNY"
+        ],
+        [
+          13,
+          15,
+          "Super.",
+          "MANNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "manny_der_stecher",
+  "credit": "Clip: manny_der_stecher (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_pinkfae_fahrer",
+  "source": "https://www.twitch.tv/5ftpinkfae/clip/ComfortablePiercingAniseBatChest-wMVXFWWuB7qST6Ub",
+  "layout": "fill",
+  "hook": "FAHRER IST EGAL",
+  "hook_full": true,
+  "title": "Ein Fahrdienst-Fahrer in GTA 6 fährt alles um #shorts",
+  "description": "Was hast du gerade angefahren? Dem Fahrer ist alles egal. Original-Clip: 5ftpinkfae – https://www.twitch.tv/5ftpinkfae/clip/ComfortablePiercingAniseBatChest-wMVXFWWuB7qST6Ub\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #5ftpinkfae #fahrer #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "5ftpinkfae",
+    "fahrer",
+    "npc"
+  ],
+  "tiktok": "Fahrer ist egal 🚕 #gta6 #gtavi #fyp",
+  "instagram": "Fahrer ist egal 🚕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          15,
+          "Was hast du gerade angefahren?",
+          "PINKFAE"
+        ],
+        [
+          15,
+          29,
+          "Dem ist echt alles egal. Ich liebe das.",
+          "PINKFAE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "5ftpinkfae",
+  "credit": "Clip: 5ftpinkfae (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

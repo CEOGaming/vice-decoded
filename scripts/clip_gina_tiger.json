@@ -1,0 +1,64 @@
+{
+  "id": "clip_gina_tiger",
+  "source": "https://www.twitch.tv/ginaumbelina/clip/BovineAgileMagpieCoolStoryBro-1nYETg-x03ohjUg9",
+  "layout": "fill",
+  "hook": "SELFIE MIT TIGER",
+  "hook_full": true,
+  "title": "ginaumbelina macht in GTA 6 ein Selfie mit einem Tiger #shorts",
+  "description": "Die sind bestimmt friedlich. Oder doch nicht. Original-Clip: ginaumbelina – https://www.twitch.tv/ginaumbelina/clip/BovineAgileMagpieCoolStoryBro-1nYETg-x03ohjUg9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ginaumbelina #tiger #selfie",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ginaumbelina",
+    "tiger",
+    "selfie"
+  ],
+  "tiktok": "Selfie mit Tiger 🐯 #gta6 #gtavi #fyp",
+  "instagram": "Selfie mit Tiger 🐯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          14,
+          "Oh! Mist, jetzt greift er mich wirklich an!",
+          "GINA"
+        ],
+        [
+          14,
+          16,
+          "Er hat mich gezogen!",
+          "GINA"
+        ],
+        [
+          16,
+          20,
+          "Die sind vielleicht friedlich.",
+          "GINA"
+        ],
+        [
+          20,
+          22,
+          "Wohl doch nicht friedlich.",
+          "GINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ginaumbelina",
+  "credit": "Clip: ginaumbelina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

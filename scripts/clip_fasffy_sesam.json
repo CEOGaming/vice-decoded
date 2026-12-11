@@ -1,0 +1,52 @@
+{
+  "id": "clip_fasffy_sesam",
+  "source": "https://www.twitch.tv/fasffy/clip/CharmingTangibleBunnyShadyLulu-y7WIK3cu663zZt86",
+  "layout": "fill",
+  "hook": "SESAM ÖFFNE DICH",
+  "hook_full": true,
+  "title": "fasffy knackt in GTA 6 einen Safe #shorts",
+  "description": "Woher hab ich den Code? Sesam, öffne dich. Original-Clip: fasffy – https://www.twitch.tv/fasffy/clip/CharmingTangibleBunnyShadyLulu-y7WIK3cu663zZt86\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fasffy #safe #code",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fasffy",
+    "safe",
+    "code"
+  ],
+  "tiktok": "Sesam öffne dich 🔐 #gta6 #gtavi #fyp",
+  "instagram": "Sesam öffne dich 🔐\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Woher hab ich den Code dafür?",
+          "FASFFY"
+        ],
+        [
+          4,
+          9,
+          "Sesam, öffne dich. Hätte ich auf der Bühne sagen sollen.",
+          "FASFFY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fasffy",
+  "credit": "Clip: fasffy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_nixstah_dylan",
+  "source": "https://www.twitch.tv/nixstah/clip/ThankfulHumbleWatermelonHassanChop-0jOeW1nO-s86hr0S",
+  "layout": "fill",
+  "hook": "DANKE DYLAN",
+  "hook_full": true,
+  "title": "nixstah bekommt in GTA 6 Hilfe von Dylan #shorts",
+  "description": "Yo Dylan! Danke, Bro. Original-Clip: Nixstah – https://www.twitch.tv/nixstah/clip/ThankfulHumbleWatermelonHassanChop-0jOeW1nO-s86hr0S\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nixstah #dylan #jagd",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nixstah",
+    "dylan",
+    "jagd"
+  ],
+  "tiktok": "Danke Dylan 🙏 #gta6 #gtavi #fyp",
+  "instagram": "Danke Dylan 🙏\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Yo, Dylan!",
+          "NIXSTAH"
+        ],
+        [
+          2,
+          8,
+          "Dylan dreht wieder durch!",
+          "NIXSTAH"
+        ],
+        [
+          10,
+          11,
+          "Danke dir, Dylan.",
+          "NIXSTAH"
+        ],
+        [
+          12,
+          15,
+          "Heilige... danke, Bro!",
+          "NIXSTAH"
+        ],
+        [
+          15,
+          16.8,
+          "Ich glaub, er hatte 100 Dollar dabei.",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: Nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
