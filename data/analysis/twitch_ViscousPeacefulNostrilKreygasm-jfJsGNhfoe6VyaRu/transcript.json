@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.7,
+      "text": "Roll just texted Washington Beach, Lisa just off Southwest 4th and victory"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Okay, more tests"
+    },
+    {
+      "start": 9.7,
+      "end": 10.9,
+      "text": "Yep"
+    },
+    {
+      "start": 10.9,
+      "end": 16.5,
+      "text": "If you don't want to rob a bank, you can wait in the car. We're robbing a bank. What you wait in the car not likely, bro"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Bro, don't call me bro"
+    }
+  ]
+}

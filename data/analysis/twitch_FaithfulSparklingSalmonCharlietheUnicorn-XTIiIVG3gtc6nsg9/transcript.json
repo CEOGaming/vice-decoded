@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "I'm sorry. You remember last time. Can we actually"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Can we not give me"
+    },
+    {
+      "start": 8.7,
+      "end": 12.3,
+      "text": "What is going on what are y'all doing? I know you lie"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Y'all too big for this now"
+    },
+    {
+      "start": 24.5,
+      "end": 30.0,
+      "text": "I don't know what's going on. We need to rest the cat the fox. I don't know. I don't know what we're out of the pigsty"
+    }
+  ]
+}

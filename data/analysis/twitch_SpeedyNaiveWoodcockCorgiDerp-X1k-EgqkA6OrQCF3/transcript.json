@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.1,
+      "end": 26.9,
+      "text": "Hey, it's okay. Let's go."
+    },
+    {
+      "start": 26.9,
+      "end": 36.9,
+      "text": "You okay?"
+    },
+    {
+      "start": 36.9,
+      "end": 40.3,
+      "text": "The fuck?"
+    },
+    {
+      "start": 40.3,
+      "end": 47.0,
+      "text": "Step out of it."
+    }
+  ]
+}

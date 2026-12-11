@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 1.7,
+      "text": "Mm, got that."
+    },
+    {
+      "start": 1.7,
+      "end": 4.8,
+      "text": "Jeremiah, did you know that I have an online character?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.4,
+      "text": "Well, this is my online character."
+    },
+    {
+      "start": 9.9,
+      "end": 11.0,
+      "text": "She's short this."
+    },
+    {
+      "start": 12.1,
+      "end": 14.4,
+      "text": "They're gonna select him, I would kinda ugly."
+    },
+    {
+      "start": 14.4,
+      "end": 19.4,
+      "text": "Well, whatever."
+    },
+    {
+      "start": 19.4,
+      "end": 21.5,
+      "text": "Jeremiah, should I get in a plane?"
+    },
+    {
+      "start": 21.5,
+      "end": 24.7,
+      "text": "I wanna get in a plane."
+    },
+    {
+      "start": 24.7,
+      "end": 26.9,
+      "text": "Ooh, there's a dirty car there."
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "I have some guns."
+    },
+    {
+      "start": 28.9,
+      "end": 30.3,
+      "text": "Let's go kill this guy."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "What is going to happen here today?"
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "What is going to happen here today?"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "I mean who do you think you are?"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "I mean who do you think you are?"
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "OH MY GOD!"
+    }
+  ]
+}

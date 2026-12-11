@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Hit it!"
+    },
+    {
+      "start": 14.5,
+      "end": 15.5,
+      "text": "Ah, fucker!"
+    },
+    {
+      "start": 18.3,
+      "end": 25.0,
+      "text": "Get in there and get it done!"
+    }
+  ]
+}

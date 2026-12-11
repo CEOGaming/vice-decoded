@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 8.3,
+      "text": "what's the business over for buddy hey listen listen listen I won't kill you"
+    },
+    {
+      "start": 8.3,
+      "end": 15.9,
+      "text": "bro but you gotta do you know you talk too much yeah no but like what can you"
+    },
+    {
+      "start": 15.9,
+      "end": 34.0,
+      "text": "offer me say something you know what you're right Ruby die okay"
+    }
+  ]
+}

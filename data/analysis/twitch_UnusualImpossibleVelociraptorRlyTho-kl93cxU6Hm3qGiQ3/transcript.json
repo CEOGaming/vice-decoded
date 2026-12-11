@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Four, two, four, two."
+    },
+    {
+      "start": 3.8,
+      "end": 8.8,
+      "text": "Four for four, four for four and two's two."
+    },
+    {
+      "start": 9.2,
+      "end": 10.5,
+      "text": "You what?"
+    },
+    {
+      "start": 10.5,
+      "end": 14.5,
+      "text": "Two twos and two fours like two four twos."
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Two fours and two twos."
+    },
+    {
+      "start": 25.3,
+      "end": 27.0,
+      "text": "You know I got a bit too much for you, huh?"
+    }
+  ]
+}

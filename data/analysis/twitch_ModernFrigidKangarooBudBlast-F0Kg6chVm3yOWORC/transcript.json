@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Come here"
+    },
+    {
+      "start": 3.2,
+      "end": 4.8,
+      "text": "Come here"
+    },
+    {
+      "start": 4.8,
+      "end": 8.6,
+      "text": "Let's do some parkour together guys. I'll do some parkour"
+    },
+    {
+      "start": 9.1,
+      "end": 18.3,
+      "text": "Come on. Come on. Come on. Come on. Come on. Come on. Come on. Let's do some parkour. I"
+    },
+    {
+      "start": 20.5,
+      "end": 23.6,
+      "text": "Want to do parkour come here come here"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "Come here"
+    },
+    {
+      "start": 39.8,
+      "end": 43.9,
+      "text": "Come here we're doing parkour nice glass"
+    },
+    {
+      "start": 47.0,
+      "end": 53.8,
+      "text": "Bye, mister"
+    }
+  ]
+}

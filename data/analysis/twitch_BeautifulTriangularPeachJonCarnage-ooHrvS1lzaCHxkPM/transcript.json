@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.5,
+      "end": 12.0,
+      "text": "Can you open the top? I think I can."
+    },
+    {
+      "start": 12.0,
+      "end": 15.5,
+      "text": "Decals, hold on a minute. Actually, liveries."
+    },
+    {
+      "start": 15.5,
+      "end": 19.5,
+      "text": "And then I do the twin stripes, but then I do it black."
+    },
+    {
+      "start": 20.5,
+      "end": 47.3,
+      "text": "Wait, I think that'll save it. I like this."
+    },
+    {
+      "start": 47.3,
+      "end": 54.9,
+      "text": "Okay."
+    }
+  ]
+}

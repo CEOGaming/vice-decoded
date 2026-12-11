@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 9.7,
+      "text": "Das ist ja Geldspann."
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Oh, der Drift ist fast gesäßt."
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Jetzt freut mich die YouTube-Benein."
+    }
+  ]
+}

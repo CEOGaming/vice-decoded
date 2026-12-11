@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 5.0,
+      "text": "Like what how how long is this chapter?"
+    },
+    {
+      "start": 6.3,
+      "end": 10.8,
+      "text": "Why are you jumping in front of my car? Are you okay?"
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Are you okay?"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Okay"
+    },
+    {
+      "start": 36.2,
+      "end": 50.1,
+      "text": "Wait, are you done the last thing you said is don't give up. Oh my god, that's on fix no"
+    }
+  ]
+}
