@@ -1,0 +1,52 @@
+{
+  "id": "clip_luda_parken",
+  "source": "https://www.twitch.tv/ludawissy/clip/DignifiedKindOxPunchTrees-KN6uvavzPmQtLTXC",
+  "layout": "fill",
+  "hook": "PERFEKT GEPARKT",
+  "hook_full": true,
+  "title": "ludawissy parkt in GTA 6 für die Flucht #shorts",
+  "description": "Fluchtwagen schön rückwärts einparken. Fast. Original-Clip: ludawissy – https://www.twitch.tv/ludawissy/clip/DignifiedKindOxPunchTrees-KN6uvavzPmQtLTXC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ludawissy #parken #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ludawissy",
+    "parken",
+    "flucht"
+  ],
+  "tiktok": "Perfekt geparkt 🅿️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekt geparkt 🅿️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Fahr zurück, dann haben wir eine gute Flucht.",
+          "LUDA"
+        ],
+        [
+          5,
+          15,
+          "Okay, so wollte ich eigentlich nicht parken. Oh.",
+          "LUDA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ludawissy",
+  "credit": "Clip: ludawissy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

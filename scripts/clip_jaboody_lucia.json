@@ -1,0 +1,58 @@
+{
+  "id": "clip_jaboody_lucia",
+  "source": "https://www.twitch.tv/jaboodyshow/clip/QuaintHelpfulMinkImGlitch-AyV56ZtZWo9QzKtj",
+  "layout": "fill",
+  "hook": "LUCIAAAA",
+  "hook_full": true,
+  "title": "Lucia fliegt in GTA 6 vom Motorrad #shorts",
+  "description": "Hallo Seattle! Und tschüss Lucia. Original-Clip: jaboodyshow – https://www.twitch.tv/jaboodyshow/clip/QuaintHelpfulMinkImGlitch-AyV56ZtZWo9QzKtj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jaboodyshow #lucia #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jaboodyshow",
+    "lucia",
+    "motorrad"
+  ],
+  "tiktok": "Luciaaaa 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Luciaaaa 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          2,
+          "Oh, oh!",
+          "JABOODY"
+        ],
+        [
+          2,
+          10,
+          "Hallo, Seattle!",
+          "JABOODY"
+        ],
+        [
+          10,
+          13,
+          "Hahaha!",
+          "JABOODY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jaboodyshow",
+  "credit": "Clip: jaboodyshow (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

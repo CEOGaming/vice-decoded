@@ -1,0 +1,58 @@
+{
+  "id": "clip_attomic_zug",
+  "source": "https://www.twitch.tv/attomicjake/clip/PatientEndearingShrewWOOP-DR8GRRsE5O8y_B1P",
+  "layout": "fill",
+  "hook": "DOPPELZUG",
+  "hook_full": true,
+  "title": "attomicjake sieht in GTA 6 einen Zug aus den Gleisen springen #shorts",
+  "description": "Ein Doppelzug? Eher ein bisschen entgleist. Original-Clip: attomicjake – https://www.twitch.tv/attomicjake/clip/PatientEndearingShrewWOOP-DR8GRRsE5O8y_B1P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #attomicjake #zug #glitch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "attomicjake",
+    "zug",
+    "glitch"
+  ],
+  "tiktok": "Doppelzug 🚆 #gta6 #gtavi #fyp",
+  "instagram": "Doppelzug 🚆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          7,
+          "Ja, das ist völlig ausgerastet.",
+          "JAKE"
+        ],
+        [
+          11,
+          14,
+          "Was? Ein Doppelzug?",
+          "JAKE"
+        ],
+        [
+          14,
+          23,
+          "Eher ein bisschen entgleist.",
+          "JAKE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "attomicjake",
+  "credit": "Clip: attomicjake (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

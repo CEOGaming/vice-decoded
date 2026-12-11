@@ -1,0 +1,70 @@
+{
+  "id": "clip_nolan_schwimmen",
+  "source": "https://www.twitch.tv/yo_boynolan/clip/FlirtyLightMacaroniAMPEnergyCherry-lO_Ykr225rPM_I03",
+  "layout": "fill",
+  "hook": "MICHAEL PHELPS",
+  "hook_full": true,
+  "title": "yo_boynolan springt in GTA 6 von der Brücke ins Meer #shorts",
+  "description": "Ausdauer geht nicht runter? Dann schwimmen wir eben. Original-Clip: yo_boynolan – https://www.twitch.tv/yo_boynolan/clip/FlirtyLightMacaroniAMPEnergyCherry-lO_Ykr225rPM_I03\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #yoboynolan #schwimmen #bruecke",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "yoboynolan",
+    "schwimmen",
+    "bruecke"
+  ],
+  "tiktok": "Michael Phelps 🏊 #gta6 #gtavi #fyp",
+  "instagram": "Michael Phelps 🏊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Wenn ich schwimme, überleb ich das nicht.",
+          "NOLAN"
+        ],
+        [
+          7,
+          11,
+          "Okay, wir joggen, schau auf die Ausdauer.",
+          "NOLAN"
+        ],
+        [
+          11,
+          15,
+          "Die geht gar nicht runter.",
+          "NOLAN"
+        ],
+        [
+          15,
+          19,
+          "Michael Phelps so: was? Oh nein!",
+          "NOLAN"
+        ],
+        [
+          19,
+          24,
+          "Wir machen das. Oh mein Gott.",
+          "NOLAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "yo_boynolan",
+  "credit": "Clip: yo_boynolan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

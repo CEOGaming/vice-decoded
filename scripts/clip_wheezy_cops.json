@@ -1,0 +1,52 @@
+{
+  "id": "clip_wheezy_cops",
+  "source": "https://www.twitch.tv/noteasybeinwheezy/clip/QuaintTsunderePastaPMSTwin-o7FGD0D2JcwhODPN",
+  "layout": "fill",
+  "hook": "ICH WEISS WAS ICH TU",
+  "hook_full": true,
+  "title": "noteasybeinwheezy ruft in GTA 6 die Polizei herbei #shorts",
+  "description": "Gebt mir Cops. Keine Sorge, ich weiß, was ich tue. Original-Clip: noteasybeinwheezy – https://www.twitch.tv/noteasybeinwheezy/clip/QuaintTsunderePastaPMSTwin-o7FGD0D2JcwhODPN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wheezy #polizei #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wheezy",
+    "polizei",
+    "auto"
+  ],
+  "tiktok": "Ich weiß was ich tu 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Ich weiß was ich tu 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          12,
+          "Gebt mir Cops. Keine Sorge, ich weiß, was ich tue.",
+          "WHEEZY"
+        ],
+        [
+          14,
+          22,
+          "Das mach ich später.",
+          "WHEEZY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "noteasybeinwheezy",
+  "credit": "Clip: noteasybeinwheezy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

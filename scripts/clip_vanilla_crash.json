@@ -1,0 +1,70 @@
+{
+  "id": "clip_vanilla_crash",
+  "source": "https://www.twitch.tv/vanillamace/clip/FriendlyObliqueFriesCoolStoryBro-zSiW0n1BXAXjHbaF",
+  "layout": "fill",
+  "hook": "VOLL REINGEKRACHT",
+  "hook_full": true,
+  "title": "vanillamace kracht in GTA 6 voll in ein Auto #shorts",
+  "description": "Ich fahre hier offensichtlich. Und dann das. Original-Clip: vanillamace – https://www.twitch.tv/vanillamace/clip/FriendlyObliqueFriesCoolStoryBro-zSiW0n1BXAXjHbaF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vanillamace #crash #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vanillamace",
+    "crash",
+    "auto"
+  ],
+  "tiktok": "Voll reingekracht 💥 #gta6 #gtavi #fyp",
+  "instagram": "Voll reingekracht 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 37.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Okay, ich bin unterwegs. Ich brauch Geld.",
+          "VANILLA"
+        ],
+        [
+          10,
+          13,
+          "Okay, ich fahre hier offensichtlich.",
+          "VANILLA"
+        ],
+        [
+          14,
+          16,
+          "Willst du mich verarschen?",
+          "VANILLA"
+        ],
+        [
+          20,
+          26,
+          "Ernsthaft? Moses, das musst du reparieren.",
+          "VANILLA"
+        ],
+        [
+          29,
+          31,
+          "Okay, was zum...",
+          "VANILLA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vanillamace",
+  "credit": "Clip: vanillamace (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

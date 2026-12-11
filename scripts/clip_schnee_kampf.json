@@ -1,0 +1,52 @@
+{
+  "id": "clip_schnee_kampf",
+  "source": "https://www.twitch.tv/thee_schnee/clip/MildSuccessfulWolfDancingBanana-4ArdxWNY-ZUii7Z6",
+  "layout": "fill",
+  "hook": "ER HAT IHN VERMÖBELT",
+  "hook_full": true,
+  "title": "thee_schnee gewinnt in GTA 6 eine Schlägerei #shorts",
+  "description": "Oh mein Gott, ich mach ihn gerade fertig. Original-Clip: thee_schnee – https://www.twitch.tv/thee_schnee/clip/MildSuccessfulWolfDancingBanana-4ArdxWNY-ZUii7Z6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #theeschnee #kampf #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "theeschnee",
+    "kampf",
+    "npc"
+  ],
+  "tiktok": "Er hat ihn vermöbelt 🥊 #gta6 #gtavi #fyp",
+  "instagram": "Er hat ihn vermöbelt 🥊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Oh mein Gott, ich mach ihn fertig!",
+          "SCHNEE"
+        ],
+        [
+          5,
+          16,
+          "Bruder!",
+          "SCHNEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "thee_schnee",
+  "credit": "Clip: thee_schnee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

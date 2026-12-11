@@ -1,0 +1,52 @@
+{
+  "id": "clip_cillini_drift",
+  "source": "https://www.twitch.tv/cillini/clip/AggressiveSecretiveElephantPhilosoraptor-bG237nVYjJ4w3pr8",
+  "layout": "fill",
+  "hook": "DER DRIFT SITZT",
+  "hook_full": true,
+  "title": "cillini driftet in GTA 6 durch die Stadt #shorts",
+  "description": "Das macht Spaß. Der Drift sitzt fast. Original-Clip: cillini – https://www.twitch.tv/cillini/clip/AggressiveSecretiveElephantPhilosoraptor-bG237nVYjJ4w3pr8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cillini #drift #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cillini",
+    "drift",
+    "auto"
+  ],
+  "tiktok": "Der Drift sitzt 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Der Drift sitzt 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          10,
+          "Das ist ja spannend.",
+          "CILLINI"
+        ],
+        [
+          10,
+          12,
+          "Oh, der Drift sitzt fast.",
+          "CILLINI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cillini",
+  "credit": "Clip: cillini (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

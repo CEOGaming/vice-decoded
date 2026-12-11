@@ -1,0 +1,46 @@
+{
+  "id": "clip_skye_hallo",
+  "source": "https://www.twitch.tv/skyeblanchette/clip/SpicyEntertainingAdminKlappa-70UCfukmaZZw9z0Q",
+  "layout": "fill",
+  "hook": "HEY KUMPEL",
+  "hook_full": true,
+  "title": "skyeblanchette fährt in GTA 6 zu ihren Freunden #shorts",
+  "description": "Sind die das da drüben? Hey, Kumpel! Original-Clip: skyeblanchette – https://www.twitch.tv/skyeblanchette/clip/SpicyEntertainingAdminKlappa-70UCfukmaZZw9z0Q\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #skyeblanchette #auto #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "skyeblanchette",
+    "auto",
+    "npc"
+  ],
+  "tiktok": "Hey Kumpel 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Hey Kumpel 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Sind die das da drüben? Oh ja. Hey, Kumpel!",
+          "SKYE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "skyeblanchette",
+  "credit": "Clip: skyeblanchette (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "clip_swank_jason",
+  "source": "https://www.twitch.tv/swankbowserr/clip/IgnorantDarkNightingaleDoubleRainbow-zlZYo8cJDQpQ9SEd",
+  "layout": "fill",
+  "hook": "JASON FÄHRT",
+  "hook_full": true,
+  "title": "Jason fährt in GTA 6 mit einer Hand und crasht #shorts",
+  "description": "Ich fahre nicht, Jason fährt. Eine Hand am Steuer. Original-Clip: swankbowserr – https://www.twitch.tv/swankbowserr/clip/IgnorantDarkNightingaleDoubleRainbow-zlZYo8cJDQpQ9SEd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #swankbowserr #jason #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "swankbowserr",
+    "jason",
+    "auto"
+  ],
+  "tiktok": "Jason fährt 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Jason fährt 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Schau, wie schön.",
+          "SWANK"
+        ],
+        [
+          6,
+          14,
+          "Okay, Jason. Ich fahre gerade nicht.",
+          "SWANK"
+        ],
+        [
+          16,
+          18,
+          "Jason fährt gerade, nicht ich.",
+          "SWANK"
+        ],
+        [
+          23,
+          26,
+          "Er hat nur eine Hand am Steuer. Deshalb crashen wir.",
+          "SWANK"
+        ],
+        [
+          27,
+          29,
+          "Meine Motorhaube.",
+          "SWANK"
+        ],
+        [
+          29,
+          32,
+          "Das Auto ruft um Hilfe.",
+          "SWANK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "swankbowserr",
+  "credit": "Clip: swankbowserr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

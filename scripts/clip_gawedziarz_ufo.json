@@ -1,0 +1,70 @@
+{
+  "id": "clip_gawedziarz_ufo",
+  "source": "https://www.twitch.tv/gawedziarz_/clip/BoringCrowdedPizzaPanicVis-2teqai6GLlYxoK-6",
+  "layout": "fill",
+  "hook": "UFO ENTFÜHRUNG",
+  "hook_full": true,
+  "title": "In GTA 6 entführt ein UFO jemanden im Wald #shorts",
+  "description": "Seht ihr das auch? Hört ihr die Geräusche? Original-Clip: gawedziarz_ – https://www.twitch.tv/gawedziarz_/clip/BoringCrowdedPizzaPanicVis-2teqai6GLlYxoK-6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gawedziarz #ufo #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gawedziarz",
+    "ufo",
+    "easteregg"
+  ],
+  "tiktok": "UFO Entführung 👽 #gta6 #gtavi #fyp",
+  "instagram": "UFO Entführung 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          7,
+          "Seht ihr das auch?",
+          "GAWEDZIARZ"
+        ],
+        [
+          7,
+          9,
+          "Hört ihr die Geräusche?",
+          "GAWEDZIARZ"
+        ],
+        [
+          9,
+          18,
+          "Da schwebt eine Frau in der Luft.",
+          "GAWEDZIARZ"
+        ],
+        [
+          18,
+          23,
+          "Gleich knallt's.",
+          "GAWEDZIARZ"
+        ],
+        [
+          23,
+          25,
+          "Sie ist runtergefallen.",
+          "GAWEDZIARZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gawedziarz_",
+  "credit": "Clip: gawedziarz_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

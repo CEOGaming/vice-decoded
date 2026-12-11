@@ -1,0 +1,64 @@
+{
+  "id": "clip_dio_drohne",
+  "source": "https://www.twitch.tv/totallydio_19737/clip/PlayfulCovertWombatWoofer-3zHXl27YIzl1Hsj-",
+  "layout": "fill",
+  "hook": "FLIEGT WIE EINE DROHNE",
+  "hook_full": true,
+  "title": "totallydio landet in GTA 6 ein Wasserflugzeug #shorts",
+  "description": "Fliegst du besser Drohne? Nein. Ganz klar nicht. Original-Clip: totallydio_19737 – https://www.twitch.tv/totallydio_19737/clip/PlayfulCovertWombatWoofer-3zHXl27YIzl1Hsj-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #totallydio #flugzeug #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "totallydio",
+    "flugzeug",
+    "fail"
+  ],
+  "tiktok": "Fliegt wie eine Drohne ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Fliegt wie eine Drohne ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Fliegst du Drohnen besser?",
+          "FREUND"
+        ],
+        [
+          2,
+          7,
+          "Nein.",
+          "DIO"
+        ],
+        [
+          7,
+          8,
+          "Ganz klar nicht!",
+          "FREUND"
+        ],
+        [
+          8,
+          10,
+          "Oh meine Güte!",
+          "DIO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "totallydio_19737",
+  "credit": "Clip: totallydio_19737 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

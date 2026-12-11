@@ -1,0 +1,58 @@
+{
+  "id": "clip_dontai_alligator",
+  "source": "https://www.twitch.tv/im_dontai/clip/BlushingRelievedCarabeefEleGiggle-YE-Rb2SFdX-5mp_0",
+  "layout": "fill",
+  "hook": "ALLIGATOR IM POOL",
+  "hook_full": true,
+  "title": "In GTA 6 landet jemand im Alligator-Pool #shorts",
+  "description": "Er redet nicht mit uns. Dann eben anders. Original-Clip: im_dontai – https://www.twitch.tv/im_dontai/clip/BlushingRelievedCarabeefEleGiggle-YE-Rb2SFdX-5mp_0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #imdontai #alligator #pool",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "imdontai",
+    "alligator",
+    "pool"
+  ],
+  "tiktok": "Alligator im Pool 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Alligator im Pool 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Er redet nicht mit uns.",
+          "DONTAI"
+        ],
+        [
+          6,
+          8,
+          "Redest du?",
+          "DONTAI"
+        ],
+        [
+          13,
+          17,
+          "Dann legen wir mal los, starte ihn!",
+          "DONTAI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "im_dontai",
+  "credit": "Clip: im_dontai (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

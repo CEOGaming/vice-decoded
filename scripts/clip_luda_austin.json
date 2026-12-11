@@ -1,0 +1,46 @@
+{
+  "id": "clip_luda_austin",
+  "source": "https://www.twitch.tv/ludawissy/clip/SpinelessMildTildeHeyGuys-61InXUfIYRY7hBNI",
+  "layout": "fill",
+  "hook": "AUSTIN POWERS WENDE",
+  "hook_full": true,
+  "title": "ludawissy wendet in GTA 6 in einer engen Garage #shorts",
+  "description": "Wenden wie Austin Powers. Hundert Züge. Original-Clip: ludawissy – https://www.twitch.tv/ludawissy/clip/SpinelessMildTildeHeyGuys-61InXUfIYRY7hBNI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ludawissy #garage #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ludawissy",
+    "garage",
+    "auto"
+  ],
+  "tiktok": "Austin Powers Wende 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Austin Powers Wende 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Nimm das, schau, was ich hab!",
+          "LUDA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ludawissy",
+  "credit": "Clip: ludawissy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

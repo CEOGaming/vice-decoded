@@ -1,0 +1,58 @@
+{
+  "id": "clip_oobsi_fahren",
+  "source": "https://www.twitch.tv/oobsi/clip/SilkyAnimatedQuailTBTacoLeft-_l4Of63l96uAq_6x",
+  "layout": "fill",
+  "hook": "GUTES FAHREN",
+  "hook_full": true,
+  "title": "oobsi fährt in GTA 6 den ganzen Tag gut. Fast. #shorts",
+  "description": "Den ganzen Tag gut gefahren. Bis jetzt. Original-Clip: oobsi – https://www.twitch.tv/oobsi/clip/SilkyAnimatedQuailTBTacoLeft-_l4Of63l96uAq_6x\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #oobsi #auto #feuer",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "oobsi",
+    "auto",
+    "feuer"
+  ],
+  "tiktok": "Gutes Fahren 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Gutes Fahren 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          7,
+          "Ich bin heute fast den ganzen Tag gut gefahren.",
+          "OOBSI"
+        ],
+        [
+          10,
+          22,
+          "Oh, okay. Oh, mein Auto brennt.",
+          "OOBSI"
+        ],
+        [
+          23,
+          26,
+          "Okay. Na gut.",
+          "OOBSI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "oobsi",
+  "credit": "Clip: oobsi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

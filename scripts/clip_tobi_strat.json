@@ -1,0 +1,52 @@
+{
+  "id": "clip_tobi_strat",
+  "source": "https://www.twitch.tv/tobipdx/clip/PlausibleAnimatedCheeseHassaanChop-pDNAp5Je9ev_4H7s",
+  "layout": "fill",
+  "hook": "NEUE GTA STRAT",
+  "hook_full": true,
+  "title": "tobipdx testet in GTA 6 eine neue Flucht-Strategie #shorts",
+  "description": "Ich bin Gangster, Mann. Neue Strategie gegen die Cops. Original-Clip: tobipdx – https://www.twitch.tv/tobipdx/clip/PlausibleAnimatedCheeseHassaanChop-pDNAp5Je9ev_4H7s\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tobipdx #flucht #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tobipdx",
+    "flucht",
+    "polizei"
+  ],
+  "tiktok": "Neue GTA Strat 👀 #gta6 #gtavi #fyp",
+  "instagram": "Neue GTA Strat 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          15,
+          17,
+          "Ich bin Gangster, Mann. Keine Ahnung, was ich tun soll.",
+          "NPC"
+        ],
+        [
+          17,
+          18,
+          "Wovon redest du?",
+          "TOBI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tobipdx",
+  "credit": "Clip: tobipdx (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

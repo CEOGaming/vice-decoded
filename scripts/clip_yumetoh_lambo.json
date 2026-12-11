@@ -1,0 +1,82 @@
+{
+  "id": "clip_yumetoh_lambo",
+  "source": "https://www.twitch.tv/yumetoh/clip/BeautifulBlindingCobraCorgiDerp-gYlKPxMUse8COcON",
+  "layout": "fill",
+  "hook": "RANDY WIRD'S LIEBEN",
+  "hook_full": true,
+  "title": "yumetoh legt sich in GTA 6 mit dem Abschleppfahrer an #shorts",
+  "description": "Ich muss nichts bezahlen! Randy wird diesen Lambo lieben. Original-Clip: yumetoh – https://www.twitch.tv/yumetoh/clip/BeautifulBlindingCobraCorgiDerp-gYlKPxMUse8COcON\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #yumetoh #lambo #abschleppen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "yumetoh",
+    "lambo",
+    "abschleppen"
+  ],
+  "tiktok": "Randy wird's lieben 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Randy wird's lieben 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          3,
+          "Hä?",
+          "NPC"
+        ],
+        [
+          6,
+          10,
+          "Ich muss gar nichts bezahlen!",
+          "NPC"
+        ],
+        [
+          10,
+          12,
+          "Du siehst nicht aus wie einer, der zahlt.",
+          "YUMETOH"
+        ],
+        [
+          12,
+          13,
+          "Ach ja?",
+          "NPC"
+        ],
+        [
+          14,
+          16,
+          "Willst du das, ja?",
+          "YUMETOH"
+        ],
+        [
+          17,
+          20,
+          "Randy wird diesen kleinen Lambo lieben.",
+          "YUMETOH"
+        ],
+        [
+          25,
+          27,
+          "Danke, einer musste es ja tun.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "yumetoh",
+  "credit": "Clip: yumetoh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
