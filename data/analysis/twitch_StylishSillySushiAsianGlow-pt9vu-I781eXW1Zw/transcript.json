@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh, uh, Edie, Edie, Mindy, Moe."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "I don't know what to think."
+    },
+    {
+      "start": 3.0,
+      "end": 4.3,
+      "text": "Bradley Ray with the fives,"
+    },
+    {
+      "start": 4.3,
+      "end": 6.7,
+      "text": "give her a thank you, Bradley Ray."
+    }
+  ]
+}
