@@ -1,0 +1,110 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Hello? Well, my car died. I could really use some help."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Offer ride, yeah."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "You sure? I hope you're..."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Let's off of my ride, Chad. Wait for..."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Wait, a bag."
+    },
+    {
+      "start": 11.0,
+      "end": 14.3,
+      "text": "Hold on."
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "Proper question mark."
+    },
+    {
+      "start": 16.3,
+      "end": 20.2,
+      "text": "Helicopter looking for him."
+    },
+    {
+      "start": 20.2,
+      "end": 25.6,
+      "text": "Okay."
+    },
+    {
+      "start": 25.6,
+      "end": 31.7,
+      "text": "Yeah, I knew it. I knew it!"
+    },
+    {
+      "start": 31.7,
+      "end": 35.5,
+      "text": "We gotta get out of here. Let's go."
+    },
+    {
+      "start": 35.5,
+      "end": 37.5,
+      "text": "I knew it, bro."
+    },
+    {
+      "start": 37.5,
+      "end": 39.5,
+      "text": "What the fuck did this guy do?"
+    },
+    {
+      "start": 39.5,
+      "end": 41.5,
+      "text": "No big deal. You lose him."
+    },
+    {
+      "start": 41.5,
+      "end": 43.5,
+      "text": "I'll pay, huh? Let's go."
+    },
+    {
+      "start": 43.5,
+      "end": 46.5,
+      "text": "Oh, we're... Oh, my God, we're dead."
+    },
+    {
+      "start": 46.5,
+      "end": 51.0,
+      "text": "We're dead!"
+    },
+    {
+      "start": 51.0,
+      "end": 52.0,
+      "text": "Yo, come on!"
+    },
+    {
+      "start": 52.0,
+      "end": 54.0,
+      "text": "Get back in the whip!"
+    },
+    {
+      "start": 54.0,
+      "end": 55.0,
+      "text": "Get back in here!"
+    },
+    {
+      "start": 55.0,
+      "end": 57.5,
+      "text": "Come on!"
+    }
+  ]
+}

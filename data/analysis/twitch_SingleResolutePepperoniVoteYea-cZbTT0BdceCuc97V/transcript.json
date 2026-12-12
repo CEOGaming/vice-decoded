@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "I am a member of Celerica. I hold health and wellness above all else."
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "I know good things only come when I manifest my best self."
+    },
+    {
+      "start": 10.0,
+      "end": 15.0,
+      "text": "I know good things only come when I manifest my best self."
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": "I am a sister of Celerica."
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "text": "I am not a lost cause."
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "text": "I know good things only come when I manifest my best self."
+    }
+  ]
+}
