@@ -1,0 +1,70 @@
+{
+  "id": "clip_ranzratte_katze",
+  "source": "https://www.twitch.tv/ranzratte/clip/EphemeralStylishTrayBuddhaBar-wSuX1VlArDknjBYK",
+  "layout": "fill",
+  "hook": "KATZE AM BAUCH STREICHELN",
+  "hook_full": true,
+  "title": "ranzratte streichelt in GTA 6 eine Katze #shorts",
+  "description": "Nicht mal die Krokodile haben Jason erwischt. Aber eine Katze? Original-Clip: ranzratte – https://www.twitch.tv/ranzratte/clip/EphemeralStylishTrayBuddhaBar-wSuX1VlArDknjBYK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ranzratte #katze #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ranzratte",
+    "katze",
+    "tier"
+  ],
+  "tiktok": "Katze am Bauch 🐱 #gta6 #gtavi #fyp",
+  "instagram": "Katze am Bauch 🐱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          21,
+          "Oh, die Animation, oh mein Gott!",
+          "RANZRATTE"
+        ],
+        [
+          21,
+          34,
+          "Alter, Rockstar Games, ohne Scheiß. Wahnsinn.",
+          "RANZRATTE"
+        ],
+        [
+          34,
+          47,
+          "Einfach den Bauch anfassen, Jason ist gleich tot.",
+          "RANZRATTE"
+        ],
+        [
+          48,
+          52,
+          "Nicht mal die Krokodile haben ihn umgebracht,",
+          "RANZRATTE"
+        ],
+        [
+          52,
+          59,
+          "aber eine fremde Katze am Bauch anfassen? Schwierig.",
+          "RANZRATTE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ranzratte",
+  "credit": "Clip: ranzratte (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

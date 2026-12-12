@@ -1,0 +1,58 @@
+{
+  "id": "clip_piffpaff_reifen",
+  "source": "https://www.twitch.tv/piffpaff_gaming/clip/CourteousVastSnoodPhilosoraptor-Y1MnScDBZgCYjFEi",
+  "layout": "fill",
+  "hook": "UNTER DIE REIFEN",
+  "hook_full": true,
+  "title": "piffpaff_gaming landet in GTA 6 unter den Reifen #shorts",
+  "description": "Oi oi oi. Da ist er unter die Reifen gekommen. Original-Clip: piffpaff_gaming – https://www.twitch.tv/piffpaff_gaming/clip/CourteousVastSnoodPhilosoraptor-Y1MnScDBZgCYjFEi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #piffpaff #unfall #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "piffpaff",
+    "unfall",
+    "fail"
+  ],
+  "tiktok": "Unter die Reifen 🛞 #gta6 #gtavi #fyp",
+  "instagram": "Unter die Reifen 🛞\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Oi, oi, oi, oi!",
+          "PIFFPAFF"
+        ],
+        [
+          7,
+          8,
+          "Oh!",
+          "PIFFPAFF"
+        ],
+        [
+          8,
+          10,
+          "Ah, da ist er unter die Reifen gekommen.",
+          "PIFFPAFF"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "piffpaff_gaming",
+  "credit": "Clip: piffpaff_gaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

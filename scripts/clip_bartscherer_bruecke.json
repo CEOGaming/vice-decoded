@@ -1,0 +1,64 @@
+{
+  "id": "clip_bartscherer_bruecke",
+  "source": "https://www.twitch.tv/bartscherer/clip/PuzzledShortMosquitoPJSugar-rY9xOcGCK93xmiSr",
+  "layout": "fill",
+  "hook": "DREH UM, LANGER!",
+  "hook_full": true,
+  "title": "bartscherer verfährt sich in GTA 6 über die Brücke #shorts",
+  "description": "Wir sind drüber. Dreh um. Original-Clip: bartscherer – https://www.twitch.tv/bartscherer/clip/PuzzledShortMosquitoPJSugar-rY9xOcGCK93xmiSr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bartscherer #bruecke #fahren",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bartscherer",
+    "bruecke",
+    "fahren"
+  ],
+  "tiktok": "Dreh um, Langer! 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Dreh um, Langer! 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ach du Scheiße, wie der über die Brücke war.",
+          "BARTSCHERER"
+        ],
+        [
+          2,
+          5,
+          "Geht wirklich nicht mehr, wir sind drüber.",
+          "BARTSCHERER"
+        ],
+        [
+          5,
+          8,
+          "Jetzt Richtung Galerie oder was?",
+          "BARTSCHERER"
+        ],
+        [
+          8,
+          10.8,
+          "Dreh um, Langer!",
+          "BARTSCHERER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bartscherer",
+  "credit": "Clip: bartscherer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

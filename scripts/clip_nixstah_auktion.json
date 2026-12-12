@@ -1,0 +1,64 @@
+{
+  "id": "clip_nixstah_auktion",
+  "source": "https://www.twitch.tv/nixstah/clip/InnocentConsiderateSparrowBCWarrior-Cho5YZG855vz_UmA",
+  "layout": "fill",
+  "hook": "WARUM HAB ICH MITGEBOTEN?",
+  "hook_full": true,
+  "title": "nixstah fragt sich in GTA 6, warum er bei der Auktion mitgeboten hat #shorts",
+  "description": "Sammlerstücke für 100 Dollar. Wieso eigentlich? Original-Clip: nixstah – https://www.twitch.tv/nixstah/clip/InnocentConsiderateSparrowBCWarrior-Cho5YZG855vz_UmA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nixstah #auktion #bus",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nixstah",
+    "auktion",
+    "bus"
+  ],
+  "tiktok": "Warum hab ich mitgeboten? 💸 #gta6 #gtavi #fyp",
+  "instagram": "Warum hab ich mitgeboten? 💸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Hat noch jemand bei der Auktion heute mitgemacht?",
+          "NIXSTAH"
+        ],
+        [
+          10,
+          20,
+          "Warum hab ich eigentlich auf Sachen geboten?",
+          "NIXSTAH"
+        ],
+        [
+          20,
+          35,
+          "Sammlerstücke für ungefähr 100 Dollar.",
+          "NIXSTAH"
+        ],
+        [
+          35,
+          50,
+          "Bro, und dann wird hochgeboten. Nein!",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

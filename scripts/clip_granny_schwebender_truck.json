@@ -1,0 +1,70 @@
+{
+  "id": "clip_granny_schwebender_truck",
+  "source": "https://www.twitch.tv/granny/clip/QuaintCalmPeppermintSSSsss-MJtIQaf1pmD7ivLz",
+  "layout": "fill",
+  "hook": "DER SCHWEBENDE TRUCK",
+  "hook_full": true,
+  "title": "granny findet in GTA 6 einen schwebenden Truck #shorts",
+  "description": "Noch nie so einen Glitch gesehen. Original-Clip: granny – https://www.twitch.tv/granny/clip/QuaintCalmPeppermintSSSsss-MJtIQaf1pmD7ivLz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #granny #glitch #truck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "granny",
+    "glitch",
+    "truck"
+  ],
+  "tiktok": "Der schwebende Truck 🛻 #gta6 #gtavi #fyp",
+  "instagram": "Der schwebende Truck 🛻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 47.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Der Lastkahn ist hoffentlich nicht weg, da ist mein Truck drauf.",
+          "GRANNY"
+        ],
+        [
+          10,
+          15,
+          "Kein Weg. Oh mein Gott, er ist verschwunden",
+          "GRANNY"
+        ],
+        [
+          16,
+          18,
+          "und schwebt in der Luft!",
+          "GRANNY"
+        ],
+        [
+          20,
+          34,
+          "Ist es flach genug? Bitte sei flach genug!",
+          "GRANNY"
+        ],
+        [
+          36,
+          47,
+          "Vielleicht kann ich mit dem Boot drunter und ihn schieben. Noch nie gesehen!",
+          "GRANNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "granny",
+  "credit": "Clip: granny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

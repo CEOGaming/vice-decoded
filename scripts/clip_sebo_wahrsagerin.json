@@ -1,0 +1,88 @@
+{
+  "id": "clip_sebo_wahrsagerin",
+  "source": "https://www.twitch.tv/sebo/clip/HungrySolidHamburgerArgieB8-XmwMkdraGXHPYP2z",
+  "layout": "fill",
+  "hook": "OMA SAGT ZUKUNFT VORAUS",
+  "hook_full": true,
+  "title": "sebo lässt sich in GTA 6 die Zukunft vorhersagen #shorts",
+  "description": "Für 1.000 Dollar sagt sie dir die Zukunft. Original-Clip: sebo – https://www.twitch.tv/sebo/clip/HungrySolidHamburgerArgieB8-XmwMkdraGXHPYP2z\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sebo #wahrsagerin #oma",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sebo",
+    "wahrsagerin",
+    "oma"
+  ],
+  "tiktok": "Oma sagt Zukunft voraus 🔮 #gta6 #gtavi #fyp",
+  "instagram": "Oma sagt Zukunft voraus 🔮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 42.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "1.000 Dollar und ich sag dir die Zukunft.",
+          "WAHRSAGERIN"
+        ],
+        [
+          8,
+          12,
+          "Ja. Okay.",
+          "SEBO"
+        ],
+        [
+          14,
+          16,
+          "Krass. Okay.",
+          "SEBO"
+        ],
+        [
+          16,
+          18,
+          "Bist du bereit?",
+          "WAHRSAGERIN"
+        ],
+        [
+          18,
+          22,
+          "Wenn du mit Geld um dich wirfst, endest du bald wie ich.",
+          "WAHRSAGERIN"
+        ],
+        [
+          22,
+          30,
+          "Krasse Scheiße!",
+          "SEBO"
+        ],
+        [
+          30,
+          35,
+          "Die ist geil.",
+          "SEBO"
+        ],
+        [
+          38,
+          42,
+          "Hey, Geld machen geht auch schmerzhafter.",
+          "WAHRSAGERIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sebo",
+  "credit": "Clip: sebo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

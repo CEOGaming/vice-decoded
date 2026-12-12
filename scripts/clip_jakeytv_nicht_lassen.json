@@ -1,0 +1,64 @@
+{
+  "id": "clip_jakeytv_nicht_lassen",
+  "source": "https://www.twitch.tv/jakeytv/clip/CarefulAnnoyingPizzaPeteZaroll-liGdwm4CGJCDp9MH",
+  "layout": "fill",
+  "hook": "ICH LASS SIE NICHT ZURÜCK",
+  "hook_full": true,
+  "title": "jakeytv lässt Lucia in GTA 6 nicht zurück #shorts",
+  "description": "Ich liebe sie zu sehr. Ich hol uns hier raus. Original-Clip: jakeytv – https://www.twitch.tv/jakeytv/clip/CarefulAnnoyingPizzaPeteZaroll-liGdwm4CGJCDp9MH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jakeytv #lucia #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jakeytv",
+    "lucia",
+    "flucht"
+  ],
+  "tiktok": "Ich lass sie nicht zurück ❤️ #gta6 #gtavi #fyp",
+  "instagram": "Ich lass sie nicht zurück ❤️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 46.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ich kann sie nicht zurücklassen, Chat, ich liebe sie zu sehr.",
+          "JAKEYTV"
+        ],
+        [
+          4,
+          7,
+          "Runter! Runter von mir!",
+          "JAKEYTV"
+        ],
+        [
+          20,
+          22,
+          "Ihr glaubt an mich, oder? Ich hol uns hier raus.",
+          "JAKEYTV"
+        ],
+        [
+          26,
+          29,
+          "Ich schaff das! Oh Gott, ist das heftig!",
+          "JAKEYTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jakeytv",
+  "credit": "Clip: jakeytv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

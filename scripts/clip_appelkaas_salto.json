@@ -1,0 +1,46 @@
+{
+  "id": "clip_appelkaas_salto",
+  "source": "https://www.twitch.tv/appelkaas/clip/TsundereBadMosquitoPermaSmug-BOmxIzvqcl3VXPNl",
+  "layout": "fill",
+  "hook": "MACH EINEN SALTO",
+  "hook_full": true,
+  "title": "appelkaas macht in GTA 6 einen Salto mit dem Motorrad #shorts",
+  "description": "Mach einen Salto. Und dann das. Original-Clip: appelkaas – https://www.twitch.tv/appelkaas/clip/TsundereBadMosquitoPermaSmug-BOmxIzvqcl3VXPNl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #appelkaas #salto #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "appelkaas",
+    "salto",
+    "motorrad"
+  ],
+  "tiktok": "Mach einen Salto 🤸 #gta6 #gtavi #fyp",
+  "instagram": "Mach einen Salto 🤸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Oh mein Gott, krass, krass! Nimm das!",
+          "APPELKAAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "appelkaas",
+  "credit": "Clip: appelkaas (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_kwoli_handy",
+  "source": "https://www.twitch.tv/kwoli/clip/ElatedFragileCheesecakeSSSsss-H68_0F-NGd5RDDIb",
+  "layout": "fill",
+  "hook": "SIE NEHMEN MEIN AUTO",
+  "hook_full": true,
+  "title": "kwoli wird in GTA 6 das Auto geklaut #shorts",
+  "description": "Ich hab gehupt! Und jetzt ist das Auto weg. Original-Clip: kwoli – https://www.twitch.tv/kwoli/clip/ElatedFragileCheesecakeSSSsss-H68_0F-NGd5RDDIb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kwoli #auto #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kwoli",
+    "auto",
+    "npc"
+  ],
+  "tiktok": "Sie nehmen mein Auto 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Sie nehmen mein Auto 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          7,
+          "Ich hab gehupt!",
+          "KWOLI"
+        ],
+        [
+          7,
+          12,
+          "Meine Gesundheit ist ganz unten.",
+          "KWOLI"
+        ],
+        [
+          17,
+          19,
+          "Warum hab ich mein Handy raus?",
+          "KWOLI"
+        ],
+        [
+          23,
+          27,
+          "Nimmst du gerade meinen Anruf an?!",
+          "KWOLI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kwoli",
+  "credit": "Clip: kwoli (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_seriesofblurs_unbesiegbar",
+  "source": "https://www.twitch.tv/seriesofblurs/clip/SwissBashfulPeppermintBCouch-tx30H8fhgqSh-oDh",
+  "layout": "fill",
+  "hook": "DER UNBESIEGBARE MANN",
+  "hook_full": true,
+  "title": "seriesofblurs findet in GTA 6 den unbesiegbaren Mann #shorts",
+  "description": "Gefunden. Und jetzt? Ist er unbesiegbar? Original-Clip: seriesofblurs – https://www.twitch.tv/seriesofblurs/clip/SwissBashfulPeppermintBCouch-tx30H8fhgqSh-oDh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #seriesofblurs #npc #unbesiegbar",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "seriesofblurs",
+    "npc",
+    "unbesiegbar"
+  ],
+  "tiktok": "Der unbesiegbare Mann 💪 #gta6 #gtavi #fyp",
+  "instagram": "Der unbesiegbare Mann 💪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          24,
+          "Oh mein Gott, ich hab ihn gefunden! Was mach ich jetzt?",
+          "SERIESOFBLURS"
+        ],
+        [
+          24,
+          29,
+          "Ich hab nicht weiter gedacht als bis zum Finden.",
+          "SERIESOFBLURS"
+        ],
+        [
+          29,
+          50,
+          "Ist er unbesiegbar? Er rennt die Straße runter, wo ist er hin?",
+          "SERIESOFBLURS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "seriesofblurs",
+  "credit": "Clip: seriesofblurs (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

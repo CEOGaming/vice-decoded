@@ -1,0 +1,94 @@
+{
+  "id": "clip_einfachmo_ueberlebt",
+  "source": "https://www.twitch.tv/einfachmo04/clip/MushySpinelessCasetteNerfBlueBlaster-p_07V6hTwXrgmUAn",
+  "layout": "fill",
+  "hook": "ICH HAB'S ÜBERLEBT",
+  "hook_full": true,
+  "title": "einfachmo04 springt in GTA 6 vom Hochhaus und überlebt #shorts",
+  "description": "Richtig dumme Idee. Einfach überlebt. Original-Clip: einfachmo04 – https://www.twitch.tv/einfachmo04/clip/MushySpinelessCasetteNerfBlueBlaster-p_07V6hTwXrgmUAn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #einfachmo04 #sprung #hochhaus",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "einfachmo04",
+    "sprung",
+    "hochhaus"
+  ],
+  "tiktok": "Ich hab's überlebt 🏙️ #gta6 #gtavi #fyp",
+  "instagram": "Ich hab's überlebt 🏙️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Richtig dumme Idee, aber egal.",
+          "EINFACHMO"
+        ],
+        [
+          2,
+          4,
+          "Komm, komm!",
+          "EINFACHMO"
+        ],
+        [
+          8,
+          10,
+          "Komm, komm, komm!",
+          "EINFACHMO"
+        ],
+        [
+          12,
+          21,
+          "Ich hab es überlebt!",
+          "EINFACHMO"
+        ],
+        [
+          21,
+          25,
+          "Das macht doch gar keinen Sinn, ich hab es überlebt!",
+          "EINFACHMO"
+        ],
+        [
+          25,
+          37,
+          "Ich hab es einfach überlebt!",
+          "EINFACHMO"
+        ],
+        [
+          37,
+          41,
+          "Geil! Geil!",
+          "EINFACHMO"
+        ],
+        [
+          41,
+          58,
+          "Einfach überlebt.",
+          "EINFACHMO"
+        ],
+        [
+          58,
+          60,
+          "Und mir ist nix passiert.",
+          "EINFACHMO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "einfachmo04",
+  "credit": "Clip: einfachmo04 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

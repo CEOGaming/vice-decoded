@@ -1,0 +1,58 @@
+{
+  "id": "clip_kdrkitten_motorrad",
+  "source": "https://www.twitch.tv/kdrkitten/clip/VenomousCourteousPepperoniArgieB8-Yftf4eAQ7yKVsDMA",
+  "layout": "fill",
+  "hook": "DA WAR EIN AUTO",
+  "hook_full": true,
+  "title": "kdrkitten übersieht in GTA 6 ein Auto #shorts",
+  "description": "Ja, da war ein Auto. Hab ich gesehen. Original-Clip: kdrkitten – https://www.twitch.tv/kdrkitten/clip/VenomousCourteousPepperoniArgieB8-Yftf4eAQ7yKVsDMA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kdrkitten #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kdrkitten",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Da war ein Auto 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Da war ein Auto 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ja, da war ein Auto.",
+          "KDRKITTEN"
+        ],
+        [
+          2,
+          4,
+          "Hab ich gesehen.",
+          "KDRKITTEN"
+        ],
+        [
+          9,
+          16,
+          "Hat gepasst!",
+          "KDRKITTEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kdrkitten",
+  "credit": "Clip: kdrkitten (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

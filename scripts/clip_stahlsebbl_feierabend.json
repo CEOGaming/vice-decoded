@@ -1,0 +1,52 @@
+{
+  "id": "clip_stahlsebbl_feierabend",
+  "source": "https://www.twitch.tv/stahlsebbl/clip/BreakableMiniatureGoatPunchTrees-SoaRK_8w1jR8MgsV",
+  "layout": "fill",
+  "hook": "DIE FEIERABEND-GRANATE",
+  "hook_full": true,
+  "title": "stahlsebbl wirft in GTA 6 die Feierabend-Granate #shorts",
+  "description": "Eine Granate rein und Feierabend. Für alle. Original-Clip: stahlsebbl – https://www.twitch.tv/stahlsebbl/clip/BreakableMiniatureGoatPunchTrees-SoaRK_8w1jR8MgsV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stahlsebbl #granate #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stahlsebbl",
+    "granate",
+    "fail"
+  ],
+  "tiktok": "Feierabend-Granate 💣 #gta6 #gtavi #fyp",
+  "instagram": "Feierabend-Granate 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ich werf jetzt einfach eine Granate rein und dann ist Feierabend.",
+          "STAHLSEBBL"
+        ],
+        [
+          3,
+          12,
+          "So, R2, ich denke, das reicht zum Zerstören.",
+          "STAHLSEBBL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "stahlsebbl",
+  "credit": "Clip: stahlsebbl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
