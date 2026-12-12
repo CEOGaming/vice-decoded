@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Is that us?"
+    },
+    {
+      "start": 3.9,
+      "end": 7.1,
+      "text": "That is not us. What a stupid question!"
+    },
+    {
+      "start": 8.7,
+      "end": 17.6,
+      "text": "No, I will. And it works perfectly for the fucking bus."
+    },
+    {
+      "start": 18.7,
+      "end": 35.2,
+      "text": "My god, but we're free. Is that bazooka?"
+    },
+    {
+      "start": 35.7,
+      "end": 39.8,
+      "text": "Now we're fucking talking."
+    },
+    {
+      "start": 39.8,
+      "end": 40.8,
+      "text": "Easy."
+    }
+  ]
+}

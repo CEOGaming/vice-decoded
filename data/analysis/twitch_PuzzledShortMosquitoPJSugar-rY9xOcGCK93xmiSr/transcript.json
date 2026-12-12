@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ach du Scheiße, wie der über die Brickne war."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ach du Scheiße, gehen wir wirklich nicht mehr,"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "wir sind drüber."
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Ach du Scheiße, jetzt Richtung Rheingalerie oder was."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Ich krieg's kurze Lange, ne, Drehumlange."
+    }
+  ]
+}

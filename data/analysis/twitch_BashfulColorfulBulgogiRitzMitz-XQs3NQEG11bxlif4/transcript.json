@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "Hey guys, I made a save right before I stole it."
+    },
+    {
+      "start": 4.2,
+      "end": 6.4,
+      "text": "I made a save right before I stole it."
+    },
+    {
+      "start": 6.4,
+      "end": 10.6,
+      "text": "I remember I'm smart because I think ahead."
+    },
+    {
+      "start": 10.6,
+      "end": 14.4,
+      "text": "And I think in advance, I think in advance chat."
+    },
+    {
+      "start": 14.8,
+      "end": 18.2,
+      "text": "So me like, I'll be thinking like 10 steps ahead because I know I will make."
+    }
+  ]
+}

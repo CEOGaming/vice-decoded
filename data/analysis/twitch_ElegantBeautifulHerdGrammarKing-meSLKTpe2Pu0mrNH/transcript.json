@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Non y'a rien qui va. Non y'a rien qui va."
+    },
+    {
+      "start": 2.3,
+      "end": 6.3,
+      "text": "Jason, relève toi, relève toi !"
+    },
+    {
+      "start": 6.3,
+      "end": 10.2,
+      "text": "Lève toi !"
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "Non, Jason !"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Il va tirer, il va tirer."
+    },
+    {
+      "start": 13.2,
+      "end": 19.2,
+      "text": "Non mais..."
+    },
+    {
+      "start": 19.2,
+      "end": 21.2,
+      "text": "Mais qu'est-ce que c'est que ça ?"
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "Mais qu'est-ce que c'est que ça ?"
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "Non, c'est trop beau."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Lucy"
+    },
+    {
+      "start": 2.7,
+      "end": 7.0,
+      "text": "I'm gonna get ya. I'm gonna get you. Oh wait. Oh wait. Oh"
+    },
+    {
+      "start": 7.4,
+      "end": 13.7,
+      "text": "Holy crap parachute when parachute went now"
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "Did I did I do it too early or too late?"
+    },
+    {
+      "start": 24.1,
+      "end": 28.9,
+      "text": "There's a shotgun"
+    }
+  ]
+}

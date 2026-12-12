@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Bon alors par contre"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "c'est bon la jazan tu peux sauter là"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Voilà la pierre chute du jeu frère"
+    }
+  ]
+}

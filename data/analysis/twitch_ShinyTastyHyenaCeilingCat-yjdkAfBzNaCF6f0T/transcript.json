@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "Putain depuis tout à l'heure on marche enfin on roule au..."
+    },
+    {
+      "start": 3.3,
+      "end": 8.8,
+      "text": "Lucia euh... ça va ?"
+    },
+    {
+      "start": 8.8,
+      "end": 9.8,
+      "text": "Oh non."
+    },
+    {
+      "start": 9.8,
+      "end": 11.8,
+      "text": "Oh non Lucia !"
+    },
+    {
+      "start": 31.3,
+      "end": 33.3,
+      "text": "Vous vous restez bloqués là très longtemps je pense."
+    },
+    {
+      "start": 36.8,
+      "end": 38.8,
+      "text": "Mais Lucia !"
+    },
+    {
+      "start": 39.8,
+      "end": 53.9,
+      "text": "Bon allez c'est bon on arrête le massacre là."
+    },
+    {
+      "start": 53.9,
+      "end": 55.9,
+      "text": "C'est bon. Non mais c'est bon. Allez."
+    },
+    {
+      "start": 55.9,
+      "end": 57.9,
+      "text": "C'est arrêté ici."
+    }
+  ]
+}

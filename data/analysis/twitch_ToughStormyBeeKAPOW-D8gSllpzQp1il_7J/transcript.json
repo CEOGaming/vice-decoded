@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 3.9,
+      "text": "Okay, Vorschlag. Wenn ich zu einem Mann sage..."
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Nee, er hat eine gute Größe."
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Hat Potenzial."
+    },
+    {
+      "start": 10.4,
+      "end": 12.0,
+      "text": "Wer ist das richtig?"
+    },
+    {
+      "start": 12.0,
+      "end": 16.4,
+      "text": "Great, good size, great potential."
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Nein, auch wieder falsch."
+    }
+  ]
+}

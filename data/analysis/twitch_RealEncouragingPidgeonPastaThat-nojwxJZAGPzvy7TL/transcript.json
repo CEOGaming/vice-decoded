@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 9.6,
+      "text": "You don't think there's going to be a trickle?"
+    },
+    {
+      "start": 9.6,
+      "end": 20.0,
+      "text": "Don't worry about me, don't worry about me, don't worry about me, don't worry about"
+    },
+    {
+      "start": 20.0,
+      "end": 24.9,
+      "text": "me."
+    },
+    {
+      "start": 24.9,
+      "end": 25.9,
+      "text": "They didn't know where I was before."
+    },
+    {
+      "start": 25.9,
+      "end": 28.9,
+      "text": "They know where I am now."
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "What a shortcut."
+    }
+  ]
+}

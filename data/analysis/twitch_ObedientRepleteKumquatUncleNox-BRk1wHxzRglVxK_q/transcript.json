@@ -1,0 +1,35 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "No weź mi powiedz co to było!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "Co to było?"
+    },
+    {
+      "start": 7.4,
+      "end": 10.4,
+      "text": "Weź shota z rób tego kurwa, no co mnie wyjebało w kosmos?"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Co to jest za gra?"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 14.4,
+      "end": 17.9,
+      "text": "Co tu się stało no?"
+    }
+  ]
+}

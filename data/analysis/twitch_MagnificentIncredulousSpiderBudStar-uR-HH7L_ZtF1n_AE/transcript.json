@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Let me give you a second."
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "Give me that cap, Jack."
+    },
+    {
+      "start": 23.2,
+      "end": 24.2,
+      "text": "Now, now!"
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "Please, Lord, no."
+    },
+    {
+      "start": 25.2,
+      "end": 26.2,
+      "text": "Little one, die."
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "Stay down."
+    },
+    {
+      "start": 27.2,
+      "end": 28.2,
+      "text": "Thanks, little one."
+    },
+    {
+      "start": 28.2,
+      "end": 29.2,
+      "text": "Let's go."
+    },
+    {
+      "start": 29.2,
+      "end": 30.2,
+      "text": "I'll let you know you've got more..."
+    }
+  ]
+}

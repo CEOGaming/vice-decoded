@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Et moi je trouve rien, je te jure, on va lui dire..."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Oh un scout."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Alors ça devait arriver, non ça devait arriver."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Le bus ça devait arriver."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Excusez-moi monsieur."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Je voulais que ton scout, je voulais que ton scout."
+    }
+  ]
+}

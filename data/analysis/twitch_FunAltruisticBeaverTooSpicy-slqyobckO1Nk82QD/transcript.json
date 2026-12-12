@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 10.4,
+      "text": "Wait, what?"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "What?"
+    },
+    {
+      "start": 16.7,
+      "end": 29.8,
+      "text": "Das war doch wir haben das doch erledigt warum ist schon wieder"
+    }
+  ]
+}

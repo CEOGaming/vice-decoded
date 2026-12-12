@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "What's up?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Ich bin nackig."
+    },
+    {
+      "start": 5.0,
+      "end": 19.6,
+      "text": "Entschuldigung?"
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "Gut, Junne."
+    },
+    {
+      "start": 35.6,
+      "end": 39.6,
+      "text": "Welche Laus ist ihr denn über die Leber gefahren, Alter?"
+    }
+  ]
+}

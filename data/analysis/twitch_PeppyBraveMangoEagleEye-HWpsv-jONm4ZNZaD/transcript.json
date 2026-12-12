@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "Yeah, same here."
+    },
+    {
+      "start": 1.4,
+      "end": 2.6,
+      "text": "Are you sure about that?"
+    },
+    {
+      "start": 2.6,
+      "end": 5.2,
+      "text": "Because at the end of the day, I might have to go to war with you."
+    },
+    {
+      "start": 5.2,
+      "end": 7.6,
+      "text": "All right, we gotta buy ourselves some time in there."
+    },
+    {
+      "start": 7.6,
+      "end": 9.8,
+      "text": "If we raise the bridge, we cut off East entry."
+    }
+  ]
+}

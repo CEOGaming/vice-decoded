@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "Your birthday to your shower."
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Native Fatalos song."
+    },
+    {
+      "start": 5.3,
+      "end": 10.7,
+      "text": "Love Native Fatalos."
+    },
+    {
+      "start": 10.7,
+      "end": 14.8,
+      "text": "Ah! He came back!"
+    },
+    {
+      "start": 14.8,
+      "end": 18.3,
+      "text": "He came back!"
+    },
+    {
+      "start": 18.3,
+      "end": 22.5,
+      "text": "Ah! Okay, I'm okay."
+    },
+    {
+      "start": 22.5,
+      "end": 27.9,
+      "text": "I'm okay."
+    }
+  ]
+}

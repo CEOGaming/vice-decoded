@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "text": "Oi, oi, oi, oi!"
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Ah, da ist er unter die Reifen gekommen."
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Da ist er, ist er wie bei Jason."
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "Er ist nur wieder gekommen."
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "Auf die Wege, wie nie."
+    }
+  ]
+}

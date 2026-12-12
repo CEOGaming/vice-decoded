@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "I'm just gonna take a boat date night is now boat night date"
+    },
+    {
+      "start": 5.2,
+      "end": 9.3,
+      "text": "Yeah, well this we got stuff happening. Yeah, where do I drive this boat from?"
+    },
+    {
+      "start": 11.1,
+      "end": 20.4,
+      "text": "How do you where's the freakin where do you okay? It seems like a bad getaway boat"
+    },
+    {
+      "start": 26.8,
+      "end": 35.9,
+      "text": "Why is this boat called death of a salesman"
+    },
+    {
+      "start": 41.4,
+      "end": 47.8,
+      "text": "Okay, I get it"
+    },
+    {
+      "start": 50.5,
+      "end": 54.8,
+      "text": "Wait, they lost visual"
+    },
+    {
+      "start": 55.1,
+      "end": 57.1,
+      "text": "Date night is back on"
+    }
+  ]
+}

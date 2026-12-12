@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Sagen wir ganz ehrlich, rast Ihnen der Blogger,"
+    },
+    {
+      "start": 3.0,
+      "end": 5.7,
+      "text": "hau Sie das Benzin in Ihr Kofferraum in die Bartholz,"
+    },
+    {
+      "start": 5.7,
+      "end": 9.2,
+      "text": "aber haben Sie aber ganz ehrlich, hau Sie Lachshoff oder die wahrscheinlich Benzin,"
+    },
+    {
+      "start": 9.8,
+      "end": 11.0,
+      "text": "sind Sie fertig."
+    }
+  ]
+}

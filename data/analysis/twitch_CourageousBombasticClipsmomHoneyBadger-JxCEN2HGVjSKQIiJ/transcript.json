@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Oh"
+    },
+    {
+      "start": 2.6,
+      "end": 8.5,
+      "text": "Oh, wait, wait, wait, I see what I was doing wrong. I let go of that that makes sense my bad. Sorry, ma'am"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "I didn't realize I had to keep holding on"
+    },
+    {
+      "start": 13.9,
+      "end": 18.1,
+      "text": "That is so gross"
+    },
+    {
+      "start": 20.9,
+      "end": 26.6,
+      "text": "Oh my gosh, I don't want to kill it. It's kind of cute-looking. Do I have to kill it?"
+    },
+    {
+      "start": 27.5,
+      "end": 50.4,
+      "text": "Bye, mama"
+    },
+    {
+      "start": 53.1,
+      "end": 56.7,
+      "text": "Oh my gosh"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "Młotowem, no właśnie, obawiam się, że też mogę się spalić."
+    },
+    {
+      "start": 3.5,
+      "end": 5.1,
+      "text": "A, granat, może?"
+    },
+    {
+      "start": 19.2,
+      "end": 22.1,
+      "text": "A, mogłem najpierw przetestować młotowa."
+    },
+    {
+      "start": 26.5,
+      "end": 28.3,
+      "text": "Ja pierdzielę..."
+    },
+    {
+      "start": 28.3,
+      "end": 30.0,
+      "text": "Nie, nie, nie, wieżo..."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Oh, I can't leave her, chat, I can't leave her, I love her too much."
+    },
+    {
+      "start": 3.6,
+      "end": 4.1,
+      "text": "Get off!"
+    },
+    {
+      "start": 5.6,
+      "end": 6.4,
+      "text": "Get off, get off!"
+    },
+    {
+      "start": 19.6,
+      "end": 21.1,
+      "text": "You believe in me, chat, don't you?"
+    },
+    {
+      "start": 21.3,
+      "end": 22.3,
+      "text": "I'll get us out of this."
+    },
+    {
+      "start": 26.4,
+      "end": 28.8,
+      "text": "I can do it! Oh, Jesus, this is so violent!"
+    }
+  ]
+}

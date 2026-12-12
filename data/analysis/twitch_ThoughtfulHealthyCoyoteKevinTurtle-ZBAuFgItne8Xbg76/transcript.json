@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Ah ça y est, j'ai réussi le bug, regarde."
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Ciao mec, je m'envole. Ciao, à la prochaine !"
+    },
+    {
+      "start": 9.0,
+      "end": 12.0,
+      "text": "Ok, j'intéressais où les gars ? J'intéressais où ?"
+    },
+    {
+      "start": 13.0,
+      "end": 19.0,
+      "text": "Bon, je crois que je suis mort. Oh, on remarque d'arrêt de buisson, c'est une..."
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Voilà, voilà."
+    }
+  ]
+}

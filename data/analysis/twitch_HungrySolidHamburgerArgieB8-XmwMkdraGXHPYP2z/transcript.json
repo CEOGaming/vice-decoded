@@ -1,50 +1,85 @@
 {
-  "language": "en",
+  "language": "de",
   "segments": [
     {
       "start": 0.2,
-      "end": 5.4,
-      "text": "one thousand dollars I'll tell you the future"
+      "end": 2.2,
+      "text": "$1.000."
     },
     {
-      "start": 7.4,
-      "end": 9.4,
-      "text": "Yeah"
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Ich werde dir sagen,"
     },
     {
-      "start": 10.7,
-      "end": 12.7,
-      "text": "Okay, that's fucking time"
+      "start": 4.2,
+      "end": 6.2,
+      "text": "der Zukunft."
     },
     {
-      "start": 13.1,
-      "end": 15.1,
-      "text": "Holy shit, okay, you ready?"
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Ja."
     },
     {
-      "start": 15.9,
-      "end": 20.8,
-      "text": "The way you keep throwing money around you're gonna end up down and out like me real soon"
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Okay."
     },
     {
-      "start": 21.7,
-      "end": 23.7,
-      "text": "Holy shit"
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Das ist fucking Zeit."
     },
     {
-      "start": 33.2,
-      "end": 36.8,
-      "text": "Hey, this guy"
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Holy shit. Okay."
     },
     {
-      "start": 36.8,
-      "end": 38.8,
-      "text": "Yeah, you got me"
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Du bist bereit?"
     },
     {
-      "start": 38.8,
-      "end": 41.3,
-      "text": "Hey, there are rougher ways to make money"
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Der Weg, in dem du mehr Geld fängst."
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Du endest dann nicht so schnell wie ich."
+    },
+    {
+      "start": 22.2,
+      "end": 29.5,
+      "text": "Holy shit."
+    },
+    {
+      "start": 29.5,
+      "end": 34.7,
+      "text": "Die ist geil."
+    },
+    {
+      "start": 34.7,
+      "end": 38.2,
+      "text": "Ja."
+    },
+    {
+      "start": 38.2,
+      "end": 40.2,
+      "text": "Hey,"
+    },
+    {
+      "start": 40.2,
+      "end": 42.2,
+      "text": "da sind rougher ways,"
+    },
+    {
+      "start": 42.2,
+      "end": 44.2,
+      "text": "um Geld zu machen."
     }
   ]
 }

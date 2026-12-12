@@ -3,13 +3,13 @@
   "segments": [
     {
       "start": 0.1,
-      "end": 3.5,
-      "text": "My darling, it is too much."
+      "end": 4.0,
+      "text": "My darling, it IS too much!"
     },
     {
-      "start": 3.5,
+      "start": 4.0,
       "end": 6.0,
-      "text": "I saw you admiring it."
+      "text": "I saw you admiring it!"
     },
     {
       "start": 6.0,
@@ -17,9 +17,9 @@
       "text": "Isn't that delicious?"
     },
     {
-      "start": 8.1,
-      "end": 41.2,
-      "text": "Now, who are you exactly?"
+      "start": 37.2,
+      "end": 40.2,
+      "text": "Now, who ARE you exactly?"
     },
     {
       "start": 41.2,
@@ -29,7 +29,7 @@
     {
       "start": 42.2,
       "end": 44.2,
-      "text": "Yes, I'll, er..."
+      "text": "Yes, I'll er..."
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "C'est de l'absence des traiteurs."
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "text": "Ousse-toi, connasse !"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Très bon à gauche, je crois."
+    },
+    {
+      "start": 25.9,
+      "end": 27.4,
+      "text": "Après, je ne sais pas de quoi."
+    },
+    {
+      "start": 28.4,
+      "end": 29.4,
+      "text": "Les gars, c'est..."
+    },
+    {
+      "start": 29.4,
+      "end": 30.9,
+      "text": "C'est à vous de te conduire. Je garde."
+    },
+    {
+      "start": 56.2,
+      "end": 57.2,
+      "text": "Attends, faut aller faire ça ?"
+    },
+    {
+      "start": 57.7,
+      "end": 59.7,
+      "text": "C'est de la faute."
+    }
+  ]
+}

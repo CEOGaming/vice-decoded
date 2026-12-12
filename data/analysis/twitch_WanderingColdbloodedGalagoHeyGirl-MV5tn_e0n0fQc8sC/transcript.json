@@ -3,8 +3,33 @@
   "segments": [
     {
       "start": 5.9,
-      "end": 51.0,
-      "text": "50 seconds, fuck, this is meta, they all gotta keep driving at me, I like this spot, what the fuck is this, I gotta take this helicopter out around somehow, roadblock on that side, I blow up all of them on this side, they need to get through this, they need to get through this, roadblock, they need to shoot me to the helicopter, that's fine, I'm going for it"
+      "end": 14.6,
+      "text": "50 seconds, fuck this is meta, they all gotta keep driving to me"
+    },
+    {
+      "start": 14.6,
+      "end": 17.6,
+      "text": "I like this spot, I fucking love this"
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "I gotta take this helicopter out around somehow"
+    },
+    {
+      "start": 20.6,
+      "end": 37.6,
+      "text": "Roadblock on that side, I blow up all of them on this side"
+    },
+    {
+      "start": 37.6,
+      "end": 44.9,
+      "text": "I need to get through this, I need to get through this"
+    },
+    {
+      "start": 44.9,
+      "end": 50.4,
+      "text": "Roadblock, I'm able to shoot me with a helicopter, that's fine"
     }
   ]
 }

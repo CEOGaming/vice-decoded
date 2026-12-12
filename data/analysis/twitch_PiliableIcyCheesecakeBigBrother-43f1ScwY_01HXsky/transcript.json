@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "La voiture est tourne pas, elle est clatée !"
+    },
+    {
+      "start": 8.5,
+      "end": 10.8,
+      "text": "Non mais elle est clatée, la voiture est tourne pas !"
+    },
+    {
+      "start": 12.2,
+      "end": 15.9,
+      "text": "Putain, c'est la javoue, elle est clatée, pourquoi j'essaye de vous laisser cette voiture ?"
+    },
+    {
+      "start": 17.5,
+      "end": 21.9,
+      "text": "C'est pas possible, oh y'a l'hélico, oh y'a le barrage."
+    }
+  ]
+}

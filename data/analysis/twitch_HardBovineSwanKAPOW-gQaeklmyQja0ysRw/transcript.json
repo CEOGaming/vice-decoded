@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Aquí está el chalto"
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Dios mío, Diosito, por favor, hermano, please"
+    },
+    {
+      "start": 6.7,
+      "end": 18.4,
+      "text": "Es mi que cago bien, pero..."
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Escape perfecto, chat"
+    },
+    {
+      "start": 22.9,
+      "end": 23.9,
+      "text": "No fuimos"
+    },
+    {
+      "start": 23.9,
+      "end": 29.2,
+      "text": "Qué loco ahora, a ver"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 10.1,
+      "text": "Mateu o gato, mano!"
+    },
+    {
+      "start": 10.1,
+      "end": 15.7,
+      "text": "Mateu o gato!"
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Desculpa, cara!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "So, I guess I should call the cops, huh?"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Whatever."
+    },
+    {
+      "start": 4.0,
+      "end": 10.3,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Okay."
+    },
+    {
+      "start": 14.3,
+      "end": 17.2,
+      "text": "Ehhhh..."
+    },
+    {
+      "start": 17.2,
+      "end": 25.0,
+      "text": "Oopsie."
+    }
+  ]
+}

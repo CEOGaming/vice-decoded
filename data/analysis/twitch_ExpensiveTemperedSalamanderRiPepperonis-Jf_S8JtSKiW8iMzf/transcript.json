@@ -4,72 +4,77 @@
     {
       "start": 0.6,
       "end": 2.1,
-      "text": "And he hasn't been in Dutch, has he?"
+      "text": "He hasn't been in Dutch has he?"
     },
     {
       "start": 2.1,
-      "end": 4.2,
-      "text": "Do-do-do-do-do-do-do-do"
+      "end": 3.5,
+      "text": "Do-do-do-do do-do..."
     },
     {
-      "start": 4.2,
-      "end": 5.4,
-      "text": "The college calls in the middle of the night or anything?"
+      "start": 3.5,
+      "end": 5.0,
+      "text": "...calls in the middle of the night or anything."
     },
     {
-      "start": 5.4,
-      "end": 6.8,
-      "text": "D-do-do-do-do-do-do"
+      "start": 5.0,
+      "end": 6.3,
+      "text": "Do-do-do-do do-do..."
     },
     {
-      "start": 6.8,
-      "end": 8.1,
+      "start": 6.3,
+      "end": 7.7,
       "text": "From beyond the grave?"
     },
     {
-      "start": 8.1,
-      "end": 9.1,
-      "text": "No."
+      "start": 7.7,
+      "end": 10.0,
+      "text": "No. No. He... he hasn't."
     },
     {
-      "start": 9.1,
-      "end": 10.1,
-      "text": "No, he has."
-    },
-    {
-      "start": 10.1,
-      "end": 11.1,
+      "start": 10.0,
+      "end": 10.5,
       "text": "Right."
     },
     {
-      "start": 11.1,
-      "end": 12.1,
+      "start": 10.5,
+      "end": 11.2,
       "text": "Right."
     },
     {
-      "start": 12.1,
-      "end": 13.1,
+      "start": 11.2,
+      "end": 12.0,
+      "text": "Right, you know, I've just been..."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
       "text": "What the fuck is happening?"
     },
     {
-      "start": 13.1,
-      "end": 15.4,
-      "text": "I gotta check the signals on his phones and stuff..."
+      "start": 13.0,
+      "end": 13.5,
+      "text": "I gotta..."
     },
     {
-      "start": 15.4,
-      "end": 16.5,
+      "start": 13.5,
+      "end": 15.2,
+      "text": "I gotta check the signals on his phones and stuff."
+    },
+    {
+      "start": 15.2,
+      "end": 16.3,
       "text": "What the fuck is happening?"
     },
     {
-      "start": 16.5,
-      "end": 17.8,
+      "start": 16.3,
+      "end": 17.1,
       "text": "What the hell?!"
     },
     {
-      "start": 17.8,
-      "end": 20.3,
-      "text": "Uh, do you want me to come and put these things in the back side of the answer?!"
+      "start": 17.1,
+      "end": 20.0,
+      "text": "Ha ha ha ha ha ha!"
     }
   ]
 }

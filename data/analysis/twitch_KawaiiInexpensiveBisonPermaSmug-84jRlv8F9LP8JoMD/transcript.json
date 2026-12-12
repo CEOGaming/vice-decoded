@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.5,
+      "text": "mais voilà ça va me téléporter du coup"
+    },
+    {
+      "start": 3.5,
+      "end": 7.6,
+      "text": "bah tard j'avais réussi et ouais non c'est..."
+    },
+    {
+      "start": 7.6,
+      "end": 15.1,
+      "text": "on dirait que ça a été patch"
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "je pense pas que ça a été quand même"
+    },
+    {
+      "start": 18.1,
+      "end": 37.8,
+      "text": "oh bah tout est normal"
+    },
+    {
+      "start": 37.8,
+      "end": 45.0,
+      "text": "ça a pas été patch"
+    }
+  ]
+}

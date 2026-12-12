@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "I was with the point out there, you've got a lot of men around."
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Did that kill me?"
+    },
+    {
+      "start": 17.3,
+      "end": 18.3,
+      "text": "No, I'm fine."
+    },
+    {
+      "start": 22.9,
+      "end": 26.4,
+      "text": "I'll flip on it!"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Oh, this is kind of going to attack me."
+    }
+  ]
+}
