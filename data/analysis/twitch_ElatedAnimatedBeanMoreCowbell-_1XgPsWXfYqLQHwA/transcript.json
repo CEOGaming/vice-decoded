@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "A indústria do videogame vale, atualmente, e lucra o triplo do que Hollywood, e vai tomando."
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "Você já viu onde é essa? Vai tomando, é o triplo!"
+    },
+    {
+      "start": 14.0,
+      "end": 23.0,
+      "text": "É, toda vez que eu tenho a oportunidade de falar isso na frente de pessoas, de agências de publicidade mais velhas, principalmente, eu falo."
+    },
+    {
+      "start": 24.0,
+      "end": 42.0,
+      "text": "Então, tipo assim, são pessoas que eu acho que nada, nenhum valor de que algum portal, algum jornalista, algum leodias da vida dos games poderia oferecer,"
+    },
+    {
+      "start": 42.0,
+      "end": 54.6,
+      "text": "que eu acho que colocaria um profissional desses, tipo, não tem preço."
+    }
+  ]
+}

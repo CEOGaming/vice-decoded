@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "text": "Wait, did I not put my wheels out?"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "I've literally clicked the button and put them out."
+    },
+    {
+      "start": 6.7,
+      "end": 11.2,
+      "text": "Game?"
+    },
+    {
+      "start": 11.2,
+      "end": 27.5,
+      "text": "If it makes you start all the way over, I quit."
+    }
+  ]
+}

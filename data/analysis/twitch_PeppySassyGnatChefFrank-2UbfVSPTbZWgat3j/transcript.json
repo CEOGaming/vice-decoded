@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.0,
+      "text": "Sorry, out of my way."
+    },
+    {
+      "start": 3.0,
+      "end": 20.0,
+      "text": "I didn't do that!"
+    },
+    {
+      "start": 20.0,
+      "end": 21.2,
+      "text": "Let's get it."
+    },
+    {
+      "start": 21.2,
+      "end": 21.7,
+      "text": "Okay."
+    },
+    {
+      "start": 27.6,
+      "end": 29.8,
+      "text": "Yeah, I did like..."
+    }
+  ]
+}

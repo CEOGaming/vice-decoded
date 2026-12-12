@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay. There you go. Yeah."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "What?"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "What?"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Ooh."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "I want to escalate this!"
+    },
+    {
+      "start": 21.3,
+      "end": 25.4,
+      "text": "I'll teach you not to stand up for yourself!"
+    }
+  ]
+}

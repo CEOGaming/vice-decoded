@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Drilling me again!"
+    },
+    {
+      "start": 2.3,
+      "end": 11.1,
+      "text": "Drilling me! Drilling me! Drilling me! Drilling you! Drilling you!"
+    }
+  ]
+}

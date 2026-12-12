@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "Dice ¡Feliz que bañe la Lucia!"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "¡Le voy a decir a Mablitz!"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "¡Le voy a decir a Mablitz! ¡Feliz!"
+    }
+  ]
+}

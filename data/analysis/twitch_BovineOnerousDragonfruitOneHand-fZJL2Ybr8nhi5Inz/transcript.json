@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 1.5,
+      "text": "Nein Nein"
+    },
+    {
+      "start": 1.5,
+      "end": 6.1,
+      "text": "Beispiel noch ein bisschen"
+    },
+    {
+      "start": 6.1,
+      "end": 14.1,
+      "text": "Bin so gut im fahren geworden mittlerweile"
+    },
+    {
+      "start": 14.7,
+      "end": 24.6,
+      "text": "Ja mancher passiert das wenn ich versuche ich mal ich versuche schnell zu fahren da passiert es halt manchmal dass du halt"
+    },
+    {
+      "start": 25.1,
+      "end": 29.9,
+      "text": "Wenn ein auto kommt du kannst euch was so bremsen. Nein ich check doch was ich meine wenn du schnell fähr"
+    }
+  ]
+}

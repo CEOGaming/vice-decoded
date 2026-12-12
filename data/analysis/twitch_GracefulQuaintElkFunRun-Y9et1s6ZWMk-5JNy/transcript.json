@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 27.7,
+      "text": "This must be it."
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Try the buzzer on the gate."
+    }
+  ]
+}

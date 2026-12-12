@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "There's a scooter"
+    },
+    {
+      "start": 22.9,
+      "end": 26.0,
+      "text": "Yo used to a bench, what are we doing?"
+    }
+  ]
+}

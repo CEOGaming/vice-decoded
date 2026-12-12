@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Oh"
+    },
+    {
+      "start": 17.1,
+      "end": 19.1,
+      "text": "Muck muck muck"
+    },
+    {
+      "start": 33.2,
+      "end": 57.4,
+      "text": "Oh my god, I'm stuck. This car is fucked up"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 3.9,
+      "text": "and look at me."
+    },
+    {
+      "start": 3.9,
+      "end": 6.2,
+      "text": "What you waiting for?"
+    },
+    {
+      "start": 6.2,
+      "end": 7.0,
+      "text": "Hands in the air!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Turn around to me."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 7.5,
+      "text": "Nice Brian wants us to shut him up at least pass this run. Can't kill him. Can we beat him up though? Not kill"
+    },
+    {
+      "start": 7.5,
+      "end": 9.0,
+      "text": "Let's see. Let's see"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Come on"
+    },
+    {
+      "start": 12.3,
+      "end": 16.5,
+      "text": "Wait dude wait one. Can we go back to the last checkpoint?"
+    }
+  ]
+}

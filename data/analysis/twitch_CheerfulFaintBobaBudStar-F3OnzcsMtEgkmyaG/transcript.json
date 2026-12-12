@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "speed shop on northeast 16th street."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ooh, this bitch clean."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "And with the drop top,"
+    },
+    {
+      "start": 6.0,
+      "end": 10.1,
+      "text": "shit."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 12.1,
+      "end": 17.5,
+      "text": "You're not following the way to the exit, dawg."
+    },
+    {
+      "start": 17.5,
+      "end": 23.5,
+      "text": "Fuck! Fuck!"
+    }
+  ]
+}

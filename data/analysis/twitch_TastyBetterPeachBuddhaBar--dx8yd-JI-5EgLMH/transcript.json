@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "All right, I guess you're free to go lady"
+    },
+    {
+      "start": 3.7,
+      "end": 10.3,
+      "text": "Dead oh we"
+    },
+    {
+      "start": 11.5,
+      "end": 20.0,
+      "text": "All we did was give her a two-piece and a biscuit. Is she brah? I'm so sorry. I didn't know"
+    },
+    {
+      "start": 20.4,
+      "end": 27.1,
+      "text": "It's probably the way I was driving. I can just kind of picture her like sliding back and forth in the trunk"
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "I'm dead"
+    }
+  ]
+}

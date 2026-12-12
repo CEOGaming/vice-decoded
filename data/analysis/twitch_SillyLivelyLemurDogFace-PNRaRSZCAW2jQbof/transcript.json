@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 25.9,
+      "text": "Girl, I should have just driven, I'm sorry."
+    },
+    {
+      "start": 25.9,
+      "end": 27.0,
+      "text": "I hope they're okay."
+    }
+  ]
+}

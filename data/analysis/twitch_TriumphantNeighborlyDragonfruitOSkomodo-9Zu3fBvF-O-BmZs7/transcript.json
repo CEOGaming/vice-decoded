@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 6.0,
+      "text": "I'm walking fast, I'm chasing as fast as I'm going down."
+    },
+    {
+      "start": 6.0,
+      "end": 17.9,
+      "text": "Check it out!"
+    },
+    {
+      "start": 17.9,
+      "end": 53.8,
+      "text": "I'm chasing it in the car."
+    },
+    {
+      "start": 53.8,
+      "end": 55.8,
+      "text": "I'm chasing it in the car."
+    }
+  ]
+}

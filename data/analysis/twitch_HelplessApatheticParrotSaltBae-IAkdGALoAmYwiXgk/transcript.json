@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "He said what am I do man?"
+    },
+    {
+      "start": 10.8,
+      "end": 13.2,
+      "text": "What? Oh, he's a warrior"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "He's a warrior"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Oh"
+    },
+    {
+      "start": 51.6,
+      "end": 57.0,
+      "text": "The booties mind you can't have it the booties mind and you can't have it"
+    }
+  ]
+}

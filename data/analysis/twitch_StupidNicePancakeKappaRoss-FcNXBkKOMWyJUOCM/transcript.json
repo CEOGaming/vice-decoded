@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Thank you!"
+    },
+    {
+      "start": 0.8,
+      "end": 1.7,
+      "text": "It's still good."
+    },
+    {
+      "start": 1.7,
+      "end": 3.6,
+      "text": "Okay!"
+    },
+    {
+      "start": 3.6,
+      "end": 4.6,
+      "text": "Oh, I love you, pal!"
+    },
+    {
+      "start": 4.6,
+      "end": 5.6,
+      "text": "Yeah, you do!"
+    },
+    {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "You do!"
+    },
+    {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Oh, no!"
+    },
+    {
+      "start": 7.6,
+      "end": 10.6,
+      "text": "Fuck, I can't, I can't, I can't, I can't, I can't!"
+    }
+  ]
+}

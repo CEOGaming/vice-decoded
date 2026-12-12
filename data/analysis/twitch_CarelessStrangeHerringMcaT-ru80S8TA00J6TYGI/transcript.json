@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Si nos damos la puerta aquí, me voy a llevarla en el hogar."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "¡Hey! ¡Hey! ¡Cállate!"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "¡Hey! ¿Dónde está el color blanco que estás?"
+    }
+  ]
+}

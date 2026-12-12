@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.2,
+      "text": "Quem é Fafa? Quem é Fafa?"
+    },
+    {
+      "start": 4.2,
+      "end": 15.6,
+      "text": "Ô Fafa, queria vergonha na sua cara."
+    },
+    {
+      "start": 15.6,
+      "end": 19.6,
+      "text": "Tá? Queria vergonha na sua cara, vai caçar o que você tá fazendo."
+    },
+    {
+      "start": 19.6,
+      "end": 21.6,
+      "text": "Vocês não tem vergonha."
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "Vocês deveriam."
+    },
+    {
+      "start": 23.6,
+      "end": 28.6,
+      "text": "Tá? Vocês deveriam, mas eu não vou entregar pra essa Fafa, pra esse Fafa."
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Fafafu."
+    }
+  ]
+}

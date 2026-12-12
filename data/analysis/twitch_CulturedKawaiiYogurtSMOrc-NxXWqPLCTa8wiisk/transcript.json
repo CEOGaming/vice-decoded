@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Grab Jason stash. Whoa. Why am I running so fast?"
+    },
+    {
+      "start": 7.2,
+      "end": 10.0,
+      "text": "Sorry for my sniffles. It's allergies"
+    },
+    {
+      "start": 15.3,
+      "end": 28.7,
+      "text": "Sorry, sorry, I'm really sorry"
+    }
+  ]
+}

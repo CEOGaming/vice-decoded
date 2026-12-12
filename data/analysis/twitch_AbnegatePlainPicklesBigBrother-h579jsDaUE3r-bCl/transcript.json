@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 7.4,
+      "text": "Where's he at? Where's he at? Where's he at? He ain't getting me."
+    },
+    {
+      "start": 7.4,
+      "end": 16.8,
+      "text": "Haya! Haya! Haya! Haya!"
+    },
+    {
+      "start": 16.8,
+      "end": 20.2,
+      "text": "Yeah, you know what? They asked for this."
+    }
+  ]
+}

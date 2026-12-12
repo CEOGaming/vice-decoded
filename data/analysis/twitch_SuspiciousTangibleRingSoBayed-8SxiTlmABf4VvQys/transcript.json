@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 2.7,
+      "text": "¡Me voy! ¡Me voy!"
+    },
+    {
+      "start": 2.7,
+      "end": 3.7,
+      "text": "¡No, hombre, más el!"
+    },
+    {
+      "start": 3.7,
+      "end": 4.2,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "¡Yo también!"
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "¿Dónde quieras comer?"
+    },
+    {
+      "start": 6.2,
+      "end": 6.7,
+      "text": "¡Pues!"
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "¡No sé, brother!"
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "¡Pero, pollo!"
+    }
+  ]
+}

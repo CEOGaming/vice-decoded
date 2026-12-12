@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Oh mon dieu, c'est tellement long"
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "C'est senti ?"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Moi je meurs pour toi carrément"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Merci mais si tu tombais là sur le fractal"
+    },
+    {
+      "start": 22.4,
+      "end": 23.4,
+      "text": "C'est un déploie de ton"
+    }
+  ]
+}

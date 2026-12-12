@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 3.8,
+      "text": "Think I can ride the bike up the stairs."
+    },
+    {
+      "start": 3.8,
+      "end": 5.8,
+      "text": "You know my mom doesn't hate you, right?"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "She's just protective."
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "Yes, I've been live in the game. Breezy!"
+    }
+  ]
+}

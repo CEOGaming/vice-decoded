@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Uh, where did the-"
+    },
+    {
+      "start": 4.4,
+      "end": 19.6,
+      "text": "Oh, I really don't know."
+    },
+    {
+      "start": 19.6,
+      "end": 20.8,
+      "text": "The best is athletic."
+    },
+    {
+      "start": 20.8,
+      "end": 22.0,
+      "text": "Talk Asian male."
+    },
+    {
+      "start": 22.0,
+      "end": 23.5,
+      "text": "They have long hair."
+    },
+    {
+      "start": 23.5,
+      "end": 25.0,
+      "text": "Our suspects may be armed."
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Be ready."
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "text": "Might be our curbs."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.9,
+      "text": "Well Brian always said he never knew when to stop. He wanted to get off the ride."
+    },
+    {
+      "start": 4.9,
+      "end": 7.9,
+      "text": "Look Raul knew what he was getting into. He knew the risk."
+    },
+    {
+      "start": 7.9,
+      "end": 10.9,
+      "text": "So to everyone who worked for him, it's a risky part of his future."
+    },
+    {
+      "start": 10.9,
+      "end": 14.9,
+      "text": "Yeah, yeah. At least we got the hard drive."
+    },
+    {
+      "start": 14.9,
+      "end": 17.9,
+      "text": "So let's get the rest of our shit figured out from there."
+    }
+  ]
+}

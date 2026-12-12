@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Eu não vou."
+    },
+    {
+      "start": 7.5,
+      "end": 13.2,
+      "text": "Cacou a tibanda, miserável."
+    },
+    {
+      "start": 13.2,
+      "end": 16.2,
+      "text": "Eu pego no joelho."
+    },
+    {
+      "start": 16.2,
+      "end": 20.2,
+      "text": "NÃO! NÃO!"
+    },
+    {
+      "start": 20.2,
+      "end": 23.2,
+      "text": "Aí tomaram o ruro, velho!"
+    },
+    {
+      "start": 23.2,
+      "end": 27.5,
+      "text": "Ah, mas com desgraça, velho."
+    }
+  ]
+}

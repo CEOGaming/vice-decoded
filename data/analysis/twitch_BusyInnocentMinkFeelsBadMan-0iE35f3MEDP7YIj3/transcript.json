@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "text": "Sweet let me grab my bag. Oh, I mean I'm going somewhere, but I guess I could take you everywhere anywhere. You need to go sir"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "What's in the bag?"
+    },
+    {
+      "start": 11.4,
+      "end": 16.6,
+      "text": "Okay, well he seems like a nice guy. Oh jeez. Oh, are you okay?"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "What about your bag?"
+    },
+    {
+      "start": 22.7,
+      "end": 30.7,
+      "text": "Your bag oh now it's gone. Oh, oh my car"
+    },
+    {
+      "start": 30.8,
+      "end": 36.8,
+      "text": "There's no way there's no way he stole my car"
+    },
+    {
+      "start": 37.7,
+      "end": 48.0,
+      "text": "He stole my car. There's no way. He just did that. There's no way he took my car"
+    },
+    {
+      "start": 49.3,
+      "end": 52.6,
+      "text": "The heck I got out to grab the back he left on the floor"
+    },
+    {
+      "start": 53.6,
+      "end": 55.6,
+      "text": "What the hell man?"
+    },
+    {
+      "start": 56.5,
+      "end": 59.4,
+      "text": "And now I gotta go get him because I got my freaking car"
+    }
+  ]
+}

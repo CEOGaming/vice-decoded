@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.3,
+      "text": "Lossier steig ein, steig einen Auto Lossier, steig ein Niedchen!"
+    },
+    {
+      "start": 4.8,
+      "end": 10.2,
+      "text": "Steig ein Lossier, steig ein bitte!"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Steig ein Lossier!"
+    }
+  ]
+}

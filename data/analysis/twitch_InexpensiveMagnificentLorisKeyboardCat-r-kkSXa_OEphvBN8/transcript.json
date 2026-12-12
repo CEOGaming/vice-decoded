@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Yeah, you're right"
+    },
+    {
+      "start": 3.6,
+      "end": 23.7,
+      "text": "Hold on"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "Okay, now next up"
+    },
+    {
+      "start": 29.7,
+      "end": 31.7,
+      "text": "Unfortunately, we have died"
+    },
+    {
+      "start": 37.3,
+      "end": 47.0,
+      "text": "Revenge isn't the answer chat and now we have learned that valuable lesson. I don't see"
+    }
+  ]
+}

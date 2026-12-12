@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "What did you do to Jason?"
+    },
+    {
+      "start": 3.0,
+      "end": 10.7,
+      "text": "Is there a problem?"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "We'll probably do the lighter weight so we can do more."
+    }
+  ]
+}

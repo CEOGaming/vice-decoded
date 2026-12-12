@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 9.1,
+      "text": "Não, eu não vou comer bolo na cumbuca. Pelo amor de Deus, né? Só que me faltava."
+    },
+    {
+      "start": 9.1,
+      "end": 16.1,
+      "text": "Comemorar meu aniversário na live com bolo dentro da cumbuca. É babado. Um pouquinho de respeito,"
+    },
+    {
+      "start": 16.1,
+      "end": 29.1,
+      "text": "só perço isso. Um pouquinho de respeito. Vamos cantar parabéns, gente, pra mim. Obrigada,"
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "amores."
+    }
+  ]
+}
