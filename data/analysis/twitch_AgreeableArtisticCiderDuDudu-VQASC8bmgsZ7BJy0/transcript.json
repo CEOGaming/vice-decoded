@@ -1,0 +1,90 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.2,
+      "text": "No, no, that's great, pal."
+    },
+    {
+      "start": 4.2,
+      "end": 11.8,
+      "text": "What the hell was that?"
+    },
+    {
+      "start": 11.8,
+      "end": 12.3,
+      "text": "Oh, no."
+    },
+    {
+      "start": 12.3,
+      "end": 13.7,
+      "text": "I don't want you here!"
+    },
+    {
+      "start": 13.7,
+      "end": 15.5,
+      "text": "Turn around!"
+    },
+    {
+      "start": 15.5,
+      "end": 22.0,
+      "text": "What?"
+    },
+    {
+      "start": 22.0,
+      "end": 36.5,
+      "text": "You guys couldn't talk it out?"
+    },
+    {
+      "start": 36.5,
+      "end": 41.6,
+      "text": "Don't sweat it, lady."
+    },
+    {
+      "start": 41.6,
+      "end": 45.4,
+      "text": "Uh, what the fuck are you?"
+    },
+    {
+      "start": 45.4,
+      "end": 46.8,
+      "text": "All good."
+    },
+    {
+      "start": 46.8,
+      "end": 50.1,
+      "text": "Um, excuse me, can you back up?"
+    },
+    {
+      "start": 50.1,
+      "end": 50.7,
+      "text": "Miss you there."
+    },
+    {
+      "start": 50.7,
+      "end": 56.6,
+      "text": "It's all good."
+    },
+    {
+      "start": 56.6,
+      "end": 57.4,
+      "text": "Okay."
+    },
+    {
+      "start": 57.4,
+      "end": 58.4,
+      "text": "Relax."
+    },
+    {
+      "start": 58.4,
+      "end": 59.3,
+      "text": "Whatever."
+    },
+    {
+      "start": 59.3,
+      "end": 60.0,
+      "text": "Gaslight."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.5,
+      "text": "My darling, it is too much."
+    },
+    {
+      "start": 3.5,
+      "end": 6.0,
+      "text": "I saw you admiring it."
+    },
+    {
+      "start": 6.0,
+      "end": 8.1,
+      "text": "Isn't that delicious?"
+    },
+    {
+      "start": 8.1,
+      "end": 41.2,
+      "text": "Now, who are you exactly?"
+    },
+    {
+      "start": 41.2,
+      "end": 42.2,
+      "text": "Can we have a sec?"
+    },
+    {
+      "start": 42.2,
+      "end": 44.2,
+      "text": "Yes, I'll, er..."
+    }
+  ]
+}

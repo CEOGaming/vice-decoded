@@ -1,0 +1,20 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.2,
+      "text": "Where is he?"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Taş yolu?"
+    },
+    {
+      "start": 14.2,
+      "end": 25.9,
+      "text": "Sorry, oh fuck"
+    }
+  ]
+}

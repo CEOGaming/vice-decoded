@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "I"
+    },
+    {
+      "start": 11.4,
+      "end": 15.4,
+      "text": "Sure, I'm sorry. I'm kind of busy. I got something we gotta do right now. I'm sorry. Can we help me run? I'm sorry"
+    },
+    {
+      "start": 15.4,
+      "end": 20.5,
+      "text": "But that I'm sure you understand. I'll see you later though. I'll come across someone that whatever you were talking about"
+    },
+    {
+      "start": 20.5,
+      "end": 24.4,
+      "text": "I'll pick it up for you"
+    }
+  ]
+}

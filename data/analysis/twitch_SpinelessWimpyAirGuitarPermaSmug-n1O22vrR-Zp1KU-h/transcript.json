@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 6.7,
+      "text": "I want to go to the one ramen place in your house, huh?"
+    },
+    {
+      "start": 8.1,
+      "end": 16.8,
+      "text": "Well, that sucks now. I don't know what the fuck to do. Oh, well, I'm dead. So that answers that question. I"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Guess now I know what to do"
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "No crazy shape there"
+    },
+    {
+      "start": 24.0,
+      "end": 28.9,
+      "text": "Whoops that's one way to get off the roof I guess"
+    }
+  ]
+}

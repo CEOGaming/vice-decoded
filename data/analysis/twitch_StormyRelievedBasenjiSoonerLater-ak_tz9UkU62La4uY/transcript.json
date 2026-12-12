@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh, ich muss drehen."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Ich muss drehen."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Schere."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Das ist auch real."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Ausfall verpasst."
+    }
+  ]
+}

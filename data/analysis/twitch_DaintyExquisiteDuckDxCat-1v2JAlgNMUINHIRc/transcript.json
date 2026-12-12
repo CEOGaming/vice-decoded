@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Give me the money."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "You don't need to do that."
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "text": "Matter of fact, I'm stealing everything, everything."
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "Give me your money, give me everything."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Your yash looks solid."
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "I need the money, I need the money, I need the money. Where's the money?"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "I need the money, I need the money."
+    }
+  ]
+}

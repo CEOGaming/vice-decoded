@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Delicious rock right there. So delicious it's making me hungry."
+    },
+    {
+      "start": 5.0,
+      "end": 23.4,
+      "text": "Day out there, go make it yours."
+    }
+  ]
+}

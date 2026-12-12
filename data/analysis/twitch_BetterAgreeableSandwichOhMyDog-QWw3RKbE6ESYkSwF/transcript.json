@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "I'm gonna go line, I'm gonna go steal another one."
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Yo, that's what I'm gonna do, chat."
+    },
+    {
+      "start": 5.6,
+      "end": 7.7,
+      "text": "Now they're gonna know."
+    },
+    {
+      "start": 7.7,
+      "end": 10.4,
+      "text": "I'm gonna go line, and I'm gonna steal another one."
+    },
+    {
+      "start": 10.4,
+      "end": 13.2,
+      "text": "No, no, no, come on, come on, come on, come on."
+    },
+    {
+      "start": 13.2,
+      "end": 22.7,
+      "text": "No!"
+    },
+    {
+      "start": 22.7,
+      "end": 23.8,
+      "text": "I ain't gonna lie, chat."
+    },
+    {
+      "start": 23.8,
+      "end": 26.3,
+      "text": "Eh, he's over, bro."
+    },
+    {
+      "start": 26.3,
+      "end": 27.3,
+      "text": "It's over, bro."
+    },
+    {
+      "start": 30.4,
+      "end": 31.3,
+      "text": "It's over."
+    },
+    {
+      "start": 32.3,
+      "end": 33.9,
+      "text": "Yo, chat."
+    },
+    {
+      "start": 33.9,
+      "end": 35.6,
+      "text": "I ain't gonna have a cooler day, bro."
+    },
+    {
+      "start": 35.6,
+      "end": 37.6,
+      "text": "I ain't gonna have a cooler day, chat."
+    }
+  ]
+}

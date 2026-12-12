@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 8.8,
+      "text": "Oh, no"
+    },
+    {
+      "start": 17.2,
+      "end": 20.1,
+      "text": "Damn!"
+    },
+    {
+      "start": 20.1,
+      "end": 21.1,
+      "text": "He said go!"
+    },
+    {
+      "start": 21.1,
+      "end": 22.1,
+      "text": "I couldn't go!"
+    },
+    {
+      "start": 22.1,
+      "end": 23.1,
+      "text": "I couldn't go!"
+    },
+    {
+      "start": 25.1,
+      "end": 26.1,
+      "text": "I couldn't go!"
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "I couldn't go!"
+    },
+    {
+      "start": 28.1,
+      "end": 29.1,
+      "text": "I couldn't go!"
+    }
+  ]
+}

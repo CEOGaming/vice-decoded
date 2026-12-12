@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Ja, da war ein Auto."
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Hab ich gesehen."
+    },
+    {
+      "start": 8.7,
+      "end": 16.3,
+      "text": "Pakt hat!"
+    }
+  ]
+}

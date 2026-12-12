@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 29.6,
+      "text": "Es passiert gar nichts."
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "Ich bin so ein schlechter Mensch."
+    },
+    {
+      "start": 31.6,
+      "end": 36.0,
+      "text": "Ich bin so ein schlechter Mensch, Chad."
+    },
+    {
+      "start": 36.0,
+      "end": 40.0,
+      "text": "Aber wie kann es sein, dass dieser Käfig sich nicht ein Millimeter bewegt?"
+    },
+    {
+      "start": 40.0,
+      "end": 43.0,
+      "text": "Aber diese Katze, dieser Puma, jetzt tot ist."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Was soll ich machen? Ich kann sie nicht weglägen an."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Aber ich kannst du ja auf den Reiten."
+    },
+    {
+      "start": 6.3,
+      "end": 22.5,
+      "text": "Halt..."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "...deine..."
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "...Resse."
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Wieso kann eine Kuh..."
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "...micht..."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "J'ai brûlé la tasque qu'elle a laissée sur le canapé."
+    },
+    {
+      "start": 4.0,
+      "end": 15.0,
+      "text": "Je dirais pas, non."
+    },
+    {
+      "start": 15.0,
+      "end": 25.5,
+      "text": "Elle est encore dans la main, elle a la tasque."
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Attends, madame, t'as fait tomber..."
+    },
+    {
+      "start": 27.5,
+      "end": 32.5,
+      "text": "What the fuck? C'est quoi son problème avec les tasques?"
+    },
+    {
+      "start": 32.5,
+      "end": 37.5,
+      "text": "Elle a fait tomber son téléphone à dupliquer encore une tasque pour utiliser comme téléphone, mais what?"
+    },
+    {
+      "start": 37.5,
+      "end": 39.5,
+      "text": "Lucia, tu vas bien?"
+    },
+    {
+      "start": 39.5,
+      "end": 41.5,
+      "text": "T'es sûre?"
+    },
+    {
+      "start": 41.5,
+      "end": 43.5,
+      "text": "On va changer sur elle."
+    },
+    {
+      "start": 44.5,
+      "end": 46.5,
+      "text": "Ok, c'est bon, elle a arrêté de bugger."
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 48.5,
+      "end": 50.5,
+      "text": "Cheese!"
+    }
+  ]
+}
