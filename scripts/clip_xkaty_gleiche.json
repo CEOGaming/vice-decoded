@@ -1,0 +1,64 @@
+{
+  "id": "clip_xkaty_gleiche",
+  "source": "https://www.twitch.tv/xkatyofficial/clip/CalmCallousTeaTF2John-ya2krObTC_bLJGlv",
+  "layout": "fill",
+  "hook": "JASON DENKT WIE ICH",
+  "hook_full": true,
+  "title": "xkatyofficial und Jason denken in GTA 6 dasselbe #shorts",
+  "description": "Jason und ich denken das Gleiche. Original-Clip: xkatyofficial – https://www.twitch.tv/xkatyofficial/clip/CalmCallousTeaTF2John-ya2krObTC_bLJGlv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #xkaty #jason #sturm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "xkaty",
+    "jason",
+    "sturm"
+  ],
+  "tiktok": "Jason denkt wie ich 😂 #gta6 #gtavi #fyp",
+  "instagram": "Jason denkt wie ich 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Oh Mist. Mist.",
+          "XKATY"
+        ],
+        [
+          6,
+          8,
+          "Was zur Hölle?",
+          "XKATY"
+        ],
+        [
+          8,
+          17,
+          "Alles klar, Sturm.",
+          "XKATY"
+        ],
+        [
+          17,
+          19,
+          "Mist!",
+          "XKATY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xkatyofficial",
+  "credit": "Clip: xkatyofficial (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

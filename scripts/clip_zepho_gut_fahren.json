@@ -1,0 +1,64 @@
+{
+  "id": "clip_zepho_gut_fahren",
+  "source": "https://www.twitch.tv/zepho/clip/BovineOnerousDragonfruitOneHand-fZJL2Ybr8nhi5Inz",
+  "layout": "fill",
+  "hook": "BIN SO GUT IM FAHREN",
+  "hook_full": true,
+  "title": "zepho ist in GTA 6 angeblich richtig gut im Fahren #shorts",
+  "description": "Bin so gut im Fahren geworden. Fast. Original-Clip: zepho – https://www.twitch.tv/zepho/clip/BovineOnerousDragonfruitOneHand-fZJL2Ybr8nhi5Inz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zepho #fahren #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zepho",
+    "fahren",
+    "auto"
+  ],
+  "tiktok": "Bin so gut im Fahren 😅 #gta6 #gtavi #fyp",
+  "instagram": "Bin so gut im Fahren 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Nein, nein!",
+          "ZEPHO"
+        ],
+        [
+          6,
+          14,
+          "Bin so gut im Fahren geworden mittlerweile.",
+          "ZEPHO"
+        ],
+        [
+          15,
+          25,
+          "Das passiert halt manchmal, wenn ich schnell fahre.",
+          "ZEPHO"
+        ],
+        [
+          25,
+          30,
+          "Wenn ein Auto kommt, kannst du nicht so bremsen.",
+          "ZEPHO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zepho",
+  "credit": "Clip: zepho (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

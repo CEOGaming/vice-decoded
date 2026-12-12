@@ -1,0 +1,58 @@
+{
+  "id": "clip_mg4r_truck",
+  "source": "https://www.twitch.tv/mg4r/clip/SucculentNiceFalconBrainSlug-42n2lopv_lisVpau",
+  "layout": "fill",
+  "hook": "WO IST DER TRUCK HIN?",
+  "hook_full": true,
+  "title": "mg4r verliert in GTA 6 einen ganzen Truck #shorts",
+  "description": "Wo ist der Truck hin? Keine Ahnung. Original-Clip: mg4r – https://www.twitch.tv/mg4r/clip/SucculentNiceFalconBrainSlug-42n2lopv_lisVpau\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mg4r #truck #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mg4r",
+    "truck",
+    "polizei"
+  ],
+  "tiktok": "Wo ist der Truck? 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist der Truck? 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          4,
+          "Äh, wo ist der...",
+          "MG4R"
+        ],
+        [
+          4,
+          20,
+          "Ich hab echt keine Ahnung.",
+          "MG4R"
+        ],
+        [
+          24,
+          27,
+          "Verdächtige könnten bewaffnet sein. Seid bereit.",
+          "POLIZEIFUNK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mg4r",
+  "credit": "Clip: mg4r (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

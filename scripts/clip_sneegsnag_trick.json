@@ -1,0 +1,46 @@
+{
+  "id": "clip_sneegsnag_trick",
+  "source": "https://www.twitch.tv/sneegsnag/clip/TriumphantToughBorkUWot-PwU5599Q6hx-sUl3",
+  "layout": "fill",
+  "hook": "KRASSER TRICK",
+  "hook_full": true,
+  "title": "sneegsnag zeigt in GTA 6 einen krassen Trick #shorts",
+  "description": "Krasser Trick, Digga. Original-Clip: sneegsnag – https://www.twitch.tv/sneegsnag/clip/TriumphantToughBorkUWot-PwU5599Q6hx-sUl3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sneegsnag #stunt #trick",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sneegsnag",
+    "stunt",
+    "trick"
+  ],
+  "tiktok": "Krasser Trick 🤯 #gta6 #gtavi #fyp",
+  "instagram": "Krasser Trick 🤯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh!",
+          "SNEEGSNAG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sneegsnag",
+  "credit": "Clip: sneegsnag (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

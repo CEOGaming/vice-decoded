@@ -1,0 +1,64 @@
+{
+  "id": "clip_doug_eskalation",
+  "source": "https://www.twitch.tv/channelawesome/clip/NastySmallSpaghettiCeilingCat-n1S-kDaFtNxgdrtG",
+  "layout": "fill",
+  "hook": "DOUG ESKALIERT",
+  "hook_full": true,
+  "title": "Doug eskaliert in GTA 6 eine ganz normale Situation #shorts",
+  "description": "Ich will das eskalieren! Original-Clip: channelawesome – https://www.twitch.tv/channelawesome/clip/NastySmallSpaghettiCeilingCat-n1S-kDaFtNxgdrtG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #channelawesome #npc #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "channelawesome",
+    "npc",
+    "chaos"
+  ],
+  "tiktok": "Doug eskaliert 😤 #gta6 #gtavi #fyp",
+  "instagram": "Doug eskaliert 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Okay. Bitte schön. Ja.",
+          "DOUG"
+        ],
+        [
+          5,
+          8,
+          "Was? Was?",
+          "DOUG"
+        ],
+        [
+          12,
+          14,
+          "Ich will das eskalieren!",
+          "DOUG"
+        ],
+        [
+          21,
+          25,
+          "Ich bring dir bei, dich zu wehren!",
+          "DOUG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "channelawesome",
+  "credit": "Clip: channelawesome (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_devdawg_rausgeflogen",
+  "source": "https://www.twitch.tv/devdawg_7/clip/InventiveSuaveLapwingEagleEye-PeshUHj2ZcnWi8SX",
+  "layout": "fill",
+  "hook": "AUS DEM AUTO GEFLOGEN",
+  "hook_full": true,
+  "title": "devdawg_7 fliegt in GTA 6 aus dem Auto #shorts",
+  "description": "Rausgeschleudert. Dann wasted. Original-Clip: devdawg_7 – https://www.twitch.tv/devdawg_7/clip/InventiveSuaveLapwingEagleEye-PeshUHj2ZcnWi8SX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #devdawg #crash #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "devdawg",
+    "crash",
+    "wasted"
+  ],
+  "tiktok": "Aus dem Auto geflogen 💥 #gta6 #gtavi #fyp",
+  "instagram": "Aus dem Auto geflogen 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          22,
+          "Oh Mist. Die ist aus dem Auto geflogen, Bro!",
+          "DEVDAWG"
+        ],
+        [
+          32,
+          40,
+          "Oh mein... Oh Mist.",
+          "DEVDAWG"
+        ],
+        [
+          40,
+          50,
+          "Nein. Oh nein!",
+          "DEVDAWG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "devdawg_7",
+  "credit": "Clip: devdawg_7 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

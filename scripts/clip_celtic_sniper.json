@@ -1,0 +1,58 @@
+{
+  "id": "clip_celtic_sniper",
+  "source": "https://www.twitch.tv/celticctrl/clip/AbnegatePlainPicklesBigBrother-h579jsDaUE3r-bCl",
+  "layout": "fill",
+  "hook": "DIE WOLLTEN ES SO",
+  "hook_full": true,
+  "title": "celticctrl wehrt sich in GTA 6 mit dem Scharfschützengewehr #shorts",
+  "description": "Er kriegt mich nicht. Sie wollten es so. Original-Clip: celticctrl – https://www.twitch.tv/celticctrl/clip/AbnegatePlainPicklesBigBrother-h579jsDaUE3r-bCl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #celticctrl #sniper #action",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "celticctrl",
+    "sniper",
+    "action"
+  ],
+  "tiktok": "Die wollten es so 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Die wollten es so 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          7,
+          "Wo ist er? Wo ist er? Er kriegt mich nicht.",
+          "CELTIC"
+        ],
+        [
+          7,
+          17,
+          "Haya! Haya!",
+          "CELTIC"
+        ],
+        [
+          17,
+          20,
+          "Weißt du was? Die wollten es so.",
+          "CELTIC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "celticctrl",
+  "credit": "Clip: celticctrl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

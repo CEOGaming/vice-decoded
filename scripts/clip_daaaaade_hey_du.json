@@ -1,0 +1,46 @@
+{
+  "id": "clip_daaaaade_hey_du",
+  "source": "https://www.twitch.tv/daaaaade/clip/GrossBrightCurlewFunRun-NWCUtx751XVhrRgK",
+  "layout": "fill",
+  "hook": "HEY, DU!",
+  "hook_full": true,
+  "title": "daaaaade wird in GTA 6 angesprochen #shorts",
+  "description": "Hey, du. Original-Clip: daaaaade – https://www.twitch.tv/daaaaade/clip/GrossBrightCurlewFunRun-NWCUtx751XVhrRgK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #daaaaade #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "daaaaade",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Hey, du! 👋 #gta6 #gtavi #fyp",
+  "instagram": "Hey, du! 👋\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Hey, du!",
+          "DAAAAADE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "daaaaade",
+  "credit": "Clip: daaaaade (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

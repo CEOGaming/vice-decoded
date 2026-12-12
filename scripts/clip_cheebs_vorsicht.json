@@ -1,0 +1,58 @@
+{
+  "id": "clip_cheebs_vorsicht",
+  "source": "https://www.twitch.tv/cheebs/clip/DignifiedVenomousWaterHeyGuys-SP_mDe1DWjpdNahf",
+  "layout": "fill",
+  "hook": "JASON, PASS AUF!",
+  "hook_full": true,
+  "title": "cheebs warnt Jason in GTA 6, zu spät #shorts",
+  "description": "Jason, sei vorsichtig da hinten. Zu spät. Original-Clip: cheebs – https://www.twitch.tv/cheebs/clip/DignifiedVenomousWaterHeyGuys-SP_mDe1DWjpdNahf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cheebs #jason #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cheebs",
+    "jason",
+    "unfall"
+  ],
+  "tiktok": "Jason, pass auf! 😬 #gta6 #gtavi #fyp",
+  "instagram": "Jason, pass auf! 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Jason, sei vorsichtig da hinten, Kumpel. Oh!",
+          "CHEEBS"
+        ],
+        [
+          4,
+          9,
+          "Geht's ihm gut? Jason, alles okay?",
+          "CHEEBS"
+        ],
+        [
+          10,
+          22,
+          "Jason, bist du...?",
+          "CHEEBS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cheebs",
+  "credit": "Clip: cheebs (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

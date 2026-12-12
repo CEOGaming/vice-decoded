@@ -1,0 +1,76 @@
+{
+  "id": "clip_dartigan_wunder",
+  "source": "https://www.twitch.tv/dartigan/clip/SmoothAnimatedAubergineBrainSlug-xD2_FHrcodIWDRSJ",
+  "layout": "fill",
+  "hook": "WIE BIN ICH AM LEBEN?",
+  "hook_full": true,
+  "title": "dartigan überlebt in GTA 6 wie durch ein Wunder #shorts",
+  "description": "Ein Wunder, Chat. Kaum Schaden. Original-Clip: dartigan – https://www.twitch.tv/dartigan/clip/SmoothAnimatedAubergineBrainSlug-xD2_FHrcodIWDRSJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dartigan #wunder #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dartigan",
+    "wunder",
+    "crash"
+  ],
+  "tiktok": "Wie bin ich am Leben? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Wie bin ich am Leben? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 36.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          11,
+          "Oh Mist!",
+          "DARTIGAN"
+        ],
+        [
+          13,
+          15,
+          "Am Leben!",
+          "DARTIGAN"
+        ],
+        [
+          15,
+          20,
+          "Wie bin ich am Leben? Wie?",
+          "DARTIGAN"
+        ],
+        [
+          20,
+          26,
+          "Das ist ein Wunder, Chat!",
+          "DARTIGAN"
+        ],
+        [
+          27,
+          29,
+          "Hat mir kaum Schaden gemacht.",
+          "DARTIGAN"
+        ],
+        [
+          29,
+          33,
+          "Dachte, ich hau ihn auch noch um.",
+          "DARTIGAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dartigan",
+  "credit": "Clip: dartigan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

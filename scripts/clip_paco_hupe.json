@@ -1,0 +1,70 @@
+{
+  "id": "clip_paco_hupe",
+  "source": "https://www.twitch.tv/pacodelmazo/clip/KnottySarcasticLegTinyFace-A6POrJkJySIR3S_X",
+  "layout": "fill",
+  "hook": "HUP MICH NICHT AN!",
+  "hook_full": true,
+  "title": "pacodelmazo wird in GTA 6 angehupt #shorts",
+  "description": "Mein Fahrdienst ist da. Aber nicht hupen. Original-Clip: pacodelmazo – https://www.twitch.tv/pacodelmazo/clip/KnottySarcasticLegTinyFace-A6POrJkJySIR3S_X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pacodelmazo #taxi #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pacodelmazo",
+    "taxi",
+    "npc"
+  ],
+  "tiktok": "Hup mich nicht an! 📯 #gta6 #gtavi #fyp",
+  "instagram": "Hup mich nicht an! 📯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ah, da ist mein Fahrdienst.",
+          "PACO"
+        ],
+        [
+          4,
+          6,
+          "Hallo Hübscher, ich verkauf was.",
+          "PACO"
+        ],
+        [
+          6,
+          8,
+          "Hallo!",
+          "PACO"
+        ],
+        [
+          8,
+          10,
+          "Hup mich nicht an!",
+          "PACO"
+        ],
+        [
+          10,
+          20,
+          "Nach Hause!",
+          "PACO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pacodelmazo",
+  "credit": "Clip: pacodelmazo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

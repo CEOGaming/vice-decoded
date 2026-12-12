@@ -1,0 +1,46 @@
+{
+  "id": "clip_jasmine_kajak",
+  "source": "https://www.twitch.tv/jasminerayez/clip/ObliviousBlushingDadTBCheesePull-5AeKFLl5XKVnGP9C",
+  "layout": "fill",
+  "hook": "JASON GUCKT NUR ZU",
+  "hook_full": true,
+  "title": "jasminerayez paddelt in GTA 6 und Jason schaut zu #shorts",
+  "description": "Jason ganz hinten und schaut einfach zu. Original-Clip: jasminerayez – https://www.twitch.tv/jasminerayez/clip/ObliviousBlushingDadTBCheesePull-5AeKFLl5XKVnGP9C\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jasminerayez #kajak #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jasminerayez",
+    "kajak",
+    "jason"
+  ],
+  "tiktok": "Jason guckt nur zu 👀 #gta6 #gtavi #fyp",
+  "instagram": "Jason guckt nur zu 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Jason ist ganz hinten und schaut ihn einfach an.",
+          "JASMINE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jasminerayez",
+  "credit": "Clip: jasminerayez (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

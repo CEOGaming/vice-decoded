@@ -1,0 +1,52 @@
+{
+  "id": "clip_speczii_touristen",
+  "source": "https://www.twitch.tv/speczii/clip/StormyBillowingClipsdadBlargNaut-dv1wqYUrcNMIfddM",
+  "layout": "fill",
+  "hook": "NPCS SIND WILD",
+  "hook_full": true,
+  "title": "speczii trifft in GTA 6 wilde NPCs #shorts",
+  "description": "Danke für dieses feine Touristen-Outfit. Original-Clip: speczii – https://www.twitch.tv/speczii/clip/StormyBillowingClipsdadBlargNaut-dv1wqYUrcNMIfddM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #speczii #npc #tourist",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "speczii",
+    "npc",
+    "tourist"
+  ],
+  "tiktok": "NPCs sind wild 🤪 #gta6 #gtavi #fyp",
+  "instagram": "NPCs sind wild 🤪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Sorry wegen uns. Oh mein Gott!",
+          "SPECZII"
+        ],
+        [
+          10,
+          15,
+          "Für diese feine Touristen-Kleidung.",
+          "SPECZII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "speczii",
+  "credit": "Clip: speczii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

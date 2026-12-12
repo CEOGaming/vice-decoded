@@ -1,0 +1,82 @@
+{
+  "id": "clip_dermomi_fuehrerschein",
+  "source": "https://www.twitch.tv/dermomi/clip/SplendidFamousHabaneroDoggo-5Wi-XESYRkY6Hygh",
+  "layout": "fill",
+  "hook": "VON WO FÜHRERSCHEIN?",
+  "hook_full": true,
+  "title": "dermomi fährt in GTA 6 wie ohne Führerschein #shorts",
+  "description": "Fast geschafft. Fast. Original-Clip: dermomi – https://www.twitch.tv/dermomi/clip/SplendidFamousHabaneroDoggo-5Wi-XESYRkY6Hygh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dermomi #fahren #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dermomi",
+    "fahren",
+    "auto"
+  ],
+  "tiktok": "Von wo Führerschein? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Von wo Führerschein? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Oh mein Gott!",
+          "DERMOMI"
+        ],
+        [
+          6,
+          8,
+          "Ach Brudi, fast!",
+          "DERMOMI"
+        ],
+        [
+          8,
+          10,
+          "Hey, geil, Brudi!",
+          "DERMOMI"
+        ],
+        [
+          10,
+          12,
+          "Ach Bruder, wirklich?!",
+          "DERMOMI"
+        ],
+        [
+          12,
+          14,
+          "Der Wahnsinn, Bruder!",
+          "DERMOMI"
+        ],
+        [
+          16,
+          18,
+          "Einfach reingekracht!",
+          "DERMOMI"
+        ],
+        [
+          18,
+          22,
+          "Oh Bruder, alter...",
+          "DERMOMI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dermomi",
+  "credit": "Clip: dermomi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

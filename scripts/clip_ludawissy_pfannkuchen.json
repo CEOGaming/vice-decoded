@@ -1,0 +1,58 @@
+{
+  "id": "clip_ludawissy_pfannkuchen",
+  "source": "https://www.twitch.tv/ludawissy/clip/TriumphantNeighborlyDragonfruitOSkomodo-9Zu3fBvF-O-BmZs7",
+  "layout": "fill",
+  "hook": "GEDREHT WIE EIN PFANNKUCHEN",
+  "hook_full": true,
+  "title": "ludawissy überschlägt sich in GTA 6 wie ein Pfannkuchen #shorts",
+  "description": "Gewendet wie ein Pfannkuchen. Original-Clip: ludawissy – https://www.twitch.tv/ludawissy/clip/TriumphantNeighborlyDragonfruitOSkomodo-9Zu3fBvF-O-BmZs7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ludawissy #crash #verfolgung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ludawissy",
+    "crash",
+    "verfolgung"
+  ],
+  "tiktok": "Wie ein Pfannkuchen 🥞 #gta6 #gtavi #fyp",
+  "instagram": "Wie ein Pfannkuchen 🥞\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 58.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Ich jag hinterher, so schnell ich kann.",
+          "LUDAWISSY"
+        ],
+        [
+          6,
+          18,
+          "Schau dir das an!",
+          "LUDAWISSY"
+        ],
+        [
+          18,
+          54,
+          "Ich verfolge es mit dem Auto.",
+          "LUDAWISSY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ludawissy",
+  "credit": "Clip: ludawissy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

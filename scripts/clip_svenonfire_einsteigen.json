@@ -1,0 +1,58 @@
+{
+  "id": "clip_svenonfire_einsteigen",
+  "source": "https://www.twitch.tv/svenonfire_94/clip/BitterMoistPuppyPunchTrees-HnSpe0ZqNyGQUQYN",
+  "layout": "fill",
+  "hook": "LUCIA, STEIG EIN!",
+  "hook_full": true,
+  "title": "svenonfire_94 fleht Lucia in GTA 6 an einzusteigen #shorts",
+  "description": "Steig ein, Lucia. Bitte. Einfach einsteigen. Original-Clip: svenonfire_94 – https://www.twitch.tv/svenonfire_94/clip/BitterMoistPuppyPunchTrees-HnSpe0ZqNyGQUQYN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #svenonfire #lucia #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "svenonfire",
+    "lucia",
+    "npc"
+  ],
+  "tiktok": "Lucia, steig ein! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Lucia, steig ein! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Lucia, steig ein! Steig ins Auto!",
+          "SVEN"
+        ],
+        [
+          5,
+          10,
+          "Steig ein, Lucia, steig ein, bitte!",
+          "SVEN"
+        ],
+        [
+          12,
+          13.2,
+          "Steig ein, Lucia!",
+          "SVEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "svenonfire_94",
+  "credit": "Clip: svenonfire_94 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
