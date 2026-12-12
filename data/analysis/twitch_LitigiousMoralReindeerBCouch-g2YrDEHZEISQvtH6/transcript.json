@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We're gonna cut it up"
+    },
+    {
+      "start": 4.5,
+      "end": 6.3,
+      "text": "Oh, yeah"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "It's gonna be beautiful, man"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Hang in there for us all"
+    },
+    {
+      "start": 11.9,
+      "end": 24.6,
+      "text": "Hang in there"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "Oh, the shit is so..."
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "Oh my god"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Oh, Nessie"
+    }
+  ]
+}
