@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Is that an army?"
+    },
+    {
+      "start": 3.9,
+      "end": 10.8,
+      "text": "Oh yeah, it's about to get real."
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "It's about to get real."
+    },
+    {
+      "start": 12.8,
+      "end": 26.0,
+      "text": "Alright."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Let's see if he gets..."
+    }
+  ]
+}

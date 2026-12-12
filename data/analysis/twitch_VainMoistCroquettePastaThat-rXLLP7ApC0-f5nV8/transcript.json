@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.1,
+      "end": 17.3,
+      "text": "Das ist jetzt ein Problem. Oh mein Gott was?"
+    },
+    {
+      "start": 18.0,
+      "end": 19.5,
+      "text": "Jao"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Wow, okay"
+    }
+  ]
+}

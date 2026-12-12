@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 10.2,
+      "end": 13.3,
+      "text": "What's going on?"
+    },
+    {
+      "start": 13.3,
+      "end": 16.3,
+      "text": "Listen, you've got to get rid of the helicopter whole way."
+    },
+    {
+      "start": 16.3,
+      "end": 25.3,
+      "text": "This is getting really, really bad."
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "This is getting really, really bad."
+    }
+  ]
+}
