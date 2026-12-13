@@ -3,28 +3,73 @@
   "segments": [
     {
       "start": 8.1,
-      "end": 22.5,
-      "text": "I don't know how I got in."
+      "end": 9.1,
+      "text": "Yes!"
     },
     {
-      "start": 22.5,
-      "end": 23.6,
-      "text": "Dude."
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Sorry I was f**ked."
     },
     {
-      "start": 23.6,
-      "end": 27.1,
-      "text": "I'm so sorry, I was a f**k."
+      "start": 11.1,
+      "end": 13.1,
+      "text": "I don't f**king care!"
     },
     {
-      "start": 27.1,
-      "end": 35.5,
-      "text": "I don't f**k the thing."
+      "start": 13.1,
+      "end": 16.1,
+      "text": "Yes!"
     },
     {
-      "start": 35.5,
-      "end": 36.0,
-      "text": "Yes."
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Did we win?"
+    },
+    {
+      "start": 18.1,
+      "end": 23.8,
+      "text": "We F**ked."
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "NO!"
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "I'm f**ked!"
+    },
+    {
+      "start": 27.8,
+      "end": 28.8,
+      "text": "I'm f**ked!"
+    },
+    {
+      "start": 35.6,
+      "end": 36.6,
+      "text": "I'm f**ked now!"
+    },
+    {
+      "start": 36.6,
+      "end": 38.6,
+      "text": "I'm sorry, I was f**ked."
+    },
+    {
+      "start": 38.6,
+      "end": 39.6,
+      "text": "I'm sorry I was f**ked."
+    },
+    {
+      "start": 39.6,
+      "end": 41.6,
+      "text": "I'm sorry I was f**ked."
+    },
+    {
+      "start": 41.6,
+      "end": 43.6,
+      "text": "I'm sorry I was f**ked."
     }
   ]
 }

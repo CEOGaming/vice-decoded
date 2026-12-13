@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I don't even know how it's still driving."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "It's not driving anymore."
+    },
+    {
+      "start": 12.3,
+      "end": 15.8,
+      "text": "Oh no."
+    },
+    {
+      "start": 15.8,
+      "end": 24.2,
+      "text": "This car is fucked."
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Oh my god."
+    }
+  ]
+}

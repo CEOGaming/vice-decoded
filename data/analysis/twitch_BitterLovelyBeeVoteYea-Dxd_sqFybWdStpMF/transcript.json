@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Oh god damn bro."
+    },
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "Shit."
+    },
+    {
+      "start": 5.5,
+      "end": 12.2,
+      "text": "Does she have any weapons?"
+    },
+    {
+      "start": 12.2,
+      "end": 16.4,
+      "text": "Oh, distracted."
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Bro, jeez. Give me a second."
+    },
+    {
+      "start": 18.4,
+      "end": 24.4,
+      "text": "Oh my god."
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "I don't think I did that one."
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Did I do that wrong?"
+    }
+  ]
+}

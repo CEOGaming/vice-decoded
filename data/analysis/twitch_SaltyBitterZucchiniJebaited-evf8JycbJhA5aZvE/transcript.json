@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "¡Hostia! ¿Tú que tengo mazopasta?"
+    },
+    {
+      "start": 4.9,
+      "end": 7.8,
+      "text": "¿Tú?"
+    },
+    {
+      "start": 7.8,
+      "end": 10.9,
+      "text": "¿Pero qué?"
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "¿Pero qué haces?"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "¿Pero qué haces? ¿Estás bien?"
+    },
+    {
+      "start": 19.9,
+      "end": 29.5,
+      "text": "No me deja coger la bolsa esta, tengo que ir de los endos."
+    }
+  ]
+}

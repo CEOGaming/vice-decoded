@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 7.9,
+      "text": "Oh, shit. I didn't expect that from him."
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "No, Lucia."
+    },
+    {
+      "start": 9.9,
+      "end": 10.9,
+      "text": "No."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "Fuck."
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "Lucia."
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "No."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "What is going on?"
+    },
+    {
+      "start": 15.9,
+      "end": 18.9,
+      "text": "Run, we've got cops up here."
+    },
+    {
+      "start": 18.9,
+      "end": 19.9,
+      "text": "No."
+    }
+  ]
+}

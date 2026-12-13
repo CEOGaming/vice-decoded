@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 31.3,
+      "end": 37.9,
+      "text": "Hier ist noch ein neuer Abschlag."
+    },
+    {
+      "start": 41.4,
+      "end": 41.9,
+      "text": "Was?"
+    },
+    {
+      "start": 43.9,
+      "end": 44.9,
+      "text": "Was?"
+    },
+    {
+      "start": 48.9,
+      "end": 49.9,
+      "text": "Come on."
+    }
+  ]
+}

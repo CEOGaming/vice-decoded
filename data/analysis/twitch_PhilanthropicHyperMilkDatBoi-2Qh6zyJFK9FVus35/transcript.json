@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Ops, was war das?"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Was hab ich denn da überfahren?"
+    },
+    {
+      "start": 5.5,
+      "end": 9.7,
+      "text": "Was hab ich denn da überfahren?"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Oh nee!"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Oh nee, da liegt ein Vogel!"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Ich wollte schon sagen!"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Ich hab..."
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "Okay, hi, City!"
+    }
+  ]
+}

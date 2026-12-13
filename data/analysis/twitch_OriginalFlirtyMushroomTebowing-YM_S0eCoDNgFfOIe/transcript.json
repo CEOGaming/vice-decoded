@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.4,
+      "text": "He said I'm with my meds. I am oh"
+    },
+    {
+      "start": 5.0,
+      "end": 8.9,
+      "text": "My god, oh my god, oh my god"
+    },
+    {
+      "start": 9.7,
+      "end": 22.4,
+      "text": "Get out get out cuz you you don't need to be in a car. You don't need to be in a car look for the bus"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "We'll be going"
+    }
+  ]
+}

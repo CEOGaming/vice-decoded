@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "streichel ich mal nicht, aber du hast ein lecker liebenguck"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "da kann man eh nicht rein ins haus"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "hofer der was ist da"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "was war das"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "ich hoffe der bei sich häls-mauern"
+    },
+    {
+      "start": 10.0,
+      "end": 20.9,
+      "text": "he?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "he?"
+    }
+  ]
+}

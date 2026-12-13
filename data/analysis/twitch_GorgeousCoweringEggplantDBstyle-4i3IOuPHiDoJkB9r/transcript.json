@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 0.8,
+      "text": "Where are you?"
+    },
+    {
+      "start": 0.8,
+      "end": 2.4,
+      "text": "In a warehouse across the street."
+    },
+    {
+      "start": 2.4,
+      "end": 2.9,
+      "text": "Okay."
+    },
+    {
+      "start": 2.9,
+      "end": 4.3,
+      "text": "It's a fucking war zone here, Loom."
+    },
+    {
+      "start": 4.3,
+      "end": 5.2,
+      "text": "Be there in a sec."
+    },
+    {
+      "start": 5.2,
+      "end": 5.8,
+      "text": "Alright, be safe."
+    },
+    {
+      "start": 7.3,
+      "end": 7.8,
+      "text": "Wait!"
+    },
+    {
+      "start": 9.7,
+      "end": 10.2,
+      "text": "Oh..."
+    },
+    {
+      "start": 12.0,
+      "end": 12.5,
+      "text": "Fuck!"
+    },
+    {
+      "start": 12.5,
+      "end": 13.4,
+      "text": "Hey! Don't move!"
+    },
+    {
+      "start": 13.4,
+      "end": 14.5,
+      "text": "Look down your weapon!"
+    },
+    {
+      "start": 14.5,
+      "end": 15.8,
+      "text": "Don't shoot! I'm one of you!"
+    },
+    {
+      "start": 15.8,
+      "end": 16.6,
+      "text": "No you're not!"
+    }
+  ]
+}

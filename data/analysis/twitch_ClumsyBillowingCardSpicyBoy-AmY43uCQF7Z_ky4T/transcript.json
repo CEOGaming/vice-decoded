@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Äh, das Ding geht unter."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Äh, Jason."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Jason, wir gehen unter."
+    },
+    {
+      "start": 5.0,
+      "end": 9.0,
+      "text": "La, la, la, la, la, la, la, la, la, la, la, la."
+    }
+  ]
+}

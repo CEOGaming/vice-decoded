@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 6.8,
+      "text": "Thank you."
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "Thank you."
+    },
+    {
+      "start": 7.8,
+      "end": 28.4,
+      "text": "I guess I gotta get you out of here."
+    },
+    {
+      "start": 28.4,
+      "end": 38.0,
+      "text": "Come on, we gotta get you out of here."
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "I'll keep you in this house, boys."
+    }
+  ]
+}

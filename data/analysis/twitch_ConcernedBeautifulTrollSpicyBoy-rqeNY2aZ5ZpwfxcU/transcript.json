@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.8,
+      "end": 36.7,
+      "text": "It's a bunker in here?"
+    },
+    {
+      "start": 36.7,
+      "end": 41.8,
+      "text": "Whoa!"
+    },
+    {
+      "start": 41.8,
+      "end": 45.7,
+      "text": "Let's watch out for those."
+    },
+    {
+      "start": 45.7,
+      "end": 46.7,
+      "text": "What the..."
+    },
+    {
+      "start": 46.7,
+      "end": 49.7,
+      "text": "Oh!"
+    },
+    {
+      "start": 49.7,
+      "end": 56.5,
+      "text": "Shit!"
+    }
+  ]
+}

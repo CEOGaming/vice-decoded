@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "Let me put on the radio so I could listen to the soundtrack that the Zelda fans hate."
+    },
+    {
+      "start": 5.3,
+      "end": 12.2,
+      "text": "Yes, the soundtrack that won Game of the Year, soundtrack of the year."
+    },
+    {
+      "start": 12.2,
+      "end": 18.2,
+      "text": "Actually, hold on, let me put on a special channel, hold on, let me find it first."
+    },
+    {
+      "start": 18.2,
+      "end": 27.2,
+      "text": "Let me find the special channel, hold on, let me find the special channel, I have"
+    },
+    {
+      "start": 27.2,
+      "end": 28.2,
+      "text": "it right here."
+    },
+    {
+      "start": 28.2,
+      "end": 36.0,
+      "text": "This one right here."
+    },
+    {
+      "start": 36.0,
+      "end": 47.0,
+      "text": "Yeah, I bet you didn't know this was in here."
+    },
+    {
+      "start": 47.0,
+      "end": 49.0,
+      "text": "I didn't know this was in here."
+    }
+  ]
+}

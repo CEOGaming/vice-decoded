@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 2.2,
+      "text": "Fuck!"
+    },
+    {
+      "start": 2.2,
+      "end": 3.7,
+      "text": "Take your foot off the gas!"
+    },
+    {
+      "start": 3.7,
+      "end": 5.2,
+      "text": "Here, kid!"
+    },
+    {
+      "start": 5.2,
+      "end": 12.9,
+      "text": "Whoa!"
+    },
+    {
+      "start": 12.9,
+      "end": 16.2,
+      "text": "Fuck them all!"
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "We're gonna push through to the freeway!"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Dang it, it ain't local!"
+    },
+    {
+      "start": 20.2,
+      "end": 21.2,
+      "text": "He's got a straight!"
+    },
+    {
+      "start": 21.2,
+      "end": 22.2,
+      "text": "He's in the next lane!"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "There's too many around here!"
+    },
+    {
+      "start": 23.2,
+      "end": 24.2,
+      "text": "The box is safe!"
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "Local!"
+    },
+    {
+      "start": 25.2,
+      "end": 37.4,
+      "text": "Don't get us trapped in here, Lou!"
+    },
+    {
+      "start": 37.4,
+      "end": 38.4,
+      "text": "No, no, no!"
+    },
+    {
+      "start": 38.4,
+      "end": 39.4,
+      "text": "This is good!"
+    },
+    {
+      "start": 39.4,
+      "end": 41.4,
+      "text": "He's cutting through!"
+    }
+  ]
+}

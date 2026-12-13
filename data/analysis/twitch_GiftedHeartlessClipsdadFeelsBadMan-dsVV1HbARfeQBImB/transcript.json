@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 36.8,
+      "end": 37.8,
+      "text": "No, my card."
+    },
+    {
+      "start": 37.8,
+      "end": 38.8,
+      "text": "No, I did not."
+    },
+    {
+      "start": 38.8,
+      "end": 41.6,
+      "text": "My hand dressed like you."
+    }
+  ]
+}

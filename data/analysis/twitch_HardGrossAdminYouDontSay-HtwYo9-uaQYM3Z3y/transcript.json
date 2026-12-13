@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "And then we are completely done."
+    },
+    {
+      "start": 2.0,
+      "end": 4.3,
+      "text": "You'll see these three rooms appear."
+    },
+    {
+      "start": 4.3,
+      "end": 5.6,
+      "text": "There's only one more thing to do."
+    },
+    {
+      "start": 5.6,
+      "end": 6.9,
+      "text": "Just go through the left door"
+    },
+    {
+      "start": 6.9,
+      "end": 18.1,
+      "text": "where there will be a room full of camp."
+    },
+    {
+      "start": 18.1,
+      "end": 19.0,
+      "text": "Milk."
+    },
+    {
+      "start": 19.0,
+      "end": 21.9,
+      "text": "Milk."
+    },
+    {
+      "start": 21.9,
+      "end": 23.2,
+      "text": "And a glass of milk."
+    },
+    {
+      "start": 23.2,
+      "end": 25.3,
+      "text": "You just want to grab that glass of milk"
+    },
+    {
+      "start": 25.3,
+      "end": 27.5,
+      "text": "and quickly run out of this room."
+    },
+    {
+      "start": 27.5,
+      "end": 29.9,
+      "text": "Once outside, go to the room right across this one"
+    },
+    {
+      "start": 29.9,
+      "end": 30.9,
+      "text": "with the milk."
+    }
+  ]
+}

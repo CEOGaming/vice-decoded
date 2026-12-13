@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "I flip."
+    },
+    {
+      "start": 9.0,
+      "end": 12.6,
+      "text": "Loose."
+    }
+  ]
+}

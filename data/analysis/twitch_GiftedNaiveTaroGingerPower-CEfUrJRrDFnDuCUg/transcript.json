@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.1,
+      "end": 23.1,
+      "text": "Where's the post?"
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "text": "What was I thinking?"
+    },
+    {
+      "start": 32.3,
+      "end": 54.7,
+      "text": "That's what I was thinking. That's what I was thinking. That's what I was gonna do"
+    },
+    {
+      "start": 55.4,
+      "end": 58.5,
+      "text": "But I didn't know it was scripted. I didn't know that scripted"
+    }
+  ]
+}

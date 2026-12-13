@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 9.8,
+      "text": "I'm sorry. I'm sorry. I'm sorry. Come on. Come on. Hi. I"
+    },
+    {
+      "start": 10.6,
+      "end": 17.2,
+      "text": "Do not want my cat spilling coffee all over me right now. Hi you. Hi. He was literally straddling my coffee"
+    },
+    {
+      "start": 18.0,
+      "end": 26.4,
+      "text": "You gonna jump up you take your throne King's out. I got stuff to do go do your thing"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "Here's a thing"
+    }
+  ]
+}

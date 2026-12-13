@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "Mais il y a un mec à poil là !"
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "Et j'ai lui qui me suit là !"
+    },
+    {
+      "start": 22.5,
+      "end": 23.5,
+      "text": "Ah c'est bon, il est parti."
+    },
+    {
+      "start": 24.5,
+      "end": 25.5,
+      "text": "Ah non, il est pas parti."
+    },
+    {
+      "start": 27.5,
+      "end": 28.5,
+      "text": "Bah attends."
+    },
+    {
+      "start": 28.5,
+      "end": 29.5,
+      "text": "Attends ben, parce que..."
+    }
+  ]
+}

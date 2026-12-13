@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Hey"
+    },
+    {
+      "start": 8.7,
+      "end": 12.9,
+      "text": "No, no, no, no, let me it's my dream to be a football"
+    },
+    {
+      "start": 14.2,
+      "end": 23.4,
+      "text": "Whatever oh shit football player now don't"
+    },
+    {
+      "start": 24.6,
+      "end": 32.6,
+      "text": "Take this"
+    },
+    {
+      "start": 34.1,
+      "end": 36.1,
+      "text": "Whatever"
+    }
+  ]
+}

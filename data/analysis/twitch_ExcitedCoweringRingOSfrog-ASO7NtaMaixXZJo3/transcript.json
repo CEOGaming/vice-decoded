@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 7.3,
+      "text": "Cette phrase me bute mais mais c'est scripté mais mais évidemment que c'est scripté mais bien sûr que si c'est scripté mais en fait"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "sinon si en fait que les ickels un putain"
+    },
+    {
+      "start": 9.8,
+      "end": 11.6,
+      "text": "et oh"
+    },
+    {
+      "start": 11.6,
+      "end": 13.4,
+      "text": "c'est le mec du bière"
+    },
+    {
+      "start": 13.4,
+      "end": 18.6,
+      "text": "c'est le mec du bière qui m'ont mais bien sûr que si c'est scripté en fait s'il n'y avait pas de scripts il n'y aurait pas"
+    },
+    {
+      "start": 19.0,
+      "end": 22.0,
+      "text": "de différence de niveau mais bien sûr que si c'est scripté"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "mais si c'est scripté"
+    }
+  ]
+}

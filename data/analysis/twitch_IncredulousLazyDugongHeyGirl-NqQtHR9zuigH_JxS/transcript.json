@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 9.7,
+      "text": "Hello?"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Hello?"
+    },
+    {
+      "start": 11.7,
+      "end": 18.5,
+      "text": "You sure this better be a fucking prank?"
+    },
+    {
+      "start": 18.5,
+      "end": 22.9,
+      "text": "Uh, I hope so."
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Hello?"
+    }
+  ]
+}

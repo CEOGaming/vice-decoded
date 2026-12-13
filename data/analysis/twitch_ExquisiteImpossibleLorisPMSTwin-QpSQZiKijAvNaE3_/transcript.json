@@ -3,57 +3,102 @@
   "segments": [
     {
       "start": 1.2,
-      "end": 8.6,
-      "text": "Okay bro I'm so sorry. The demon in me? The demon in me? Do you see this shit?"
+      "end": 4.2,
+      "text": "Okay, bro, I'm so sorry."
     },
     {
-      "start": 8.6,
-      "end": 16.6,
-      "text": "The fucking bro. Do you see this shit? Bro I'm on, I'm on you shit, I'm on you shit, I'm on you shit."
+      "start": 4.2,
+      "end": 7.2,
+      "text": "The demon in me, the demon in me."
     },
     {
-      "start": 16.6,
-      "end": 24.7,
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Do you see this shit?"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "The fuck, bro."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Do you see this shit?"
+    },
+    {
+      "start": 13.2,
+      "end": 16.2,
+      "text": "Bro, I'm on, I'm on you shit, I'm on you shit, I'm on you shit."
+    },
+    {
+      "start": 16.2,
+      "end": 24.3,
       "text": "Please tell me you can see this shit, please tell me you can see this shit."
     },
     {
-      "start": 24.7,
-      "end": 29.7,
-      "text": "See I'm streaming bro, I'm streaming. I'm streaming, you need me to understand."
+      "start": 24.3,
+      "end": 27.3,
+      "text": "See, I'm streaming, bro, I'm streaming."
     },
     {
-      "start": 29.7,
-      "end": 33.7,
-      "text": "Bro I used to be on this shit when I was a kid."
+      "start": 27.3,
+      "end": 31.3,
+      "text": "I'm streaming, you need me to understand."
     },
     {
-      "start": 33.7,
-      "end": 35.7,
+      "start": 31.3,
+      "end": 33.3,
+      "text": "Bro, I used to be on this shit when I was a kid."
+    },
+    {
+      "start": 33.3,
+      "end": 35.3,
       "text": "I fucking love this shit."
     },
     {
-      "start": 35.7,
-      "end": 40.9,
-      "text": "Knock and lie, I used to pray the internet went down so I could play this shit."
+      "start": 35.3,
+      "end": 38.5,
+      "text": "Knock and lie."
     },
     {
-      "start": 40.9,
-      "end": 45.9,
-      "text": "I wonder if you can actually just play like regularly and you don't even gotta wait for the internet to go down."
+      "start": 38.5,
+      "end": 40.5,
+      "text": "I used to pray the internet went down so I could play this shit."
     },
     {
-      "start": 45.9,
-      "end": 50.9,
-      "text": "I never figured that one out. I always wait for the fucking internet to go off."
+      "start": 40.5,
+      "end": 43.5,
+      "text": "I wonder if you can actually just play like regularly"
     },
     {
-      "start": 50.9,
-      "end": 55.9,
-      "text": "I wonder if you can actually see this is so fuck."
+      "start": 43.5,
+      "end": 45.5,
+      "text": "and you don't even gotta wait for the internet to go down."
     },
     {
-      "start": 55.9,
-      "end": 59.9,
+      "start": 45.5,
+      "end": 47.5,
+      "text": "I never figured that one out."
+    },
+    {
+      "start": 47.5,
+      "end": 50.5,
+      "text": "I always wait for the fucking internet to go off."
+    },
+    {
+      "start": 50.5,
+      "end": 53.5,
+      "text": "I wonder if you can actually see this."
+    },
+    {
+      "start": 53.5,
+      "end": 55.5,
+      "text": "It's so fuck."
+    },
+    {
+      "start": 55.5,
+      "end": 59.5,
       "text": "If you saw that for like the split moment that I played it like bitch you were a real one."
     }
   ]

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 8.6,
+      "text": "Warning, dramatic security defenses. Risk of death."
+    },
+    {
+      "start": 10.1,
+      "end": 11.1,
+      "text": "Open up!"
+    },
+    {
+      "start": 11.1,
+      "end": 16.1,
+      "text": "Strictly prohibited. Please vacate the area."
+    },
+    {
+      "start": 20.0,
+      "end": 34.2,
+      "text": "I need to get in here somehow. Bunker."
+    }
+  ]
+}

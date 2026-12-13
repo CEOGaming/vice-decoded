@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "Give me a tiny pinch."
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Oh, what the fuck was that?"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Not morphine."
+    },
+    {
+      "start": 8.1,
+      "end": 11.1,
+      "text": "It's gonna need you with me just a little longer."
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "My heart might explode."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "You'll be fine."
+    },
+    {
+      "start": 15.1,
+      "end": 28.9,
+      "text": "Just watch our tail, okay?"
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "We got cops on us."
+    }
+  ]
+}

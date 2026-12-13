@@ -1,0 +1,25 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "questo va a farsi un selfie"
+    },
+    {
+      "start": 14.1,
+      "end": 20.1,
+      "text": "va bene, si stacco leggermente prima, vado a chiudere un po' gli occhi e chiudere gli occhi"
+    },
+    {
+      "start": 20.1,
+      "end": 23.1,
+      "text": "a riposarle perchè mi bruciano un po' e mi fa male la testa"
+    },
+    {
+      "start": 24.1,
+      "end": 28.1,
+      "text": "a me ne ragazzi noi ci vediamo allora martedì no"
+    }
+  ]
+}

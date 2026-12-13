@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Erst mal Jim gehen."
+    },
+    {
+      "start": 2.0,
+      "end": 8.2,
+      "text": "Ich hab Jim wieder für dich."
+    },
+    {
+      "start": 8.2,
+      "end": 18.6,
+      "text": "Jetzt sind wir hier."
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "text": "Ich kenne nicht mal Jim."
+    },
+    {
+      "start": 20.6,
+      "end": 26.7,
+      "text": "Aber ich bin ehrlich."
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "Ich kenne doch gerade mal so."
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "Dazu die Anfangszeiten."
+    }
+  ]
+}

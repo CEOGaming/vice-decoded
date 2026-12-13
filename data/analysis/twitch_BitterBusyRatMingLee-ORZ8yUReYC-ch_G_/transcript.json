@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Er ist jetzt besser gemacht. Danke."
+    },
+    {
+      "start": 2.0,
+      "end": 3.5,
+      "text": "Alles klar."
+    },
+    {
+      "start": 3.5,
+      "end": 5.0,
+      "text": "Erinnerst du, was ich gesagt habe?"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Du hast deine Hand auf jeden Produkt gekauft."
+    },
+    {
+      "start": 7.0,
+      "end": 8.2,
+      "text": "Willst du das selbst?"
+    },
+    {
+      "start": 8.2,
+      "end": 9.7,
+      "text": "Du musst den Trailer durchführen."
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Und ich werde dich bezahlt."
+    }
+  ]
+}

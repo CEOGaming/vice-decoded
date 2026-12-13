@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.5,
+      "end": 10.5,
+      "text": "Ja!"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Ja, oh shitboy!"
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "Oh shitboy!"
+    },
+    {
+      "start": 14.5,
+      "end": 16.5,
+      "text": "Warte, wir wechseln auf Lu"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 3.8,
+      "text": "Haha, what?"
+    },
+    {
+      "start": 3.8,
+      "end": 5.8,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 20.2,
+      "end": 24.7,
+      "text": "What?"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Sorry, sorry."
+    },
+    {
+      "start": 26.7,
+      "end": 30.7,
+      "text": "Ich tut mir leid, dass ich die Kurve nicht richtig gesehen habe."
+    },
+    {
+      "start": 30.7,
+      "end": 32.7,
+      "text": "Haha, what the fuck?"
+    },
+    {
+      "start": 32.7,
+      "end": 37.7,
+      "text": "Wir fahren einfach mit dem Regenbogen-Auto den kompletten Penthouse."
+    },
+    {
+      "start": 37.7,
+      "end": 39.7,
+      "text": "Du warst da runter."
+    },
+    {
+      "start": 40.7,
+      "end": 43.7,
+      "text": "Okay, ich bin schon berühmt, mich irgendwo reinzukraten."
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "Das ist wirklich sehr schwer."
+    },
+    {
+      "start": 45.7,
+      "end": 50.6,
+      "text": "Ich gebe Gas, Halloween."
+    },
+    {
+      "start": 50.6,
+      "end": 51.6,
+      "text": "Entschuldigen Sie bitte."
+    },
+    {
+      "start": 51.6,
+      "end": 53.6,
+      "text": "Okay, ich gebe mehr Gas."
+    },
+    {
+      "start": 53.6,
+      "end": 55.6,
+      "text": "Ich gebe mehr Gas."
+    },
+    {
+      "start": 55.6,
+      "end": 57.6,
+      "text": "Das ist richtig schwer."
+    }
+  ]
+}

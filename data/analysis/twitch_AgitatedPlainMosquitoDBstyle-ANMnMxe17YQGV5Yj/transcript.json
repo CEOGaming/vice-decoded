@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I didn't even do nothing"
+    },
+    {
+      "start": 2.9,
+      "end": 11.1,
+      "text": "Yeah, I didn't even do nothing. I need to do nothing"
+    },
+    {
+      "start": 12.1,
+      "end": 16.2,
+      "text": "What I'm just gonna gas like everyone else"
+    }
+  ]
+}
