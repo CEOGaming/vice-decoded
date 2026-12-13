@@ -1,0 +1,25 @@
+{
+  "language": "nn",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 1.9,
+      "text": "Fayght!"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "Oh my god.."
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "I ain't really doing good.."
+    },
+    {
+      "start": 18.0,
+      "end": 24.3,
+      "text": "I think I could do this..."
+    }
+  ]
+}

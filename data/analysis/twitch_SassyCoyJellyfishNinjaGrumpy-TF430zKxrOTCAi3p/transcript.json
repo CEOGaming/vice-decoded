@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "text": "He's dead. He's fucking dead on my screen. On this turn, he's dead."
+    },
+    {
+      "start": 6.9,
+      "end": 9.7,
+      "text": "Like, really?"
+    },
+    {
+      "start": 9.7,
+      "end": 17.3,
+      "text": "He was dead, and that guy did die on my screen."
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "What's up today? Liar about anything, guys?"
+    },
+    {
+      "start": 19.3,
+      "end": 20.3,
+      "text": "Did I?"
+    },
+    {
+      "start": 20.3,
+      "end": 21.3,
+      "text": "That's the best question."
+    }
+  ]
+}

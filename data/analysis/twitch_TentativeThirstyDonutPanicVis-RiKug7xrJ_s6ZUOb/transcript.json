@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Don't, are you?"
+    },
+    {
+      "start": 13.7,
+      "end": 18.2,
+      "text": "It said I could reset now, I can't reset."
+    },
+    {
+      "start": 18.2,
+      "end": 19.0,
+      "text": "Really?"
+    }
+  ]
+}

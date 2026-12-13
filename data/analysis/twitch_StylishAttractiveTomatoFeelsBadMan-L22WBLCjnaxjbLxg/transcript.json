@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Autos vor dem Haus, Flugzeuge hinterm Haus. Ja, woher soll ich da wissen, was vor und hinten ist?"
+    },
+    {
+      "start": 5.5,
+      "end": 10.6,
+      "text": "Ich bin nicht so reich, ich spreche keine reiche Sprache. Ich weiß nicht, wo was rumsteht."
+    },
+    {
+      "start": 12.4,
+      "end": 18.6,
+      "text": "I'm sorry, okay."
+    },
+    {
+      "start": 24.5,
+      "end": 29.4,
+      "text": "Mann, Flugzeuge stehen hinterm Haus, da wo man dann auch losfliegen kann, du dumme Nuss."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hey man, who am I making this out to?"
+    },
+    {
+      "start": 5.8,
+      "end": 9.6,
+      "text": "It's not actually for me. It's for my nephew. Theo, uh"
+    },
+    {
+      "start": 10.8,
+      "end": 13.2,
+      "text": "Theodopoulos. That's his name?"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Theodopoulos?"
+    },
+    {
+      "start": 16.8,
+      "end": 22.2,
+      "text": "Okay. All right, I'm gonna make it out to him. But how do you spell that? It's, uh,"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "TH"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "Theo"
+    },
+    {
+      "start": 36.8,
+      "end": 40.5,
+      "text": "Oh, shit. Oh god damn get this guy the fuck off me"
+    }
+  ]
+}

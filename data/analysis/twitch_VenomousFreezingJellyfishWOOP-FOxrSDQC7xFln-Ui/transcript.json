@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Also das ist ja jetzt auch kein..."
+    },
+    {
+      "start": 5.5,
+      "end": 8.5,
+      "text": "Keine Sting, so..."
+    },
+    {
+      "start": 8.5,
+      "end": 12.5,
+      "text": "Das ist ein großes Ding, dass ihm die Hose gerissen hat, meine ich."
+    },
+    {
+      "start": 12.5,
+      "end": 23.1,
+      "text": "Das ist ein großes Ding."
+    }
+  ]
+}

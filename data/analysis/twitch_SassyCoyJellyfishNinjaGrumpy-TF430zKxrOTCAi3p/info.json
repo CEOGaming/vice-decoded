@@ -1,0 +1,23 @@
+{
+  "id": "twitch_SassyCoyJellyfishNinjaGrumpy-TF430zKxrOTCAi3p",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/vei/clip/SassyCoyJellyfishNinjaGrumpy-TF430zKxrOTCAi3p",
+  "title": "He's dead",
+  "creator": "vei",
+  "creator_login": "vei",
+  "creator_url": "https://twitch.tv/vei",
+  "views": 501,
+  "duration": 22.5,
+  "language": "en",
+  "created_at": "2026-12-12T18:28:02Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/68bc59ce-890c-49c1-91cb-c3444052869c/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 13.42,
+  "facecam": [
+    0.55,
+    0.5,
+    0.45,
+    0.5
+  ]
+}
