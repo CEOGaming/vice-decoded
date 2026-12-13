@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.2,
+      "text": "Ja, la."
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "Guck mal wie ich fahre Chat."
+    },
+    {
+      "start": 15.2,
+      "end": 18.2,
+      "text": "Unlucky. Unlucky. Unlucky. Unlucky. Unlucky."
+    },
+    {
+      "start": 19.2,
+      "end": 20.2,
+      "text": "Davor war krass."
+    },
+    {
+      "start": 21.2,
+      "end": 22.2,
+      "text": "Davor war krass."
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "Kein Kommentar."
+    },
+    {
+      "start": 24.2,
+      "end": 25.2,
+      "text": "Fahr normal weiter."
+    }
+  ]
+}
