@@ -1,0 +1,52 @@
+{
+  "id": "clip_zeuss_karma",
+  "source": "https://www.twitch.tv/zeuss/clip/RoughLongBobaGrammarKing-4V-XazQ0FATi77V3",
+  "layout": "fill",
+  "hook": "SOFORTIGES KARMA",
+  "hook_full": true,
+  "title": "zeuss bekommt in GTA 6 sofort sein Karma #shorts",
+  "description": "Hat Lucia das gerade geschossen? Original-Clip: zeuss – https://www.twitch.tv/zeuss/clip/RoughLongBobaGrammarKing-4V-XazQ0FATi77V3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zeuss #karma #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zeuss",
+    "karma",
+    "wasted"
+  ],
+  "tiktok": "Sofortiges Karma ⚡ #gta6 #gtavi #fyp",
+  "instagram": "Sofortiges Karma ⚡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Wie kommt man früher an GTA 6?",
+          "ZEUSS"
+        ],
+        [
+          17,
+          19.5,
+          "Hat Lucia das geschossen, Bro?",
+          "ZEUSS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zeuss",
+  "credit": "Clip: zeuss (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

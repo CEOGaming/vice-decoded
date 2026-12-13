@@ -1,0 +1,46 @@
+{
+  "id": "clip_jejelopes_seht_ihr",
+  "source": "https://www.twitch.tv/jejelopes/clip/ManlyAstutePicklesSuperVinlin-lop57M538ykru0Fo",
+  "layout": "fill",
+  "hook": "SEHT IHR WAS ICH SEHE?",
+  "hook_full": true,
+  "title": "jejelopes sieht in GTA 6 etwas Seltsames #shorts",
+  "description": "Seht ihr, was ich sehe? Original-Clip: jejelopes – https://www.twitch.tv/jejelopes/clip/ManlyAstutePicklesSuperVinlin-lop57M538ykru0Fo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jejelopes #wtf #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jejelopes",
+    "wtf",
+    "npc"
+  ],
+  "tiktok": "Seht ihr was ich sehe? 👀 #gta6 #gtavi #fyp",
+  "instagram": "Seht ihr was ich sehe? 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          12,
+          "Seht ihr, was ich sehe?",
+          "JEJELOPES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jejelopes",
+  "credit": "Clip: jejelopes (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

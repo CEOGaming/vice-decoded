@@ -1,0 +1,70 @@
+{
+  "id": "clip_lululuvely_repariert",
+  "source": "https://www.twitch.tv/lululuvely/clip/PatientAdventurousElephantYouDontSay-eYSucs-VqvfX-r57",
+  "layout": "fill",
+  "hook": "GERADE ERST REPARIERT",
+  "hook_full": true,
+  "title": "lululuvely hat in GTA 6 das Auto gerade erst repariert #shorts",
+  "description": "Gerade repariert. Und jetzt? Original-Clip: lululuvely – https://www.twitch.tv/lululuvely/clip/PatientAdventurousElephantYouDontSay-eYSucs-VqvfX-r57\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lululuvely #auto #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lululuvely",
+    "auto",
+    "flucht"
+  ],
+  "tiktok": "Gerade erst repariert 🔧 #gta6 #gtavi #fyp",
+  "instagram": "Gerade erst repariert 🔧\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 43.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Komm schon, bitte! Bring mich hier raus!",
+          "NPC"
+        ],
+        [
+          6,
+          8,
+          "Danke, du bist mein Held.",
+          "NPC"
+        ],
+        [
+          10,
+          13,
+          "Parkhaus in der Nähe, fahr da hin!",
+          "NPC"
+        ],
+        [
+          23,
+          28,
+          "Sorry, dass ich dich da reingezogen hab.",
+          "NPC"
+        ],
+        [
+          38,
+          43.5,
+          "Ich hab das gerade erst repariert!",
+          "LULULUVELY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lululuvely",
+  "credit": "Clip: lululuvely (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

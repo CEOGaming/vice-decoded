@@ -1,0 +1,64 @@
+{
+  "id": "clip_dreamwarrior_leuchtturm",
+  "source": "https://www.twitch.tv/dreamwarrior/clip/FaintBovineClipsmomTheTarFu-5pcgvjB9FbBdCJ1r",
+  "layout": "fill",
+  "hook": "WASSER ZU FLACH",
+  "hook_full": true,
+  "title": "dreamwarrior springt in GTA 6 vom Leuchtturm ins flache Wasser #shorts",
+  "description": "Wir haben nichts gelernt. Original-Clip: dreamwarrior – https://www.twitch.tv/dreamwarrior/clip/FaintBovineClipsmomTheTarFu-5pcgvjB9FbBdCJ1r\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dreamwarrior #leuchtturm #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dreamwarrior",
+    "leuchtturm",
+    "sprung"
+  ],
+  "tiktok": "Wasser zu flach 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Wasser zu flach 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 36.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Ist hier oben nichts? Warum ist das rot?",
+          "DREAMWARRIOR"
+        ],
+        [
+          7,
+          10,
+          "Bin ich umsonst hier oben? Weißt du was, egal!",
+          "DREAMWARRIOR"
+        ],
+        [
+          12,
+          33,
+          "Wir haben nichts gelernt vom letzten Mal.",
+          "DREAMWARRIOR"
+        ],
+        [
+          34,
+          36,
+          "Geschafft.",
+          "DREAMWARRIOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dreamwarrior",
+  "credit": "Clip: dreamwarrior (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

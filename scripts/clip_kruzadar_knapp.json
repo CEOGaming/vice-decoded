@@ -1,0 +1,70 @@
+{
+  "id": "clip_kruzadar_knapp",
+  "source": "https://www.twitch.tv/kruzadar/clip/FurryInventiveUdonPRChase-7bWS5wzXZPNBRVqV",
+  "layout": "fill",
+  "hook": "WIE HAB ICH DEN VERFEHLT?",
+  "hook_full": true,
+  "title": "kruzadar verfehlt in GTA 6 ein Auto um Haaresbreite #shorts",
+  "description": "Wie hab ich das Auto nicht getroffen? Original-Clip: kruzadar – https://www.twitch.tv/kruzadar/clip/FurryInventiveUdonPRChase-7bWS5wzXZPNBRVqV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kruzadar #knapp #verfolgung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kruzadar",
+    "knapp",
+    "verfolgung"
+  ],
+  "tiktok": "Um Haaresbreite 😮 #gta6 #gtavi #fyp",
+  "instagram": "Um Haaresbreite 😮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 49.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          12,
+          "Oh mein Gott, wie hab ich das Auto nicht getroffen?",
+          "KRUZADAR"
+        ],
+        [
+          23,
+          26,
+          "Das Auto wird ein bisschen kaputt sein.",
+          "KRUZADAR"
+        ],
+        [
+          32,
+          36,
+          "Du wolltest doch, dass ich fahre!",
+          "KRUZADAR"
+        ],
+        [
+          39,
+          41,
+          "Nein, du musst erst die Cops abhängen.",
+          "KRUZADAR"
+        ],
+        [
+          41,
+          43,
+          "Oh, komm schon!",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kruzadar",
+  "credit": "Clip: kruzadar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

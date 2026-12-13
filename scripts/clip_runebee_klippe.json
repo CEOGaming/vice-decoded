@@ -1,0 +1,82 @@
+{
+  "id": "clip_runebee_klippe",
+  "source": "https://www.twitch.tv/runebee/clip/CreativeDelightfulRingJKanStyle-JdXF1-2gfDHa-EP3",
+  "layout": "fill",
+  "hook": "GERADEAUS DIE KLIPPE RUNTER",
+  "hook_full": true,
+  "title": "runebee fährt in GTA 6 geradeaus die Klippe runter #shorts",
+  "description": "Was soll schon schiefgehen? Original-Clip: runebee – https://www.twitch.tv/runebee/clip/CreativeDelightfulRingJKanStyle-JdXF1-2gfDHa-EP3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #runebee #klippe #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "runebee",
+    "klippe",
+    "auto"
+  ],
+  "tiktok": "Die Klippe runter 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Die Klippe runter 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 59.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ich fahr einfach geradeaus.",
+          "RUNEBEE"
+        ],
+        [
+          4,
+          6,
+          "Was soll schon schiefgehen?",
+          "RUNEBEE"
+        ],
+        [
+          16,
+          19,
+          "Siehst du? Das war's schon.",
+          "RUNEBEE"
+        ],
+        [
+          21,
+          24,
+          "Weißt du, wie viel Zeit ich spare?",
+          "RUNEBEE"
+        ],
+        [
+          34,
+          40,
+          "Hey, ein bisschen Hilfe hier?",
+          "RUNEBEE"
+        ],
+        [
+          41,
+          47,
+          "Da ist ein Auto voller Leute",
+          "RUNEBEE"
+        ],
+        [
+          47,
+          50,
+          "und keinen interessiert's.",
+          "RUNEBEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "runebee",
+  "credit": "Clip: runebee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

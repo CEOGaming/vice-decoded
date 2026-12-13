@@ -1,0 +1,52 @@
+{
+  "id": "clip_lilytiger_verbrechen",
+  "source": "https://www.twitch.tv/lilytiger98/clip/TiredJoyousYakinikuDBstyle-k4KbrsSKwBgKWNal",
+  "layout": "fill",
+  "hook": "VERBRECHEN GEMELDET",
+  "hook_full": true,
+  "title": "lilytiger98 flieht in GTA 6 durch den Stau #shorts",
+  "description": "Verbrechen gemeldet. Also los, los, los. Original-Clip: lilytiger98 – https://www.twitch.tv/lilytiger98/clip/TiredJoyousYakinikuDBstyle-k4KbrsSKwBgKWNal\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lilytiger #flucht #stau",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lilytiger",
+    "flucht",
+    "stau"
+  ],
+  "tiktok": "Verbrechen gemeldet 🚨 #gta6 #gtavi #fyp",
+  "instagram": "Verbrechen gemeldet 🚨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          11,
+          "Los, los, los, los, los!",
+          "LILYTIGER"
+        ],
+        [
+          12,
+          15,
+          "Andere Richtung. Na also.",
+          "LILYTIGER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lilytiger98",
+  "credit": "Clip: lilytiger98 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

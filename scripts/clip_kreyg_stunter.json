@@ -1,0 +1,46 @@
+{
+  "id": "clip_kreyg_stunter",
+  "source": "https://www.twitch.tv/kreyg/clip/TsundereFriendlyWatermelonEleGiggle-4cGn9IGcE9SC05LS",
+  "layout": "fill",
+  "hook": "BESTER STUNTFAHRER",
+  "hook_full": true,
+  "title": "kreyg springt in GTA 6 mit dem Auto über die Bahn #shorts",
+  "description": "Wir springen da drüber. Original-Clip: kreyg – https://www.twitch.tv/kreyg/clip/TsundereFriendlyWatermelonEleGiggle-4cGn9IGcE9SC05LS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kreyg #stunt #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kreyg",
+    "stunt",
+    "sprung"
+  ],
+  "tiktok": "Bester Stuntfahrer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Bester Stuntfahrer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          13,
+          "Wir springen da drüber!",
+          "KREYG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kreyg",
+  "credit": "Clip: kreyg (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

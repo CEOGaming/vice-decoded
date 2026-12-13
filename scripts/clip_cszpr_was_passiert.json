@@ -1,0 +1,46 @@
+{
+  "id": "clip_cszpr_was_passiert",
+  "source": "https://www.twitch.tv/cszpr/clip/ConcernedZanyPizzaNerfRedBlaster-m_LkbDol8tFkc4fm",
+  "layout": "fill",
+  "hook": "WAS IST GERADE PASSIERT?",
+  "hook_full": true,
+  "title": "cszpr wird in GTA 6 vom Hubschrauber erwischt #shorts",
+  "description": "Was ist da gerade passiert? Original-Clip: cszpr – https://www.twitch.tv/cszpr/clip/ConcernedZanyPizzaNerfRedBlaster-m_LkbDol8tFkc4fm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cszpr #hubschrauber #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cszpr",
+    "hubschrauber",
+    "wasted"
+  ],
+  "tiktok": "Was ist passiert? 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Was ist passiert? 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          12.5,
+          "Was ist da gerade passiert?",
+          "CSZPR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cszpr",
+  "credit": "Clip: cszpr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

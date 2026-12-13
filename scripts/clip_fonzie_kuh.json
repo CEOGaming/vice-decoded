@@ -1,0 +1,76 @@
+{
+  "id": "clip_fonzie_kuh",
+  "source": "https://www.twitch.tv/fonzie_varata/clip/TacitGracefulVampirePraiseIt-XySe6JqNhEjRzhxo",
+  "layout": "fill",
+  "hook": "KUH WIRD SAUER",
+  "hook_full": true,
+  "title": "fonzie_varata singt in GTA 6 für eine Kuh #shorts",
+  "description": "Muh, Kuh, muh. Dann wird es gefährlich. Original-Clip: fonzie_varata – https://www.twitch.tv/fonzie_varata/clip/TacitGracefulVampirePraiseIt-XySe6JqNhEjRzhxo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fonzie #kuh #tier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fonzie",
+    "kuh",
+    "tier"
+  ],
+  "tiktok": "Kuh wird sauer 🐄 #gta6 #gtavi #fyp",
+  "instagram": "Kuh wird sauer 🐄\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Muh, Kuh, muh!",
+          "FONZIE"
+        ],
+        [
+          7,
+          17,
+          "Ich bin gerade durch Kuhfladen gelaufen.",
+          "FONZIE"
+        ],
+        [
+          19,
+          24,
+          "Ein schönes Detail, das dem Spiel gefehlt hat.",
+          "FONZIE"
+        ],
+        [
+          30,
+          36,
+          "Oh mein Gott! Ich mach dich zum Hamburger!",
+          "FONZIE"
+        ],
+        [
+          42,
+          44,
+          "Whoa!",
+          "FONZIE"
+        ],
+        [
+          46,
+          60,
+          "Hätte schlimmer laufen können.",
+          "FONZIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fonzie_varata",
+  "credit": "Clip: fonzie_varata (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

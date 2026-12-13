@@ -1,0 +1,58 @@
+{
+  "id": "clip_dreamwarrior_flugzeug",
+  "source": "https://www.twitch.tv/dreamwarrior/clip/SplendidSteamyWrenchKlappa-3jnasu_lKiBS-prG",
+  "layout": "fill",
+  "hook": "EPISCHER FLUGZEUG-FAIL",
+  "hook_full": true,
+  "title": "dreamwarrior landet in GTA 6 das Wasserflugzeug nicht #shorts",
+  "description": "Und los geht's wieder. Original-Clip: dreamwarrior – https://www.twitch.tv/dreamwarrior/clip/SplendidSteamyWrenchKlappa-3jnasu_lKiBS-prG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dreamwarrior #flugzeug #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dreamwarrior",
+    "flugzeug",
+    "fail"
+  ],
+  "tiktok": "Flugzeug-Fail ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Flugzeug-Fail ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Schneller! Nein, nein, nein!",
+          "DREAMWARRIOR"
+        ],
+        [
+          8,
+          10,
+          "Ja.",
+          "DREAMWARRIOR"
+        ],
+        [
+          11,
+          13,
+          "Ach Mist.",
+          "DREAMWARRIOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dreamwarrior",
+  "credit": "Clip: dreamwarrior (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

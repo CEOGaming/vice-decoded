@@ -1,0 +1,76 @@
+{
+  "id": "clip_edennymph_tasse",
+  "source": "https://www.twitch.tv/edennymph/clip/MotionlessSmoothBatHumbleLife-44fmJj06TXkZaJ_b",
+  "layout": "fill",
+  "hook": "DIE MAGISCHE TASSE",
+  "hook_full": true,
+  "title": "edennymph entdeckt in GTA 6 eine schwebende Kaffeetasse #shorts",
+  "description": "Warum schwebt eine Kaffeetasse über Jasons Kopf? Original-Clip: edennymph – https://www.twitch.tv/edennymph/clip/MotionlessSmoothBatHumbleLife-44fmJj06TXkZaJ_b\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #edennymph #glitch #tasse",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "edennymph",
+    "glitch",
+    "tasse"
+  ],
+  "tiktok": "Die magische Tasse ☕ #gta6 #gtavi #fyp",
+  "instagram": "Die magische Tasse ☕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 14.0,
+      "end": 58.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          14,
+          21,
+          "Warum schwebt eine Kaffeetasse über seinem Kopf?",
+          "EDENNYMPH"
+        ],
+        [
+          21,
+          27,
+          "Was war das denn mit der Tasse?",
+          "EDENNYMPH"
+        ],
+        [
+          27,
+          31,
+          "Die hat einfach geschwebt.",
+          "EDENNYMPH"
+        ],
+        [
+          31,
+          36,
+          "Da ist schon wieder eine! Die klebt an seinem Handgelenk.",
+          "EDENNYMPH"
+        ],
+        [
+          36,
+          45,
+          "Was ist hier los? Was ist mit dieser Tasse?",
+          "EDENNYMPH"
+        ],
+        [
+          47,
+          58,
+          "Das ist so dumm.",
+          "EDENNYMPH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "edennymph",
+  "credit": "Clip: edennymph (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_gamescage_monster",
+  "source": "https://www.twitch.tv/gamescage/clip/AmazonianSarcasticOrcaAliens-xTHs4EmBoTHUXqkC",
+  "layout": "fill",
+  "hook": "DIESER MANN IST EIN MONSTER",
+  "hook_full": true,
+  "title": "gamescage zeigt in GTA 6 seine Monster-Seite #shorts",
+  "description": "Eigentlich bin ich gar nicht so schlimm. Original-Clip: gamescage – https://www.twitch.tv/gamescage/clip/AmazonianSarcasticOrcaAliens-xTHs4EmBoTHUXqkC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gamescage #chaos #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gamescage",
+    "chaos",
+    "npc"
+  ],
+  "tiktok": "Ein Monster 😈 #gta6 #gtavi #fyp",
+  "instagram": "Ein Monster 😈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Eigentlich bin ich gar nicht so schlimm.",
+          "GAMESCAGE"
+        ],
+        [
+          15,
+          17,
+          "Oh Gott.",
+          "GAMESCAGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gamescage",
+  "credit": "Clip: gamescage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

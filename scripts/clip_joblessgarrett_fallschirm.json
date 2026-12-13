@@ -1,0 +1,52 @@
+{
+  "id": "clip_joblessgarrett_fallschirm",
+  "source": "https://www.twitch.tv/joblessgarrett/clip/CrispyHedonisticNarwhalImGlitch-5sWBBmNpmL2Wi-2Q",
+  "layout": "fill",
+  "hook": "GEBÄUDE ZU NIEDRIG",
+  "hook_full": true,
+  "title": "joblessgarrett springt in GTA 6 von einem zu niedrigen Gebäude #shorts",
+  "description": "Das Gebäude war doch viel höher. Original-Clip: joblessgarrett – https://www.twitch.tv/joblessgarrett/clip/CrispyHedonisticNarwhalImGlitch-5sWBBmNpmL2Wi-2Q\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #joblessgarrett #fallschirm #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "joblessgarrett",
+    "fallschirm",
+    "sprung"
+  ],
+  "tiktok": "Gebäude zu niedrig 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Gebäude zu niedrig 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          13,
+          "Einfach hier an der Seite runterspringen.",
+          "JOBLESSGARRETT"
+        ],
+        [
+          22,
+          29,
+          "Leute, ich dachte, das Gebäude ist viel höher für den Fallschirm!",
+          "JOBLESSGARRETT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "joblessgarrett",
+  "credit": "Clip: joblessgarrett (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
