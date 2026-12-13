@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "My most cherished Udo, you kiss me."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Spread your wings!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Rise!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Be free!"
+    },
+    {
+      "start": 12.0,
+      "end": 15.5,
+      "text": "Rise!"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Don't they fly?"
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "I thought so."
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Didn't you say they flew?"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "You know, I actually don't know."
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "What about the money?"
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "text": "What article?"
+    }
+  ]
+}

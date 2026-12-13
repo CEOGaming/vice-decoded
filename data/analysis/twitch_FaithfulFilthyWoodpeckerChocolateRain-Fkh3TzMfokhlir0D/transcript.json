@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "That's daddy"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Yeah, it's like you and Jason"
+    },
+    {
+      "start": 17.0,
+      "end": 22.6,
+      "text": "I didn't know I didn't know you could phone flip it. I thought at a limit"
+    },
+    {
+      "start": 24.3,
+      "end": 29.7,
+      "text": "Hey shit, what oh my god, she's dead"
+    },
+    {
+      "start": 35.5,
+      "end": 40.9,
+      "text": "No, yo, oh my god, there's no restart checkpoint"
+    },
+    {
+      "start": 43.5,
+      "end": 59.2,
+      "text": "There is no there's no restart wait, hold on I can go get another another body"
+    }
+  ]
+}

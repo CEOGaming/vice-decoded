@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.6,
+      "text": "Ah, je me suis trop fait, c'était l'autre côté."
+    },
+    {
+      "start": 6.6,
+      "end": 19.4,
+      "text": "Eh chute, chute, chute, chute, chute, c'est bon, c'est ça ? Allez, allez, allez."
+    },
+    {
+      "start": 19.4,
+      "end": 27.6,
+      "text": "Ah oui, il y a encore le trou pour faux."
+    },
+    {
+      "start": 27.6,
+      "end": 28.7,
+      "text": "Allez, allez, allez."
+    },
+    {
+      "start": 28.7,
+      "end": 37.7,
+      "text": "Nicole, s'il te plait."
+    },
+    {
+      "start": 37.7,
+      "end": 50.1,
+      "text": "Nicole !"
+    },
+    {
+      "start": 50.1,
+      "end": 59.9,
+      "text": "J'ai tombé."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "What is she doing?"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Just smiling ways boys smile away"
+    },
+    {
+      "start": 10.0,
+      "end": 14.9,
+      "text": "You didn't really have to"
+    }
+  ]
+}

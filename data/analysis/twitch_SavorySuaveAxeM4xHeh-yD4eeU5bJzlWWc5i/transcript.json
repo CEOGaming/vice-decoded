@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Voilà, je viens de la réparer !"
+    },
+    {
+      "start": 23.0,
+      "end": 35.7,
+      "text": "Qu'est-ce qui s'est passé ?"
+    }
+  ]
+}

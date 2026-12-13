@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Yeah, but, no, no, no, I'm talking about..."
+    },
+    {
+      "start": 2.2,
+      "end": 5.6,
+      "text": "I know what you're saying, and then when you're done, we can go somewhere else, if you'd like."
+    },
+    {
+      "start": 5.6,
+      "end": 6.8,
+      "text": "Ooh, what you talking about?"
+    },
+    {
+      "start": 7.8,
+      "end": 9.5,
+      "text": "Anything you want to do, honestly."
+    },
+    {
+      "start": 9.5,
+      "end": 10.1,
+      "text": "For real?"
+    },
+    {
+      "start": 10.9,
+      "end": 11.4,
+      "text": "Yeah."
+    },
+    {
+      "start": 11.4,
+      "end": 11.9,
+      "text": "Anything?"
+    },
+    {
+      "start": 12.7,
+      "end": 13.2,
+      "text": "No."
+    },
+    {
+      "start": 13.2,
+      "end": 13.7,
+      "text": "Oh."
+    },
+    {
+      "start": 14.2,
+      "end": 15.1,
+      "text": "Um..."
+    }
+  ]
+}

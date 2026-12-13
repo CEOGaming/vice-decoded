@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Raw meat"
+    },
+    {
+      "start": 2.3,
+      "end": 15.2,
+      "text": "Are there still some meat here? Oh my god. That was such a bad throw. There you go. Oh"
+    },
+    {
+      "start": 15.9,
+      "end": 19.1,
+      "text": "My god, that was such a bad throw. Oh"
+    }
+  ]
+}

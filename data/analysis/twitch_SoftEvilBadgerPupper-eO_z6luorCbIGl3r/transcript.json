@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.3,
+      "end": 11.3,
+      "text": "Well, that's that shit I be talking about me, but that nigga just be over there getting his ass beat."
+    },
+    {
+      "start": 11.3,
+      "end": 16.6,
+      "text": "Oh, this cop finna hit me with the car."
+    },
+    {
+      "start": 16.6,
+      "end": 20.5,
+      "text": "Nigga!"
+    },
+    {
+      "start": 20.5,
+      "end": 25.1,
+      "text": "Nigga, what the fuck?"
+    }
+  ]
+}

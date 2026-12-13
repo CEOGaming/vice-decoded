@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Oh my god."
+    },
+    {
+      "start": 3.4,
+      "end": 10.2,
+      "text": "Get up, take the boat, take the boat!"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "How do I get on the boat?"
+    },
+    {
+      "start": 12.2,
+      "end": 18.2,
+      "text": "Get on the damn thing."
+    },
+    {
+      "start": 18.2,
+      "end": 23.4,
+      "text": "Oh."
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "Okay, no, I want to try it again."
+    }
+  ]
+}

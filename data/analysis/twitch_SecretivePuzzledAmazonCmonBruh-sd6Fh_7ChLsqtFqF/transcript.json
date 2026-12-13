@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "Rumpo, Rumpo, Rumpo."
+    },
+    {
+      "start": 3.5,
+      "end": 6.9,
+      "text": "Scooter Bros. Premium."
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Scooter Bros. Premium."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "You got some money."
+    },
+    {
+      "start": 12.9,
+      "end": 16.9,
+      "text": "Oh, oh, Scooter! Scooter! Scooter!"
+    }
+  ]
+}

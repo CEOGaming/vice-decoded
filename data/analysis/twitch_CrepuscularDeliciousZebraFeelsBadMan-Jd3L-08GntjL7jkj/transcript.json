@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Um, hell is this?"
+    },
+    {
+      "start": 6.2,
+      "end": 12.5,
+      "text": "The machine no no no no"
+    },
+    {
+      "start": 20.0,
+      "end": 24.2,
+      "text": "Not sure numbers there my god why"
+    }
+  ]
+}

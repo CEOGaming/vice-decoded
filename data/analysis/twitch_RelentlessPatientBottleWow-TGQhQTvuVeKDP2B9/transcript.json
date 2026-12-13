@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "What is this a garage?"
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "They have no fucking clue"
+    },
+    {
+      "start": 7.2,
+      "end": 13.4,
+      "text": "Okay, oh my god girl just run"
+    },
+    {
+      "start": 14.3,
+      "end": 17.8,
+      "text": "We need to keep on going. Oh"
+    },
+    {
+      "start": 18.6,
+      "end": 29.6,
+      "text": "Fuck oh my god. Just ridiculous. It shouldn't be that difficult"
+    }
+  ]
+}

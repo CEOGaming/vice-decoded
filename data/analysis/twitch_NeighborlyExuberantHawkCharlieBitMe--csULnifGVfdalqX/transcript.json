@@ -1,0 +1,95 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.8,
+      "text": "Te he чисto."
+    },
+    {
+      "start": 4.8,
+      "end": 5.5,
+      "text": "No, no.."
+    },
+    {
+      "start": 5.5,
+      "end": 6.3,
+      "text": "No, no, no."
+    },
+    {
+      "start": 6.3,
+      "end": 7.8,
+      "text": "¿Y eso?"
+    },
+    {
+      "start": 7.8,
+      "end": 9.0,
+      "text": "¿Fará?"
+    },
+    {
+      "start": 9.0,
+      "end": 9.8,
+      "text": "Lo estoy intentando."
+    },
+    {
+      "start": 9.8,
+      "end": 10.5,
+      "text": "No."
+    },
+    {
+      "start": 10.5,
+      "end": 11.8,
+      "text": "No, no!"
+    },
+    {
+      "start": 11.8,
+      "end": 14.8,
+      "text": "Me has vanado."
+    },
+    {
+      "start": 14.8,
+      "end": 22.4,
+      "text": "No, no, no."
+    },
+    {
+      "start": 22.4,
+      "end": 23.7,
+      "text": "No, no, no."
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "No, no, no."
+    },
+    {
+      "start": 25.7,
+      "end": 26.4,
+      "text": "No."
+    },
+    {
+      "start": 26.4,
+      "end": 28.5,
+      "text": "¡Estoy un through-through loco!"
+    },
+    {
+      "start": 28.5,
+      "end": 29.1,
+      "text": "¡No!"
+    },
+    {
+      "start": 29.1,
+      "end": 33.2,
+      "text": "¡No!"
+    },
+    {
+      "start": 33.2,
+      "end": 34.2,
+      "text": "¡No!"
+    },
+    {
+      "start": 34.2,
+      "end": 34.9,
+      "text": "¡No!"
+    }
+  ]
+}

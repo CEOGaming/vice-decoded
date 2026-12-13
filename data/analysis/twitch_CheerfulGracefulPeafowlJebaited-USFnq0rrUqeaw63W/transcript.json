@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "If you don't want to rob a bank, you can wait in the car."
+    },
+    {
+      "start": 2.3,
+      "end": 3.3,
+      "text": "Yeah."
+    },
+    {
+      "start": 3.3,
+      "end": 4.4,
+      "text": "How about you wait in the car?"
+    },
+    {
+      "start": 4.4,
+      "end": 5.9,
+      "text": "Not likely, bro."
+    },
+    {
+      "start": 5.9,
+      "end": 6.4,
+      "text": "Ow!"
+    },
+    {
+      "start": 6.4,
+      "end": 6.9,
+      "text": "Ow!"
+    },
+    {
+      "start": 6.9,
+      "end": 9.4,
+      "text": "You hit me with the door."
+    },
+    {
+      "start": 9.4,
+      "end": 11.1,
+      "text": "I was going to open it for you."
+    },
+    {
+      "start": 11.1,
+      "end": 11.6,
+      "text": "Damn."
+    },
+    {
+      "start": 11.6,
+      "end": 12.1,
+      "text": "Bro."
+    },
+    {
+      "start": 12.1,
+      "end": 12.6,
+      "text": "Bro."
+    },
+    {
+      "start": 12.6,
+      "end": 13.1,
+      "text": "Bro."
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "Bro."
+    },
+    {
+      "start": 14.1,
+      "end": 16.9,
+      "text": "Thank you."
+    }
+  ]
+}

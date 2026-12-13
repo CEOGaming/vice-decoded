@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Trash Trash Trash chat we back"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Don't check me out chat"
+    },
+    {
+      "start": 4.3,
+      "end": 8.2,
+      "text": "Y'all I'm dogging it. Oh fuck never mind"
+    },
+    {
+      "start": 9.0,
+      "end": 10.5,
+      "text": "motherfucker"
+    },
+    {
+      "start": 10.5,
+      "end": 15.1,
+      "text": "This is okay bar. Yeah, bro. Why?"
+    },
+    {
+      "start": 16.6,
+      "end": 20.6,
+      "text": "It's always me doing the dumbest shit, bro. Let me clip that bro"
+    }
+  ]
+}

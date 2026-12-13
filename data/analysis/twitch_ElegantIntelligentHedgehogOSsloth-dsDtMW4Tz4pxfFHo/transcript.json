@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 4.2,
+      "text": "Yes"
+    },
+    {
+      "start": 9.7,
+      "end": 14.1,
+      "text": "Wait, wait, I I have to clip that now what the fuck was that?"
+    },
+    {
+      "start": 15.4,
+      "end": 19.5,
+      "text": "No, man, what the fuck did you have?"
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "I"
+    }
+  ]
+}
