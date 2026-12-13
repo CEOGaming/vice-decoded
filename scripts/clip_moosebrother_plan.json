@@ -1,0 +1,58 @@
+{
+  "id": "clip_moosebrother_plan",
+  "source": "https://www.twitch.tv/moosebrother/clip/CrackyImpossibleAlligatorVoteYea-m8K6cciSQVZ1Nm1v",
+  "layout": "fill",
+  "hook": "ES WAR EIN GUTER PLAN",
+  "hook_full": true,
+  "title": "moosebrother springt in GTA 6 vom Dach #shorts",
+  "description": "Es gibt keinen Ausweg. Es war ein guter Plan. Original-Clip: moosebrother – https://www.twitch.tv/moosebrother/clip/CrackyImpossibleAlligatorVoteYea-m8K6cciSQVZ1Nm1v\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #moosebrother #dach #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "moosebrother",
+    "dach",
+    "wasted"
+  ],
+  "tiktok": "Es war ein guter Plan 😅 #gta6 #gtavi #fyp",
+  "instagram": "Es war ein guter Plan 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Hey, es gibt keinen Ausweg. Dafür hab ich gesorgt.",
+          "NPC"
+        ],
+        [
+          10,
+          18,
+          "Es war ein guter Plan.",
+          "MOOSEBROTHER"
+        ],
+        [
+          18,
+          24,
+          "Können wir darüber reden, dass es ein guter Plan war?",
+          "MOOSEBROTHER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "moosebrother",
+  "credit": "Clip: moosebrother (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

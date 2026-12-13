@@ -1,0 +1,58 @@
+{
+  "id": "clip_heystan_bug",
+  "source": "https://www.twitch.tv/heystan/clip/CleverCarelessLarkCoolCat-lgg4-9ncf_PLiGZW",
+  "layout": "fill",
+  "hook": "OH SHITBOY!",
+  "hook_full": true,
+  "title": "heystan erwischt in GTA 6 einen Bug mit dem Motorrad #shorts",
+  "description": "Ja! Oh, Shitboy! Original-Clip: heystan – https://www.twitch.tv/heystan/clip/CleverCarelessLarkCoolCat-lgg4-9ncf_PLiGZW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heystan #bug #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heystan",
+    "bug",
+    "motorrad"
+  ],
+  "tiktok": "Oh Shitboy! 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Oh Shitboy! 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          10,
+          "Ja!",
+          "HEYSTAN"
+        ],
+        [
+          10,
+          14,
+          "Ja, oh Shitboy! Oh Shitboy!",
+          "HEYSTAN"
+        ],
+        [
+          14,
+          16,
+          "Warte, wir wechseln auf Lucia.",
+          "HEYSTAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "heystan",
+  "credit": "Clip: heystan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

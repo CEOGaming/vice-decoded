@@ -1,0 +1,58 @@
+{
+  "id": "clip_moyanka_untergehen",
+  "source": "https://www.twitch.tv/moyanka/clip/ClumsyBillowingCardSpicyBoy-AmY43uCQF7Z_ky4T",
+  "layout": "fill",
+  "hook": "JASON, WIR GEHEN UNTER",
+  "hook_full": true,
+  "title": "moyanka geht in GTA 6 mit dem Jetski unter #shorts",
+  "description": "Das Ding geht unter. La la la. Original-Clip: moyanka – https://www.twitch.tv/moyanka/clip/ClumsyBillowingCardSpicyBoy-AmY43uCQF7Z_ky4T\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #moyanka #jetski #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "moyanka",
+    "jetski",
+    "jason"
+  ],
+  "tiktok": "Jason, wir gehen unter 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Jason, wir gehen unter 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Äh, das Ding geht unter.",
+          "MOYANKA"
+        ],
+        [
+          2,
+          5,
+          "Äh, Jason. Jason, wir gehen unter.",
+          "MOYANKA"
+        ],
+        [
+          5,
+          9,
+          "La, la, la, la, la...",
+          "MOYANKA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "moyanka",
+  "credit": "Clip: moyanka (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_nixstah_hellseherin",
+  "source": "https://www.twitch.tv/nixstah/clip/CallousInquisitiveCiderTwitchRPG-O1_82TlthaTD-0m0",
+  "layout": "fill",
+  "hook": "HELLSEHERIN SIEHT ENGEL",
+  "hook_full": true,
+  "title": "nixstah trifft in GTA 6 eine Hellseherin #shorts",
+  "description": "Engel überall. Außer bei Kriminellen. Original-Clip: nixstah – https://www.twitch.tv/nixstah/clip/CallousInquisitiveCiderTwitchRPG-O1_82TlthaTD-0m0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nixstah #hellseherin #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nixstah",
+    "hellseherin",
+    "npc"
+  ],
+  "tiktok": "Hellseherin sieht Engel 👼 #gta6 #gtavi #fyp",
+  "instagram": "Hellseherin sieht Engel 👼\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 52.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Ich bin Scarlet Sun, Medium und Freundin aller Engel.",
+          "NPC"
+        ],
+        [
+          10,
+          13,
+          "Ich hab gute Nachrichten für dich!",
+          "NPC"
+        ],
+        [
+          15,
+          25,
+          "Überall sind Engel. Ich sehe dein Energiefeld leuchten.",
+          "NPC"
+        ],
+        [
+          25,
+          27,
+          "Einer schaut dir über die Schulter.",
+          "NPC"
+        ],
+        [
+          32,
+          35,
+          "Jeder hat einen, außer Kriminelle.",
+          "NPC"
+        ],
+        [
+          37,
+          40,
+          "Und Makler.",
+          "NPC"
+        ],
+        [
+          50,
+          52,
+          "Sie sieht schlechte Energie bei mir, Bro.",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

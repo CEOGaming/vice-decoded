@@ -1,0 +1,58 @@
+{
+  "id": "clip_muvaellaivy_krankenhaus",
+  "source": "https://www.twitch.tv/muvaellaivy/clip/FilthySmokyGooseDatBoi-LjVDbgSO-uDe9Nkz",
+  "layout": "fill",
+  "hook": "WAS IST HIER GESTORBEN?",
+  "hook_full": true,
+  "title": "muvaellaivy erlebt in GTA 6 Chaos am Krankenwagen #shorts",
+  "description": "Was zur Hölle ist hier gestorben? Original-Clip: muvaellaivy – https://www.twitch.tv/muvaellaivy/clip/FilthySmokyGooseDatBoi-LjVDbgSO-uDe9Nkz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #muvaellaivy #krankenwagen #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "muvaellaivy",
+    "krankenwagen",
+    "chaos"
+  ],
+  "tiktok": "Was ist hier gestorben? 🚑 #gta6 #gtavi #fyp",
+  "instagram": "Was ist hier gestorben? 🚑\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh mein Gott, was ist hier gestorben?",
+          "MUVAELLAIVY"
+        ],
+        [
+          5,
+          11,
+          "Gott!",
+          "MUVAELLAIVY"
+        ],
+        [
+          11,
+          14,
+          "Was zur Hölle? Krass.",
+          "MUVAELLAIVY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muvaellaivy",
+  "credit": "Clip: muvaellaivy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

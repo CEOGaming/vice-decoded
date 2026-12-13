@@ -1,0 +1,70 @@
+{
+  "id": "clip_marsmyer_familienvater",
+  "source": "https://www.twitch.tv/marsmyer/clip/BitterGlutenFreeKleeBigBrother-ebBF4NW3RTr1WFRr",
+  "layout": "fill",
+  "hook": "DAS WAR EIN FAMILIENVATER",
+  "hook_full": true,
+  "title": "marsmyer trifft in GTA 6 auf den vorsichtigsten NPC #shorts",
+  "description": "Wer das reingepatcht hat, muss ein Familienvater sein. Original-Clip: marsmyer – https://www.twitch.tv/marsmyer/clip/BitterGlutenFreeKleeBigBrother-ebBF4NW3RTr1WFRr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #marsmyer #npc #stoppschild",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "marsmyer",
+    "npc",
+    "stoppschild"
+  ],
+  "tiktok": "Ein Familienvater 🚦 #gta6 #gtavi #fyp",
+  "instagram": "Ein Familienvater 🚦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Der zieht schon wieder leicht nach links, Digga.",
+          "MARSMYER"
+        ],
+        [
+          13,
+          15,
+          "Digga, guck mal. Das ganze Auto kaputt.",
+          "MARSMYER"
+        ],
+        [
+          18,
+          22,
+          "Wer das reingepatcht hat, muss ein Familienvater sein, ohne Witz.",
+          "MARSMYER"
+        ],
+        [
+          22,
+          26,
+          "Der hält an der Ampel und beachtet Stoppschilder, Digga!",
+          "MARSMYER"
+        ],
+        [
+          26,
+          30,
+          "Jetzt muss ich die Karre wieder umdrehen.",
+          "MARSMYER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "marsmyer",
+  "credit": "Clip: marsmyer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

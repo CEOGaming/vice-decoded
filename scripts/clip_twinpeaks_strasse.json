@@ -1,0 +1,58 @@
+{
+  "id": "clip_twinpeaks_strasse",
+  "source": "https://www.twitch.tv/mrtwinpeaksj/clip/OutstandingTransparentWitchOhMyDog-3u72FUQI9A0n8WEo",
+  "layout": "fill",
+  "hook": "PARKEN MITTEN AUF DER STRASSE",
+  "hook_full": true,
+  "title": "mrtwinpeaksj trifft in GTA 6 einen NPC, der mitten auf der Straße parkt #shorts",
+  "description": "Warum parkst du mitten auf der Straße? Original-Clip: mrtwinpeaksj – https://www.twitch.tv/mrtwinpeaksj/clip/OutstandingTransparentWitchOhMyDog-3u72FUQI9A0n8WEo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mrtwinpeaks #npc #parken",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mrtwinpeaks",
+    "npc",
+    "parken"
+  ],
+  "tiktok": "Mitten auf der Straße 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Mitten auf der Straße 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Komm schon, komm schon. Das ist langsam.",
+          "MRTWINPEAKS"
+        ],
+        [
+          8,
+          20,
+          "Warum hältst du mitten auf der Straße an?",
+          "MRTWINPEAKS"
+        ],
+        [
+          20,
+          22,
+          "Jetzt halt an.",
+          "MRTWINPEAKS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mrtwinpeaksj",
+  "credit": "Clip: mrtwinpeaksj (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

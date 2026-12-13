@@ -1,0 +1,58 @@
+{
+  "id": "clip_nixstah_regierung",
+  "source": "https://www.twitch.tv/nixstah/clip/HyperAmericanOwlPhilosoraptor-VJzksOrs0rUmcFzk",
+  "layout": "fill",
+  "hook": "DIE REGIERUNG WAR'S",
+  "hook_full": true,
+  "title": "nixstah schiebt in GTA 6 alles auf die Regierung #shorts",
+  "description": "Das war ich nicht. Die Regierung hat mich gezwungen. Original-Clip: nixstah – https://www.twitch.tv/nixstah/clip/HyperAmericanOwlPhilosoraptor-VJzksOrs0rUmcFzk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nixstah #pool #regierung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nixstah",
+    "pool",
+    "regierung"
+  ],
+  "tiktok": "Die Regierung war's 🤯 #gta6 #gtavi #fyp",
+  "instagram": "Die Regierung war's 🤯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          16,
+          "Was zur Hölle? Oh mein Gott, oh mein Gott!",
+          "NIXSTAH"
+        ],
+        [
+          17,
+          24,
+          "Bro, ich bin immer noch von der Regierung gehirngewaschen!",
+          "NIXSTAH"
+        ],
+        [
+          25,
+          29,
+          "Das war ich nicht, die Regierung hat mich gezwungen!",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

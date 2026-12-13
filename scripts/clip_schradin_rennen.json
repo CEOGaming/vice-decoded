@@ -1,0 +1,46 @@
+{
+  "id": "clip_schradin_rennen",
+  "source": "https://www.twitch.tv/schradin/clip/VenomousAgitatedJaguarNononoCat-25U0dv1WivaIW25t",
+  "layout": "fill",
+  "hook": "ZÄHLT NOCH ZUM RENNEN",
+  "hook_full": true,
+  "title": "SCHRADIN fährt in GTA 6 ins Wasser #shorts",
+  "description": "Das zählt alles noch zum Rennen. Nicht zum Crash. Original-Clip: SCHRADIN – https://www.twitch.tv/schradin/clip/VenomousAgitatedJaguarNononoCat-25U0dv1WivaIW25t\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schradin #rennen #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schradin",
+    "rennen",
+    "wasser"
+  ],
+  "tiktok": "Zählt noch zum Rennen 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Zählt noch zum Rennen 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          19,
+          23,
+          "Das zählt alles noch zum Rennen! Nicht zum Crash, Chat!",
+          "SCHRADIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "schradin",
+  "credit": "Clip: SCHRADIN (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

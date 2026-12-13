@@ -1,0 +1,70 @@
+{
+  "id": "clip_fussball_traum",
+  "source": "https://www.twitch.tv/deletedaccountaaaaa/clip/CourageousOptimisticKiwiAsianGlow-1fsHh85KoMZrBPL_",
+  "layout": "fill",
+  "hook": "MEIN TRAUM: FUSSBALLER",
+  "hook_full": true,
+  "title": "Ein Mann erfüllt sich in GTA 6 den Traum vom Fußballprofi #shorts",
+  "description": "Es ist mein Traum, Fußballer zu sein. Original-Clip: deletedaccountaaaaa – https://www.twitch.tv/deletedaccountaaaaa/clip/CourageousOptimisticKiwiAsianGlow-1fsHh85KoMZrBPL_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fussball #traum #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fussball",
+    "traum",
+    "npc"
+  ],
+  "tiktok": "Mein Traum: Fußballer ⚽ #gta6 #gtavi #fyp",
+  "instagram": "Mein Traum: Fußballer ⚽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 36.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Hey!",
+          "STREAMER"
+        ],
+        [
+          9,
+          13,
+          "Nein, nein, lass mich, es ist mein Traum, Fußballer zu sein!",
+          "STREAMER"
+        ],
+        [
+          14,
+          23,
+          "Egal, oh Mist, jetzt bin ich Fußballer!",
+          "STREAMER"
+        ],
+        [
+          25,
+          33,
+          "Nimm das!",
+          "STREAMER"
+        ],
+        [
+          34,
+          36,
+          "Egal.",
+          "STREAMER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "deletedaccountaaaaa",
+  "credit": "Clip: deletedaccountaaaaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

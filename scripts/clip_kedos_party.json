@@ -1,0 +1,46 @@
+{
+  "id": "clip_kedos_party",
+  "source": "https://www.twitch.tv/kedos/clip/RefinedOptimisticYamOptimizePrime-6T_-ONvHbkGLw0hQ",
+  "layout": "fill",
+  "hook": "KRYPTO-BROS PARTY",
+  "hook_full": true,
+  "title": "kedos springt in GTA 6 in die Party der Krypto-Bros #shorts",
+  "description": "Einzig akkurate Reaktion. Original-Clip: kedos – https://www.twitch.tv/kedos/clip/RefinedOptimisticYamOptimizePrime-6T_-ONvHbkGLw0hQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kedos #party #pool",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kedos",
+    "party",
+    "pool"
+  ],
+  "tiktok": "Krypto-Bros Party 🎉 #gta6 #gtavi #fyp",
+  "instagram": "Krypto-Bros Party 🎉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          22,
+          26,
+          "Einzig akkurate Reaktion.",
+          "KEDOS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kedos",
+  "credit": "Clip: kedos (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

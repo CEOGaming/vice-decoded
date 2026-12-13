@@ -1,0 +1,70 @@
+{
+  "id": "clip_freakingmagical_kurve",
+  "source": "https://www.twitch.tv/freakingmagical/clip/PopularColorfulClipsmomDuDudu-RVgOgR6qKd_6VNAz",
+  "layout": "fill",
+  "hook": "KURVE NICHT GESEHEN",
+  "hook_full": true,
+  "title": "freakingmagical fährt in GTA 6 wie bei Fast & Furious #shorts",
+  "description": "Tut mir leid, dass ich die Kurve nicht gesehen habe. Original-Clip: freakingmagical – https://www.twitch.tv/freakingmagical/clip/PopularColorfulClipsmomDuDudu-RVgOgR6qKd_6VNAz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #freakingmagical #fastandfurious #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "freakingmagical",
+    "fastandfurious",
+    "crash"
+  ],
+  "tiktok": "Kurve nicht gesehen 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Kurve nicht gesehen 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Haha, was? Was zur Hölle?",
+          "FREAKINGMAGICAL"
+        ],
+        [
+          20,
+          25,
+          "Was?",
+          "FREAKINGMAGICAL"
+        ],
+        [
+          25,
+          27,
+          "Sorry, sorry.",
+          "FREAKINGMAGICAL"
+        ],
+        [
+          27,
+          31,
+          "Tut mir leid, dass ich die Kurve nicht richtig gesehen hab.",
+          "FREAKINGMAGICAL"
+        ],
+        [
+          31,
+          33,
+          "Haha, was zur Hölle?",
+          "FREAKINGMAGICAL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "freakingmagical",
+  "credit": "Clip: freakingmagical (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

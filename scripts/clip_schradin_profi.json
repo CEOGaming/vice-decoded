@@ -1,0 +1,70 @@
+{
+  "id": "clip_schradin_profi",
+  "source": "https://www.twitch.tv/schradin/clip/BoringMoralBeefJonCarnage-7klvUaavg7aZYj1M",
+  "layout": "fill",
+  "hook": "ZÄHLT DAS ALS UNFALL?",
+  "hook_full": true,
+  "title": "SCHRADIN fährt in GTA 6 ohne Unfall. Fast. #shorts",
+  "description": "Unfälle kosten Geld und wir sind Profi-Gamer. Original-Clip: SCHRADIN – https://www.twitch.tv/schradin/clip/BoringMoralBeefJonCarnage-7klvUaavg7aZYj1M\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schradin #unfall #profi",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schradin",
+    "unfall",
+    "profi"
+  ],
+  "tiktok": "Zählt das als Unfall? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Zählt das als Unfall? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Unfälle kosten Geld und wir sind Profi-Gamer.",
+          "SCHRADIN"
+        ],
+        [
+          2,
+          6,
+          "Versteht ihr?",
+          "SCHRADIN"
+        ],
+        [
+          6,
+          10,
+          "Wir machen jetzt mal ohne Unfall.",
+          "SCHRADIN"
+        ],
+        [
+          18,
+          20,
+          "Okay, was ist das für eine Scheiße?",
+          "SCHRADIN"
+        ],
+        [
+          21,
+          26,
+          "Gilt das als Unfall? Gilt das als Unfall?",
+          "SCHRADIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "schradin",
+  "credit": "Clip: SCHRADIN (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

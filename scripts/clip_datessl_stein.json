@@ -1,0 +1,52 @@
+{
+  "id": "clip_datessl_stein",
+  "source": "https://www.twitch.tv/datessl/clip/CuteSpikyDuckKlappa-DGAyg4OR0UAhJY3C",
+  "layout": "fill",
+  "hook": "ES WAR EIN STEIN",
+  "hook_full": true,
+  "title": "datessl verliert in GTA 6 die Mission wegen eines Steins #shorts",
+  "description": "So ein guter Start. Und dann ein Stein. Original-Clip: datessl – https://www.twitch.tv/datessl/clip/CuteSpikyDuckKlappa-DGAyg4OR0UAhJY3C\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #datessl #stein #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "datessl",
+    "stein",
+    "fail"
+  ],
+  "tiktok": "Es war ein Stein 🪨 #gta6 #gtavi #fyp",
+  "instagram": "Es war ein Stein 🪨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          14,
+          "Was zur Hölle, Mann, das war so ein guter Start!",
+          "DATESSL"
+        ],
+        [
+          14,
+          15,
+          "Alter, was hab ich getroffen?",
+          "DATESSL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "datessl",
+  "credit": "Clip: datessl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

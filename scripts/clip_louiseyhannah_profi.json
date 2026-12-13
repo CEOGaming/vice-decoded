@@ -1,0 +1,58 @@
+{
+  "id": "clip_louiseyhannah_profi",
+  "source": "https://www.twitch.tv/louiseyhannah/clip/TiredSoftInternPeanutButterJellyTime-J4kk0Z0sV1HOMoNi",
+  "layout": "fill",
+  "hook": "PROFI-FAHRERIN",
+  "hook_full": true,
+  "title": "louiseyhannah fährt in GTA 6 gegen das einzige stehende Objekt #shorts",
+  "description": "Jedes bewegte Objekt verfehlt. Nur das stehende nicht. Original-Clip: louiseyhannah – https://www.twitch.tv/louiseyhannah/clip/TiredSoftInternPeanutButterJellyTime-J4kk0Z0sV1HOMoNi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #louiseyhannah #fahren #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "louiseyhannah",
+    "fahren",
+    "fail"
+  ],
+  "tiktok": "Profi-Fahrerin 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Profi-Fahrerin 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Liegt's daran, dass ich falsch rum fahre?",
+          "LOUISEYHANNAH"
+        ],
+        [
+          8,
+          20,
+          "Jedem bewegten Objekt ausgewichen,",
+          "LOUISEYHANNAH"
+        ],
+        [
+          20,
+          30,
+          "aber das, was komplett stillstand, war das Problem. Oh mein Gott!",
+          "LOUISEYHANNAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "louiseyhannah",
+  "credit": "Clip: louiseyhannah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

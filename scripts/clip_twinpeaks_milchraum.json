@@ -1,0 +1,70 @@
+{
+  "id": "clip_twinpeaks_milchraum",
+  "source": "https://www.twitch.tv/mrtwinpeaksj/clip/HardGrossAdminYouDontSay-HtwYo9-uaQYM3Z3y",
+  "layout": "fill",
+  "hook": "DER GEHEIME MILCHRAUM",
+  "hook_full": true,
+  "title": "mrtwinpeaksj zeigt in GTA 6 den weißen Raum mit Kühen #shorts",
+  "description": "Ein Raum voller Kühe und ein Glas Milch. Original-Clip: mrtwinpeaksj – https://www.twitch.tv/mrtwinpeaksj/clip/HardGrossAdminYouDontSay-HtwYo9-uaQYM3Z3y\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mrtwinpeaks #easteregg #kuh",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mrtwinpeaks",
+    "easteregg",
+    "kuh"
+  ],
+  "tiktok": "Der geheime Milchraum 🥛 #gta6 #gtavi #fyp",
+  "instagram": "Der geheime Milchraum 🥛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Dann erscheinen drei Räume.",
+          "MRTWINPEAKS"
+        ],
+        [
+          6,
+          18,
+          "Geh durch die linke Tür, da ist ein Raum voller Kühe.",
+          "MRTWINPEAKS"
+        ],
+        [
+          18,
+          23,
+          "Milch. Und ein Glas Milch.",
+          "MRTWINPEAKS"
+        ],
+        [
+          23,
+          28,
+          "Schnapp dir das Glas Milch und lauf schnell raus.",
+          "MRTWINPEAKS"
+        ],
+        [
+          28,
+          30,
+          "Dann in den Raum gegenüber.",
+          "MRTWINPEAKS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mrtwinpeaksj",
+  "credit": "Clip: mrtwinpeaksj (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_muvaellaivy_gehalt",
+  "source": "https://www.twitch.tv/muvaellaivy/clip/CautiousObservantGrouseTBTacoLeft-8fEMLoFgp9pn6ZVS",
+  "layout": "fill",
+  "hook": "DER KRIEGT EINE GEHALTSERHÖHUNG",
+  "hook_full": true,
+  "title": "muvaellaivy wird in GTA 6 von einem Cop gestoppt #shorts",
+  "description": "Der kriegt eine Gehaltserhöhung. Original-Clip: muvaellaivy – https://www.twitch.tv/muvaellaivy/clip/CautiousObservantGrouseTBTacoLeft-8fEMLoFgp9pn6ZVS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #muvaellaivy #polizei #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "muvaellaivy",
+    "polizei",
+    "motorrad"
+  ],
+  "tiktok": "Gehaltserhöhung für den Cop 👮 #gta6 #gtavi #fyp",
+  "instagram": "Gehaltserhöhung für den Cop 👮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Die sind hinter mir.",
+          "MUVAELLAIVY"
+        ],
+        [
+          2,
+          8.9,
+          "Yo, der kriegt eine Gehaltserhöhung.",
+          "MUVAELLAIVY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muvaellaivy",
+  "credit": "Clip: muvaellaivy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
