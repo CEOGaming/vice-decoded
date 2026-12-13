@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.6,
+      "end": 7.6,
+      "text": "What happens if I stand in this? I'm gonna, like, shoot me off?"
+    },
+    {
+      "start": 7.6,
+      "end": 10.0,
+      "text": "AHH! AHH!"
+    },
+    {
+      "start": 10.0,
+      "end": 25.4,
+      "text": "That's it."
+    },
+    {
+      "start": 25.4,
+      "end": 26.4,
+      "text": "Darminism?"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.2,
+      "text": "I have to start and prove that."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "Yeah, they bite!"
+    },
+    {
+      "start": 15.1,
+      "end": 15.6,
+      "text": "What?"
+    },
+    {
+      "start": 16.1,
+      "end": 16.8,
+      "text": "Is he dead?"
+    },
+    {
+      "start": 16.8,
+      "end": 17.8,
+      "text": "Oh my god!"
+    }
+  ]
+}

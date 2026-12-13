@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.1,
+      "text": "Jesus."
+    },
+    {
+      "start": 11.5,
+      "end": 12.5,
+      "text": "Hell yeah."
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Good kick."
+    },
+    {
+      "start": 19.4,
+      "end": 25.5,
+      "text": "Fuck."
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "Oh no!"
+    },
+    {
+      "start": 26.5,
+      "end": 27.5,
+      "text": "Oh no!"
+    }
+  ]
+}

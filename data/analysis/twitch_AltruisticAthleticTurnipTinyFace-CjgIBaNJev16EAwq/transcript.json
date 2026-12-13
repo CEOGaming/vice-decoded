@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.2,
+      "text": "Oh, here you go."
+    },
+    {
+      "start": 2.2,
+      "end": 8.6,
+      "text": "Am I first?"
+    },
+    {
+      "start": 8.6,
+      "end": 21.7,
+      "text": "You gotta turn, bro."
+    },
+    {
+      "start": 21.7,
+      "end": 22.7,
+      "text": "You gotta turn."
+    },
+    {
+      "start": 22.7,
+      "end": 40.7,
+      "text": "You gotta turn."
+    },
+    {
+      "start": 40.7,
+      "end": 40.7,
+      "text": "Yes, please."
+    }
+  ]
+}
