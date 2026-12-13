@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "¿Eh?"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Sigue subiendo por frente las rampitas"
+    },
+    {
+      "start": 10.7,
+      "end": 14.6,
+      "text": "¡Go, go, go!"
+    },
+    {
+      "start": 14.6,
+      "end": 15.6,
+      "text": "¡Cojones!"
+    },
+    {
+      "start": 15.6,
+      "end": 23.6,
+      "text": "¡Que cojones!"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "Eplica que ha pasado"
+    },
+    {
+      "start": 25.6,
+      "end": 29.1,
+      "text": "porque tenemos un polio ahí"
+    },
+    {
+      "start": 29.1,
+      "end": 30.1,
+      "text": "a través del barí"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "sv",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Ja, nej."
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Kom igång!"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "Ja, nej, nej, nej, nej."
+    },
+    {
+      "start": 20.7,
+      "end": 29.6,
+      "text": "Vad ska vi göra?"
+    },
+    {
+      "start": 29.6,
+      "end": 30.6,
+      "text": "Kom igång!"
+    }
+  ]
+}

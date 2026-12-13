@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 6.4,
+      "end": 11.4,
+      "text": "Heu, balle. Oh mais vas-y les arbres, petez couilles longtemps là."
+    },
+    {
+      "start": 11.4,
+      "end": 20.6,
+      "text": "Eh, je pensais que je ne passais ni quelque part, mais ben..."
+    },
+    {
+      "start": 22.6,
+      "end": 42.6,
+      "text": "On aurait calcul. On aurait calcul, on aurait calcul."
+    }
+  ]
+}

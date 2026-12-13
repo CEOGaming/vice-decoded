@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.9,
+      "text": "What's in the safe? It's probably like some foot card or some shit. Oh crap. There's a card"
+    },
+    {
+      "start": 10.9,
+      "end": 16.0,
+      "text": "It's pretty nice fucking card"
+    },
+    {
+      "start": 17.8,
+      "end": 33.7,
+      "text": "Jack of Hearts"
+    },
+    {
+      "start": 33.7,
+      "end": 45.6,
+      "text": "Yeah"
+    },
+    {
+      "start": 45.6,
+      "end": 47.6,
+      "text": "GG's breath"
+    },
+    {
+      "start": 47.6,
+      "end": 49.6,
+      "text": "No more feet picks for you dog"
+    }
+  ]
+}

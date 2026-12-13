@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": "Yeah, Dre told me about how your shit went down."
+    },
+    {
+      "start": 3.2,
+      "end": 4.6,
+      "text": "We've got a piñata."
+    },
+    {
+      "start": 4.6,
+      "end": 7.6,
+      "text": "Oh my God, we've got a piñata."
+    },
+    {
+      "start": 7.6,
+      "end": 10.8,
+      "text": "It happened."
+    },
+    {
+      "start": 10.8,
+      "end": 14.8,
+      "text": "We've got the piñata."
+    },
+    {
+      "start": 14.8,
+      "end": 15.6,
+      "text": "Oh my God."
+    }
+  ]
+}

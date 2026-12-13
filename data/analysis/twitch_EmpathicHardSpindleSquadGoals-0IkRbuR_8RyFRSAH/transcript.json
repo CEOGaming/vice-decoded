@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.1,
+      "end": 22.5,
+      "text": "I don't know how I got in."
+    },
+    {
+      "start": 22.5,
+      "end": 23.6,
+      "text": "Dude."
+    },
+    {
+      "start": 23.6,
+      "end": 27.1,
+      "text": "I'm so sorry, I was a f**k."
+    },
+    {
+      "start": 27.1,
+      "end": 35.5,
+      "text": "I don't f**k the thing."
+    },
+    {
+      "start": 35.5,
+      "end": 36.0,
+      "text": "Yes."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 8.5,
+      "text": "Ok, ça c'est fait, en vrai il n'y a pas grand chose à faire ici."
+    },
+    {
+      "start": 8.5,
+      "end": 36.5,
+      "text": "Mais pourquoi ? Mais il a un robot j'ai vu comme il a un robot j'ai vu."
+    },
+    {
+      "start": 36.5,
+      "end": 53.5,
+      "text": "Allez gaffe au clé, ça va au courageant."
+    }
+  ]
+}

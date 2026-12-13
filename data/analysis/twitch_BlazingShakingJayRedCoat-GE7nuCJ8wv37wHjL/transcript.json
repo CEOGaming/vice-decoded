@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.6,
+      "text": "He's off. He's off. Come on. Come on, bro."
+    },
+    {
+      "start": 6.6,
+      "end": 24.7,
+      "text": "Okay."
+    },
+    {
+      "start": 24.7,
+      "end": 25.7,
+      "text": "No!"
+    }
+  ]
+}

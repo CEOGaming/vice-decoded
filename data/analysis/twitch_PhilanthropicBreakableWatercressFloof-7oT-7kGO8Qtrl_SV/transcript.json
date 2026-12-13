@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 3.2,
+      "end": 10.7,
+      "text": "I got you wrong."
+    },
+    {
+      "start": 10.7,
+      "end": 15.3,
+      "text": "Ha ha ha ha ha."
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Some told me don't do it."
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Don't do it."
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "Oh god I knew it."
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "I knew it."
+    },
+    {
+      "start": 23.3,
+      "end": 27.9,
+      "text": "Oh bro I knew it."
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Some told me bro"
+    }
+  ]
+}
