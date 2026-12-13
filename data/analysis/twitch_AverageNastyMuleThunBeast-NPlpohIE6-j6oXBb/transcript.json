@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "You've done all the stuff, man."
+    },
+    {
+      "start": 3.4,
+      "end": 5.7,
+      "text": "Bitch, knockin' these niggas out."
+    },
+    {
+      "start": 5.7,
+      "end": 7.0,
+      "text": "Flip them off!"
+    },
+    {
+      "start": 7.0,
+      "end": 7.8,
+      "text": "How you do that?"
+    },
+    {
+      "start": 7.8,
+      "end": 9.3,
+      "text": "I can flip them off, I know how to do it."
+    },
+    {
+      "start": 9.3,
+      "end": 13.2,
+      "text": "Okay, I've had enough."
+    },
+    {
+      "start": 13.2,
+      "end": 14.0,
+      "text": "I'm just gonna flip them off."
+    },
+    {
+      "start": 14.0,
+      "end": 14.9,
+      "text": "I'm just gonna flip them off."
+    },
+    {
+      "start": 14.9,
+      "end": 15.7,
+      "text": "I'm just gonna flip them off."
+    },
+    {
+      "start": 15.7,
+      "end": 16.5,
+      "text": "I'm just gonna flip them off."
+    }
+  ]
+}

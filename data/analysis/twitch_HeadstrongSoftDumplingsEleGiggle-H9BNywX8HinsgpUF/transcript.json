@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 6.7,
+      "text": "the eye of an eagle"
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "the mouth of a werewolf"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "the head"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "of a firefox"
+    },
+    {
+      "start": 14.7,
+      "end": 21.7,
+      "text": "and the tail of a dolphin"
+    },
+    {
+      "start": 21.7,
+      "end": 39.6,
+      "text": "and the apple of a tree"
+    },
+    {
+      "start": 39.6,
+      "end": 41.6,
+      "text": "oh no! it's a piece of the car"
+    },
+    {
+      "start": 43.6,
+      "end": 45.6,
+      "text": "oh shit box!"
+    },
+    {
+      "start": 45.6,
+      "end": 49.0,
+      "text": "oh"
+    },
+    {
+      "start": 49.0,
+      "end": 51.0,
+      "text": "oh hell"
+    }
+  ]
+}

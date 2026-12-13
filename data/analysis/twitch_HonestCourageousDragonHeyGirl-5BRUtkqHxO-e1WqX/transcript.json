@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 9.7,
+      "text": "Holy shit, that was good. That was so good"
+    },
+    {
+      "start": 10.2,
+      "end": 25.6,
+      "text": "We're gonna jump it!"
+    },
+    {
+      "start": 26.7,
+      "end": 37.9,
+      "text": "Dude, alright, well then. Yeah, we gotta get out of the airport before you get in trouble for being in here."
+    },
+    {
+      "start": 47.8,
+      "end": 49.8,
+      "text": "Oh my god, holy shit dude."
+    },
+    {
+      "start": 51.1,
+      "end": 58.2,
+      "text": "Yo, how do we do that? Yo, somebody clip that. Just do the clip command. Just do the clip command."
+    },
+    {
+      "start": 59.0,
+      "end": 61.0,
+      "text": "Exclamation mark clip."
+    }
+  ]
+}

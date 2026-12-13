@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.7,
+      "text": "You always have the right thing to say."
+    },
+    {
+      "start": 6.7,
+      "end": 8.9,
+      "text": "Come on, I'm taking you to bed."
+    },
+    {
+      "start": 8.9,
+      "end": 13.2,
+      "text": "Oh, is that what you're doing?"
+    },
+    {
+      "start": 13.2,
+      "end": 14.3,
+      "text": "Kissy."
+    },
+    {
+      "start": 14.3,
+      "end": 15.2,
+      "text": "Don't look."
+    },
+    {
+      "start": 15.2,
+      "end": 20.5,
+      "text": "It's private."
+    },
+    {
+      "start": 20.5,
+      "end": 22.8,
+      "text": "Kissy."
+    },
+    {
+      "start": 22.8,
+      "end": 28.4,
+      "text": "Mm-hmm."
+    },
+    {
+      "start": 28.4,
+      "end": 29.3,
+      "text": "I love Kissy."
+    },
+    {
+      "start": 29.3,
+      "end": 31.1,
+      "text": "I love when Kissy happens."
+    },
+    {
+      "start": 31.1,
+      "end": 32.4,
+      "text": "It means everything is all right."
+    },
+    {
+      "start": 32.4,
+      "end": 33.4,
+      "text": "Morning."
+    }
+  ]
+}

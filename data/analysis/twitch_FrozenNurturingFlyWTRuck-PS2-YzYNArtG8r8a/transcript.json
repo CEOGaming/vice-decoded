@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 12.1,
+      "text": "You'd know we're f***ing good."
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Jay, you good?"
+    },
+    {
+      "start": 13.1,
+      "end": 30.6,
+      "text": "I'm good."
+    },
+    {
+      "start": 31.6,
+      "end": 32.6,
+      "text": "Whatever."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Qué?"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "A ver, a ver, a ver."
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "¿Qué estás enseñando?"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "¡Eloquía ahí está yendo!"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "¡Eloquía ahí está yendo!"
+    },
+    {
+      "start": 23.0,
+      "end": 26.0,
+      "text": "¡Ah, está! ¡Llegamos los setantes!"
+    },
+    {
+      "start": 31.0,
+      "end": 32.0,
+      "text": "¡Ah!"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "text": "¡Vamos a ser el paratítoque!"
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "¡Paratítoque!"
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "text": "¡Y lo mirá!"
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "¡Vuera, y ya tú os pinché de hiertes!"
+    },
+    {
+      "start": 42.5,
+      "end": 43.5,
+      "text": "¡Vamos a pincher títoque!"
+    },
+    {
+      "start": 43.5,
+      "end": 47.2,
+      "text": "¡Vamos a pincher títoque!"
+    },
+    {
+      "start": 47.2,
+      "end": 49.2,
+      "text": "¡Vamos a pincher títoque!"
+    },
+    {
+      "start": 49.2,
+      "end": 51.2,
+      "text": "¡Vamos a pincher títoque!"
+    },
+    {
+      "start": 51.2,
+      "end": 53.2,
+      "text": "¡Vamos, vamos, vamos!"
+    }
+  ]
+}

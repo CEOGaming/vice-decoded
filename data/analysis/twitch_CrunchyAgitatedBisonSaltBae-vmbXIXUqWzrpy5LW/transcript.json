@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.8,
+      "text": "Do something to your Miko. That's nice."
+    },
+    {
+      "start": 5.8,
+      "end": 7.3,
+      "text": "Thanks, motherfucker."
+    },
+    {
+      "start": 7.3,
+      "end": 12.0,
+      "text": "I already know, child. I'm feeling good."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Got a smacker, bitch."
+    }
+  ]
+}

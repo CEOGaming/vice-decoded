@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.9,
+      "text": "No, I'm not searching that up, I don't trust the chat, but I don't know, I can't trust"
+    },
+    {
+      "start": 7.9,
+      "end": 17.3,
+      "text": "okay fine, I'll search on incognito, let's see what it pops up."
+    },
+    {
+      "start": 17.3,
+      "end": 26.2,
+      "text": "Bro, what did you say Blurr, dude, dude, dude, stop, photos all hell no, what the fuck"
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "is this?"
+    },
+    {
+      "start": 27.2,
+      "end": 31.2,
+      "text": "Bro, why am I seeing?"
+    }
+  ]
+}

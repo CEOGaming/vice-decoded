@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Local jammed up don't want to get stuck up there"
+    },
+    {
+      "start": 5.4,
+      "end": 8.8,
+      "text": "Sorry cars"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "My god, not the cyclist"
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "Oh my god"
+    },
+    {
+      "start": 47.9,
+      "end": 49.9,
+      "text": "I don't want to destroy the graves"
+    },
+    {
+      "start": 52.4,
+      "end": 56.4,
+      "text": "I'm going to work"
+    },
+    {
+      "start": 56.4,
+      "end": 58.4,
+      "text": "Working their fence"
+    }
+  ]
+}

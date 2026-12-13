@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Can you go, uh, meet him real quick?"
+    },
+    {
+      "start": 2.2,
+      "end": 5.7,
+      "text": "Yeah, I mean, maybe you've had enough."
+    },
+    {
+      "start": 7.7,
+      "end": 10.7,
+      "text": "I like this guy's hat. Can I slap him for his hat?"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Yeah, I want everything to hit."
+    },
+    {
+      "start": 12.7,
+      "end": 15.7,
+      "text": "At once, we need to turn this fucking night around."
+    }
+  ]
+}

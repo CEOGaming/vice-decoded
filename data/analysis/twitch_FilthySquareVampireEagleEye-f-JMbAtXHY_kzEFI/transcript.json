@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "I can't take it anymore. I'm about to blow up those holes at our gas station."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Say goodbye."
+    },
+    {
+      "start": 4.0,
+      "end": 10.5,
+      "text": "Does this not work?"
+    },
+    {
+      "start": 10.5,
+      "end": 19.2,
+      "text": "Oh my freaking gosh."
+    },
+    {
+      "start": 19.2,
+      "end": 23.4,
+      "text": "Oh my freaking gosh."
+    },
+    {
+      "start": 23.4,
+      "end": 26.4,
+      "text": "The one time where I don't stick to the scripts."
+    }
+  ]
+}

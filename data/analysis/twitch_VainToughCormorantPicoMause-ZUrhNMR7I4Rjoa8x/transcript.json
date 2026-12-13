@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Na, das ist die Bande."
+    },
+    {
+      "start": 6.6,
+      "end": 14.8,
+      "text": "Ach so, das ist okay."
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Wo ist Jason?"
+    },
+    {
+      "start": 16.8,
+      "end": 32.5,
+      "text": "Ich soll das Auto beschädigen, oder nicht?"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Das ist doch meine Aufgabe."
+    }
+  ]
+}

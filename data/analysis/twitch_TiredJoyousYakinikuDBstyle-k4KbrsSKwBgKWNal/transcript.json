@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 11.1,
+      "text": "Go, go, go, go, go, go, go, go, go, go."
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "Okay."
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Take us the other way."
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "There we go."
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "Okay."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Let's do this one"
+    },
+    {
+      "start": 7.0,
+      "end": 9.6,
+      "text": "I'm hot in city, but I want to take it off though"
+    },
+    {
+      "start": 10.2,
+      "end": 16.8,
+      "text": "Bro. Oh my gosh. I got to do S&D modern warfare 4 bro. They get active in that bro. Oh my gosh"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "They get so active in there"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yeah, sir"
+    },
+    {
+      "start": 2.5,
+      "end": 22.9,
+      "text": "Oh my god, how did I not hit that car? I thought did it not just show going this way? Okay?"
+    },
+    {
+      "start": 22.9,
+      "end": 26.3,
+      "text": "Oh, man, this this car is gonna be a little fucked up, man"
+    },
+    {
+      "start": 26.3,
+      "end": 29.2,
+      "text": "I"
+    },
+    {
+      "start": 32.3,
+      "end": 36.4,
+      "text": "Listen drink one. You're the one that had me drive. Oh the giant pink gun. I know where we're at"
+    },
+    {
+      "start": 39.2,
+      "end": 41.2,
+      "text": "No, you gotta lose the cops before"
+    },
+    {
+      "start": 41.2,
+      "end": 43.4,
+      "text": "Oh, come on. Oh, come on"
+    }
+  ]
+}

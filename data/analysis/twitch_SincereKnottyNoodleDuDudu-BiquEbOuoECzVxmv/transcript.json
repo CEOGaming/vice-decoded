@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "O gajo nunca tem foco também, mano!"
+    },
+    {
+      "start": 3.1,
+      "end": 9.0,
+      "text": "Tu precisas adesfumar um pica que fica já com ele."
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "Não acredito em mandar uma cena fora."
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Aí acertaram-me na gansa, a gansa caiu, bai."
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "Mano, isto é inacreditável, bai."
+    }
+  ]
+}

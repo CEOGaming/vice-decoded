@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 18.1,
+      "text": "Is that a main road?"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "I'm gonna go take that car."
+    },
+    {
+      "start": 20.1,
+      "end": 23.9,
+      "text": "Oh, what is this?"
+    }
+  ]
+}

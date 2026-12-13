@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "That was such a party for you. You get the order?"
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "Yeah man, over."
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Yo sit down bro, sit down, sit down."
+    },
+    {
+      "start": 6.1,
+      "end": 9.1,
+      "text": "I was the only way I know how, right ladies?"
+    },
+    {
+      "start": 9.1,
+      "end": 17.5,
+      "text": "Now why the fuck would you do that?"
+    }
+  ]
+}

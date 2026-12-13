@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "Essa é toda parte da equipe, certo?"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Deixe-me marcar, indo para a rua!"
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Claro que sim!"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Sim, cara. Tem um hangover entre vocês."
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "Eu tenho um pouco mais!"
+    }
+  ]
+}

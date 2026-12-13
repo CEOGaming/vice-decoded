@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Me dicen que la captura se aprecia que la cara decía estar relativamente bien."
+    },
+    {
+      "start": 9.0,
+      "end": 16.0,
+      "text": "Pero el caso es que claro, si tu haces clips de esto, me van a negar de todos lados posibles."
+    },
+    {
+      "start": 16.0,
+      "end": 29.0,
+      "text": "No. No, no es una idea, no."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 7.5,
+      "text": "Amigo, me acaban de reportar, no me jodas, no me jodas, no me jodas, no me jodas, no me jodas, por favor."
+    },
+    {
+      "start": 8.0,
+      "end": 15.8,
+      "text": "Ok, rápido, súbete."
+    },
+    {
+      "start": 15.8,
+      "end": 22.4,
+      "text": "¡Súbe, súbe! ¡Vámonos de aquí! ¡Oh! ¡Funcionó! ¡No mames! ¡Rápido, para caídas!"
+    },
+    {
+      "start": 23.7,
+      "end": 27.4,
+      "text": "¡Épico perro! ¡Hermano, soy la eminencia! ¡Hermano, sí funcionó!"
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "¡Sí funcionó, perro!"
+    },
+    {
+      "start": 30.9,
+      "end": 34.1,
+      "text": "¡Bamá! ¡Ey, perro, qué chingón estuvo eso, eh!"
+    },
+    {
+      "start": 34.1,
+      "end": 39.6,
+      "text": "Me dijeron que no podía se burlaron. ¡Hermano! ¡Es real!"
+    }
+  ]
+}

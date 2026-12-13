@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "Flask it!"
+    },
+    {
+      "start": 0.5,
+      "end": 1.0,
+      "text": "Oop!"
+    },
+    {
+      "start": 1.0,
+      "end": 6.1,
+      "text": "Ha!"
+    },
+    {
+      "start": 6.1,
+      "end": 16.3,
+      "text": "Oh!"
+    },
+    {
+      "start": 16.3,
+      "end": 20.3,
+      "text": "Sweet or d-"
+    },
+    {
+      "start": 20.3,
+      "end": 26.1,
+      "text": "Oh my god!"
+    }
+  ]
+}

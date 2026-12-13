@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 5.4,
+      "text": "All right, we'll fucking have it."
+    },
+    {
+      "start": 5.4,
+      "end": 14.9,
+      "text": "Get down!"
+    },
+    {
+      "start": 14.9,
+      "end": 19.9,
+      "text": "Come on!"
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "Fuck now!"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Well, you got fucking..."
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "I'm not going to jail over you."
+    }
+  ]
+}

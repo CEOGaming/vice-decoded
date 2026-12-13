@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We're gonna sing Happy Birthday for Fer, ready?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.1,
+      "text": "F, P, R, okay."
+    },
+    {
+      "start": 5.0,
+      "end": 9.2,
+      "text": "Happy birthday to you."
+    },
+    {
+      "start": 9.2,
+      "end": 13.6,
+      "text": "Happy birthday to you."
+    },
+    {
+      "start": 13.6,
+      "end": 18.6,
+      "text": "Happy birthday to Fer with two Rs."
+    },
+    {
+      "start": 18.9,
+      "end": 23.9,
+      "text": "Happy birthday to you."
+    },
+    {
+      "start": 23.9,
+      "end": 28.1,
+      "text": "Woo hoo, happy birthday Fer, period, happy birthday."
+    },
+    {
+      "start": 28.1,
+      "end": 28.9,
+      "text": "Period."
+    },
+    {
+      "start": 28.9,
+      "end": 30.0,
+      "text": "What'd she say?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 7.5,
+      "text": "Habt ihr gerade das Radio gehört? Habt ihr gehört, was ich gehört hab?"
+    },
+    {
+      "start": 7.5,
+      "end": 10.1,
+      "text": "Weil wie bitte? Wie bitte?"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Was?"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Oh, Melaviosa ist schön."
+    },
+    {
+      "start": 21.4,
+      "end": 26.6,
+      "text": "La Barba de la Mafia e Melaviosa."
+    },
+    {
+      "start": 26.6,
+      "end": 30.4,
+      "text": "Das heißt Leospa, das ist schön."
+    }
+  ]
+}

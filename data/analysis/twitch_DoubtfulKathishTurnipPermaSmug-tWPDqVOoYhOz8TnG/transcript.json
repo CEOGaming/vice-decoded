@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 3.9,
+      "text": "¡Oye!"
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "¿Qué me atacó?"
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "¿Qué?"
+    },
+    {
+      "start": 9.9,
+      "end": 11.1,
+      "text": "¿Qué me atacó?"
+    },
+    {
+      "start": 16.8,
+      "end": 19.2,
+      "text": "El mío, algo me atacó, ¿qué coño me atacó?"
+    },
+    {
+      "start": 19.9,
+      "end": 22.1,
+      "text": "¡Mira la ahí, una serpiente!"
+    },
+    {
+      "start": 23.5,
+      "end": 25.2,
+      "text": "¡De gracia!"
+    },
+    {
+      "start": 29.5,
+      "end": 31.2,
+      "text": "Las sustetas, claro."
+    }
+  ]
+}
