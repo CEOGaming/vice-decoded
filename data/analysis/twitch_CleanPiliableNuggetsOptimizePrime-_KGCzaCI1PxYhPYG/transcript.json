@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.9,
+      "text": "What's your mental problem?"
+    },
+    {
+      "start": 1.9,
+      "end": 2.7,
+      "text": "Seriously?"
+    },
+    {
+      "start": 6.7,
+      "end": 9.4,
+      "text": "You're so scared, you're pretending to be stupid."
+    },
+    {
+      "start": 11.0,
+      "end": 11.8,
+      "text": "I'm outta here."
+    },
+    {
+      "start": 13.6,
+      "end": 16.8,
+      "text": "Oh shit, what happened?"
+    },
+    {
+      "start": 16.8,
+      "end": 22.4,
+      "text": "Damn, just drive away, bro, drive away, bro."
+    },
+    {
+      "start": 22.4,
+      "end": 25.3,
+      "text": "Shit, I didn't think she would die, chat."
+    }
+  ]
+}
