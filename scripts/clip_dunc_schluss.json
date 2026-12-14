@@ -1,0 +1,64 @@
+{
+  "id": "clip_dunc_schluss",
+  "source": "https://www.twitch.tv/dunc/clip/WimpyPatientWormCoolCat-uf-nes-ZJchDNznv",
+  "layout": "fill",
+  "hook": "SO MACHT MAN SCHLUSS",
+  "hook_full": true,
+  "title": "dunc macht in GTA 6 mit Jason Schluss #shorts",
+  "description": "Ich hab sowieso nach einem Weg gesucht. Original-Clip: dunc – https://www.twitch.tv/dunc/clip/WimpyPatientWormCoolCat-uf-nes-ZJchDNznv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dunc #jason #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dunc",
+    "jason",
+    "lucia"
+  ],
+  "tiktok": "So macht man Schluss 💔 #gta6 #gtavi #fyp",
+  "instagram": "So macht man Schluss 💔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Das Ding ist zu schnell, krass.",
+          "DUNC"
+        ],
+        [
+          6,
+          13,
+          "Jason!",
+          "DUNC"
+        ],
+        [
+          13,
+          15,
+          "Ich hab eh einen Weg gesucht, mit ihm Schluss zu machen.",
+          "DUNC"
+        ],
+        [
+          15,
+          17,
+          "Hat ehrlich gesagt gut geklappt.",
+          "DUNC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dunc",
+  "credit": "Clip: dunc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

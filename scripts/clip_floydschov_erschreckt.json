@@ -1,0 +1,46 @@
+{
+  "id": "clip_floydschov_erschreckt",
+  "source": "https://www.twitch.tv/floydschov/clip/ScaryPiliableParrotVoteNay-u1R8r_olfWXlsCZd",
+  "layout": "fill",
+  "hook": "HAB MICH VERJAGT",
+  "hook_full": true,
+  "title": "floydschov erschreckt sich in GTA 6 #shorts",
+  "description": "Alles gut? Original-Clip: floydschov – https://www.twitch.tv/floydschov/clip/ScaryPiliableParrotVoteNay-u1R8r_olfWXlsCZd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #floydschov #schreck #dunkel",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "floydschov",
+    "schreck",
+    "dunkel"
+  ],
+  "tiktok": "Hab mich verjagt 😱 #gta6 #gtavi #fyp",
+  "instagram": "Hab mich verjagt 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 7.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Alles gut?",
+          "FLOYDSCHOV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "floydschov",
+  "credit": "Clip: floydschov (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_natalisea_sorry",
+  "source": "https://www.twitch.tv/natalisea/clip/AuspiciousEmpathicSangKlappa-VCJSSwhPgFwsPWp1",
+  "layout": "fill",
+  "hook": "ICH WAR'S NICHT!",
+  "hook_full": true,
+  "title": "natalisea wird in GTA 6 beim Autoklauen erwischt #shorts",
+  "description": "Ich hab nur ein paar Autos geklaut. Sorry! Original-Clip: natalisea – https://www.twitch.tv/natalisea/clip/AuspiciousEmpathicSangKlappa-VCJSSwhPgFwsPWp1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #natalisea #auto #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "natalisea",
+    "auto",
+    "sprung"
+  ],
+  "tiktok": "Ich war's nicht! 🙈 #gta6 #gtavi #fyp",
+  "instagram": "Ich war's nicht! 🙈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 28.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Das ist nicht mein Auto!",
+          "NATALISEA"
+        ],
+        [
+          4,
+          14,
+          "Hör zu, ich hab nur ein paar Autos geklaut. Sorry!",
+          "NATALISEA"
+        ],
+        [
+          14,
+          20,
+          "Raus!",
+          "NPC"
+        ],
+        [
+          20,
+          28,
+          "Jason geht's gut.",
+          "NATALISEA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "natalisea",
+  "credit": "Clip: natalisea (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

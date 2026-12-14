@@ -1,0 +1,46 @@
+{
+  "id": "clip_kwoli_sumpf",
+  "source": "https://www.twitch.tv/kwoli/clip/TentativePoisedAubergineCoolStoryBro-3B6nO6SVAnWqug1G",
+  "layout": "fill",
+  "hook": "BITTE NICHT IN DEN SUMPF",
+  "hook_full": true,
+  "title": "kwoli kippt in GTA 6 mit dem Airboat um #shorts",
+  "description": "Ich würde den Sumpf nicht überleben. Original-Clip: kwoli – https://www.twitch.tv/kwoli/clip/TentativePoisedAubergineCoolStoryBro-3B6nO6SVAnWqug1G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kwoli #airboat #sumpf",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kwoli",
+    "airboat",
+    "sumpf"
+  ],
+  "tiktok": "Bitte nicht in den Sumpf 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Bitte nicht in den Sumpf 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          26,
+          "Oh mein Gott, bitte nicht in den Sumpf, das überleb ich nicht!",
+          "KWOLI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kwoli",
+  "credit": "Clip: kwoli (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

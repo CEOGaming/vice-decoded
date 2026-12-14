@@ -1,0 +1,70 @@
+{
+  "id": "clip_baupenner_militaer",
+  "source": "https://www.twitch.tv/baupenner/clip/ScrumptiousSpookyShieldLitFam-gt-ZyrlhoBmi0X8_",
+  "layout": "fill",
+  "hook": "LIEFERUNG AN DIE ARMEE",
+  "hook_full": true,
+  "title": "BauPenner liefert in GTA 6 mit dem Gabelstapler an die Militärbasis #shorts",
+  "description": "Ich hab eine Lieferung für euch! Gratis! Original-Clip: BauPenner – https://www.twitch.tv/baupenner/clip/ScrumptiousSpookyShieldLitFam-gt-ZyrlhoBmi0X8_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baupenner #militaer #gabelstapler",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baupenner",
+    "militaer",
+    "gabelstapler"
+  ],
+  "tiktok": "Lieferung an die Armee 🪖 #gta6 #gtavi #fyp",
+  "instagram": "Lieferung an die Armee 🪖\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Guck, guck, guck, Alter! Ich hab eine Lieferung für euch! Gratis!",
+          "BAUPENNER"
+        ],
+        [
+          3,
+          6,
+          "Guck mal, wie lange die zum Schießen brauchen!",
+          "BAUPENNER"
+        ],
+        [
+          6,
+          11,
+          "Uuuaah! Scheiße!",
+          "BAUPENNER"
+        ],
+        [
+          14,
+          19,
+          "Unmöglich! Unmöglich!",
+          "BAUPENNER"
+        ],
+        [
+          25,
+          30,
+          "Scheiße! Hier!",
+          "BAUPENNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BauPenner",
+  "credit": "Clip: BauPenner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

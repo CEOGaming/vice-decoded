@@ -1,0 +1,64 @@
+{
+  "id": "clip_aimbrot_klauoma",
+  "source": "https://www.twitch.tv/aimbrot/clip/InterestingGiantSushiWow-mh8qZ61YefKLP_m-",
+  "layout": "fill",
+  "hook": "DIE KLAU-OMA",
+  "hook_full": true,
+  "title": "Eine Oma klaut in GTA 6 aimbrots Roller #shorts",
+  "description": "Die Oma hat unsere Kussaktion versaut. Original-Clip: aimbrot – https://www.twitch.tv/aimbrot/clip/InterestingGiantSushiWow-mh8qZ61YefKLP_m-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #aimbrot #oma #roller",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "aimbrot",
+    "oma",
+    "roller"
+  ],
+  "tiktok": "Die Klau-Oma 👵 #gta6 #gtavi #fyp",
+  "instagram": "Die Klau-Oma 👵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          11,
+          "Ein bisschen Geld wäre jetzt mal gut.",
+          "AIMBROT"
+        ],
+        [
+          22,
+          23,
+          "Alter, was?",
+          "AIMBROT"
+        ],
+        [
+          25,
+          28,
+          "Die Oma hat gerade unsere Kussaktion versaut!",
+          "AIMBROT"
+        ],
+        [
+          28,
+          30,
+          "Frechheit!",
+          "AIMBROT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "aimbrot",
+  "credit": "Clip: aimbrot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

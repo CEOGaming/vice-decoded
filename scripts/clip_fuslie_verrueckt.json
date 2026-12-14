@@ -1,0 +1,52 @@
+{
+  "id": "clip_fuslie_verrueckt",
+  "source": "https://www.twitch.tv/fuslie/clip/BlushingHomelyTurtleSoonerLater-WYFtCmwcApbfyJLi",
+  "layout": "fill",
+  "hook": "DAS IST VERRÜCKT!",
+  "hook_full": true,
+  "title": "fuslie gerät in GTA 6 in eine wilde Schießerei #shorts",
+  "description": "Gib Gas! Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/BlushingHomelyTurtleSoonerLater-WYFtCmwcApbfyJLi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fuslie #polizei #action",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fuslie",
+    "polizei",
+    "action"
+  ],
+  "tiktok": "Das ist verrückt! 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Das ist verrückt! 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          10,
+          "Konzentrier dich.",
+          "NPC"
+        ],
+        [
+          10,
+          13,
+          "Schneller, gib Gas!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

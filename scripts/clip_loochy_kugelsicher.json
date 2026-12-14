@@ -1,0 +1,52 @@
+{
+  "id": "clip_loochy_kugelsicher",
+  "source": "https://www.twitch.tv/loochytv/clip/EndearingOpenCatStinkyCheese-I2Z1Sjwt0bd0-etM",
+  "layout": "fill",
+  "hook": "WIE PASSIERT MIR DAS?",
+  "hook_full": true,
+  "title": "loochytv überschlägt sich in GTA 6 #shorts",
+  "description": "Wie passiert mir das immer? Original-Clip: loochytv – https://www.twitch.tv/loochytv/clip/EndearingOpenCatStinkyCheese-I2Z1Sjwt0bd0-etM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loochytv #crash #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loochytv",
+    "crash",
+    "auto"
+  ],
+  "tiktok": "Wie passiert mir das? 🙃 #gta6 #gtavi #fyp",
+  "instagram": "Wie passiert mir das? 🙃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          27,
+          "Ist der kugelsicher? Der hat Boost. Oh nein, oh nein!",
+          "LOOCHYTV"
+        ],
+        [
+          32,
+          51,
+          "Oh nein, wie passiert mir das?",
+          "LOOCHYTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "loochytv",
+  "credit": "Clip: loochytv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

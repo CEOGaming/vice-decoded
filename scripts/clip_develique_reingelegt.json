@@ -1,0 +1,58 @@
+{
+  "id": "clip_develique_reingelegt",
+  "source": "https://www.twitch.tv/develique/clip/JollySincereWombatStrawBeary-Dt3ry83tvAFtXvzJ",
+  "layout": "fill",
+  "hook": "DU HAST MICH REINGELEGT",
+  "hook_full": true,
+  "title": "develique fällt in GTA 6 auf eine Falle rein #shorts",
+  "description": "Wenn ich mein Geld verloren hab... Original-Clip: develique – https://www.twitch.tv/develique/clip/JollySincereWombatStrawBeary-Dt3ry83tvAFtXvzJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #develique #falle #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "develique",
+    "falle",
+    "schreck"
+  ],
+  "tiktok": "Du hast mich reingelegt 😤 #gta6 #gtavi #fyp",
+  "instagram": "Du hast mich reingelegt 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          20,
+          "Alles gut, ich hab eine Waffe. Hallo?",
+          "DEVELIQUE"
+        ],
+        [
+          20,
+          36,
+          "Was? Das war's? Wie viel Geld hatte ich dabei?",
+          "DEVELIQUE"
+        ],
+        [
+          36,
+          57,
+          "Nein, du hast mich reingelegt! Wenn ich das verloren hab...",
+          "DEVELIQUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "develique",
+  "credit": "Clip: develique (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

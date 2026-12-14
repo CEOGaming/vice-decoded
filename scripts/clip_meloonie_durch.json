@@ -1,0 +1,58 @@
+{
+  "id": "clip_meloonie_durch",
+  "source": "https://www.twitch.tv/meloonie/clip/FairKathishBoarNinjaGrumpy-LDnM33ZSPb9C92MF",
+  "layout": "fill",
+  "hook": "NICHT ELEGANT, ABER DURCH",
+  "hook_full": true,
+  "title": "meloonie schafft es in GTA 6 irgendwie durch #shorts",
+  "description": "Nicht ganz elegant, aber wir sind durch. Original-Clip: meloonie – https://www.twitch.tv/meloonie/clip/FairKathishBoarNinjaGrumpy-LDnM33ZSPb9C92MF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #meloonie #stunt #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "meloonie",
+    "stunt",
+    "fail"
+  ],
+  "tiktok": "Nicht elegant, aber durch 😅 #gta6 #gtavi #fyp",
+  "instagram": "Nicht elegant, aber durch 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          12,
+          "Ich würd sagen, wir sind durch. Nicht ganz elegant, aber durch.",
+          "MELOONIE"
+        ],
+        [
+          12,
+          22,
+          "Das zählt, let's go. Geil.",
+          "MELOONIE"
+        ],
+        [
+          22,
+          30,
+          "Vielleicht sollte man das mit dem Auto machen.",
+          "MELOONIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "meloonie",
+  "credit": "Clip: meloonie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

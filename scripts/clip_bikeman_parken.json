@@ -1,0 +1,46 @@
+{
+  "id": "clip_bikeman_parken",
+  "source": "https://www.twitch.tv/bikeman/clip/SpicyBoringKuduNotLikeThis-jF-nTs8Opu7ABeDE",
+  "layout": "fill",
+  "hook": "MITTEN AUF DER STRASSE PARKEN",
+  "hook_full": true,
+  "title": "bikeman parkt in GTA 6 den Heli mitten auf der Straße #shorts",
+  "description": "Das stört doch niemanden. Oder? Original-Clip: bikeman – https://www.twitch.tv/bikeman/clip/SpicyBoringKuduNotLikeThis-jF-nTs8Opu7ABeDE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bikeman #heli #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bikeman",
+    "heli",
+    "wasted"
+  ],
+  "tiktok": "Mitten auf der Straße parken 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Mitten auf der Straße parken 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Es stört sicher niemanden, wenn ich mitten auf der Straße parke. Verdammt!",
+          "BIKEMAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bikeman",
+  "credit": "Clip: bikeman (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

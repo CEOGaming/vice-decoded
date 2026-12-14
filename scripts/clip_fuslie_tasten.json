@@ -1,0 +1,64 @@
+{
+  "id": "clip_fuslie_tasten",
+  "source": "https://www.twitch.tv/fuslie/clip/AssiduousReliableFloofMau5-LJa0ED89-QQ8ltse",
+  "layout": "fill",
+  "hook": "DREIECK, KREIS, QUADRAT",
+  "hook_full": true,
+  "title": "fuslie lernt in GTA 6 die Controller-Tasten #shorts",
+  "description": "Dreiecke oben, X unten, Quadrate links, Kreise rechts. Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/AssiduousReliableFloofMau5-LJa0ED89-QQ8ltse\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fuslie #controller #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fuslie",
+    "controller",
+    "lustig"
+  ],
+  "tiktok": "Dreieck, Kreis, Quadrat 🎮 #gta6 #gtavi #fyp",
+  "instagram": "Dreieck, Kreis, Quadrat 🎮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 54.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          13,
+          "Sprunk-Limo, sicher. Ich versuch mir das zu merken.",
+          "FUSLIE"
+        ],
+        [
+          14,
+          21,
+          "Dreieck oben, X unten, Quadrat links, Kreis rechts.",
+          "FUSLIE"
+        ],
+        [
+          21,
+          29,
+          "Quadrat, Kreis, Quadrat, Kreis, Dreieck oben...",
+          "FUSLIE"
+        ],
+        [
+          29,
+          36,
+          "Kreise rechts, Quadrate links, Quadrat, Quadrat, Kreis...",
+          "FUSLIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

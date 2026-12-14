@@ -1,0 +1,58 @@
+{
+  "id": "clip_freakingmagical_wasser",
+  "source": "https://www.twitch.tv/freakingmagical/clip/AmazonianFairHorseradishPhilosoraptor-khijOtTrHC-8W0dF",
+  "layout": "fill",
+  "hook": "NICHT INS WASSER!",
+  "hook_full": true,
+  "title": "freakingmagical landet in GTA 6 doch im Wasser #shorts",
+  "description": "Das war anders geplant. Original-Clip: freakingmagical – https://www.twitch.tv/freakingmagical/clip/AmazonianFairHorseradishPhilosoraptor-khijOtTrHC-8W0dF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #freakingmagical #wasser #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "freakingmagical",
+    "wasser",
+    "fail"
+  ],
+  "tiktok": "Nicht ins Wasser! 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Nicht ins Wasser! 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Ähm... Jason?",
+          "FREAKINGMAGICAL"
+        ],
+        [
+          7,
+          12,
+          "Nein, wir sollen nicht ins... Nein!",
+          "FREAKINGMAGICAL"
+        ],
+        [
+          12,
+          15,
+          "Nein, nein, nein, nein, nein!",
+          "FREAKINGMAGICAL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "freakingmagical",
+  "credit": "Clip: freakingmagical (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

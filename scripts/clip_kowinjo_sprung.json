@@ -1,0 +1,58 @@
+{
+  "id": "clip_kowinjo_sprung",
+  "source": "https://www.twitch.tv/kowinjo/clip/SteamyDeliciousHerdEagleEye-6ldLms9IhJY-Ys23",
+  "layout": "fill",
+  "hook": "SO GEFREUT AUF DEN SPRUNG",
+  "hook_full": true,
+  "title": "kowinjo springt in GTA 6 vom Dach #shorts",
+  "description": "Ich hab mich so gefreut, da runterzuspringen. Original-Clip: kowinjo – https://www.twitch.tv/kowinjo/clip/SteamyDeliciousHerdEagleEye-6ldLms9IhJY-Ys23\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kowinjo #sprung #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kowinjo",
+    "sprung",
+    "fail"
+  ],
+  "tiktok": "So gefreut auf den Sprung 🪂 #gta6 #gtavi #fyp",
+  "instagram": "So gefreut auf den Sprung 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Boah, geil, oder? Man muss ein Spiel einfach aufsaugen und genießen.",
+          "KOWINJO"
+        ],
+        [
+          8,
+          12,
+          "Ich weiß zwar nicht mehr, wie es geht.",
+          "KOWINJO"
+        ],
+        [
+          14,
+          40,
+          "Das kann nicht sein. Ich hab mich so gefreut, da runterzuspringen.",
+          "KOWINJO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kowinjo",
+  "credit": "Clip: kowinjo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

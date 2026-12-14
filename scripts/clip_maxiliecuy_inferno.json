@@ -1,0 +1,76 @@
+{
+  "id": "clip_maxiliecuy_inferno",
+  "source": "https://www.twitch.tv/maxiliecuy/clip/MoralAntediluvianSeahorseKreygasm-4jkzCX-Y7o3fMxB_",
+  "layout": "fill",
+  "hook": "EINMAL INFERNO BITTE",
+  "hook_full": true,
+  "title": "maxiliecuy fährt in GTA 6 brennend über den Highway #shorts",
+  "description": "Ein bisschen gefackelt. Motor halt kaputt. Original-Clip: maxiliecuy – https://www.twitch.tv/maxiliecuy/clip/MoralAntediluvianSeahorseKreygasm-4jkzCX-Y7o3fMxB_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #maxiliecuy #feuer #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "maxiliecuy",
+    "feuer",
+    "auto"
+  ],
+  "tiktok": "Einmal Inferno bitte 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Einmal Inferno bitte 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 52.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          9,
+          "Wir sind ein bisschen auf dem Highway, meint ihr?",
+          "MAXILIECUY"
+        ],
+        [
+          9,
+          12,
+          "Alter, wir haben Weihnachtsbeleuchtung. Schön.",
+          "MAXILIECUY"
+        ],
+        [
+          20,
+          24,
+          "Die ganze Breite mitgenommen. Ach, wir brennen.",
+          "MAXILIECUY"
+        ],
+        [
+          25,
+          30,
+          "Der Motor geht aus. Hallo? Was?",
+          "MAXILIECUY"
+        ],
+        [
+          41,
+          43,
+          "Also, ein bisschen gefackelt.",
+          "MAXILIECUY"
+        ],
+        [
+          47,
+          50,
+          "Motor halt kaputt.",
+          "MAXILIECUY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "maxiliecuy",
+  "credit": "Clip: maxiliecuy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
