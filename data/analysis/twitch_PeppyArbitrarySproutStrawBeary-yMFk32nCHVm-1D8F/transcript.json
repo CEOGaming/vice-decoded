@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "no sé que fue más dramático"
+    },
+    {
+      "start": 5.1,
+      "end": 8.1,
+      "text": "lucía con el helicóptero que no sé dónde fue a parar"
+    },
+    {
+      "start": 8.1,
+      "end": 17.6,
+      "text": "¿dónde está el helicóptero?"
+    },
+    {
+      "start": 17.6,
+      "end": 23.9,
+      "text": "¿dónde está el helicóptero?"
+    },
+    {
+      "start": 23.9,
+      "end": 38.6,
+      "text": "se hizo invisible, ¿eh?"
+    },
+    {
+      "start": 38.6,
+      "end": 40.6,
+      "text": "ahora sí es Wonder Woman"
+    }
+  ]
+}

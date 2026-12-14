@@ -1,0 +1,60 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 1.3,
+      "text": "¡¿Qué ha pasachet no?!"
+    },
+    {
+      "start": 2.8,
+      "end": 4.8,
+      "text": "No, no, no. No, no, no, no, no, no."
+    },
+    {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "No, no, no, no, no. ¡No, no, no, no, no, no! ¡No!"
+    },
+    {
+      "start": 13.5,
+      "end": 14.7,
+      "text": "¡los siento!"
+    },
+    {
+      "start": 18.2,
+      "end": 19.8,
+      "text": "¡Lo siento!"
+    },
+    {
+      "start": 22.9,
+      "end": 24.5,
+      "text": "No sé porque me estoy llevando el coche en realidad."
+    },
+    {
+      "start": 24.9,
+      "end": 27.8,
+      "text": "Quiero decir. Se lo podría haber dejado allí que el hombre se montara y se lo llevara."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Porque le acabo de robar el coche a taxista."
+    },
+    {
+      "start": 36.3,
+      "end": 37.8,
+      "text": "No sé muy bien qué ha pasado."
+    },
+    {
+      "start": 37.8,
+      "end": 40.8,
+      "text": "Yo le quería marcar la ubicación y desplazamiento rápido"
+    },
+    {
+      "start": 40.9,
+      "end": 43.4,
+      "text": "y bueno, le he robado el taxi."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "whatever so"
+    },
+    {
+      "start": 6.2,
+      "end": 10.6,
+      "text": "alter was die oma hat gerade unsere"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Kussaktion verdienst frechheit"
+    },
+    {
+      "start": 26.5,
+      "end": 31.0,
+      "text": "Was passiert dir"
+    },
+    {
+      "start": 32.8,
+      "end": 34.8,
+      "text": "Er lacht"
+    },
+    {
+      "start": 35.9,
+      "end": 37.9,
+      "text": "Das ist ja insane"
+    }
+  ]
+}

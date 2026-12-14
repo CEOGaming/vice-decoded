@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Ich gucke dir mit in Orketon."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Ein bisschen Geld wäre ich mal gut jetzt."
+    },
+    {
+      "start": 22.3,
+      "end": 23.3,
+      "text": "Alter, was?"
+    },
+    {
+      "start": 25.3,
+      "end": 28.3,
+      "text": "Die Oma hat gerade unsere Kursaktion verdienst."
+    },
+    {
+      "start": 28.3,
+      "end": 29.3,
+      "text": "Freiheit!"
+    }
+  ]
+}
