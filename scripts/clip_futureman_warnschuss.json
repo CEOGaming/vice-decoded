@@ -1,0 +1,52 @@
+{
+  "id": "clip_futureman_warnschuss",
+  "source": "https://www.twitch.tv/futuremangaming/clip/PricklySavageDunlinBrokeBack-hSJEqUh-tYYBrPfl",
+  "layout": "fill",
+  "hook": "EIN WARNSCHUSS",
+  "hook_full": true,
+  "title": "futuremangaming gibt in GTA 6 einen Warnschuss ab #shorts",
+  "description": "Irgendwer muss den Typen ins Krankenhaus bringen. Original-Clip: futuremangaming – https://www.twitch.tv/futuremangaming/clip/PricklySavageDunlinBrokeBack-hSJEqUh-tYYBrPfl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #futureman #truck #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "futureman",
+    "truck",
+    "chaos"
+  ],
+  "tiktok": "Ein Warnschuss 🚑 #gta6 #gtavi #fyp",
+  "instagram": "Ein Warnschuss 🚑\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ein Warnschuss.",
+          "FUTUREMAN"
+        ],
+        [
+          6,
+          11,
+          "Irgendwer muss den Typen ins Krankenhaus bringen. Das bin dann wohl ich.",
+          "FUTUREMAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "futuremangaming",
+  "credit": "Clip: futuremangaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

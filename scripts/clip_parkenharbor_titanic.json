@@ -1,0 +1,64 @@
+{
+  "id": "clip_parkenharbor_titanic",
+  "source": "https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D",
+  "layout": "fill",
+  "hook": "SOLL DAS BOOT SO SINKEN?",
+  "hook_full": true,
+  "title": "parkenharbor fragt sich in GTA 6, ob das Boot so sinken soll #shorts",
+  "description": "Ist das normal, dass das Boot halb unter Wasser ist? Original-Clip: parkenharbor – https://www.twitch.tv/parkenharbor/clip/CarelessCrunchyShrewYee-UjvWV2DH-kjWVm_D\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #parkenharbor #boot #titanic",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "parkenharbor",
+    "boot",
+    "titanic"
+  ],
+  "tiktok": "Soll das Boot so sinken? 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Soll das Boot so sinken? 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 44.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          13,
+          "Soll das Boot halb unter Wasser sein?",
+          "PARKENHARBOR"
+        ],
+        [
+          13,
+          26,
+          "Ist das normal? Moment, ist das normal?",
+          "PARKENHARBOR"
+        ],
+        [
+          26,
+          30,
+          "Du drehst um.",
+          "PARKENHARBOR"
+        ],
+        [
+          30,
+          32,
+          "Oh, nimm dir einen Moment.",
+          "PARKENHARBOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "parkenharbor",
+  "credit": "Clip: parkenharbor (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

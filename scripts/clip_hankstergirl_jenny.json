@@ -1,0 +1,70 @@
+{
+  "id": "clip_hankstergirl_jenny",
+  "source": "https://www.twitch.tv/hankstergirl/clip/FaintSuavePlumHoneyBadger-9PXCoin9NCboN2Ko",
+  "layout": "fill",
+  "hook": "JAY, WAS HAST DU GEMACHT?",
+  "hook_full": true,
+  "title": "hankstergirl richtet in GTA 6 Chaos an #shorts",
+  "description": "Was ist passiert? Was hab ich gemacht? Original-Clip: hankstergirl – https://www.twitch.tv/hankstergirl/clip/FaintSuavePlumHoneyBadger-9PXCoin9NCboN2Ko\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hankstergirl #chaos #strasse",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hankstergirl",
+    "chaos",
+    "strasse"
+  ],
+  "tiktok": "Was hast du gemacht? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Was hast du gemacht? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 54.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Sorry. Oh, es ist wirklich direkt hier. Hätte laufen können.",
+          "HANKSTERGIRL"
+        ],
+        [
+          19,
+          20,
+          "Jenny, was ist passiert?",
+          "HANKSTERGIRL"
+        ],
+        [
+          29,
+          30,
+          "Was hab ich gemacht?",
+          "HANKSTERGIRL"
+        ],
+        [
+          32,
+          38,
+          "Was ist hier hinten passiert? Oh mein Gott!",
+          "HANKSTERGIRL"
+        ],
+        [
+          51,
+          53,
+          "Jenny, pass auf, pass auf!",
+          "HANKSTERGIRL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hankstergirl",
+  "credit": "Clip: hankstergirl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

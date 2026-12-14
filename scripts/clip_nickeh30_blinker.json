@@ -1,0 +1,70 @@
+{
+  "id": "clip_nickeh30_blinker",
+  "source": "https://www.twitch.tv/nickeh30/clip/TiredInexpensiveSpiderPRChase-WWl81JRA-40cQih8",
+  "layout": "fill",
+  "hook": "WIE BLINKT MAN?",
+  "hook_full": true,
+  "title": "nickeh30 will in GTA 6 blinken und holt das Handy raus #shorts",
+  "description": "Ich halte mich an alle Verkehrsregeln. Fast. Original-Clip: nickeh30 – https://www.twitch.tv/nickeh30/clip/TiredInexpensiveSpiderPRChase-WWl81JRA-40cQih8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nickeh30 #blinker #handy",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nickeh30",
+    "blinker",
+    "handy"
+  ],
+  "tiktok": "Wie blinkt man? 📱 #gta6 #gtavi #fyp",
+  "instagram": "Wie blinkt man? 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ich halte mich an alle Verkehrsregeln.",
+          "NICKEH30"
+        ],
+        [
+          9,
+          11,
+          "Kann ich blinken? Wie blinkt man?",
+          "NICKEH30"
+        ],
+        [
+          16,
+          19,
+          "Oh nein! Ich will nicht am Handy sein beim Fahren!",
+          "NICKEH30"
+        ],
+        [
+          20,
+          22,
+          "Ich wollte doch nur blinken!",
+          "NICKEH30"
+        ],
+        [
+          26,
+          30,
+          "Kontakte, Fitness, Wetter?",
+          "NICKEH30"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nickeh30",
+  "credit": "Clip: nickeh30 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

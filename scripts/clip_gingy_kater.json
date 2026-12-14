@@ -1,0 +1,64 @@
+{
+  "id": "clip_gingy_kater",
+  "source": "https://www.twitch.tv/gingy/clip/StupidLivelyWrenchOhMyDog-jUXBWlIRknuEMNqh",
+  "layout": "fill",
+  "hook": "CLOAKZY CRASHT REIN",
+  "hook_full": true,
+  "title": "Cloakzy crasht in GTA 6 in gingys Auto #shorts",
+  "description": "Ich hab keine Zeit dafür. Original-Clip: gingy – https://www.twitch.tv/gingy/clip/StupidLivelyWrenchOhMyDog-jUXBWlIRknuEMNqh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gingy #crash #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gingy",
+    "crash",
+    "auto"
+  ],
+  "tiktok": "Cloakzy crasht rein 💥 #gta6 #gtavi #fyp",
+  "instagram": "Cloakzy crasht rein 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 31.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          12,
+          "Echt jetzt? Ich komm nicht raus.",
+          "GINGY"
+        ],
+        [
+          13,
+          15,
+          "Ich hab keine Zeit dafür.",
+          "GINGY"
+        ],
+        [
+          15,
+          18,
+          "Nein, komm schon!",
+          "GINGY"
+        ],
+        [
+          21,
+          23,
+          "Mein Hotdog, Bro!",
+          "GINGY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gingy",
+  "credit": "Clip: gingy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

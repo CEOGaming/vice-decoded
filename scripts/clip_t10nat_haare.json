@@ -1,0 +1,70 @@
+{
+  "id": "clip_t10nat_haare",
+  "source": "https://www.twitch.tv/t10nat/clip/CloudyArtisticTaroOpieOP-CjDWzueQkwMZjWDg",
+  "layout": "fill",
+  "hook": "HAARE ZURÜCK WIE NICHTS",
+  "hook_full": true,
+  "title": "Jason streicht sich in GTA 6 nach dem Crash die Haare zurück #shorts",
+  "description": "Als wäre nichts passiert. Original-Clip: t10nat – https://www.twitch.tv/t10nat/clip/CloudyArtisticTaroOpieOP-CjDWzueQkwMZjWDg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #t10nat #jason #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "t10nat",
+    "jason",
+    "crash"
+  ],
+  "tiktok": "Haare zurück wie nichts 💇 #gta6 #gtavi #fyp",
+  "instagram": "Haare zurück wie nichts 💇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 57.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          19,
+          "Das war nicht ich! Das Auto lässt sich kaum steuern!",
+          "T10NAT"
+        ],
+        [
+          21,
+          26,
+          "Warum zieht es nach links?",
+          "T10NAT"
+        ],
+        [
+          27,
+          34,
+          "Hoffentlich brennt Jason nicht wieder.",
+          "T10NAT"
+        ],
+        [
+          48,
+          53,
+          "Jason, streich dir nicht die Haare zurück, als hättest du normal geparkt!",
+          "T10NAT"
+        ],
+        [
+          53,
+          57,
+          "Das war das schlechteste Fahren überhaupt.",
+          "T10NAT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "t10nat",
+  "credit": "Clip: t10nat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

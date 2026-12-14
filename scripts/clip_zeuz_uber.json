@@ -1,0 +1,52 @@
+{
+  "id": "clip_zeuz_uber",
+  "source": "https://www.twitch.tv/zeuz_0/clip/AlluringThankfulChamoisFUNgineer-5oS8GSDngN5Ihkwq",
+  "layout": "fill",
+  "hook": "ICH DACHTE, DAS IST MEIN UBER",
+  "hook_full": true,
+  "title": "zeuz_0 hält in GTA 6 einen Carjacker für den Uber-Fahrer #shorts",
+  "description": "Ich hab mich nicht gewehrt, ich dachte, es ist das Uber. Original-Clip: zeuz_0 – https://www.twitch.tv/zeuz_0/clip/AlluringThankfulChamoisFUNgineer-5oS8GSDngN5Ihkwq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zeuz #uber #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zeuz",
+    "uber",
+    "npc"
+  ],
+  "tiktok": "Dachte, das ist mein Uber 🚕 #gta6 #gtavi #fyp",
+  "instagram": "Dachte, das ist mein Uber 🚕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          10,
+          27,
+          "Sorry, ich dachte, das ist das Uber. Ich hab mich nicht gewehrt.",
+          "ZEUZ"
+        ],
+        [
+          27,
+          30,
+          "Ich so: Warum will der kämpfen?",
+          "ZEUZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zeuz_0",
+  "credit": "Clip: zeuz_0 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

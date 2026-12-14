@@ -1,0 +1,70 @@
+{
+  "id": "clip_darthjulez_date",
+  "source": "https://www.twitch.tv/darthjulez/clip/CuriousUgliestGrouseRiPepperonis-SLU6oUXYTUDabW0v",
+  "layout": "fill",
+  "hook": "JASON, DER ROMANTIKER",
+  "hook_full": true,
+  "title": "darthjulez hat in GTA 6 ein Date mit Jason #shorts",
+  "description": "Wir haben ein Date und du guckst die Wand an? Original-Clip: darthjulez – https://www.twitch.tv/darthjulez/clip/CuriousUgliestGrouseRiPepperonis-SLU6oUXYTUDabW0v\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #darthjulez #date #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "darthjulez",
+    "date",
+    "jason"
+  ],
+  "tiktok": "Jason, der Romantiker 💔 #gta6 #gtavi #fyp",
+  "instagram": "Jason, der Romantiker 💔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Was machst du? Wir haben ein Date!",
+          "DARTHJULEZ"
+        ],
+        [
+          4,
+          9,
+          "Was soll das für ein Signal sein, wenn du lieber die Wand anguckst?",
+          "DARTHJULEZ"
+        ],
+        [
+          10,
+          11,
+          "Guck mal, wie das hier aussieht.",
+          "DARTHJULEZ"
+        ],
+        [
+          13,
+          15,
+          "Bro, das war's. Sofort Schluss.",
+          "DARTHJULEZ"
+        ],
+        [
+          15,
+          18,
+          "Das muss ich mir nicht geben.",
+          "DARTHJULEZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "darthjulez",
+  "credit": "Clip: darthjulez (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

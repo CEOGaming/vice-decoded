@@ -1,0 +1,64 @@
+{
+  "id": "clip_carla_drohne",
+  "source": "https://www.twitch.tv/carla/clip/SwissMuddySangBudStar-p05yNV4fSVJHeY1_",
+  "layout": "fill",
+  "hook": "ES IST EIN SPIELZEUG!",
+  "hook_full": true,
+  "title": "carla fliegt in GTA 6 eine Spielzeug-Drohne #shorts",
+  "description": "Es ist ein Spielzeug! Es ist eine Pflanze! Original-Clip: carla – https://www.twitch.tv/carla/clip/SwissMuddySangBudStar-p05yNV4fSVJHeY1_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #carla #drohne #spielzeug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "carla",
+    "drohne",
+    "spielzeug"
+  ],
+  "tiktok": "Es ist ein Spielzeug! 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Es ist ein Spielzeug! 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1,
+          "Es ist ein Spielzeug!",
+          "NPC"
+        ],
+        [
+          1,
+          28,
+          "Es ist eine Pflanze.",
+          "NPC"
+        ],
+        [
+          29,
+          30,
+          "Wir fahren nicht zurück.",
+          "NPC"
+        ],
+        [
+          31,
+          34,
+          "Okay!",
+          "CARLA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "carla",
+  "credit": "Clip: carla (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

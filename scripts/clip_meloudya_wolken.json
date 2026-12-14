@@ -1,0 +1,52 @@
+{
+  "id": "clip_meloudya_wolken",
+  "source": "https://www.twitch.tv/meloudya/clip/HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo",
+  "layout": "fill",
+  "hook": "RAUS AUS DEM RENNEN",
+  "hook_full": true,
+  "title": "meloudya fliegt in GTA 6 aus dem Rennen #shorts",
+  "description": "Ich muss abstürzen, oder? Oh nein! Original-Clip: meloudya – https://www.twitch.tv/meloudya/clip/HelplessRepleteKaleEagleEye-DLfoqdpbEBY5U1Vo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #meloudya #rennen #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "meloudya",
+    "rennen",
+    "wasser"
+  ],
+  "tiktok": "Raus aus dem Rennen 🏁 #gta6 #gtavi #fyp",
+  "instagram": "Raus aus dem Rennen 🏁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich muss abstürzen, oder?",
+          "MELOUDYA"
+        ],
+        [
+          2,
+          8,
+          "Oh nein! Oh!",
+          "MELOUDYA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "meloudya",
+  "credit": "Clip: meloudya (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

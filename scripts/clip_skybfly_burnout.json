@@ -1,0 +1,58 @@
+{
+  "id": "clip_skybfly_burnout",
+  "source": "https://www.twitch.tv/skybfly/clip/SleepyAliveRamenM4xHeh-R6Wq5Co-ELecB88p",
+  "layout": "fill",
+  "hook": "BURNOUT-TRICK",
+  "hook_full": true,
+  "title": "skybfly zeigt in GTA 6 den Burnout-Trick #shorts",
+  "description": "Beide Trigger halten und doppelt tippen. Hoppla. Original-Clip: skybfly – https://www.twitch.tv/skybfly/clip/SleepyAliveRamenM4xHeh-R6Wq5Co-ELecB88p\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #skybfly #burnout #tipp",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "skybfly",
+    "burnout",
+    "tipp"
+  ],
+  "tiktok": "Burnout-Trick 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Burnout-Trick 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Wenn du im Auto bist, halt linken und rechten Trigger",
+          "SKYBFLY"
+        ],
+        [
+          7,
+          16,
+          "und tipp doppelt auf Y, dann geht's leichter.",
+          "SKYBFLY"
+        ],
+        [
+          16,
+          18,
+          "Burnout, dann doppelt drücken.",
+          "SKYBFLY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "skybfly",
+  "credit": "Clip: skybfly (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "clip_cyberpunk_heli",
+  "source": "https://www.twitch.tv/der_cyberpunk/clip/SlickSpeedyShieldSSSsss-twY2XjwdZ8fs8OD4",
+  "layout": "fill",
+  "hook": "HELI-LANDUNG MISSLUNGEN",
+  "hook_full": true,
+  "title": "der_cyberpunk landet in GTA 6 den Heli auf dem Dach. Fast. #shorts",
+  "description": "Landeplatz getroffen. Mehr oder weniger. Original-Clip: der_cyberpunk – https://www.twitch.tv/der_cyberpunk/clip/SlickSpeedyShieldSSSsss-twY2XjwdZ8fs8OD4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dercyberpunk #heli #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dercyberpunk",
+    "heli",
+    "fail"
+  ],
+  "tiktok": "Heli-Landung misslungen 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Heli-Landung misslungen 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "der_cyberpunk",
+  "credit": "Clip: der_cyberpunk (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

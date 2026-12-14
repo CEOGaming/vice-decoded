@@ -1,0 +1,39 @@
+{
+  "id": "clip_fuslie_raus",
+  "source": "https://www.twitch.tv/fuslie/clip/ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE",
+  "layout": "fill",
+  "hook": "OKAY, ICH BIN RAUS!",
+  "hook_full": true,
+  "title": "fuslie flieht in GTA 6 und landet im Wasser #shorts",
+  "description": "Okay, ich bin raus hier! Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fuslie #flucht #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fuslie",
+    "flucht",
+    "wasted"
+  ],
+  "tiktok": "Okay, ich bin raus! 🏃‍♀️ #gta6 #gtavi #fyp",
+  "instagram": "Okay, ich bin raus! 🏃‍♀️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 39.0,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_hankstergirl_helm",
+  "source": "https://www.twitch.tv/hankstergirl/clip/CallousFaithfulChimpanzeeWutFace-fzbgxqCqTA9T2gj6",
+  "layout": "fill",
+  "hook": "DANKE FÜR DEN HELM",
+  "hook_full": true,
+  "title": "hankstergirl erlebt in GTA 6 einen Kino-Moment #shorts",
+  "description": "Danke, dass du deinen Helm aufgesetzt hast. Original-Clip: hankstergirl – https://www.twitch.tv/hankstergirl/clip/CallousFaithfulChimpanzeeWutFace-fzbgxqCqTA9T2gj6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hankstergirl #motorrad #kino",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hankstergirl",
+    "motorrad",
+    "kino"
+  ],
+  "tiktok": "Danke für den Helm ⛑️ #gta6 #gtavi #fyp",
+  "instagram": "Danke für den Helm ⛑️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Was ist das gerade für Kino?",
+          "HANKSTERGIRL"
+        ],
+        [
+          6,
+          14,
+          "Hör auf damit.",
+          "HANKSTERGIRL"
+        ],
+        [
+          14,
+          24,
+          "Danke, dass du deinen Helm aufgesetzt hast.",
+          "HANKSTERGIRL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hankstergirl",
+  "credit": "Clip: hankstergirl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

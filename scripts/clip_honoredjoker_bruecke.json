@@ -1,0 +1,58 @@
+{
+  "id": "clip_honoredjoker_bruecke",
+  "source": "https://www.twitch.tv/honoredjoker/clip/HomelyPlausibleAntTF2John-btepI07cdAqW452n",
+  "layout": "fill",
+  "hook": "EINFACH SPRINGEN",
+  "hook_full": true,
+  "title": "honoredjoker springt in GTA 6 über die offene Brücke #shorts",
+  "description": "Könnte man genauso gut springen. Original-Clip: honoredjoker – https://www.twitch.tv/honoredjoker/clip/HomelyPlausibleAntTF2John-btepI07cdAqW452n\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #honoredjoker #bruecke #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "honoredjoker",
+    "bruecke",
+    "sprung"
+  ],
+  "tiktok": "Einfach springen 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Einfach springen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Stell dir vor, du wirst 101.",
+          "HONOREDJOKER"
+        ],
+        [
+          10,
+          12,
+          "Alles Gute zum Geburtstag.",
+          "HONOREDJOKER"
+        ],
+        [
+          53,
+          60,
+          "Du bist reich geworden, als dir alle alles abgenommen haben.",
+          "HONOREDJOKER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "honoredjoker",
+  "credit": "Clip: honoredjoker (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

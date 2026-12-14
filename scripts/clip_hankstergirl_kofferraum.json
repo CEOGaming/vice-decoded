@@ -1,0 +1,52 @@
+{
+  "id": "clip_hankstergirl_kofferraum",
+  "source": "https://www.twitch.tv/hankstergirl/clip/ComfortableCalmBulgogiNononoCat-4eL8A9PK2Hb4vBe_",
+  "layout": "fill",
+  "hook": "KOFFERRAUM GECHECKT",
+  "hook_full": true,
+  "title": "hankstergirl checkt in GTA 6 den Kofferraum #shorts",
+  "description": "Hab nachgeschaut. Original-Clip: hankstergirl – https://www.twitch.tv/hankstergirl/clip/ComfortableCalmBulgogiNononoCat-4eL8A9PK2Hb4vBe_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hankstergirl #kofferraum #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hankstergirl",
+    "kofferraum",
+    "lucia"
+  ],
+  "tiktok": "Kofferraum gecheckt 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Kofferraum gecheckt 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Eh nichts in ihrem Kofferraum.",
+          "HANKSTERGIRL"
+        ],
+        [
+          4,
+          6,
+          "Hab nachgeschaut.",
+          "HANKSTERGIRL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hankstergirl",
+  "credit": "Clip: hankstergirl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
