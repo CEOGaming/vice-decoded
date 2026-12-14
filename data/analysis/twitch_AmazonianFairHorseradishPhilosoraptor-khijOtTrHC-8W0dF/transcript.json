@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Ähm..."
+    },
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "Jason?"
+    },
+    {
+      "start": 7.1,
+      "end": 12.2,
+      "text": "Nein, wir sollen nicht ins Nein!"
+    },
+    {
+      "start": 12.2,
+      "end": 15.2,
+      "text": "Nein, nein, nein, nein, nein, nein, nein, nein, nein, nein, nein, nein, nein, nein!"
+    }
+  ]
+}

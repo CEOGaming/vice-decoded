@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "24 horas, o Alexandre vai ter que acertar"
+    },
+    {
+      "start": 7.1,
+      "end": 7.6,
+      "text": "Não vá"
+    },
+    {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Aí a gente começa"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Eu comete crime, se agora, se deu"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Não, não, não, não, não"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "Eu comete crime, se agora"
+    }
+  ]
+}

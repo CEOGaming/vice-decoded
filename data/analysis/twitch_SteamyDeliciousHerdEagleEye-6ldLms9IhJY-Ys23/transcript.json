@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.5,
+      "text": "Boah, geil, oder? Also man muss doch ein Spiel einfach in sich aufsaugen und genießen."
+    },
+    {
+      "start": 7.5,
+      "end": 12.3,
+      "text": "Ich weiß zwar nicht mehr, wie es geht."
+    },
+    {
+      "start": 12.3,
+      "end": 14.2,
+      "text": "Danke, du Lümmel."
+    },
+    {
+      "start": 14.2,
+      "end": 43.4,
+      "text": "Das kann nicht sein. Ich hab mich so gefreut, da runterzuspringen."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ich werde hier an der Stelle schon mal speichern."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Danke für den Rate!"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "El Dora, herzlich willkommen an der Zuschauer!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Grüße!"
+    }
+  ]
+}

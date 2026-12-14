@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "five"
+    },
+    {
+      "start": 4.4,
+      "end": 5.9,
+      "text": "four"
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "three two one"
+    },
+    {
+      "start": 8.9,
+      "end": 15.9,
+      "text": "This is tell the winner in the chat. Good luck everybody bagel Dave"
+    },
+    {
+      "start": 17.2,
+      "end": 22.3,
+      "text": "Are you here? No bagel. Okay bagel. Do you want?"
+    },
+    {
+      "start": 24.0,
+      "end": 28.7,
+      "text": "The Charmillion this one right here or do you want?"
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "then the Nene"
+    },
+    {
+      "start": 31.8,
+      "end": 33.6,
+      "text": "the Nene"
+    },
+    {
+      "start": 33.6,
+      "end": 49.1,
+      "text": "Up to you you pick you tell me you got this one or the Charmillion. I would need your I will need"
+    },
+    {
+      "start": 50.9,
+      "end": 53.5,
+      "text": "Okay, I got you. I got you. I will need your"
+    },
+    {
+      "start": 55.4,
+      "end": 59.1,
+      "text": "Address if you can send it to net which is my mod or"
+    }
+  ]
+}

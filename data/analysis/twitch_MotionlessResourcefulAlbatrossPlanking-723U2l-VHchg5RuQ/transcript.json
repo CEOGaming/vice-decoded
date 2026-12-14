@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 9.3,
+      "text": "Oh mein Gott. Sieht das gut aus. Kann ich hier vielleicht drauf?"
+    },
+    {
+      "start": 10.7,
+      "end": 14.3,
+      "text": "Geht das? Nein! Nein!"
+    },
+    {
+      "start": 31.4,
+      "end": 38.1,
+      "text": "Ich wollte es euch einmal von oben zeigen. Jetzt ist hier die Dürre Pflanze im Weg. Boah."
+    },
+    {
+      "start": 39.6,
+      "end": 41.6,
+      "text": "Geil, oder?"
+    }
+  ]
+}

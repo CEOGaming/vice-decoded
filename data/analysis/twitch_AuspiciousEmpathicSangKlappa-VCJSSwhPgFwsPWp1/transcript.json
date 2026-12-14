@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "It's not my car"
+    },
+    {
+      "start": 13.6,
+      "end": 20.9,
+      "text": "Listen, I was just boosting a few cars. Okay. I thought shit, man. I don't know. I'm sorry"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "Get out"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Jason's good"
+    }
+  ]
+}

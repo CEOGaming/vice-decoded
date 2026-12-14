@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 5.8,
+      "text": "Damn that thing's too fast, holy crap."
+    },
+    {
+      "start": 5.8,
+      "end": 12.8,
+      "text": "Jason!"
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Alright, well I was finding a way to break up with him."
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "To be honest, that actually worked out quite well in my favor."
+    }
+  ]
+}

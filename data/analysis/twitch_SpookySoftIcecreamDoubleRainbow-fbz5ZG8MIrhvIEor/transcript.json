@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "il va y avoir en plus des emotes absolument fabuleuses"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "et je vais atterrir sur la voie ferrée"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "en first try"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "ah c'est annoncé"
+    },
+    {
+      "start": 8.0,
+      "end": 11.2,
+      "text": "et avec ce gros con"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "c'est parti"
+    },
+    {
+      "start": 13.2,
+      "end": 18.0,
+      "text": "regardez first try"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "first try"
+    }
+  ]
+}

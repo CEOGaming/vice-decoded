@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 2.9,
+      "text": "I'm good."
+    },
+    {
+      "start": 2.9,
+      "end": 3.9,
+      "text": "Oh fuck."
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Oh fuck!"
+    },
+    {
+      "start": 12.4,
+      "end": 15.4,
+      "text": "I thought you could pet it or something."
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "Shit!"
+    }
+  ]
+}

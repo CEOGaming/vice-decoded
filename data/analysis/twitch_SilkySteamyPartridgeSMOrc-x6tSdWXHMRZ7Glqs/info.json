@@ -1,0 +1,20 @@
+{
+  "id": "twitch_SilkySteamyPartridgeSMOrc-x6tSdWXHMRZ7Glqs",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/yann/clip/SilkySteamyPartridgeSMOrc-x6tSdWXHMRZ7Glqs",
+  "title": "Captain Yannou speaking",
+  "creator": "Yann",
+  "creator_login": "yann",
+  "creator_url": "https://twitch.tv/Yann",
+  "views": 8,
+  "duration": 35.4,
+  "language": "fr",
+  "created_at": "2026-12-14T13:43:29Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8ed2e7ce-5dd8-4fa3-bcf6-c4bdaec656a9/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "facecam": [
+    0.0,
+    0.3459,
+    0.2337,
+    0.3667
+  ]
+}

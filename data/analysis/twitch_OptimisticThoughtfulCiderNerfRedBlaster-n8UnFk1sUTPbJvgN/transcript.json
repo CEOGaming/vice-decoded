@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Elle veut aller en ville"
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Mais oui je vais aller en ville"
+    },
+    {
+      "start": 10.5,
+      "end": 13.5,
+      "text": "Ecoute-moi bien petit cheminée là si tu m'emmènes pas en ville"
+    },
+    {
+      "start": 14.3,
+      "end": 19.9,
+      "text": "En ville tu vois si tu m'emmènes pas en ville je peux pas avoir mes fournitures scolaires"
+    },
+    {
+      "start": 20.5,
+      "end": 25.4,
+      "text": "Je vais m'embrouiller avec la cheminée vraiment"
+    },
+    {
+      "start": 26.9,
+      "end": 34.7,
+      "text": "Ville ville ville ville je souhaiterais aller en ville ça marche pas"
+    }
+  ]
+}

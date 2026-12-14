@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 17.0,
+      "text": "I'm running over. I'm running out of time. I'm running out of time. For sure. I have them. I have them. I have them. I have them. I have them"
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "Yo"
+    },
+    {
+      "start": 27.1,
+      "end": 29.6,
+      "text": "Yo, nah, dude, what bro?"
+    }
+  ]
+}

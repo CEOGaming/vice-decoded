@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 8.5,
+      "text": "en el noticiero"
+    },
+    {
+      "start": 8.5,
+      "end": 13.7,
+      "text": "es mi aserio aserio"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "si como Dios tu sabe"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "como yo me pongo"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "like it's the fucking age"
+    }
+  ]
+}

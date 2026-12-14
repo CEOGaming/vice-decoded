@@ -1,0 +1,80 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 7.3,
+      "text": "Ville, ville, ville !"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "J'ai me flinguer."
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Vous vous jure, je vais me flinguer."
+    },
+    {
+      "start": 11.3,
+      "end": 16.4,
+      "text": "Ça marche pas !"
+    },
+    {
+      "start": 16.4,
+      "end": 24.8,
+      "text": "Bon, vous n'avez pas à m'emmerder, je vais aller en ville."
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "Ville !"
+    },
+    {
+      "start": 26.8,
+      "end": 31.3,
+      "text": "Je vais aller en ville !"
+    },
+    {
+      "start": 31.3,
+      "end": 33.3,
+      "text": "Ville !"
+    },
+    {
+      "start": 33.3,
+      "end": 42.2,
+      "text": "Ville !"
+    },
+    {
+      "start": 42.2,
+      "end": 44.2,
+      "text": "Ça marche pas !"
+    },
+    {
+      "start": 44.2,
+      "end": 46.2,
+      "text": "Il écrit aller à une cheminée."
+    },
+    {
+      "start": 46.2,
+      "end": 48.2,
+      "text": "Et dit de ville."
+    },
+    {
+      "start": 48.2,
+      "end": 50.2,
+      "text": "Il y a une cheminée, je dis ville, ça marche pas."
+    },
+    {
+      "start": 50.2,
+      "end": 54.2,
+      "text": "Je ne comprends pas, je n'ai pas à m'étrer au micro."
+    },
+    {
+      "start": 56.2,
+      "end": 60.2,
+      "text": "On voit que ça marche, que machin, je registre."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich mach hier ein bisschen Yoga."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Guck mal, die Leute beschäftigen sich, das ist schön."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Also hat wirklich den da Lüften, Eichhörnchen."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Eichhörnchen!"
+    }
+  ]
+}

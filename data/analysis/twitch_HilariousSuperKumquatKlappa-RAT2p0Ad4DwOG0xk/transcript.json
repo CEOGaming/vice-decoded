@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Pardon, je veux lui faire un drift."
+    },
+    {
+      "start": 4.5,
+      "end": 7.6,
+      "text": "C'est pas moi."
+    },
+    {
+      "start": 7.6,
+      "end": 11.0,
+      "text": "Ah lui tel, en même temps."
+    }
+  ]
+}

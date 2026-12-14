@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 5.2,
+      "text": "Não! Eu não quero falar com você!"
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Que legal!"
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "text": "O que você quer, Jason?"
+    }
+  ]
+}

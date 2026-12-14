@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 11.9,
+      "end": 17.3,
+      "text": "Oh oui !"
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Ah, les belles roues, hein."
+    },
+    {
+      "start": 19.3,
+      "end": 22.3,
+      "text": "Donc pour la petite comète..."
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "Hop, allez-y, on est dans la ville de Capri."
+    },
+    {
+      "start": 25.3,
+      "end": 28.3,
+      "text": "Cette petite ville, là là les gars."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Hop."
+    }
+  ]
+}

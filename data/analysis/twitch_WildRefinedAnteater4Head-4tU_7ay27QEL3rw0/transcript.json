@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "That's all I did."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "I thought I might do it again."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "I might do it again. I need it."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "My mom actually started salivating."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Like, I'm not dead ass."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "I'm dead motherfucking ass."
+    },
+    {
+      "start": 13.0,
+      "end": 16.5,
+      "text": "Okay, what did I say?"
+    },
+    {
+      "start": 16.5,
+      "end": 20.5,
+      "text": "Yeah, you do left trigger?"
+    },
+    {
+      "start": 20.5,
+      "end": 28.9,
+      "text": "And what I did was X, but long press."
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "Oh, no."
+    }
+  ]
+}

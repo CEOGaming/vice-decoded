@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 4.5,
+      "text": "Okay, fuck off. Something important has just come in."
+    },
+    {
+      "start": 4.5,
+      "end": 7.9,
+      "text": "Now, let's have a look, huh?"
+    },
+    {
+      "start": 7.9,
+      "end": 14.4,
+      "text": "Shit. Just when you think a Jubilee can get any uglier."
+    },
+    {
+      "start": 14.4,
+      "end": 17.1,
+      "text": "Okay, okay. Off the list."
+    },
+    {
+      "start": 17.1,
+      "end": 23.1,
+      "text": "Okay, you must drive like it's a... what's it called... bumper car."
+    }
+  ]
+}

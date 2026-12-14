@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 4.8,
+      "text": "Dá pra virar não?"
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "Tá, agora é pra virar"
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "Ativa, ativa, ativa"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "You want to hit the streets?"
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "Yeah, sure. Just gonna change real quick."
+    }
+  ]
+}

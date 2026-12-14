@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Amiga!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oi!"
+    },
+    {
+      "start": 4.0,
+      "end": 7.3,
+      "text": "O que você precisa?"
+    },
+    {
+      "start": 7.3,
+      "end": 11.3,
+      "text": "Ah, o que você precisa de um..."
+    },
+    {
+      "start": 11.3,
+      "end": 19.4,
+      "text": "Ah, e não precisa de nada assim, sabe? Eu também preciso de..."
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Uma coisa que você não pode me oferecer."
+    },
+    {
+      "start": 21.4,
+      "end": 24.9,
+      "text": "O que? Ah, dependendo?"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Late na boca."
+    },
+    {
+      "start": 26.9,
+      "end": 30.3,
+      "text": "Claro que tem."
+    }
+  ]
+}

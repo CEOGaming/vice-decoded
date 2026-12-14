@@ -1,0 +1,30 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Tamam komik bir kasingaz olayım mı?"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Söyle"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Kayık ama"
+    },
+    {
+      "start": 12.5,
+      "end": 17.0,
+      "text": "O şişe"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Yaa yaa"
+    }
+  ]
+}

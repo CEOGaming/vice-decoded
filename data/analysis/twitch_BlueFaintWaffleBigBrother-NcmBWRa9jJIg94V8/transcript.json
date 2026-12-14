@@ -1,0 +1,75 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Opanengu!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Onde é que tu estás? Olha o jazão!"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Onde é que tu está aqui? Caralho, estás a dormir?"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Ok, foda-se!"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Eia, como caralho, este eu gostar!"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Mãe Rita, bro!"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Foda!"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Olha agora!"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Epá, alvântate meu!"
+    },
+    {
+      "start": 19.0,
+      "end": 22.0,
+      "text": "Epá, foda-se! Eu não acredito nisto, mano!"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Tu és um grande da Mongoloid, bro!"
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "É, mano!"
+    },
+    {
+      "start": 27.0,
+      "end": 29.4,
+      "text": "What?!"
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "What?!"
+    }
+  ]
+}

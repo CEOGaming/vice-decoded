@@ -1,0 +1,20 @@
+{
+  "id": "twitch_DistinctVainPelicanNomNom-ds4UsyTkhqsibGua",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/yann/clip/DistinctVainPelicanNomNom-ds4UsyTkhqsibGua",
+  "title": "1 moto, 1 poteau ... BAM",
+  "creator": "Yann",
+  "creator_login": "yann",
+  "creator_url": "https://twitch.tv/Yann",
+  "views": 10,
+  "duration": 29.9,
+  "language": "fr",
+  "created_at": "2026-12-14T13:54:33Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9eb5bf3a-5c31-44ae-ae68-dbda853f32fe/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "facecam": [
+    0.0,
+    0.3405,
+    0.2327,
+    0.3651
+  ]
+}
