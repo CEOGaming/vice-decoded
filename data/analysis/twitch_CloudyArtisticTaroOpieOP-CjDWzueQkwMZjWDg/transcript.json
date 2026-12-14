@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 19.4,
+      "text": "That was not me. It's a car. Oh my god, the car can't drive. I can barely control it"
+    },
+    {
+      "start": 20.6,
+      "end": 26.4,
+      "text": "It's swaying to the left. Oh my god, the car's really why is it swaying to the left?"
+    },
+    {
+      "start": 27.0,
+      "end": 33.5,
+      "text": "Hopefully Jason doesn't end up on fire. I already had him died in the fire before I can't have that again"
+    },
+    {
+      "start": 48.4,
+      "end": 52.9,
+      "text": "Jason don't don't pull back your hair like you just parked the most insane way"
+    },
+    {
+      "start": 52.9,
+      "end": 55.8,
+      "text": "That was the shittiest driving you've ever fucking done"
+    }
+  ]
+}

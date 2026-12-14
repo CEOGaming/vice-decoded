@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 14.3,
+      "text": "Ich weiß nicht, ob es von ihm ist, aber ich habe es ungefähr so in meinem Kopf gerade gedacht."
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "Warte."
+    },
+    {
+      "start": 16.3,
+      "end": 23.3,
+      "text": "Und weil ich Handhöhlen stemme, sind die Handschellen zu klein für meine Handgelenke."
+    },
+    {
+      "start": 23.3,
+      "end": 26.3,
+      "text": "Ungefähr so."
+    }
+  ]
+}

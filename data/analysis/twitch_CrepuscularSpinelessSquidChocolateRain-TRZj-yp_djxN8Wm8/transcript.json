@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "397"
+    },
+    {
+      "start": 2.1,
+      "end": 3.1,
+      "text": "Going"
+    },
+    {
+      "start": 3.1,
+      "end": 12.5,
+      "text": "Northwest"
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "Don't call me a bitch"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "How do I shoot again?"
+    },
+    {
+      "start": 20.2,
+      "end": 29.5,
+      "text": "What the fuck did I what did it what what did I?"
+    }
+  ]
+}

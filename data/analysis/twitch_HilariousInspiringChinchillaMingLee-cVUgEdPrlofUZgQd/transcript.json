@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.7,
+      "text": "What the flip? Is this one of the cars I was just looking at?"
+    },
+    {
+      "start": 4.6,
+      "end": 7.3,
+      "text": "What the flip is this thing? What the hell?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "What the flip is all to that?"
+    },
+    {
+      "start": 10.1,
+      "end": 18.2,
+      "text": "That's insane. It's actually the it's just like oh my gosh. What? Wow, okay. All right. I guess we're like easy lemons. Oh"
+    },
+    {
+      "start": 19.5,
+      "end": 22.2,
+      "text": "Wow, you get a shot in the face apparently. Okay"
+    },
+    {
+      "start": 22.8,
+      "end": 24.9,
+      "text": "That's insane odds. What the flip?"
+    },
+    {
+      "start": 25.6,
+      "end": 28.8,
+      "text": "That's actually insane. What the hell?"
+    },
+    {
+      "start": 28.8,
+      "end": 31.3,
+      "text": "Yeah"
+    }
+  ]
+}

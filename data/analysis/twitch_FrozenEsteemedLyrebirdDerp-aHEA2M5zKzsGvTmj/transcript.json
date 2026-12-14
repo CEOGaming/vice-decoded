@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 4.9,
+      "text": "Get over there, I ain't doin' much up here."
+    },
+    {
+      "start": 4.9,
+      "end": 7.6,
+      "text": "Okay, I'm doin' my best."
+    },
+    {
+      "start": 7.6,
+      "end": 10.9,
+      "text": "This doesn't really go that fast."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "It's kinda hard to control."
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "You're making it up to level one."
+    },
+    {
+      "start": 13.9,
+      "end": 18.8,
+      "text": "Yeah, man."
+    },
+    {
+      "start": 18.8,
+      "end": 19.9,
+      "text": "I'm going."
+    },
+    {
+      "start": 19.9,
+      "end": 22.1,
+      "text": "It's really fuckin' hard to control this thing."
+    },
+    {
+      "start": 23.3,
+      "end": 27.6,
+      "text": "I'm going as fast as it can go."
+    },
+    {
+      "start": 27.6,
+      "end": 28.8,
+      "text": "I got him."
+    },
+    {
+      "start": 28.8,
+      "end": 30.7,
+      "text": "I got him, don't even worry."
+    },
+    {
+      "start": 30.7,
+      "end": 32.9,
+      "text": "I got him, but don't even worry."
+    },
+    {
+      "start": 32.9,
+      "end": 34.9,
+      "text": "We can fuckin' do it."
+    },
+    {
+      "start": 34.9,
+      "end": 36.3,
+      "text": "You're pressuring me."
+    }
+  ]
+}

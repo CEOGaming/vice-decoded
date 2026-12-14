@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "I'm glad that ping thing is there."
+    },
+    {
+      "start": 5.0,
+      "end": 10.2,
+      "text": "Yo bruh, no way!"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "This car sucks."
+    },
+    {
+      "start": 12.2,
+      "end": 17.2,
+      "text": "I gotta whip out the uh, the Bugatti."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Shut it up."
+    },
+    {
+      "start": 19.2,
+      "end": 22.2,
+      "text": "Who are you talking to like that?"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "Yo!"
+    }
+  ]
+}

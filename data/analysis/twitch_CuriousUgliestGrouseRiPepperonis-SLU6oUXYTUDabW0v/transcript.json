@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "Was machst du? Wir haben ein Date."
+    },
+    {
+      "start": 3.8,
+      "end": 9.2,
+      "text": "Was soll mir das jetzt für Signale geben, wenn du dich als mein Freund dahinten hinsetzt und die Wand lieber anguckst?"
+    },
+    {
+      "start": 9.8,
+      "end": 11.4,
+      "text": "Guck mal, wie los hier aussieht."
+    },
+    {
+      "start": 12.8,
+      "end": 13.6,
+      "text": "Bro, das war's."
+    },
+    {
+      "start": 13.7,
+      "end": 15.0,
+      "text": "Sofort Schluss, weißt du was?"
+    },
+    {
+      "start": 15.2,
+      "end": 15.7,
+      "text": "Das..."
+    },
+    {
+      "start": 16.3,
+      "end": 17.8,
+      "text": "...moss ich mir nicht geben."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.0,
+      "text": "It used to be a really good place to have some yogurt place around here."
+    },
+    {
+      "start": 3.0,
+      "end": 3.6,
+      "text": "It's all right."
+    },
+    {
+      "start": 3.6,
+      "end": 4.3,
+      "text": "It's true."
+    },
+    {
+      "start": 4.3,
+      "end": 4.8,
+      "text": "Okay."
+    },
+    {
+      "start": 5.5,
+      "end": 6.4,
+      "text": "Stop that!"
+    },
+    {
+      "start": 7.6,
+      "end": 9.4,
+      "text": "You need to keep moving."
+    },
+    {
+      "start": 9.6,
+      "end": 10.2,
+      "text": "Hey, go!"
+    },
+    {
+      "start": 10.2,
+      "end": 11.6,
+      "text": "Am I going to need to take care of this?"
+    },
+    {
+      "start": 11.6,
+      "end": 13.0,
+      "text": "Doesn't it bother you, civilian?"
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "Okay, fine."
+    },
+    {
+      "start": 15.0,
+      "end": 16.3,
+      "text": "I'm taking you in, then."
+    },
+    {
+      "start": 16.8,
+      "end": 18.0,
+      "text": "Hey, you're not going back!"
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "Make this easy!"
+    },
+    {
+      "start": 19.2,
+      "end": 25.7,
+      "text": "How can it be a thing to take?"
+    }
+  ]
+}

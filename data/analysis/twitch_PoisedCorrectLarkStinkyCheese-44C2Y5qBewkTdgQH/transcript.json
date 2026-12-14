@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.2,
+      "text": "I just want to talk man."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Oh my god, is he gonna jump?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Don't you fucking jump."
+    }
+  ]
+}

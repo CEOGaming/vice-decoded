@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.7,
+      "text": "We're here"
+    },
+    {
+      "start": 4.6,
+      "end": 11.3,
+      "text": "Hey, you wonder what we'd be doing now if we never picked up that fucking package on the run from a different bunch of fuck ups"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "I'm gonna tell you something. Let me tell you something"
+    },
+    {
+      "start": 13.3,
+      "end": 19.4,
+      "text": "It's your fault that we picked up the damn package in the first fucking place because you wanted to trust them goofy ass motherfuckers"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "That wasn't even your goddamn friends"
+    },
+    {
+      "start": 22.2,
+      "end": 26.2,
+      "text": "Take your ass to bed. I'm over this shit. Go ask the bed"
+    }
+  ]
+}
