@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.6,
+      "text": "Okay, I'm gonna land in Palakken River. I died"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Wait, am I dead?"
+    },
+    {
+      "start": 15.9,
+      "end": 19.7,
+      "text": "Okay, okay, get back on get back on let's go. Let's go. Let's go. Let's go. How do I get this?"
+    },
+    {
+      "start": 20.5,
+      "end": 25.4,
+      "text": "How do I get on just on the right side of this bridge over here on the CBO Avenue?"
+    }
+  ]
+}

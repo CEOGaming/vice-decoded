@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 13.6,
+      "text": "Meu Deus!"
+    },
+    {
+      "start": 13.6,
+      "end": 32.0,
+      "text": "Pai do céu!"
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Pai do céu!"
+    }
+  ]
+}

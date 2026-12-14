@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 15.4,
+      "end": 16.6,
+      "text": "One, one, two, hold."
+    },
+    {
+      "start": 16.6,
+      "end": 18.1,
+      "text": "Four, one, two, please repeat."
+    },
+    {
+      "start": 18.1,
+      "end": 23.2,
+      "text": "Okay, great, great, great, great, great, great, great."
+    },
+    {
+      "start": 23.2,
+      "end": 30.0,
+      "text": "Lean your back."
+    }
+  ]
+}

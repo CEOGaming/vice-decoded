@@ -1,0 +1,70 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "¡S**t! ¡Eso fue..."
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "¡Roo, ¿estás feliz?"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "¡Uh-huh!"
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "¡Allá! ¡Claro, claro!"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "¡S**t! ¡S**t! ¡S**t! ¡S**t! ¡S**t! ¡S**t!"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "¡S**t!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "¡Oh, ¿tú me vas a pagar el caro?"
+    },
+    {
+      "start": 12.4,
+      "end": 19.3,
+      "text": "Es que no quería pagar el caro."
+    },
+    {
+      "start": 19.3,
+      "end": 22.6,
+      "text": "Es lo que me gusta escuchar."
+    },
+    {
+      "start": 22.6,
+      "end": 25.6,
+      "text": "Team D-Core está todo contado aquí."
+    },
+    {
+      "start": 25.6,
+      "end": 26.6,
+      "text": "¡S**t!"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "¡No es una semana, bebé!"
+    }
+  ]
+}

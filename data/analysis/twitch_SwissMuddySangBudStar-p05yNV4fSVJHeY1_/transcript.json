@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 1.4,
+      "text": "It's a toy!"
+    },
+    {
+      "start": 1.4,
+      "end": 28.4,
+      "text": "It's a plant."
+    },
+    {
+      "start": 28.4,
+      "end": 29.4,
+      "text": "Ooh!"
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "We're not headed back."
+    },
+    {
+      "start": 30.4,
+      "end": 31.4,
+      "text": "Mmm!"
+    },
+    {
+      "start": 31.4,
+      "end": 34.4,
+      "text": "Okay!"
+    }
+  ]
+}

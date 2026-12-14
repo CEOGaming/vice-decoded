@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.6,
+      "text": "wait hold on hold on hold on hold on hold on hold on hold on hold on hold on"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "oh my god my tires like sticking out"
+    },
+    {
+      "start": 22.2,
+      "end": 23.7,
+      "text": "I just got the thing repaired"
+    }
+  ]
+}

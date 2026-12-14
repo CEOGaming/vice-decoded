@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "I'm still gonna win"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Okay, it might be looking a little bit bad"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "But I'm still going to win"
+    },
+    {
+      "start": 11.2,
+      "end": 16.4,
+      "text": "Oh, there's a reset button. I appreciate that. I think I didn't like got my car stuck in an area. I could not get it out"
+    },
+    {
+      "start": 17.4,
+      "end": 21.9,
+      "text": "But it's not over yet. Yeah, wait crazy come back crazy come back"
+    },
+    {
+      "start": 24.5,
+      "end": 27.2,
+      "text": "Crazy come back crazy come back crazy come back of all time"
+    }
+  ]
+}

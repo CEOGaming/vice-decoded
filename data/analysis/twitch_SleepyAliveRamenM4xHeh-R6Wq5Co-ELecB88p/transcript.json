@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Okay, so when you get in your car,"
+    },
+    {
+      "start": 4.5,
+      "end": 6.7,
+      "text": "hold down left trigger and right trigger"
+    },
+    {
+      "start": 6.7,
+      "end": 16.3,
+      "text": "and double tap why it's easier."
+    },
+    {
+      "start": 16.3,
+      "end": 17.8,
+      "text": "Burn out, then double press."
+    }
+  ]
+}

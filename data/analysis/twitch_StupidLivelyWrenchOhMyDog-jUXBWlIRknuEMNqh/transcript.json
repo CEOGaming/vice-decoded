@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Well, I"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Seriously"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Can't get out till I get it. I die"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "I don't have time for this"
+    },
+    {
+      "start": 15.1,
+      "end": 17.9,
+      "text": "No, come on. Are you"
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "My hot dog bro"
+    },
+    {
+      "start": 31.5,
+      "end": 33.5,
+      "text": "You"
+    }
+  ]
+}

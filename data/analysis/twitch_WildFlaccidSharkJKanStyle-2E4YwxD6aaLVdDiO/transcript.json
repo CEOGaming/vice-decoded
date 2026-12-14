@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "I need that money, dude."
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "First I thought you were there to cut the money."
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "What the..."
+    }
+  ]
+}

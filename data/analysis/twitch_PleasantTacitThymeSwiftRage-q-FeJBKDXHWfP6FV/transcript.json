@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.8,
+      "end": 8.7,
+      "text": "I really gotta back up a lot so that I can gun it."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Do I need a different car?"
+    },
+    {
+      "start": 12.1,
+      "end": 13.8,
+      "text": "You want me to get a different car?"
+    },
+    {
+      "start": 13.8,
+      "end": 14.6,
+      "text": "Oh."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "It's kind of cool little adventure."
+    },
+    {
+      "start": 3.5,
+      "end": 4.7,
+      "text": "OH MY GOD!"
+    },
+    {
+      "start": 5.1,
+      "end": 6.3,
+      "text": "HOLY SHIT!"
+    }
+  ]
+}

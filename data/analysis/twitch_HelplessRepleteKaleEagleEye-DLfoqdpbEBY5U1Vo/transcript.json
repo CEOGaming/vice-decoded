@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich muss abstragen, oder?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh nein!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Oh!"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "11 a.m."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "I'm gonna die."
+    },
+    {
+      "start": 5.0,
+      "end": 10.4,
+      "text": "I'm cooking at the video game factory."
+    },
+    {
+      "start": 10.4,
+      "end": 13.4,
+      "text": "I'm a humble video game factory worker."
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "text": "How did she get in there?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.4,
+      "text": "Okay, I'm in."
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Cops are on their way. Clear out of there."
+    },
+    {
+      "start": 19.4,
+      "end": 20.4,
+      "text": "Okay."
+    },
+    {
+      "start": 20.4,
+      "end": 21.4,
+      "text": "Come on."
+    },
+    {
+      "start": 21.4,
+      "end": 22.4,
+      "text": "Gas it."
+    },
+    {
+      "start": 22.4,
+      "end": 31.3,
+      "text": "Okay."
+    }
+  ]
+}

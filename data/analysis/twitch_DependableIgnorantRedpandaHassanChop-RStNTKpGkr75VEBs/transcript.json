@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Kamert, du mir leidst."
+    },
+    {
+      "start": 2.0,
+      "end": 11.3,
+      "text": "Kann ich dir rauskommen, oder?"
+    },
+    {
+      "start": 11.3,
+      "end": 12.8,
+      "text": "Engauert du mal raus."
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "Schwedern, Kamert."
+    },
+    {
+      "start": 16.8,
+      "end": 17.8,
+      "text": "Kamert!"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Kamert ist der treue Zuschauer."
+    },
+    {
+      "start": 20.8,
+      "end": 22.3,
+      "text": "Kamert gesperrt."
+    },
+    {
+      "start": 22.3,
+      "end": 24.8,
+      "text": "Was ist das für ein Zuschauer?"
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "Ich bin gerade aus der Gruppe, gell?"
+    }
+  ]
+}

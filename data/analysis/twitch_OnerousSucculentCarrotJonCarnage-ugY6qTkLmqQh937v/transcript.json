@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": "Do you hear those Gs? This car's got some horses under there, huh?"
+    },
+    {
+      "start": 3.2,
+      "end": 3.7,
+      "text": "Uh-huh."
+    },
+    {
+      "start": 3.7,
+      "end": 4.2,
+      "text": "There."
+    },
+    {
+      "start": 4.2,
+      "end": 12.1,
+      "text": "It's a sassy bitch."
+    },
+    {
+      "start": 12.1,
+      "end": 18.6,
+      "text": "Woo!"
+    },
+    {
+      "start": 18.6,
+      "end": 20.1,
+      "text": "Slow, slow, slow, slow, slow."
+    },
+    {
+      "start": 20.1,
+      "end": 26.0,
+      "text": "I got too confident."
+    },
+    {
+      "start": 26.0,
+      "end": 28.3,
+      "text": "What do I do with this?"
+    },
+    {
+      "start": 28.3,
+      "end": 30.0,
+      "text": "Reset."
+    }
+  ]
+}

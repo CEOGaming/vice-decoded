@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "What?"
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 11.7,
+      "end": 12.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "Ah!"
+    },
+    {
+      "start": 13.7,
+      "end": 14.7,
+      "text": "Ah!"
+    }
+  ]
+}

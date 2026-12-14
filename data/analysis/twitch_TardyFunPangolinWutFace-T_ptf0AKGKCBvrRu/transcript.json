@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "vamos a dejar acá"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "pasa que te..."
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "ay boludo"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "ay boludo casi se me va el agua"
+    }
+  ]
+}

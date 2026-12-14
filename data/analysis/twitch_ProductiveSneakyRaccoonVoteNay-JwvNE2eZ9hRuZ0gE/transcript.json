@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 8.9,
+      "end": 10.1,
+      "text": "¡Pues, cérmolo!"
+    },
+    {
+      "start": 10.5,
+      "end": 11.7,
+      "text": "¿Qué probabilidad había?"
+    },
+    {
+      "start": 11.7,
+      "end": 12.3,
+      "text": "¡Limpía!"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "¡Limpía la concha de tu madre!"
+    }
+  ]
+}

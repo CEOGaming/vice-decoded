@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Matei um, matei outro, matei outro."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Matou não."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Matei, mas não, matei de cabelo branco."
+    }
+  ]
+}

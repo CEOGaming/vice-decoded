@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.1,
+      "text": "Little putt. Lou, help!"
+    },
+    {
+      "start": 9.0,
+      "end": 14.3,
+      "text": "Okay, a maximum of six shots. This is my final shot while the game had a warmie."
+    },
+    {
+      "start": 17.1,
+      "end": 21.3,
+      "text": "Got it. What, Truffle Bogey?"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Lou, that was harsh."
+    }
+  ]
+}

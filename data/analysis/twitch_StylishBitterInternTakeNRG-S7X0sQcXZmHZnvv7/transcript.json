@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Did he just bite me?"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Look at that little ankle biter!"
+    },
+    {
+      "start": 5.1,
+      "end": 10.3,
+      "text": "What the fuck is wrong with her?"
+    },
+    {
+      "start": 10.3,
+      "end": 28.3,
+      "text": "Are you actually kidding me dude?"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Oh my god."
+    }
+  ]
+}

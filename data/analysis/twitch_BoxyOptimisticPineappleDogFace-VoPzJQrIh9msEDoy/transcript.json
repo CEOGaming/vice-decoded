@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Okay, up a bit."
+    },
+    {
+      "start": 1.8,
+      "end": 3.7,
+      "text": "Okay, follow the mini map, I found it."
+    },
+    {
+      "start": 3.7,
+      "end": 6.2,
+      "text": "Okay, let's lower, let's lower, let off the gas."
+    },
+    {
+      "start": 6.2,
+      "end": 7.4,
+      "text": "Let off the gas."
+    },
+    {
+      "start": 7.4,
+      "end": 14.9,
+      "text": "Okay, and L3, get close to the ground."
+    },
+    {
+      "start": 14.9,
+      "end": 23.6,
+      "text": "L3, L3."
+    },
+    {
+      "start": 23.6,
+      "end": 25.2,
+      "text": "Right up to the higher."
+    },
+    {
+      "start": 25.2,
+      "end": 27.4,
+      "text": "It's over one of these deadbeats and hustlers"
+    },
+    {
+      "start": 27.4,
+      "end": 29.1,
+      "text": "in Los Santos."
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "Leonida has a lot to say about this."
+    }
+  ]
+}

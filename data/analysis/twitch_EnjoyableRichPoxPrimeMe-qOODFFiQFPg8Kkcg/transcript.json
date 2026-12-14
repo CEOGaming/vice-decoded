@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 12.7,
+      "text": "Oh. Wow. This is so majestic. What's that free Willy song?"
+    },
+    {
+      "start": 12.7,
+      "end": 16.4,
+      "text": "Hold me like the river Jordan."
+    },
+    {
+      "start": 16.4,
+      "end": 24.2,
+      "text": "Now you're saying you are my friend."
+    },
+    {
+      "start": 24.2,
+      "end": 29.8,
+      "text": "Wait, what what car are we taking? Brother, if you don't get in this car right now."
+    }
+  ]
+}

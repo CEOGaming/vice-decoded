@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "que mierda"
+    },
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "que mierda"
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "es Orlando amigua"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "es Orlando que se llama el furro man"
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "que eche el furro"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "que eche el furro"
+    },
+    {
+      "start": 29.3,
+      "end": 31.3,
+      "text": "ahora te voy a morir"
+    }
+  ]
+}

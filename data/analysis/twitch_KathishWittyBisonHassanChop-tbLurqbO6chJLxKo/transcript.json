@@ -1,0 +1,25 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Wow"
+    },
+    {
+      "start": 18.3,
+      "end": 27.9,
+      "text": "Facciamo passare lì ragazzi vive un'altra sola la barca fra te"
+    },
+    {
+      "start": 29.1,
+      "end": 33.8,
+      "text": "La barca fra te la barca preso la barca ci sarei passata la barca"
+    },
+    {
+      "start": 33.8,
+      "end": 36.8,
+      "text": "preso la barca fra te la barca"
+    }
+  ]
+}

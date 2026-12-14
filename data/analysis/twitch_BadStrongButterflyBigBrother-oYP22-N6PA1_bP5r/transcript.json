@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 6.1,
+      "text": "I wanna make... try to... hopefully they push us."
+    },
+    {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "We need to kill one M-times."
+    },
+    {
+      "start": 7.6,
+      "end": 10.5,
+      "text": "Yeah, that's insane."
+    }
+  ]
+}

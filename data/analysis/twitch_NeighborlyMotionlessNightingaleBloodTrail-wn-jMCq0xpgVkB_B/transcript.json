@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.9,
+      "text": "You're going to rip me a poem now."
+    },
+    {
+      "start": 1.9,
+      "end": 2.9,
+      "text": "OK."
+    },
+    {
+      "start": 2.9,
+      "end": 5.5,
+      "text": "Oh, see how he wants to."
+    },
+    {
+      "start": 5.5,
+      "end": 9.3,
+      "text": "Oh, he has a gun, too."
+    },
+    {
+      "start": 9.3,
+      "end": 16.6,
+      "text": "Oh, boy, he had a gun."
+    }
+  ]
+}

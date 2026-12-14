@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 18.9,
+      "text": "Can it turn green should I just go called Joey?"
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "Dude"
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "Hey, man"
+    },
+    {
+      "start": 31.2,
+      "end": 52.0,
+      "text": "How do I call him you know what let's just"
+    }
+  ]
+}

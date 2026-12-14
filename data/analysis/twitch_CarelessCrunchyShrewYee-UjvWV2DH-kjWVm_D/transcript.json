@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 10.9,
+      "end": 13.3,
+      "text": "Is this boat supposed to be like half under water?"
+    },
+    {
+      "start": 13.3,
+      "end": 16.9,
+      "text": "Is this normal?"
+    },
+    {
+      "start": 16.9,
+      "end": 26.4,
+      "text": "Wait, is this normal?"
+    },
+    {
+      "start": 26.4,
+      "end": 29.7,
+      "text": "You're turning around."
+    },
+    {
+      "start": 29.7,
+      "end": 31.6,
+      "text": "Oh, take a moment."
+    }
+  ]
+}

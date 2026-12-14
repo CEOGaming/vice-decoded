@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "¡Hey! ¡Haz el cazón! ¡Haz el cazón!"
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "¡Este asol tiene un gancho!"
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "¿Qué cojón?"
+    },
+    {
+      "start": 10.8,
+      "end": 13.8,
+      "text": "¡Este asol! ¡Me voy a matar!"
+    }
+  ]
+}

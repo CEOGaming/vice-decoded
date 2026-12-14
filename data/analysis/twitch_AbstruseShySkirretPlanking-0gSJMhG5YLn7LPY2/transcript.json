@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I need that scooter! I need that scooter!"
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "That's Jay! That's Jay on the scooter!"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "That's Jay on the scooter!"
+    }
+  ]
+}

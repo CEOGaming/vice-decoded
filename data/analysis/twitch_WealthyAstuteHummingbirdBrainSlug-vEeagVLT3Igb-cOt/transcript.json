@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 5.1,
+      "text": "All right, how much ammo is in that, two?"
+    },
+    {
+      "start": 5.1,
+      "end": 8.7,
+      "text": "Okay, two bullets and a dream."
+    },
+    {
+      "start": 8.7,
+      "end": 25.2,
+      "text": "Ready, set, one more time."
+    }
+  ]
+}

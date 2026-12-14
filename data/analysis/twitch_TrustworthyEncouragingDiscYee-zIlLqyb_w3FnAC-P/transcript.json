@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 9.7,
+      "text": "Can I close this?"
+    },
+    {
+      "start": 9.7,
+      "end": 17.0,
+      "text": "No."
+    },
+    {
+      "start": 17.0,
+      "end": 30.1,
+      "text": "Gas can."
+    },
+    {
+      "start": 30.1,
+      "end": 39.7,
+      "text": "Why can't I use this?"
+    },
+    {
+      "start": 39.7,
+      "end": 41.7,
+      "text": "Today's my 20th birthday."
+    },
+    {
+      "start": 41.7,
+      "end": 47.4,
+      "text": "What's the best piece of advice you can give me?"
+    },
+    {
+      "start": 47.4,
+      "end": 57.6,
+      "text": "Live for another 100 years."
+    },
+    {
+      "start": 57.6,
+      "end": 59.6,
+      "text": "Can I control that spray?"
+    }
+  ]
+}

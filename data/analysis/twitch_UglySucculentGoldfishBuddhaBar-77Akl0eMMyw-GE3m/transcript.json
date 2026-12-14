@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "You're too close to it, man"
+    },
+    {
+      "start": 4.2,
+      "end": 8.3,
+      "text": "I'm good. I'm gonna let you handle this one, bro. Easy. Sorry"
+    },
+    {
+      "start": 9.7,
+      "end": 11.5,
+      "text": "Sorry"
+    },
+    {
+      "start": 11.5,
+      "end": 14.0,
+      "text": "Do I have to do this? I don't know. Do I have to?"
+    },
+    {
+      "start": 38.5,
+      "end": 40.5,
+      "text": "I thought-"
+    }
+  ]
+}

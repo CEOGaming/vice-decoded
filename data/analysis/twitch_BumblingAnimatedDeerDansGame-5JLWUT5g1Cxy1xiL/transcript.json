@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.1,
+      "text": "you look good I'm gonna eat it I'm gonna eat it I'm gonna eat it oh you look"
+    },
+    {
+      "start": 10.1,
+      "end": 16.8,
+      "text": "good baby bro I want to play here a brah fuck I hate it I don't like playing"
+    },
+    {
+      "start": 16.8,
+      "end": 21.5,
+      "text": "a man I looked up the place we're going it's got a nice you okay I might die"
+    },
+    {
+      "start": 21.5,
+      "end": 28.9,
+      "text": "here bro I'm scared just enough shaggy I know I'm much with my man"
+    },
+    {
+      "start": 28.9,
+      "end": 31.0,
+      "text": "thank you"
+    }
+  ]
+}

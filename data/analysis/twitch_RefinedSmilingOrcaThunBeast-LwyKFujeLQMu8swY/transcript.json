@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "esto es lo que es lo importante yo"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "hola chiquita"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "por que?"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "por que son tan malas?"
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "por que tenemos tan malas?"
+    },
+    {
+      "start": 29.5,
+      "end": 30.0,
+      "text": "¡Suscríbete!"
+    }
+  ]
+}
