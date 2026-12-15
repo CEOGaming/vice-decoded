@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Je crois qu'on va tenter un truc."
+    },
+    {
+      "start": 6.5,
+      "end": 8.6,
+      "text": "Je suis pas sûr de l'idée mais..."
+    },
+    {
+      "start": 8.6,
+      "end": 28.4,
+      "text": "Non, non, non, ça me fait mal passer."
+    },
+    {
+      "start": 35.9,
+      "end": 37.9,
+      "text": "J'ai une pluie de véhicules !"
+    },
+    {
+      "start": 37.9,
+      "end": 38.9,
+      "text": "Non !"
+    },
+    {
+      "start": 39.9,
+      "end": 40.9,
+      "text": "Merde !"
+    }
+  ]
+}

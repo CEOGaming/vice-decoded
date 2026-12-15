@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Olá, moça, eu queria um..."
+    },
+    {
+      "start": 4.8,
+      "end": 6.5,
+      "text": "Viver um chá verde aí."
+    },
+    {
+      "start": 17.2,
+      "end": 20.9,
+      "text": "Platina, a barba? Mano, então, mas não tem como."
+    },
+    {
+      "start": 20.9,
+      "end": 25.7,
+      "text": "Hein? Foi mal, moça!"
+    },
+    {
+      "start": 26.9,
+      "end": 29.1,
+      "text": "Não, ela tá exagerando, mano, é um copo de plástico."
+    },
+    {
+      "start": 29.1,
+      "end": 30.1,
+      "text": "Desculpa, moça, des..."
+    }
+  ]
+}

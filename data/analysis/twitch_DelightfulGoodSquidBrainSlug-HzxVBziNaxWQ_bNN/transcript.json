@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 2.0,
+      "end": 8.3,
+      "text": "Have a goat in my rental"
+    },
+    {
+      "start": 8.3,
+      "end": 11.6,
+      "text": "Okay, all right back to where we were going anyone that just joined"
+    },
+    {
+      "start": 11.9,
+      "end": 16.2,
+      "text": "Um, I have a dead goat in my car and I'm gonna go use it as a bio weapon"
+    },
+    {
+      "start": 17.1,
+      "end": 20.6,
+      "text": "Bio weapon bio hazard. I don't know call it what you will"
+    },
+    {
+      "start": 21.2,
+      "end": 25.1,
+      "text": "I'm gonna go rob this bank and use the goat as my accessory"
+    },
+    {
+      "start": 25.8,
+      "end": 27.4,
+      "text": "What will happen?"
+    },
+    {
+      "start": 27.4,
+      "end": 29.6,
+      "text": "Will I get away with murder?"
+    }
+  ]
+}

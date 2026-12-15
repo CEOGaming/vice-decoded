@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Ah la meuleuse"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Ah ta mère"
+    },
+    {
+      "start": 12.6,
+      "end": 16.1,
+      "text": "Ha ha ha ha ha"
+    }
+  ]
+}

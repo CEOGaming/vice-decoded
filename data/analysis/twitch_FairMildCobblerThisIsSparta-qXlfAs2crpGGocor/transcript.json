@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "O kurwa, na kamerowałeś to?"
+    },
+    {
+      "start": 6.7,
+      "end": 8.2,
+      "text": "Kraksa jest delikatna."
+    },
+    {
+      "start": 8.2,
+      "end": 10.9,
+      "text": "Puter mu spadł, ja pierdole, hop w wodzie."
+    },
+    {
+      "start": 18.0,
+      "end": 20.8,
+      "text": "Aj mi ten rower, może ja rowerem kurwa pojadę, bo to..."
+    }
+  ]
+}

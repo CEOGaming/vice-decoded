@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "Fuckin' Moe!"
+    },
+    {
+      "start": 5.2,
+      "end": 11.9,
+      "text": "Now fuckin' come!"
+    },
+    {
+      "start": 11.9,
+      "end": 15.9,
+      "text": "One chase, Nütschort!"
+    },
+    {
+      "start": 15.9,
+      "end": 22.2,
+      "text": "Oh, zu lange der Depp!"
+    },
+    {
+      "start": 22.2,
+      "end": 27.9,
+      "text": "Oh, man!"
+    },
+    {
+      "start": 27.9,
+      "end": 28.9,
+      "text": "Kann das sein!"
+    }
+  ]
+}

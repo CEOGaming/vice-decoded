@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 26.3,
+      "end": 27.5,
+      "text": "You miss me?"
+    },
+    {
+      "start": 27.5,
+      "end": 28.8,
+      "text": "I've been busy."
+    },
+    {
+      "start": 28.8,
+      "end": 29.8,
+      "text": "You gonna text this guy?"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "You're good."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Good to see you."
+    }
+  ]
+}

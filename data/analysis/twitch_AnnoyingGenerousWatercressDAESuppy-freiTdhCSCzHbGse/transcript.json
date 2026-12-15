@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Ah, opportunists."
+    },
+    {
+      "start": 2.1,
+      "end": 3.1,
+      "text": "This is it?"
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "Yes, it is."
+    }
+  ]
+}

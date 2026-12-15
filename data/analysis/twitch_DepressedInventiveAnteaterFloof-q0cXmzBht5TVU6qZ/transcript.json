@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 4.5,
+      "text": "Ser, co aż trzafa zawalona kimiś z graczytami?"
+    },
+    {
+      "start": 9.1,
+      "end": 11.8,
+      "text": "Wiadomo się Hitomi, a co to jest za wiadomość od Hitomi?"
+    },
+    {
+      "start": 12.2,
+      "end": 15.4,
+      "text": "Kocham takie puszki żelaza, kiedyś byli"
+    },
+    {
+      "start": 15.4,
+      "end": 18.4,
+      "text": "prawdzi mężczyźni jak rycerze, a teraz"
+    },
+    {
+      "start": 18.4,
+      "end": 20.3,
+      "text": "no cóż, mam takie osobniki."
+    }
+  ]
+}

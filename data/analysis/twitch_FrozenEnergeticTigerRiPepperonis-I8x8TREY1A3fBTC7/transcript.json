@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "Je suis pas sûre de l'idée."
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Pas sûre de l'idée."
+    },
+    {
+      "start": 8.5,
+      "end": 9.5,
+      "text": "On en a pas comme ça ?"
+    },
+    {
+      "start": 20.0,
+      "end": 20.8,
+      "text": "Ça va quoi ?"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "C'est important."
+    },
+    {
+      "start": 24.8,
+      "end": 25.8,
+      "text": "C'est de garder l'argent."
+    },
+    {
+      "start": 26.2,
+      "end": 29.2,
+      "text": "C'est vite !"
+    },
+    {
+      "start": 29.2,
+      "end": 30.4,
+      "text": "C'est vite, JJ !"
+    },
+    {
+      "start": 31.8,
+      "end": 33.8,
+      "text": "Cours pour ta vie, on s'en fout de la voiture."
+    },
+    {
+      "start": 43.0,
+      "end": 44.0,
+      "text": "Oh, misère."
+    }
+  ]
+}

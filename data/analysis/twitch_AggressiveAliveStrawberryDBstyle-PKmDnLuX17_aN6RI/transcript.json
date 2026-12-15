@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 7.0,
+      "text": "Chat I'm not crashing this three miles. I got this one. Watch this chat lock lock lock lock lock. I'm locked"
+    },
+    {
+      "start": 8.6,
+      "end": 12.9,
+      "text": "I'm locked. Oh my god. I'm locked watch this highway. Watch this highway. I'm about to fry"
+    },
+    {
+      "start": 12.9,
+      "end": 16.5,
+      "text": "I'm about to fry. I'm about to fry all I do is fry. Call me McDonald's"
+    },
+    {
+      "start": 16.7,
+      "end": 20.8,
+      "text": "Call me Ronald McDonald W's W's pop a wheelie on them"
+    }
+  ]
+}

@@ -7,39 +7,39 @@
       "text": "Come on, let's go"
     },
     {
-      "start": 9.0,
-      "end": 11.0,
+      "start": 8.9,
+      "end": 10.9,
       "text": "What's over here?"
     },
     {
-      "start": 19.0,
-      "end": 21.0,
+      "start": 18.9,
+      "end": 20.9,
       "text": "What's happening?"
     },
     {
-      "start": 25.0,
-      "end": 27.0,
-      "text": "What's happening?"
+      "start": 25.4,
+      "end": 27.4,
+      "text": "What's going on?"
     },
     {
       "start": 30.0,
       "end": 32.0,
-      "text": "I can't hold my hand"
+      "text": "I can't hold my hand anymore, it's over!"
     },
     {
-      "start": 38.3,
-      "end": 41.8,
-      "text": "Come on"
+      "start": 38.9,
+      "end": 39.9,
+      "text": "Come on!"
     },
     {
-      "start": 41.8,
-      "end": 43.8,
-      "text": "I can't hold my hand"
+      "start": 41.9,
+      "end": 43.9,
+      "text": "Oh, I can't hold my hand anymore!"
     },
     {
-      "start": 45.8,
-      "end": 47.8,
-      "text": "I can't hold my hand"
+      "start": 45.9,
+      "end": 47.9,
+      "text": "Oh, it's so long, I can't hold it anymore!"
     }
   ]
 }

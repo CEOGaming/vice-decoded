@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Mais casse-toi avec ton gros boule là !"
+    },
+    {
+      "start": 6.9,
+      "end": 10.5,
+      "text": "Oh merde !"
+    },
+    {
+      "start": 10.5,
+      "end": 16.2,
+      "text": "Ah oui, c'est à l'eau hein, c'est ta meilleure option, mais..."
+    },
+    {
+      "start": 17.3,
+      "end": 19.8,
+      "text": "Je pense que... Ouais, non, elle va... Oh ! Ok."
+    },
+    {
+      "start": 20.8,
+      "end": 27.4,
+      "text": "C'est pas bien. On a 5 étoiles. C'est le bateau qui va le moins vite au monde."
+    },
+    {
+      "start": 28.6,
+      "end": 31.6,
+      "text": "J'avais pas pensé à ça, si on coule, je vais faire une crise cardiaque."
+    },
+    {
+      "start": 32.9,
+      "end": 35.6,
+      "text": "Oh non, non, en fait pas couler le bateau, je vous en conjure."
+    },
+    {
+      "start": 36.9,
+      "end": 41.2,
+      "text": "Non. Non, pas comme ça, non."
+    },
+    {
+      "start": 41.2,
+      "end": 50.0,
+      "text": "Non ! C'est la fin, les gars !"
+    }
+  ]
+}

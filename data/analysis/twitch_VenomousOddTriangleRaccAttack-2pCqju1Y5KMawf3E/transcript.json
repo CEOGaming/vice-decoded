@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 21.6,
+      "text": "C'est bon jason tu peux venir jason oh il tombe oh il va mourir oh il n'est pas mort"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "ça va mais mec oh"
+    },
+    {
+      "start": 27.9,
+      "end": 43.7,
+      "text": "Mais regardez le merde et elle est où elle"
+    },
+    {
+      "start": 45.5,
+      "end": 47.5,
+      "text": "Merde"
+    }
+  ]
+}

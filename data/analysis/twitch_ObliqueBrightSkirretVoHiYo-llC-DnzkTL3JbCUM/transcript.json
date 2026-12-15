@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.3,
+      "text": "Let's go round and find out."
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Stop up! Stop up!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Od góry z gara wystarczy napisać, dobra."
+    },
+    {
+      "start": 6.8,
+      "end": 8.3,
+      "text": "Mam w tej gara nie było?"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "W tej garek wauta, to jest ze mną jest."
+    },
+    {
+      "start": 13.0,
+      "end": 14.1,
+      "text": "Te grysa..."
+    },
+    {
+      "start": 14.1,
+      "end": 15.8,
+      "text": "Bez tych gryzy nie zaczynam gita!"
+    },
+    {
+      "start": 26.6,
+      "end": 28.1,
+      "text": "Ej, widzieliśmy tam, gdzie?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.0,
+      "text": "it fuck bro now you're done hey what the fuck was that oh now what are you"
+    },
+    {
+      "start": 9.0,
+      "end": 10.7,
+      "text": "get up"
+    },
+    {
+      "start": 11.7,
+      "end": 12.7,
+      "text": "fuck"
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "damn"
+    },
+    {
+      "start": 18.9,
+      "end": 23.0,
+      "text": "they said don't play"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "damn"
+    }
+  ]
+}

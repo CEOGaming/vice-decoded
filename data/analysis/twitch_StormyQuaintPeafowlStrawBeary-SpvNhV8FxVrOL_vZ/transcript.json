@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.7,
+      "text": "get the prime rate you have to subscribe"
+    },
+    {
+      "start": 5.7,
+      "end": 9.7,
+      "text": "that's my birthday today as well i'm starting it off by watching"
+    },
+    {
+      "start": 9.7,
+      "end": 13.2,
+      "text": "oh is that your birthday let's wish him happy birthday"
+    },
+    {
+      "start": 13.2,
+      "end": 20.2,
+      "text": "happy birthday to you happy birthday to you happy birthday dear"
+    },
+    {
+      "start": 20.2,
+      "end": 26.2,
+      "text": "world your soul happy birthday to you"
+    },
+    {
+      "start": 26.2,
+      "end": 31.0,
+      "text": "hope you have a great day and"
+    }
+  ]
+}

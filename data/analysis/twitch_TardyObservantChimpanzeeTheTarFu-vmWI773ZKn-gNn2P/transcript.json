@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.3,
+      "text": "Little daddy. All right, little mama"
+    },
+    {
+      "start": 6.3,
+      "end": 8.8,
+      "text": "You have some tiny jeans. I don't see no print"
+    },
+    {
+      "start": 11.7,
+      "end": 13.6,
+      "text": "Take them off"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Take them off right now. Let me see"
+    }
+  ]
+}

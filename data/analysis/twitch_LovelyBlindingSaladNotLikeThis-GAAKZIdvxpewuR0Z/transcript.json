@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.2,
+      "text": "Um, sending you to the location now."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Switch out the trucks and get back to the base."
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Go over there."
+    },
+    {
+      "start": 6.2,
+      "end": 11.2,
+      "text": "Oh, and when you get to the gate, just tell them you're there for, uh, for pool maintenance."
+    },
+    {
+      "start": 11.2,
+      "end": 12.2,
+      "text": "Pool maintenance?"
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "Yeah."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "They have been reaching out for that."
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Got it."
+    },
+    {
+      "start": 16.2,
+      "end": 17.2,
+      "text": "Thanks, Kareem."
+    },
+    {
+      "start": 17.2,
+      "end": 20.2,
+      "text": "A lot of last minute people are down here."
+    },
+    {
+      "start": 21.2,
+      "end": 25.2,
+      "text": "I mean, too."
+    },
+    {
+      "start": 25.2,
+      "end": 26.2,
+      "text": "That was an accident."
+    }
+  ]
+}

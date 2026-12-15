@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Então..."
+    },
+    {
+      "start": 2.0,
+      "end": 5.9,
+      "text": "Agora eu vou subir aqui..."
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Que que é isso?"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Caralho!"
+    },
+    {
+      "start": 11.9,
+      "end": 16.9,
+      "text": "Caralho mano!"
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "Puta que que é isso?"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Mano do seu!"
+    },
+    {
+      "start": 20.9,
+      "end": 27.7,
+      "text": "Caraca!"
+    }
+  ]
+}

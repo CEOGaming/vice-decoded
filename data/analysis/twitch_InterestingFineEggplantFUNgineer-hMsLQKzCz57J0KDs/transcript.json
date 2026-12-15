@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 12.0,
+      "text": "Wow that's pretty cool. Look at that. Life could be a dream. Life could be a dream."
+    },
+    {
+      "start": 13.0,
+      "end": 21.4,
+      "text": "Can't zoom in any further."
+    },
+    {
+      "start": 28.5,
+      "end": 40.9,
+      "text": "Oh my god, they're heading to the courthouse. Am I, I'm not flying right into it, right? I'm just, right? I'm not, I can't pull up."
+    },
+    {
+      "start": 41.9,
+      "end": 45.9,
+      "text": "Daddy, the mayor's probably buying destiny coin right now."
+    },
+    {
+      "start": 48.9,
+      "end": 60.3,
+      "text": "I don't know if he's buying that. I tried to turn too quickly. The plane was just..."
+    }
+  ]
+}

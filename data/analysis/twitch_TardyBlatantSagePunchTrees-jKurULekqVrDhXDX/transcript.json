@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 7.5,
+      "text": "What's this chap? Did you just know that?"
+    },
+    {
+      "start": 19.8,
+      "end": 21.8,
+      "text": "I was so, I was so smart, chap."
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "I thought something really cool and now I'm stuck."
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "text": "Oh fuck."
+    },
+    {
+      "start": 49.9,
+      "end": 59.7,
+      "text": "Oh, story in my life, chap."
+    }
+  ]
+}

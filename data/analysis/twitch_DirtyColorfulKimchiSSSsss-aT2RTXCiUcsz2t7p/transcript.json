@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "You're repo-ing motherfuckers!"
+    },
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "High day! High day!"
+    },
+    {
+      "start": 4.4,
+      "end": 24.9,
+      "text": "For Jason!"
+    }
+  ]
+}
