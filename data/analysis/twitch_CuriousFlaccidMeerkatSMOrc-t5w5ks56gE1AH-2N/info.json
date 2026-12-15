@@ -1,0 +1,23 @@
+{
+  "id": "twitch_CuriousFlaccidMeerkatSMOrc-t5w5ks56gE1AH-2N",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/fuslie/clip/CuriousFlaccidMeerkatSMOrc-t5w5ks56gE1AH-2N",
+  "title": "shooting hairdresser in the head",
+  "creator": "fuslie",
+  "creator_login": "fuslie",
+  "creator_url": "https://twitch.tv/fuslie",
+  "views": 504,
+  "duration": 60,
+  "language": "en",
+  "created_at": "2026-12-14T23:20:05Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2319262f-3897-4869-972e-70a4865cf71e/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 14.32,
+  "facecam": [
+    0.0123,
+    0.5899,
+    0.1797,
+    0.2819
+  ]
+}
