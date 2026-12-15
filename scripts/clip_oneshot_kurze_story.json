@@ -1,0 +1,82 @@
+{
+  "id": "clip_oneshot_kurze_story",
+  "source": "https://www.twitch.tv/one_shot_gurl/clip/SuspiciousGlutenFreeWalrusKappaClaus-yRlMdAAgwTkDovP0",
+  "layout": "fill",
+  "hook": "EINE KURZE ZUSAMMENFASSUNG",
+  "hook_full": true,
+  "title": "one_shot_gurl erzählt in GTA 6, wie aus Bigfoot-Suche Chaos wurde #shorts",
+  "description": "Es ist eine lange Geschichte. Original-Clip: one_shot_gurl – https://www.twitch.tv/one_shot_gurl/clip/SuspiciousGlutenFreeWalrusKappaClaus-yRlMdAAgwTkDovP0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #oneshotgurl #chaos #story",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "oneshotgurl",
+    "chaos",
+    "story"
+  ],
+  "tiktok": "Eine kurze Zusammenfassung 🫠 #gta6 #gtavi #fyp",
+  "instagram": "Eine kurze Zusammenfassung 🫠\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          9,
+          "Wir kommen zu Kapitel zwei, versprochen!",
+          "ONE_SHOT_GURL"
+        ],
+        [
+          9,
+          13,
+          "Mein Auto wurde abgeschleppt. Lange Geschichte.",
+          "ONE_SHOT_GURL"
+        ],
+        [
+          13,
+          18,
+          "Ich wollte Bigfoot suchen und wurde von einem Riesen-Eber gejagt.",
+          "ONE_SHOT_GURL"
+        ],
+        [
+          18,
+          24,
+          "Dann hab ich aus Versehen eine Frau gestreift.",
+          "ONE_SHOT_GURL"
+        ],
+        [
+          24,
+          30,
+          "Sie zog eine Waffe, ich auch, und jetzt ist die Polizei hinter mir.",
+          "ONE_SHOT_GURL"
+        ],
+        [
+          30,
+          39,
+          "Dabei gab es keine Zeugen. Nur ein Typ, der am Ende vorbeifuhr.",
+          "ONE_SHOT_GURL"
+        ],
+        [
+          39,
+          45.5,
+          "Aber alles gut. Wir holen jetzt unser Auto.",
+          "ONE_SHOT_GURL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "one_shot_gurl",
+  "credit": "Clip: one_shot_gurl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

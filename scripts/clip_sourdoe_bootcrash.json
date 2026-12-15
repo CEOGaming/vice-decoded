@@ -1,0 +1,52 @@
+{
+  "id": "clip_sourdoe_bootcrash",
+  "source": "https://www.twitch.tv/sourdoeowo/clip/RepleteGlamorousHummingbirdPMSTwin-zX65TEB4Y-qP7hbg",
+  "layout": "fill",
+  "hook": "PARKEN MIT DEM BOOT",
+  "hook_full": true,
+  "title": "sourdoeowo parkt in GTA 6 ein Boot auf ihre Art #shorts",
+  "description": "Oh Mist. Klappt doch. Original-Clip: sourdoeowo – https://www.twitch.tv/sourdoeowo/clip/RepleteGlamorousHummingbirdPMSTwin-zX65TEB4Y-qP7hbg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sourdoeowo #boot #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sourdoeowo",
+    "boot",
+    "crash"
+  ],
+  "tiktok": "Parken mit dem Boot 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Parken mit dem Boot 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 5.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh, Mist.",
+          "SOURDOEOWO"
+        ],
+        [
+          2,
+          5,
+          "Klappt doch.",
+          "SOURDOEOWO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sourdoeowo",
+  "credit": "Clip: sourdoeowo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_nothinbutlag_tunnel",
+  "source": "https://www.twitch.tv/nothinbutlag/clip/GorgeousLivelyStorkPeteZarollTie-cJL9bi8-QnS5TyBl",
+  "layout": "fill",
+  "hook": "GEMALTER TUNNEL",
+  "hook_full": true,
+  "title": "NothinButLag fährt in GTA 6 in einen aufgemalten Tunnel #shorts",
+  "description": "Ich bin gerade in einen gemalten Tunnel gefahren! Original-Clip: NothinButLag – https://www.twitch.tv/nothinbutlag/clip/GorgeousLivelyStorkPeteZarollTie-cJL9bi8-QnS5TyBl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nothinbutlag #tunnel #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nothinbutlag",
+    "tunnel",
+    "fail"
+  ],
+  "tiktok": "Gemalter Tunnel 🎨 #gta6 #gtavi #fyp",
+  "instagram": "Gemalter Tunnel 🎨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          9,
+          "Machst du Witze? Nein! Nein! Auf keinen Fall!",
+          "NOTHINBUTLAG"
+        ],
+        [
+          9,
+          15,
+          "Ich bin gerade in einen gemalten Tunnel gefahren!",
+          "NOTHINBUTLAG"
+        ],
+        [
+          15,
+          23,
+          "Machst du Witze? Das hab ich nicht wirklich gemacht!",
+          "NOTHINBUTLAG"
+        ],
+        [
+          23,
+          30,
+          "Ist das gerade echt passiert? Im Ernst?",
+          "NOTHINBUTLAG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "NothinButLag",
+  "credit": "Clip: NothinButLag (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

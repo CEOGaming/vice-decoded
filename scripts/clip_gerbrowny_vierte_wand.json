@@ -1,0 +1,70 @@
+{
+  "id": "clip_gerbrowny_vierte_wand",
+  "source": "https://www.twitch.tv/gerbrowny/clip/PluckyRudeCrocodileOSfrog-uHVJvF400hYmNb0j",
+  "layout": "fill",
+  "hook": "SIE KANN EUCH SEHEN",
+  "hook_full": true,
+  "title": "In GTA 6 wird die vierte Wand durchbrochen und gerbrowny feiert es #shorts",
+  "description": "Einfach die vierte Wand durchbrochen. Original-Clip: gerbrowny – https://www.twitch.tv/gerbrowny/clip/PluckyRudeCrocodileOSfrog-uHVJvF400hYmNb0j\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gerbrowny #viertewand #story",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gerbrowny",
+    "viertewand",
+    "story"
+  ],
+  "tiktok": "Sie kann euch sehen, Chat 👀 #gta6 #gtavi #fyp",
+  "instagram": "Sie kann euch sehen, Chat 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Und der Himmel und die Sterne und die Engel",
+          "NPC"
+        ],
+        [
+          8,
+          13,
+          "Ja, führ uns durch die Dunkelheit",
+          "NPC"
+        ],
+        [
+          18,
+          25,
+          "Oh mein Gott, wir sind der Engel! Ist das geil!",
+          "GERBROWNY"
+        ],
+        [
+          32,
+          38,
+          "Oh mein Gott, ist das großartig!",
+          "GERBROWNY"
+        ],
+        [
+          48,
+          54,
+          "Einfach die vierte Wand durchbrochen. Ist das geil gemacht, Alter!",
+          "GERBROWNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gerbrowny",
+  "credit": "Clip: gerbrowny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_gerbrowny_einladung",
+  "source": "https://www.twitch.tv/gerbrowny/clip/DifferentSolidChoughJonCarnage-SaQwfVIB3GvvlFpu",
+  "layout": "fill",
+  "hook": "EINLADUNG FALSCH VERSTANDEN",
+  "hook_full": true,
+  "title": "gerbrowny landet in GTA 6 mit einem Stunt mitten in der Party #shorts",
+  "description": "Hab die Einladung scheinbar falsch verstanden. Original-Clip: gerbrowny – https://www.twitch.tv/gerbrowny/clip/DifferentSolidChoughJonCarnage-SaQwfVIB3GvvlFpu\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gerbrowny #stunt #party",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gerbrowny",
+    "stunt",
+    "party"
+  ],
+  "tiktok": "Einladung falsch verstanden 🎉 #gta6 #gtavi #fyp",
+  "instagram": "Einladung falsch verstanden 🎉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          12,
+          15,
+          "Oh mein Gott!",
+          "GERBROWNY"
+        ],
+        [
+          15,
+          21,
+          "Okay, hab die Einladung scheinbar falsch verstanden.",
+          "GERBROWNY"
+        ],
+        [
+          22,
+          26,
+          "Hi. Alter, was geht, Mann?",
+          "GERBROWNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gerbrowny",
+  "credit": "Clip: gerbrowny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

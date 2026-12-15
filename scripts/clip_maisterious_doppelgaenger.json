@@ -1,0 +1,46 @@
+{
+  "id": "clip_maisterious_doppelgaenger",
+  "source": "https://www.twitch.tv/maisterious/clip/CulturedCorrectDragonfruitKippa-bMSz1P-zMto47NlW",
+  "layout": "fill",
+  "hook": "JASONS DOPPELGÄNGER",
+  "hook_full": true,
+  "title": "Alle sagen, Jason sieht in GTA 6 aus wie ein Fernsehkoch #shorts",
+  "description": "Alle sagen, ich sehe aus wie Guy Fieri. Original-Clip: maisterious – https://www.twitch.tv/maisterious/clip/CulturedCorrectDragonfruitKippa-bMSz1P-zMto47NlW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #maisterious #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "maisterious",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Jasons Doppelgänger 👨‍🍳 #gta6 #gtavi #fyp",
+  "instagram": "Jasons Doppelgänger 👨‍🍳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 6.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Stopp, alle sagen, ich sehe aus wie Guy Fieri.",
+          "MAISTERIOUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "maisterious",
+  "credit": "Clip: maisterious (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

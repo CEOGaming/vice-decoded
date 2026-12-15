@@ -1,0 +1,76 @@
+{
+  "id": "clip_fuslie_erster_ueberfall",
+  "source": "https://www.twitch.tv/fuslie/clip/CheerfulSmokyLEDHassanChop--SddJRl3Tt6WNSPN",
+  "layout": "fill",
+  "hook": "MEIN ERSTER ÜBERFALL",
+  "hook_full": true,
+  "title": "fuslie macht in GTA 6 ihren ersten Überfall im Pfandhaus #shorts",
+  "description": "Was haben sie mir gegeben? Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/CheerfulSmokyLEDHassanChop--SddJRl3Tt6WNSPN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fuslie #ueberfall #pfandhaus",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fuslie",
+    "ueberfall",
+    "pfandhaus"
+  ],
+  "tiktok": "Mein erster Überfall 💰 #gta6 #gtavi #fyp",
+  "instagram": "Mein erster Überfall 💰\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 58.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          10,
+          "Okay, los geht's.",
+          "FUSLIE"
+        ],
+        [
+          10,
+          14,
+          "Willst du hier rauslaufen? Dann will ich Geld sehen.",
+          "NPC"
+        ],
+        [
+          14,
+          16,
+          "Falscher Tag. Ach bitte.",
+          "NPC"
+        ],
+        [
+          18,
+          24,
+          "Mach es dir leicht oder ich schieß wirklich.",
+          "NPC"
+        ],
+        [
+          24,
+          26,
+          "Oh! Du hast es geschafft!",
+          "FUSLIE"
+        ],
+        [
+          26,
+          33,
+          "Was? Was haben sie mir gegeben?",
+          "FUSLIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

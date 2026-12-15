@@ -1,0 +1,70 @@
+{
+  "id": "clip_paco_parken",
+  "source": "https://www.twitch.tv/pacodelmazo/clip/ThankfulComfortableDiscAMPEnergy-yMvXzOpUtIv2U--i",
+  "layout": "fill",
+  "hook": "AUS VERSEHEN PERFEKT GEPARKT",
+  "hook_full": true,
+  "title": "pacodelmazo parkt in GTA 6 aus Versehen perfekt #shorts",
+  "description": "Steig aus, Jason! Original-Clip: pacodelmazo – https://www.twitch.tv/pacodelmazo/clip/ThankfulComfortableDiscAMPEnergy-yMvXzOpUtIv2U--i\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pacodelmazo #parken #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pacodelmazo",
+    "parken",
+    "lustig"
+  ],
+  "tiktok": "Aus Versehen perfekt geparkt 🅿️ #gta6 #gtavi #fyp",
+  "instagram": "Aus Versehen perfekt geparkt 🅿️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Los geht's!",
+          "PACODELMAZO"
+        ],
+        [
+          4,
+          6,
+          "Los geht's, Jason!",
+          "PACODELMAZO"
+        ],
+        [
+          6,
+          9,
+          "Oh nein!",
+          "PACODELMAZO"
+        ],
+        [
+          9,
+          14,
+          "Steig aus, Jason!",
+          "PACODELMAZO"
+        ],
+        [
+          14,
+          16.3,
+          "Mach's doch alleine, Hund!",
+          "PACODELMAZO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pacodelmazo",
+  "credit": "Clip: pacodelmazo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

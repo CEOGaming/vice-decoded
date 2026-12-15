@@ -1,0 +1,58 @@
+{
+  "id": "clip_gerbrowny_gelaende",
+  "source": "https://www.twitch.tv/gerbrowny/clip/ResilientAntediluvianShieldTBTacoLeft-lJrjJC9QYnok-AQ5",
+  "layout": "fill",
+  "hook": "DER KANN DAS AB",
+  "hook_full": true,
+  "title": "gerbrowny testet in GTA 6, was ein Geländewagen aushält #shorts",
+  "description": "Das ist ein Geländewagen, der kann das ab. Original-Clip: gerbrowny – https://www.twitch.tv/gerbrowny/clip/ResilientAntediluvianShieldTBTacoLeft-lJrjJC9QYnok-AQ5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gerbrowny #gelaendewagen #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gerbrowny",
+    "gelaendewagen",
+    "auto"
+  ],
+  "tiktok": "Der kann das ab 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Der kann das ab 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Ich würd zwar gerne noch die Story weitermachen,",
+          "GERBROWNY"
+        ],
+        [
+          4,
+          6,
+          "aber das ist ein Geländewagen, der kann das ab.",
+          "GERBROWNY"
+        ],
+        [
+          14,
+          16,
+          "Klar.",
+          "GERBROWNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gerbrowny",
+  "credit": "Clip: gerbrowny (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

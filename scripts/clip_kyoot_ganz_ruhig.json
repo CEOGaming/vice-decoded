@@ -1,0 +1,52 @@
+{
+  "id": "clip_kyoot_ganz_ruhig",
+  "source": "https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF",
+  "layout": "fill",
+  "hook": "GANZ RUHIG BLEIBEN",
+  "hook_full": true,
+  "title": "kyootbot verliert in GTA 6 die Nerven #shorts",
+  "description": "Ich brauch mehr Heiltränke. Original-Clip: kyootbot – https://www.twitch.tv/kyootbot/clip/PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kyootbot #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kyootbot",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Ganz ruhig bleiben 😵 #gta6 #gtavi #fyp",
+  "instagram": "Ganz ruhig bleiben 😵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Woah woah woah, ganz ruhig, ganz ruhig!",
+          "KYOOTBOT"
+        ],
+        [
+          4,
+          8,
+          "Nein, ich brauch mehr Heiltränke. Das ist schwer.",
+          "KYOOTBOT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kyootbot",
+  "credit": "Clip: kyootbot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

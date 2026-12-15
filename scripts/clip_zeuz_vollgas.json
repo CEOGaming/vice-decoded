@@ -1,0 +1,58 @@
+{
+  "id": "clip_zeuz_vollgas",
+  "source": "https://www.twitch.tv/zeuz_0/clip/FragileIronicZebraNerfRedBlaster-XgcM9r9rhdkvWlfF",
+  "layout": "fill",
+  "hook": "VOLLGAS INS UNGLÜCK",
+  "hook_full": true,
+  "title": "Zeuz gibt in GTA 6 Vollgas und es geht schief #shorts",
+  "description": "Das kann nicht wahr sein! Original-Clip: Zeuz – https://www.twitch.tv/zeuz_0/clip/FragileIronicZebraNerfRedBlaster-XgcM9r9rhdkvWlfF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zeuz #vollgas #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zeuz",
+    "vollgas",
+    "fail"
+  ],
+  "tiktok": "Vollgas ins Unglück 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Vollgas ins Unglück 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          9,
+          "Los geht's, los geht's, los geht's!",
+          "ZEUZ"
+        ],
+        [
+          14,
+          20,
+          "Das kann nicht wahr sein!",
+          "ZEUZ"
+        ],
+        [
+          24,
+          30,
+          "Das kann nicht wahr sein, oder?",
+          "ZEUZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Zeuz",
+  "credit": "Clip: Zeuz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

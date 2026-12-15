@@ -1,0 +1,64 @@
+{
+  "id": "clip_bgwinks_wasser",
+  "source": "https://www.twitch.tv/bgwinks/clip/CautiousSincerePeanutBrainSlug-q8toEUnA_2xGn0mD",
+  "layout": "fill",
+  "hook": "NICHT SCHON WIEDER WASSER",
+  "hook_full": true,
+  "title": "bgwinks landet in GTA 6 schon wieder im Wasser #shorts",
+  "description": "Ich hab ein Trauma mit dem Wasser. Original-Clip: bgwinks – https://www.twitch.tv/bgwinks/clip/CautiousSincerePeanutBrainSlug-q8toEUnA_2xGn0mD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bgwinks #wasser #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bgwinks",
+    "wasser",
+    "flucht"
+  ],
+  "tiktok": "Nicht schon wieder Wasser 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Nicht schon wieder Wasser 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 54.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          10,
+          16,
+          "Komm schon, Jason! Oh Gott, nicht schon wieder das Wasser!",
+          "BGWINKS"
+        ],
+        [
+          16,
+          22,
+          "Ich hab ein Trauma mit dem Wasser, Bro!",
+          "BGWINKS"
+        ],
+        [
+          34,
+          42,
+          "Okay, alles gut. Keine Sorge, Leute, wir kommen da rüber.",
+          "BGWINKS"
+        ],
+        [
+          48,
+          54,
+          "Alles gut, wir kommen hier raus.",
+          "BGWINKS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bgwinks",
+  "credit": "Clip: bgwinks (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
