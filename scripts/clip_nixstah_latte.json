@@ -1,0 +1,64 @@
+{
+  "id": "clip_nixstah_latte",
+  "source": "https://www.twitch.tv/nixstah/clip/RefinedTentativeKimchiStrawBeary-2UFNyjJ6WEJqh1OO",
+  "layout": "fill",
+  "hook": "DAS IST MIR AUCH PASSIERT",
+  "hook_full": true,
+  "title": "Nixstah erinnert GTA 6 an seinen verschütteten Kaffee #shorts",
+  "description": "Das war so demotivierend. Original-Clip: Nixstah – https://www.twitch.tv/nixstah/clip/RefinedTentativeKimchiStrawBeary-2UFNyjJ6WEJqh1OO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nixstah #kaffee #story",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nixstah",
+    "kaffee",
+    "story"
+  ],
+  "tiktok": "Das ist mir auch passiert ☕ #gta6 #gtavi #fyp",
+  "instagram": "Das ist mir auch passiert ☕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Das ist mir im echten Leben auch passiert, nur nicht mit Bier, sondern mit Starbucks.",
+          "NIXSTAH"
+        ],
+        [
+          9,
+          16,
+          "Ich hatte mir einen schönen Pumpkin Latte geholt und kam nach Hause.",
+          "NIXSTAH"
+        ],
+        [
+          16,
+          19,
+          "Ich stell ihn aufs Autodach ...",
+          "NIXSTAH"
+        ],
+        [
+          19,
+          23,
+          "Tür zu, Becher fliegt, alles verschüttet. So demotivierend.",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nixstah",
+  "credit": "Clip: Nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

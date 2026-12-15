@@ -1,0 +1,70 @@
+{
+  "id": "clip_yavanah_regen",
+  "source": "https://www.twitch.tv/yavanah__/clip/TriangularInexpensiveWoodpeckerRickroll-IuLbvfVgWT6mqPeO",
+  "layout": "fill",
+  "hook": "ES REGNET AUTOS",
+  "hook_full": true,
+  "title": "Bei yavanah__ regnet es in GTA 6 plötzlich Autos #shorts",
+  "description": "Ich hab einen Regen aus Fahrzeugen! Original-Clip: yavanah__ – https://www.twitch.tv/yavanah__/clip/TriangularInexpensiveWoodpeckerRickroll-IuLbvfVgWT6mqPeO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #yavanah #zug #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "yavanah",
+    "zug",
+    "chaos"
+  ],
+  "tiktok": "Es regnet Autos 🚂 #gta6 #gtavi #fyp",
+  "instagram": "Es regnet Autos 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Ich glaub, wir probieren mal was.",
+          "YAVANAH"
+        ],
+        [
+          6,
+          9,
+          "Bin mir nicht sicher mit der Idee, aber ...",
+          "YAVANAH"
+        ],
+        [
+          9,
+          14,
+          "Nein, nein, nein!",
+          "YAVANAH"
+        ],
+        [
+          36,
+          38,
+          "Es regnet Fahrzeuge!",
+          "YAVANAH"
+        ],
+        [
+          38,
+          42,
+          "Nein! Mist!",
+          "YAVANAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "yavanah__",
+  "credit": "Clip: yavanah__ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

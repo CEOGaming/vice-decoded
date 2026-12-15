@@ -1,0 +1,46 @@
+{
+  "id": "clip_egoamun_luftdribbling",
+  "source": "https://www.twitch.tv/egoamun/clip/PreciousColdKumquatPeteZarollTie-Gxrw6vfTHtPAXJZU",
+  "layout": "fill",
+  "hook": "AUTO-AIR-DRIBBLING",
+  "hook_full": true,
+  "title": "Bei egoamun fliegt in GTA 6 ein Auto durch die Luft #shorts",
+  "description": "Ach du Scheiße! Original-Clip: egoamun – https://www.twitch.tv/egoamun/clip/PreciousColdKumquatPeteZarollTie-Gxrw6vfTHtPAXJZU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #egoamun #auto #fliegen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "egoamun",
+    "auto",
+    "fliegen"
+  ],
+  "tiktok": "Auto-Air-Dribbling 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Auto-Air-Dribbling 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Ach du Scheiße!",
+          "EGOAMUN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "egoamun",
+  "credit": "Clip: egoamun (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

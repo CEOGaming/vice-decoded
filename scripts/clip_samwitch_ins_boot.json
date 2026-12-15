@@ -1,0 +1,70 @@
+{
+  "id": "clip_samwitch_ins_boot",
+  "source": "https://www.twitch.tv/samwitch/clip/SolidColdbloodedUdonNinjaGrumpy-aC0aQsgvww3vgJto",
+  "layout": "fill",
+  "hook": "STEIG INS BOOT!",
+  "hook_full": true,
+  "title": "Samwitch fleht Lucia in GTA 6 an, ins Boot zu steigen #shorts",
+  "description": "Steig ins Boot, sonst lass ich dich hier! Original-Clip: Samwitch – https://www.twitch.tv/samwitch/clip/SolidColdbloodedUdonNinjaGrumpy-aC0aQsgvww3vgJto\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #samwitch #boot #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "samwitch",
+    "boot",
+    "flucht"
+  ],
+  "tiktok": "Steig ins Boot! 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Steig ins Boot! 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Mädel, steig ins Boot! Du musst ins Boot!",
+          "SAMWITCH"
+        ],
+        [
+          11,
+          17,
+          "Ich schwör's, ich lass dich zurück. Ich lieb dich, aber ich lass dich hier!",
+          "SAMWITCH"
+        ],
+        [
+          17,
+          24,
+          "Steig ins Boot! Spring aufs Boot! Los, los, los!",
+          "SAMWITCH"
+        ],
+        [
+          27,
+          33,
+          "Ich halt nicht so viele Schüsse aus! Rein hier!",
+          "SAMWITCH"
+        ],
+        [
+          35,
+          42,
+          "Boot! Nein, nein, nein! Idiot! Okay, okay!",
+          "SAMWITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Samwitch",
+  "credit": "Clip: Samwitch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

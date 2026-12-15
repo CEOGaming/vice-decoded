@@ -1,0 +1,58 @@
+{
+  "id": "clip_nero_strandlandung",
+  "source": "https://www.twitch.tv/nero_mxm/clip/WealthyBoldTruffleNotLikeThis-tunNQOJzZbP4fypx",
+  "layout": "fill",
+  "hook": "LANDUNG AM STRAND",
+  "hook_full": true,
+  "title": "nero_mxm versucht in GTA 6 eine Landung am Strand #shorts",
+  "description": "Leute, ihr müsst da weg! Original-Clip: nero_mxm – https://www.twitch.tv/nero_mxm/clip/WealthyBoldTruffleNotLikeThis-tunNQOJzZbP4fypx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nero #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nero",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Landung am Strand ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Landung am Strand ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          7,
+          "So, gucken. Nicht in die Bäume, sondern nur hier am Strand, ja.",
+          "NERO_MXM"
+        ],
+        [
+          13,
+          17,
+          "Leute, Leute, Leute, ihr müsst da weg!",
+          "NERO_MXM"
+        ],
+        [
+          17,
+          19.9,
+          "Verdammt!",
+          "NERO_MXM"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nero_mxm",
+  "credit": "Clip: nero_mxm (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

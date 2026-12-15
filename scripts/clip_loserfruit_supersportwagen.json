@@ -1,0 +1,58 @@
+{
+  "id": "clip_loserfruit_supersportwagen",
+  "source": "https://www.twitch.tv/loserfruit/clip/BusyTacitKumquatBlargNaut-gzy3U_jSxMW_QMIo",
+  "layout": "fill",
+  "hook": "WIE LANGE HÄLT DER SUPERSPORTWAGEN?",
+  "hook_full": true,
+  "title": "Loserfruit fährt in GTA 6 zum ersten Mal einen Supersportwagen #shorts",
+  "description": "Wie lange hält das Auto? Original-Clip: Loserfruit – https://www.twitch.tv/loserfruit/clip/BusyTacitKumquatBlargNaut-gzy3U_jSxMW_QMIo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loserfruit #supersportwagen #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loserfruit",
+    "supersportwagen",
+    "auto"
+  ],
+  "tiktok": "Wie lange hält er? 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Wie lange hält er? 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          16,
+          "Die Frage ist: Wie lange hält der Supersportwagen, bevor er Schrott ist oder abgeschleppt wird?",
+          "LOSERFRUIT"
+        ],
+        [
+          16,
+          20,
+          "Wo ist der Boost-Knopf?",
+          "LOSERFRUIT"
+        ],
+        [
+          38,
+          44,
+          "Er landet auf den Gleisen.",
+          "LOSERFRUIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Loserfruit",
+  "credit": "Clip: Loserfruit (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

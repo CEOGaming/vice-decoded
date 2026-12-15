@@ -1,0 +1,64 @@
+{
+  "id": "clip_myko_geiler_typ",
+  "source": "https://www.twitch.tv/myko/clip/CuteSpikyWheelNinjaGrumpy-tDv7vYYhamsXQ-XI",
+  "layout": "fill",
+  "hook": "EINMAL EIN GEILER TYP SEIN",
+  "hook_full": true,
+  "title": "myko will in GTA 6 einmal im Leben ein geiler Typ sein #shorts",
+  "description": "Ich werde nur verarscht in diesem Game. Original-Clip: myko – https://www.twitch.tv/myko/clip/CuteSpikyWheelNinjaGrumpy-tDv7vYYhamsXQ-XI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #myko #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "myko",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Einmal ein geiler Typ sein 😎 #gta6 #gtavi #fyp",
+  "instagram": "Einmal ein geiler Typ sein 😎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Was soll ich machen? Oh mein Gott, kommen wir rein oder nicht?",
+          "MYKO"
+        ],
+        [
+          16,
+          22,
+          "Oh mein Gott, ich sehe was, das seht ihr gar nicht, Chat.",
+          "MYKO"
+        ],
+        [
+          35,
+          39,
+          "Einmal in meinem Leben ein geiler Typ sein!",
+          "MYKO"
+        ],
+        [
+          39,
+          46,
+          "Ich werde nur verarscht in diesem Game.",
+          "MYKO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "myko",
+  "credit": "Clip: myko (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

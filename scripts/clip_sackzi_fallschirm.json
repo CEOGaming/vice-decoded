@@ -1,0 +1,70 @@
+{
+  "id": "clip_sackzi_fallschirm",
+  "source": "https://www.twitch.tv/sackzi/clip/VenomousOddTriangleRaccAttack-2pCqju1Y5KMawf3E",
+  "layout": "fill",
+  "hook": "ER WIRD STERBEN... ODER?",
+  "hook_full": true,
+  "title": "Sackzi schaut in GTA 6 Jasons Fallschirmsprung zu #shorts",
+  "description": "Oh, er fällt. Er stirbt. Er ist nicht tot! Original-Clip: Sackzi – https://www.twitch.tv/sackzi/clip/VenomousOddTriangleRaccAttack-2pCqju1Y5KMawf3E\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sackzi #fallschirm #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sackzi",
+    "fallschirm",
+    "jason"
+  ],
+  "tiktok": "Er wird sterben... oder? 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Er wird sterben... oder? 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 48.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          10,
+          "Okay Jason, du kannst kommen. Oh, er fällt!",
+          "SACKZI"
+        ],
+        [
+          10,
+          18,
+          "Er wird sterben! Oh, er ist nicht tot!",
+          "SACKZI"
+        ],
+        [
+          22,
+          26,
+          "Alles gut, aber Mann!",
+          "SACKZI"
+        ],
+        [
+          28,
+          34,
+          "Schaut euch das an! Und wo ist sie?",
+          "SACKZI"
+        ],
+        [
+          46,
+          48,
+          "Mist!",
+          "SACKZI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Sackzi",
+  "credit": "Clip: Sackzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

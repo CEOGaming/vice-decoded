@@ -1,0 +1,70 @@
+{
+  "id": "clip_loserfruit_geldtransporter",
+  "source": "https://www.twitch.tv/loserfruit/clip/AmorphousEnjoyableRatMingLee-o0IQAVMpTA8sXGAA",
+  "layout": "fill",
+  "hook": "GELDTRANSPORTER KLAUEN",
+  "hook_full": true,
+  "title": "Loserfruit versucht in GTA 6 einen Geldtransporter auszurauben #shorts",
+  "description": "Ich hab so ein Pech. Original-Clip: Loserfruit – https://www.twitch.tv/loserfruit/clip/AmorphousEnjoyableRatMingLee-o0IQAVMpTA8sXGAA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loserfruit #geldtransporter #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loserfruit",
+    "geldtransporter",
+    "fail"
+  ],
+  "tiktok": "Geldtransporter klauen 💰 #gta6 #gtavi #fyp",
+  "instagram": "Geldtransporter klauen 💰\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Ähm, fährt der auf der falschen Straßenseite?",
+          "LOSERFRUIT"
+        ],
+        [
+          6,
+          14,
+          "Ich glaub nicht, dass der jemals ankommt.",
+          "LOSERFRUIT"
+        ],
+        [
+          23,
+          30,
+          "Wir haben wohl keine Wahl, wir sprengen das Ding einfach.",
+          "LOSERFRUIT"
+        ],
+        [
+          45,
+          47,
+          "Na klar.",
+          "LOSERFRUIT"
+        ],
+        [
+          55,
+          60,
+          "Ich hab so ein Pech.",
+          "LOSERFRUIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Loserfruit",
+  "credit": "Clip: Loserfruit (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

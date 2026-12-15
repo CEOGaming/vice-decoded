@@ -1,0 +1,52 @@
+{
+  "id": "clip_kachoward_letzte_worte",
+  "source": "https://www.twitch.tv/kachoward/clip/LightBlushingHippoBrainSlug-IVc0ETJAezy7_UJJ",
+  "layout": "fill",
+  "hook": "BERÜHMTE LETZTE WORTE",
+  "hook_full": true,
+  "title": "kachoward ist sich in GTA 6 zu sicher #shorts",
+  "description": "Alles gut. Original-Clip: kachoward – https://www.twitch.tv/kachoward/clip/LightBlushingHippoBrainSlug-IVc0ETJAezy7_UJJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kachoward #motorrad #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kachoward",
+    "motorrad",
+    "fail"
+  ],
+  "tiktok": "Berühmte letzte Worte 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Berühmte letzte Worte 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Alles gut.",
+          "KACHOWARD"
+        ],
+        [
+          5,
+          7,
+          "Schön dich zu sehen.",
+          "KACHOWARD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kachoward",
+  "credit": "Clip: kachoward (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

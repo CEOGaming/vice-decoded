@@ -1,0 +1,58 @@
+{
+  "id": "clip_greg_flex",
+  "source": "https://www.twitch.tv/greg_mlt/clip/BoldFrozenMoonWow-TXJNWs2Sc4wCzoLZ",
+  "layout": "fill",
+  "hook": "DAS ALLES DAFÜR?",
+  "hook_full": true,
+  "title": "greg_mlt erlebt in GTA 6 eine Überraschung #shorts",
+  "description": "Ah, die Flex! Original-Clip: greg_mlt – https://www.twitch.tv/greg_mlt/clip/BoldFrozenMoonWow-TXJNWs2Sc4wCzoLZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #greg #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "greg",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Das alles dafür? 😂 #gta6 #gtavi #fyp",
+  "instagram": "Das alles dafür? 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          11,
+          "Ah, die Flex!",
+          "GREG_MLT"
+        ],
+        [
+          11,
+          13,
+          "Ach Mann!",
+          "GREG_MLT"
+        ],
+        [
+          13,
+          17,
+          "Hahaha!",
+          "GREG_MLT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "greg_mlt",
+  "credit": "Clip: greg_mlt (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

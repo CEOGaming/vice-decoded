@@ -1,0 +1,52 @@
+{
+  "id": "clip_loserfruit_minigolf",
+  "source": "https://www.twitch.tv/loserfruit/clip/SlickShyWheelDatSheffy-gGDIdAAw8KJWmToO",
+  "layout": "fill",
+  "hook": "MINIGOLF IST DOOF",
+  "hook_full": true,
+  "title": "Loserfruit spielt in GTA 6 Minigolf #shorts",
+  "description": "Minigolf ist doof. Original-Clip: Loserfruit – https://www.twitch.tv/loserfruit/clip/SlickShyWheelDatSheffy-gGDIdAAw8KJWmToO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #loserfruit #minigolf #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "loserfruit",
+    "minigolf",
+    "fail"
+  ],
+  "tiktok": "Minigolf ist doof ⛳ #gta6 #gtavi #fyp",
+  "instagram": "Minigolf ist doof ⛳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          14,
+          "Wir gehen außen rum, volle Kraft, das sollte klappen.",
+          "LOSERFRUIT"
+        ],
+        [
+          15,
+          19,
+          "Minigolf ist doof.",
+          "LOSERFRUIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Loserfruit",
+  "credit": "Clip: Loserfruit (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

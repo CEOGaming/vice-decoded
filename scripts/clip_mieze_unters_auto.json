@@ -1,0 +1,52 @@
+{
+  "id": "clip_mieze_unters_auto",
+  "source": "https://www.twitch.tv/4lph4mieze/clip/NiceHardPicklesTooSpicy-hnFSAr5juxTrsorm",
+  "layout": "fill",
+  "hook": "UNTERS AUTO GEKOMMEN",
+  "hook_full": true,
+  "title": "4lph4mieze landet in GTA 6 unter einem Auto #shorts",
+  "description": "Oh mein Gott! Ich bin unters Auto gekommen! Original-Clip: 4lph4mieze – https://www.twitch.tv/4lph4mieze/clip/NiceHardPicklesTooSpicy-hnFSAr5juxTrsorm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #4lph4mieze #unfall #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "4lph4mieze",
+    "unfall",
+    "fail"
+  ],
+  "tiktok": "Unters Auto gekommen 😵 #gta6 #gtavi #fyp",
+  "instagram": "Unters Auto gekommen 😵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich glaub, ich hatte hier einen Schlenker.",
+          "4LPH4MIEZE"
+        ],
+        [
+          4,
+          9,
+          "Oh mein Gott! Ich bin unters Auto gekommen!",
+          "4LPH4MIEZE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "4lph4mieze",
+  "credit": "Clip: 4lph4mieze (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

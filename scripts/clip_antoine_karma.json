@@ -1,0 +1,46 @@
+{
+  "id": "clip_antoine_karma",
+  "source": "https://www.twitch.tv/antoinedaniel/clip/SuperPlausibleOrangePeoplesChamp-ki0Iynv1drnmm2n2",
+  "layout": "fill",
+  "hook": "SOFORTIGES KARMA",
+  "hook_full": true,
+  "title": "Ein Transporter bekommt in GTA 6 sofort sein Karma #shorts",
+  "description": "Sie stehen mitten auf der Straße! Original-Clip: AntoineDaniel – https://www.twitch.tv/antoinedaniel/clip/SuperPlausibleOrangePeoplesChamp-ki0Iynv1drnmm2n2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #antoinedaniel #karma #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "antoinedaniel",
+    "karma",
+    "unfall"
+  ],
+  "tiktok": "Sofortiges Karma 💥 #gta6 #gtavi #fyp",
+  "instagram": "Sofortiges Karma 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 16.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Mein Herr, Sie stehen mitten auf der Straße!",
+          "ANTOINEDANIEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AntoineDaniel",
+  "credit": "Clip: AntoineDaniel (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_torro_jet",
+  "source": "https://www.twitch.tv/torro/clip/CuteHedonisticBunnyPRChase-sNoagtDzk3M4gTSd",
+  "layout": "fill",
+  "hook": "JET IN DER EINFAHRT",
+  "hook_full": true,
+  "title": "torro parkt in GTA 6 einen Jet vor dem Haus #shorts",
+  "description": "Bonk. Original-Clip: torro – https://www.twitch.tv/torro/clip/CuteHedonisticBunnyPRChase-sNoagtDzk3M4gTSd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #torro #jet #flugzeug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "torro",
+    "jet",
+    "flugzeug"
+  ],
+  "tiktok": "Jet in der Einfahrt ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Jet in der Einfahrt ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Alles klar, wir sind da.",
+          "TORRO"
+        ],
+        [
+          8,
+          10,
+          "Ich mach's.",
+          "TORRO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "torro",
+  "credit": "Clip: torro (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_ballout_falscher_kofferraum",
+  "source": "https://www.twitch.tv/worldofballout/clip/FamousBadLasagnaMVGame-dL8vXGhuT_4-Eekn",
+  "layout": "fill",
+  "hook": "FALSCHER KOFFERRAUM",
+  "hook_full": true,
+  "title": "WorldofBallout öffnet in GTA 6 den falschen Kofferraum #shorts",
+  "description": "Verdammte Schlangen! Original-Clip: WorldofBallout – https://www.twitch.tv/worldofballout/clip/FamousBadLasagnaMVGame-dL8vXGhuT_4-Eekn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ballout #kofferraum #schlangen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ballout",
+    "kofferraum",
+    "schlangen"
+  ],
+  "tiktok": "Falscher Kofferraum 🐍 #gta6 #gtavi #fyp",
+  "instagram": "Falscher Kofferraum 🐍\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          15,
+          "Ja.",
+          "WORLDOFBALLOUT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "WorldofBallout",
+  "credit": "Clip: WorldofBallout (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

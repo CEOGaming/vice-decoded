@@ -1,0 +1,64 @@
+{
+  "id": "clip_lorsen_verfolgung",
+  "source": "https://www.twitch.tv/lorsen_1805/clip/BetterPreciousBadgerShazBotstix-xKrgGVOTDMnV0g-k",
+  "layout": "fill",
+  "hook": "ZU LANGE, DER DEPP",
+  "hook_full": true,
+  "title": "lorsen_1805 verfolgt in GTA 6 ein Auto #shorts",
+  "description": "Oh, zu lange, der Depp! Original-Clip: lorsen_1805 – https://www.twitch.tv/lorsen_1805/clip/BetterPreciousBadgerShazBotstix-xKrgGVOTDMnV0g-k\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lorsen #verfolgung #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lorsen",
+    "verfolgung",
+    "auto"
+  ],
+  "tiktok": "Zu lange, der Depp 🚔 #gta6 #gtavi #fyp",
+  "instagram": "Zu lange, der Depp 🚔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Jetzt komm schon!",
+          "LORSEN"
+        ],
+        [
+          16,
+          20,
+          "Oh, zu lange, der Depp!",
+          "LORSEN"
+        ],
+        [
+          22,
+          25,
+          "Oh Mann!",
+          "LORSEN"
+        ],
+        [
+          28,
+          30,
+          "Kann das sein!",
+          "LORSEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lorsen_1805",
+  "credit": "Clip: lorsen_1805 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
