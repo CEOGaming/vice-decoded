@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 8.8,
+      "end": 11.8,
+      "text": "Darf man hier so parken? Ich frage für ein Freund."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Ich frage für ein Freund, ob da in Ordnung so geht."
+    },
+    {
+      "start": 14.8,
+      "end": 19.8,
+      "text": "Ich würde ansonsten so einfach stehen bleiben, wenn's recht ist."
+    },
+    {
+      "start": 19.8,
+      "end": 23.1,
+      "text": "Ich bleibe einfach so und ich steige ja auch einfach aus."
+    },
+    {
+      "start": 23.1,
+      "end": 26.1,
+      "text": "Ich gehe hier oben zum Fuß weiter, was soll der Geiz, ne?"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "Wollen wir ihn so machen? Lassen wir einfach so."
+    }
+  ]
+}

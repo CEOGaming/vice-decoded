@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "You need an MRI on your knee?"
+    },
+    {
+      "start": 7.2,
+      "end": 20.2,
+      "text": "What's the card?"
+    },
+    {
+      "start": 20.2,
+      "end": 21.2,
+      "text": "Come on!"
+    },
+    {
+      "start": 21.2,
+      "end": 22.2,
+      "text": "Dude!"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "I don't even want a knee!"
+    },
+    {
+      "start": 23.2,
+      "end": 24.2,
+      "text": "I said get the..."
+    }
+  ]
+}
