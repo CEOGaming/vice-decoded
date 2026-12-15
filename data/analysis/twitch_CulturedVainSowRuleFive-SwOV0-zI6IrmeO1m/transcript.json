@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.9,
+      "text": "Joa, schau mal an, ich bin hier zurückgekommen."
+    },
+    {
+      "start": 2.9,
+      "end": 4.4,
+      "text": "Ich muss einfach gehen."
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "Tschüss."
+    }
+  ]
+}

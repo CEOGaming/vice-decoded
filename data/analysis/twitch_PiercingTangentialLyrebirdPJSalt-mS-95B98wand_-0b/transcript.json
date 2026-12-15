@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "You wanna head start?"
+    },
+    {
+      "start": 1.4,
+      "end": 3.0,
+      "text": "We're racing to the rigs."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Alright."
+    }
+  ]
+}

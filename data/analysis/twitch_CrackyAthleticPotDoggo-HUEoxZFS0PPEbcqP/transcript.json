@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Uh-oh, someone guy hit by the car."
+    },
+    {
+      "start": 45.2,
+      "end": 47.2,
+      "text": "So I'm different? Here, I-"
+    }
+  ]
+}

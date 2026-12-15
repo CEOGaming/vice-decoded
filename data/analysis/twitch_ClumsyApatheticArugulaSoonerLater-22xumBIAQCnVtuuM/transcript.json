@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 3.2,
+      "text": "Hey, he threw it! It was him!"
+    },
+    {
+      "start": 3.6,
+      "end": 5.2,
+      "text": "Shut up, dick face."
+    },
+    {
+      "start": 6.4,
+      "end": 9.4,
+      "text": "Okay, calm down. Look at some work, though."
+    },
+    {
+      "start": 9.6,
+      "end": 10.4,
+      "text": "Pussy!"
+    },
+    {
+      "start": 11.0,
+      "end": 13.4,
+      "text": "Loser! Hey! Don't..."
+    },
+    {
+      "start": 13.4,
+      "end": 14.2,
+      "text": "Bitch!"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Just stay the fuck away from me!"
+    },
+    {
+      "start": 17.2,
+      "end": 19.6,
+      "text": "Look, I'm gonna go, okay?"
+    },
+    {
+      "start": 22.9,
+      "end": 24.5,
+      "text": "I won't do it again!"
+    }
+  ]
+}

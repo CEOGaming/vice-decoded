@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "ich will dich nicht erschießen"
+    },
+    {
+      "start": 2.4,
+      "end": 7.2,
+      "text": "oh"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "nein"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "nein, nein, nein"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "das ist jetzt nicht passiert"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "das ist jetzt nicht passiert, Jungs"
+    },
+    {
+      "start": 15.2,
+      "end": 17.2,
+      "text": "das ist jetzt nicht passiert, ne?"
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "nein"
+    },
+    {
+      "start": 19.2,
+      "end": 21.2,
+      "text": "hey, da ist noch ein Stopp"
+    }
+  ]
+}

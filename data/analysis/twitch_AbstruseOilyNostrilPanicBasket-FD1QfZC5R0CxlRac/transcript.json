@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 11.2,
+      "text": "Come on. Do not my glasses on."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Man, I didn't even want to have to do all that."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "You really needed to watch that, man, bro."
+    },
+    {
+      "start": 15.2,
+      "end": 17.2,
+      "text": "Watch out, they got back up."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Oh snap, hold on, hold on."
+    },
+    {
+      "start": 19.2,
+      "end": 20.2,
+      "text": "What's up?"
+    }
+  ]
+}

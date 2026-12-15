@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "They're sniping"
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Let's jump on him"
+    },
+    {
+      "start": 17.1,
+      "end": 19.6,
+      "text": "What are you laughing at bro? You got sniped out of the sky"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "I mean I would hold if you're sniping"
+    },
+    {
+      "start": 33.5,
+      "end": 36.8,
+      "text": "I was hoping he was gonna miss that shot, but he clearly"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "Okay"
+    },
+    {
+      "start": 6.7,
+      "end": 10.8,
+      "text": "Here we go, we're making our way up appreciate that spooky"
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Well that was"
+    },
+    {
+      "start": 18.4,
+      "end": 22.7,
+      "text": "That was a close one. I'm gonna need this gun though. I ain't got shit on me"
+    },
+    {
+      "start": 24.6,
+      "end": 28.6,
+      "text": "I know shit's gonna pop off so they gotta be ready for what it does"
+    }
+  ]
+}
