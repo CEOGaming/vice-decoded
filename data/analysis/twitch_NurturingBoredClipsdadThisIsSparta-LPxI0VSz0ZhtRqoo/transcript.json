@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 5.1,
+      "text": "Okay. Oh, okay. I'm supposed to go over here. All right. All right"
+    },
+    {
+      "start": 6.4,
+      "end": 7.8,
+      "text": "Bye-bye"
+    },
+    {
+      "start": 7.8,
+      "end": 11.5,
+      "text": "Don't not catching me"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "You're not catching me. Oh"
+    },
+    {
+      "start": 14.0,
+      "end": 15.7,
+      "text": "There's a tracker"
+    },
+    {
+      "start": 21.9,
+      "end": 27.5,
+      "text": "Okay. Oh my god. Oh my god. This car is hard to drive. Oh my goodness"
+    }
+  ]
+}

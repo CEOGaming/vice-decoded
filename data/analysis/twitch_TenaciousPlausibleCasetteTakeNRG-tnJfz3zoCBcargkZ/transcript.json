@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yeah, keep my honest reaction."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Do it."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Oh, no, fight this guy."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "What?"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Over here."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Come on!"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Sit down!"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Hold on."
+    },
+    {
+      "start": 12.0,
+      "end": 14.5,
+      "text": "Fuck you, what?"
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "text": "Let's try."
+    }
+  ]
+}

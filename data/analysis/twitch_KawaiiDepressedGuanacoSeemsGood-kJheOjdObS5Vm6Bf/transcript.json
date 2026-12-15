@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "HAHAHAHA"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "What a clean getaway"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "We got 20 grand"
+    },
+    {
+      "start": 10.2,
+      "end": 15.3,
+      "text": "I'm gonna deposit that. Oh, it's over here"
+    },
+    {
+      "start": 20.6,
+      "end": 22.9,
+      "text": "We did the most gangster shit ever"
+    },
+    {
+      "start": 25.3,
+      "end": 27.9,
+      "text": "All right, let's put these weapons away"
+    }
+  ]
+}

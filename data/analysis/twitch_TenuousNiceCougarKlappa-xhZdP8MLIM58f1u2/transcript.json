@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Olha, olha, olha."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "A Catwoman."
+    },
+    {
+      "start": 3.0,
+      "end": 8.2,
+      "text": "Você sabe que a Catwoman?"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Para que é que precisa dormir?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "E a piscinha dos mamelos, eu que..."
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "Ei!"
+    }
+  ]
+}

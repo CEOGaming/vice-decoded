@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Come on, let's go"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "What's over here?"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "What's happening?"
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "What's happening?"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "I can't hold my hand"
+    },
+    {
+      "start": 38.3,
+      "end": 41.8,
+      "text": "Come on"
+    },
+    {
+      "start": 41.8,
+      "end": 43.8,
+      "text": "I can't hold my hand"
+    },
+    {
+      "start": 45.8,
+      "end": 47.8,
+      "text": "I can't hold my hand"
+    }
+  ]
+}

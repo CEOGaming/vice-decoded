@@ -1,0 +1,65 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "Mais..."
+    },
+    {
+      "start": 1.6,
+      "end": 2.9,
+      "text": "Qu'est-ce qu'il branle ?"
+    },
+    {
+      "start": 3.5,
+      "end": 4.3,
+      "text": "Mais what ?"
+    },
+    {
+      "start": 10.1,
+      "end": 11.2,
+      "text": "Oh Michel, t'as un..."
+    },
+    {
+      "start": 13.4,
+      "end": 14.8,
+      "text": "T'as entendu t'l'actionner un arbre frère ?"
+    },
+    {
+      "start": 15.2,
+      "end": 15.9,
+      "text": "C'est un arbre !"
+    },
+    {
+      "start": 17.4,
+      "end": 17.9,
+      "text": "Mais..."
+    },
+    {
+      "start": 18.1,
+      "end": 22.5,
+      "text": "Qu'est-ce qu'il se passe ?"
+    },
+    {
+      "start": 22.5,
+      "end": 30.4,
+      "text": "Où est-ce qu'il se passe ?"
+    },
+    {
+      "start": 32.4,
+      "end": 33.7,
+      "text": "Eh bah allez, bye, bisous !"
+    },
+    {
+      "start": 35.1,
+      "end": 35.9,
+      "text": "Bah gueule !"
+    },
+    {
+      "start": 37.9,
+      "end": 39.4,
+      "text": "Ah mais y'a du monde, merde !"
+    }
+  ]
+}
