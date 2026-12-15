@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Go go go. Oh"
+    },
+    {
+      "start": 3.2,
+      "end": 9.7,
+      "text": "Shit you help please. Yeah, what am I supposed to do here? Oh, holy shit, um"
+    },
+    {
+      "start": 10.7,
+      "end": 15.7,
+      "text": "Whoa, hey, I don't know, but I'm pretty sure you shouldn't get close like that. It's okay"
+    },
+    {
+      "start": 18.6,
+      "end": 25.4,
+      "text": "Hey"
+    }
+  ]
+}

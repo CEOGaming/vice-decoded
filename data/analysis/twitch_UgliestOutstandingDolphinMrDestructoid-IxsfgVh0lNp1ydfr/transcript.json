@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "Jason, stay close to the water. You need eyes on the boats."
+    },
+    {
+      "start": 3.8,
+      "end": 4.6,
+      "text": "Cover me."
+    },
+    {
+      "start": 4.6,
+      "end": 7.8,
+      "text": "I'm heading to the metro. Given the sky plenty of room."
+    },
+    {
+      "start": 7.8,
+      "end": 11.5,
+      "text": "Slowly, slowly. Don't get made. You know where he's going."
+    },
+    {
+      "start": 15.4,
+      "end": 18.8,
+      "text": "Hey, don't lose them. I got blind spots down here."
+    },
+    {
+      "start": 19.4,
+      "end": 19.9,
+      "text": "Cover me."
+    },
+    {
+      "start": 22.8,
+      "end": 27.5,
+      "text": "No! No! No! Shit! I lost a gonyasso! Can you just-"
+    },
+    {
+      "start": 27.5,
+      "end": 28.4,
+      "text": "They're gone."
+    }
+  ]
+}

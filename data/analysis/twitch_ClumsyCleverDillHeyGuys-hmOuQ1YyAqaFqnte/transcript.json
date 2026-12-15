@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.9,
+      "text": "He knows full well. What's about to happen? He knows full well what he's about to do"
+    },
+    {
+      "start": 15.5,
+      "end": 21.4,
+      "text": "Oh my god, it works. Okay. Oh my god. Oh my god. Oh my god. I just pissed everybody off. I pissed everybody off"
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "I pissed everybody off. I"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "pissed everyone off"
+    }
+  ]
+}

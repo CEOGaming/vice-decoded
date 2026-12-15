@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "I"
+    },
+    {
+      "start": 3.5,
+      "end": 10.6,
+      "text": "Can you call the car? I'm ready to go see this guy. She's drunk as hell sure thing anything else. Just let me know"
+    },
+    {
+      "start": 11.5,
+      "end": 14.9,
+      "text": "Love me. She calls"
+    },
+    {
+      "start": 18.3,
+      "end": 20.8,
+      "text": "Rewind I don't think that's how he was supposed to pull up"
+    },
+    {
+      "start": 21.6,
+      "end": 25.4,
+      "text": "Wait back it up rewind don't think that's how he was supposed to be looking"
+    }
+  ]
+}

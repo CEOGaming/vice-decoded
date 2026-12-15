@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "Wait, this is literally like the last time."
+    },
+    {
+      "start": 4.4,
+      "end": 27.7,
+      "text": "Low key?"
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Low key!"
+    },
+    {
+      "start": 29.7,
+      "end": 31.7,
+      "text": "Think about it!"
+    },
+    {
+      "start": 31.7,
+      "end": 33.7,
+      "text": "Think about it!"
+    },
+    {
+      "start": 33.7,
+      "end": 35.7,
+      "text": "Think about it!"
+    },
+    {
+      "start": 35.7,
+      "end": 37.7,
+      "text": "Think about it!"
+    },
+    {
+      "start": 37.7,
+      "end": 39.7,
+      "text": "Think about it!"
+    }
+  ]
+}

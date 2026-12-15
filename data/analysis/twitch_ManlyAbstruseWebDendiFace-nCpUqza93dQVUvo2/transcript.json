@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm so bad, dude."
+    },
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "It's crazy how bad I am."
+    },
+    {
+      "start": 12.5,
+      "end": 18.2,
+      "text": "Get a bike? Can you even use a bike in these races? What is happening? Bro, my car is so toast."
+    }
+  ]
+}

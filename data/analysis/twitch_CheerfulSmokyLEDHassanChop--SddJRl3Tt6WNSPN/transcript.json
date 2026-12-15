@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 7.5,
+      "text": "Hey"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Okay, here I go"
+    },
+    {
+      "start": 9.5,
+      "end": 12.5,
+      "text": "You wanna walk out of here? We better see some fucking cash"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Uh-huh"
+    },
+    {
+      "start": 13.5,
+      "end": 14.5,
+      "text": "Wrong day"
+    },
+    {
+      "start": 14.5,
+      "end": 15.5,
+      "text": "Bitch, please"
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "text": "You're just giving me more reason to call"
+    },
+    {
+      "start": 16.5,
+      "end": 17.5,
+      "text": "Trust me"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Make it easy on yourself"
+    },
+    {
+      "start": 19.5,
+      "end": 24.4,
+      "text": "Come back off or I will straight up shoot you"
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Oh!"
+    },
+    {
+      "start": 25.4,
+      "end": 26.4,
+      "text": "You did it!"
+    },
+    {
+      "start": 26.4,
+      "end": 31.1,
+      "text": "What?"
+    },
+    {
+      "start": 31.1,
+      "end": 32.1,
+      "text": "What?"
+    },
+    {
+      "start": 32.1,
+      "end": 37.6,
+      "text": "What did they give me?"
+    }
+  ]
+}

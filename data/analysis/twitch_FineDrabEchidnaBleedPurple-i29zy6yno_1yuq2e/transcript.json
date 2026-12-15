@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.8,
+      "text": "God bless Canada"
+    },
+    {
+      "start": 3.8,
+      "end": 8.4,
+      "text": "The land of the we-we-we-we"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Is the house of the we-we-we-we"
+    }
+  ]
+}

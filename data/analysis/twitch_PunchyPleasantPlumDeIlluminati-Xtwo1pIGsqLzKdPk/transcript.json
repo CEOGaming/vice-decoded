@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I need a bar of five hundred dollars"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Oh my god"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Intrusive thoughts"
+    }
+  ]
+}

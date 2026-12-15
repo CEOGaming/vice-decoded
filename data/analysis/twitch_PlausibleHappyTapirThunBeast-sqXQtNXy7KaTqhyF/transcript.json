@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Whoa whoa whoa whoa chill chill chill"
+    },
+    {
+      "start": 3.7,
+      "end": 12.3,
+      "text": "No, I need more health potions. This is hard"
+    }
+  ]
+}

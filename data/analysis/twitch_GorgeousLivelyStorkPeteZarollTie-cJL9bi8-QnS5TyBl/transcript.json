@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 14.7,
+      "text": "Oh, are you kidding? No! No! No! No way I just drove into a painted tunnel! No way! There's no way I just did that!"
+    },
+    {
+      "start": 14.7,
+      "end": 22.7,
+      "text": "Are you kidding me? Are you kidding me? No fucking way I just did that! You're fucking with me!"
+    },
+    {
+      "start": 22.7,
+      "end": 28.7,
+      "text": "That's bullshit! Did that actually just happen? Are you serious?"
+    }
+  ]
+}

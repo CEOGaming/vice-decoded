@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Got it"
+    },
+    {
+      "start": 57.4,
+      "end": 59.4,
+      "text": "Okay"
+    },
+    {
+      "start": 60.0,
+      "end": 62.0,
+      "text": "You"
+    }
+  ]
+}

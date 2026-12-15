@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "first first first first"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Ain't nothing else to do"
+    },
+    {
+      "start": 10.2,
+      "end": 18.5,
+      "text": "I don't got a bug yet. I do want to do that y'all go story line"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "Was that one race two races?"
+    }
+  ]
+}

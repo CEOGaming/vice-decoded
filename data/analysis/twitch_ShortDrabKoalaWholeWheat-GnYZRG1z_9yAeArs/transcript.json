@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Can I get some W's in the chat, because my Dindin was just bought."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Thank you Dark Horse, I appreciate your love."
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "Chad, give me some love for that, because you just bought me Dindin."
+    },
+    {
+      "start": 23.7,
+      "end": 24.7,
+      "text": "Should I get a milkshake?"
+    }
+  ]
+}

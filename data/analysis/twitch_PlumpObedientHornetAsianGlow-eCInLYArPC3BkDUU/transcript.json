@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Oh fuck, we didn't delete the footage."
+    },
+    {
+      "start": 2.0,
+      "end": 8.6,
+      "text": "Get the fuck on the scooter."
+    },
+    {
+      "start": 8.6,
+      "end": 26.6,
+      "text": "I mean, we're good, yeah."
+    },
+    {
+      "start": 26.6,
+      "end": 29.6,
+      "text": "But they still know what our bodies are like, but we got different clothes on, so..."
+    },
+    {
+      "start": 38.5,
+      "end": 40.5,
+      "text": "Hey, nothing better than cleaning the place out and leaving on a..."
+    }
+  ]
+}

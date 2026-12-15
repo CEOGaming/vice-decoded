@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Don't change any of this, okay."
+    },
+    {
+      "start": 2.4,
+      "end": 3.3,
+      "text": "It won't let me."
+    },
+    {
+      "start": 3.3,
+      "end": 9.5,
+      "text": "This mission, it wants me to fail, basically."
+    },
+    {
+      "start": 9.5,
+      "end": 13.4,
+      "text": "Ooh, legitness!"
+    },
+    {
+      "start": 13.4,
+      "end": 15.2,
+      "text": "Get out, get out, get out, get out."
+    }
+  ]
+}

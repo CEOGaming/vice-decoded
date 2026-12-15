@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 4.3,
+      "text": "Ich würd zwar jetzt gerne noch die Story weiter machen,"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "das ist ein Gelände-Wagen, da kann das ab."
+    },
+    {
+      "start": 6.3,
+      "end": 13.5,
+      "text": "Okay."
+    },
+    {
+      "start": 13.5,
+      "end": 14.5,
+      "text": "Sure."
+    }
+  ]
+}

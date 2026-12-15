@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Come on, Jay!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Show your what it is."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Ah, chompuchira."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Oh, I got moves for you."
+    },
+    {
+      "start": 8.0,
+      "end": 17.9,
+      "text": "Ooh, so this is for me, white boy."
+    },
+    {
+      "start": 17.9,
+      "end": 22.1,
+      "text": "But what are you doing, Brian?"
+    },
+    {
+      "start": 22.1,
+      "end": 24.1,
+      "text": "Why are you laughing?"
+    }
+  ]
+}

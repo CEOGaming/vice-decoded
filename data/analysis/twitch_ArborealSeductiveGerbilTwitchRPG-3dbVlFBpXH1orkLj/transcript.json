@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 5.8,
+      "text": "Are you actually kidding me right now?"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "Are you actually kidding me right now?"
+    },
+    {
+      "start": 7.8,
+      "end": 15.1,
+      "text": "Oh, wait, don't hurt me."
+    },
+    {
+      "start": 15.1,
+      "end": 18.1,
+      "text": "Wait, that really hurt my heart."
+    },
+    {
+      "start": 18.1,
+      "end": 22.6,
+      "text": "Wait, hearing him say, wait, that was unnecessary."
+    }
+  ]
+}

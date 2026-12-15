@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Estás listo para esto?"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Sí, es la primera vez que te preguntes qué es la mejor parte de la paz."
+    }
+  ]
+}
