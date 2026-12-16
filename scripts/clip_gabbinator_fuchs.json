@@ -1,0 +1,100 @@
+{
+  "id": "clip_gabbinator_fuchs",
+  "source": "https://www.twitch.tv/gabbinator18/clip/ResolutePlacidHedgehogKeyboardCat-pnKl6cVZHc2HdnH7",
+  "layout": "fill",
+  "hook": "DER FUCHS BRAUCHT HILFE",
+  "hook_full": true,
+  "title": "gabbinator18 rettet in GTA 6 einen Mann im Fuchskostüm #shorts",
+  "description": "Du rettest meinen flauschigen Hintern. Original-Clip: gabbinator18 – https://www.twitch.tv/gabbinator18/clip/ResolutePlacidHedgehogKeyboardCat-pnKl6cVZHc2HdnH7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gabbinator #fuchs #rettung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gabbinator",
+    "fuchs",
+    "rettung"
+  ],
+  "tiktok": "Der Fuchs braucht Hilfe 🦊 #gta6 #gtavi #fyp",
+  "instagram": "Der Fuchs braucht Hilfe 🦊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Okay, klar, lass uns hier verschwinden.",
+          "GABBINATOR18"
+        ],
+        [
+          2,
+          7,
+          "Danke! Du rettest meinen flauschigen Hintern!",
+          "NPC"
+        ],
+        [
+          7,
+          10,
+          "Ich bin ein schneller Fuchs, aber nicht so schnell.",
+          "NPC"
+        ],
+        [
+          16,
+          20,
+          "Oh Mist. Wir brauchen ein Auto.",
+          "GABBINATOR18"
+        ],
+        [
+          22,
+          27,
+          "Lass mich aufs Motorrad! Lass mich aufs Motorrad!",
+          "NPC"
+        ],
+        [
+          28,
+          31,
+          "Schnell, schnell, schnell!",
+          "NPC"
+        ],
+        [
+          31,
+          34,
+          "Oh, das ist lächerlich.",
+          "GABBINATOR18"
+        ],
+        [
+          34,
+          37,
+          "Du musst mich hier rausbringen!",
+          "NPC"
+        ],
+        [
+          37,
+          40,
+          "Ich bin nicht der beste Fahrer. Du bist mein Held!",
+          "NPC"
+        ],
+        [
+          42,
+          45,
+          "Los, los, los!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gabbinator18",
+  "credit": "Clip: gabbinator18 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
