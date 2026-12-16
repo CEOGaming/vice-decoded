@@ -1,0 +1,46 @@
+{
+  "id": "clip_playitshady_konzentriert",
+  "source": "https://www.twitch.tv/playitshady/clip/LitigiousOnerousTrayOpieOP-MPk2nGzR17yW3r3X",
+  "layout": "fill",
+  "hook": "VOLL KONZENTRIERT",
+  "hook_full": true,
+  "title": "playitshady fährt in GTA 6 voll konzentriert #shorts",
+  "description": "Schaut euch meine Fahrkünste an. Original-Clip: playitshady – https://www.twitch.tv/playitshady/clip/LitigiousOnerousTrayOpieOP-MPk2nGzR17yW3r3X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #playitshady #motorrad #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "playitshady",
+    "motorrad",
+    "fail"
+  ],
+  "tiktok": "Voll konzentriert 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Voll konzentriert 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Nein, nein, nein, schaut euch an, wie ich fahre!",
+          "PLAYITSHADY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "playitshady",
+  "credit": "Clip: playitshady (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

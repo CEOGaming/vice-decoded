@@ -1,0 +1,52 @@
+{
+  "id": "clip_v1nkub_nicht_clippen",
+  "source": "https://www.twitch.tv/v1nkub/clip/NeighborlyWonderfulDragonCoolStoryBro-Ztlc4QEDWD27DjzY",
+  "layout": "fill",
+  "hook": "NICHT CLIPPEN!",
+  "hook_full": true,
+  "title": "v1nkub baut in GTA 6 Mist und will nicht geclippt werden #shorts",
+  "description": "Wer clippt, wird gebannt. Original-Clip: v1nkub – https://www.twitch.tv/v1nkub/clip/NeighborlyWonderfulDragonCoolStoryBro-Ztlc4QEDWD27DjzY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #v1nkub #fail #clip",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "v1nkub",
+    "fail",
+    "clip"
+  ],
+  "tiktok": "Nicht clippen! 🙅 #gta6 #gtavi #fyp",
+  "instagram": "Nicht clippen! 🙅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10,
+          "Nicht clippen, nicht clippen, nicht clippen!",
+          "V1NKUB"
+        ],
+        [
+          10,
+          12.5,
+          "Nicht clippen! Wer clippt, wird gebannt!",
+          "V1NKUB"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "v1nkub",
+  "credit": "Clip: v1nkub (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

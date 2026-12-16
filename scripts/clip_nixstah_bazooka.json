@@ -1,0 +1,64 @@
+{
+  "id": "clip_nixstah_bazooka",
+  "source": "https://www.twitch.tv/nixstah/clip/HelplessChillyBobaGrammarKing-bGA5L7qyxO8uhOjm",
+  "layout": "fill",
+  "hook": "WIR HABEN EINE BAZOOKA",
+  "hook_full": true,
+  "title": "Nixstah findet in GTA 6 einen Raketenwerfer im Zug #shorts",
+  "description": "Das hat sich so gelohnt. Original-Clip: Nixstah – https://www.twitch.tv/nixstah/clip/HelplessChillyBobaGrammarKing-bGA5L7qyxO8uhOjm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nixstah #bazooka #zug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nixstah",
+    "bazooka",
+    "zug"
+  ],
+  "tiktok": "Wir haben eine Bazooka 🚀 #gta6 #gtavi #fyp",
+  "instagram": "Wir haben eine Bazooka 🚀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Das hat sich definitiv gelohnt!",
+          "NIXSTAH"
+        ],
+        [
+          3,
+          10,
+          "Zum ersten Mal in der Story einen Raketenwerfer! Oh mein Gott!",
+          "NIXSTAH"
+        ],
+        [
+          10,
+          14,
+          "Jeder sollte das machen, Bro!",
+          "NIXSTAH"
+        ],
+        [
+          14,
+          21,
+          "Wir haben jetzt eine Bazooka! Los geht's!",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nixstah",
+  "credit": "Clip: Nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

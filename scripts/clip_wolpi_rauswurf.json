@@ -1,0 +1,46 @@
+{
+  "id": "clip_wolpi_rauswurf",
+  "source": "https://www.twitch.tv/wolpi_tv/clip/FamousAggressiveWatercressNotATK-Ta1tDMqcM1zNCH6J",
+  "layout": "fill",
+  "hook": "RAUSWURF",
+  "hook_full": true,
+  "title": "wolpi_tv erlebt in GTA 6 einen explosiven Rauswurf #shorts",
+  "description": "Oh. Original-Clip: wolpi_tv – https://www.twitch.tv/wolpi_tv/clip/FamousAggressiveWatercressNotATK-Ta1tDMqcM1zNCH6J\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wolpi #explosion #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wolpi",
+    "explosion",
+    "fail"
+  ],
+  "tiktok": "Rauswurf 💥 #gta6 #gtavi #fyp",
+  "instagram": "Rauswurf 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 5.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Oh.",
+          "WOLPI_TV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "wolpi_tv",
+  "credit": "Clip: wolpi_tv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

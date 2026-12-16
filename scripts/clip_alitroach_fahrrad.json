@@ -1,0 +1,52 @@
+{
+  "id": "clip_alitroach_fahrrad",
+  "source": "https://www.twitch.tv/alitroach/clip/HandsomeElatedHamPunchTrees-X3PMPCdbmFcqGYIK",
+  "layout": "fill",
+  "hook": "JASON KANN NICHT RADFAHREN",
+  "hook_full": true,
+  "title": "Jason kann in GTA 6 offenbar nicht Fahrrad fahren #shorts",
+  "description": "Hat nicht geklappt. Original-Clip: alitroach – https://www.twitch.tv/alitroach/clip/HandsomeElatedHamPunchTrees-X3PMPCdbmFcqGYIK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alitroach #fahrrad #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alitroach",
+    "fahrrad",
+    "fail"
+  ],
+  "tiktok": "Jason kann nicht radfahren 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Jason kann nicht radfahren 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          15,
+          17,
+          "Oh, tot.",
+          "ALITROACH"
+        ],
+        [
+          17,
+          19.9,
+          "Hat nicht geklappt.",
+          "ALITROACH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alitroach",
+  "credit": "Clip: alitroach (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

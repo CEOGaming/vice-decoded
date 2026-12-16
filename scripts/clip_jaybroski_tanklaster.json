@@ -1,0 +1,39 @@
+{
+  "id": "clip_jaybroski_tanklaster",
+  "source": "https://www.twitch.tv/jaybroski/clip/AbstemiousTentativeMelonThunBeast-mO08jvZDogHJlFRG",
+  "layout": "fill",
+  "hook": "DER TANKLASTER BRENNT",
+  "hook_full": true,
+  "title": "jaybroski fährt in GTA 6 einem brennenden Tanklaster hinterher #shorts",
+  "description": "Das kann nicht gut gehen. Original-Clip: jaybroski – https://www.twitch.tv/jaybroski/clip/AbstemiousTentativeMelonThunBeast-mO08jvZDogHJlFRG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jaybroski #tanklaster #feuer",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jaybroski",
+    "tanklaster",
+    "feuer"
+  ],
+  "tiktok": "Der Tanklaster brennt 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Der Tanklaster brennt 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jaybroski",
+  "credit": "Clip: jaybroski (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_lossayyy_neues_auto",
+  "source": "https://www.twitch.tv/lossayyy/clip/RelentlessToughPangolinFunRun-5P9wxw-YJkzoc4AL",
+  "layout": "fill",
+  "hook": "WER BRAUCHT SCHON MIETE?",
+  "hook_full": true,
+  "title": "lossayyy liebt in GTA 6 ihr geklautes Auto #shorts",
+  "description": "Ich lebe in meinem geklauten Auto. Original-Clip: lossayyy – https://www.twitch.tv/lossayyy/clip/RelentlessToughPangolinFunRun-5P9wxw-YJkzoc4AL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lossayyy #auto #fahren",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lossayyy",
+    "auto",
+    "fahren"
+  ],
+  "tiktok": "Wer braucht schon Miete? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wer braucht schon Miete? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich liebe mein neues Auto.",
+          "LOSSAYYY"
+        ],
+        [
+          2,
+          4,
+          "Oh mein Gott. Wer braucht schon Miete?",
+          "LOSSAYYY"
+        ],
+        [
+          4,
+          9,
+          "Ich nicht. Ich wohne in meinem geklauten Auto.",
+          "LOSSAYYY"
+        ],
+        [
+          9,
+          12,
+          "Kaum zu glauben, dass ich einer Frau das Auto geklaut hab.",
+          "LOSSAYYY"
+        ],
+        [
+          15,
+          20.3,
+          "Und schaut, wie gut ich fahre.",
+          "LOSSAYYY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lossayyy",
+  "credit": "Clip: lossayyy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

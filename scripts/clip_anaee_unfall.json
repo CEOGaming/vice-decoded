@@ -1,0 +1,58 @@
+{
+  "id": "clip_anaee_unfall",
+  "source": "https://www.twitch.tv/anaee/clip/SleepyClearElephantCoolStoryBro-I6p9GdFJ0ssa6CSG",
+  "layout": "fill",
+  "hook": "ICH DACHTE, ER BIEGT AB",
+  "hook_full": true,
+  "title": "Anaee baut in GTA 6 ihren gefühlt millionsten Unfall #shorts",
+  "description": "Ich dachte, er biegt ab! Original-Clip: Anaee – https://www.twitch.tv/anaee/clip/SleepyClearElephantCoolStoryBro-I6p9GdFJ0ssa6CSG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #anaee #unfall #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "anaee",
+    "unfall",
+    "motorrad"
+  ],
+  "tiktok": "Ich dachte, er biegt ab 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Ich dachte, er biegt ab 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Das darf doch nicht wahr sein!",
+          "ANAEE"
+        ],
+        [
+          3,
+          5,
+          "Ich dachte, er biegt ab!",
+          "ANAEE"
+        ],
+        [
+          5,
+          8,
+          "Oh je, das zieht sich!",
+          "ANAEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Anaee",
+  "credit": "Clip: Anaee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

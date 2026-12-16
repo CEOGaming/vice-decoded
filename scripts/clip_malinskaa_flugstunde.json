@@ -1,0 +1,64 @@
+{
+  "id": "clip_malinskaa_flugstunde",
+  "source": "https://www.twitch.tv/malinskaa/clip/AuspiciousBrightHawkMingLee-alKp7e_wTqJV6J4L",
+  "layout": "fill",
+  "hook": "FLUGSTUNDE, LEKTION 1",
+  "hook_full": true,
+  "title": "malinskaa parkt in GTA 6 ein Flugzeug im Wald #shorts",
+  "description": "Wie soll ich hier wieder ausparken? Original-Clip: malinskaa – https://www.twitch.tv/malinskaa/clip/AuspiciousBrightHawkMingLee-alKp7e_wTqJV6J4L\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #malinskaa #flugzeug #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "malinskaa",
+    "flugzeug",
+    "fail"
+  ],
+  "tiktok": "Flugstunde, Lektion 1 ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Flugstunde, Lektion 1 ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Wie soll ich hier wieder ausparken?",
+          "MALINSKAA"
+        ],
+        [
+          8,
+          10,
+          "Wie hab ich mich in diese Situation gebracht?",
+          "MALINSKAA"
+        ],
+        [
+          10,
+          12,
+          "Und wie komm ich hier wieder raus?",
+          "MALINSKAA"
+        ],
+        [
+          12,
+          15,
+          "Guck mal einer an!",
+          "MALINSKAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "malinskaa",
+  "credit": "Clip: malinskaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_xabab_darwin",
+  "source": "https://www.twitch.tv/xababtv/clip/AmorphousTenderDonutLitty-UoZgpQrPk9FCXYgo",
+  "layout": "fill",
+  "hook": "DARWIN AWARD",
+  "hook_full": true,
+  "title": "xababtv erlebt in GTA 6 einen Darwin-Award-Moment #shorts",
+  "description": "Hat das keiner kommen sehen? Original-Clip: xababtv – https://www.twitch.tv/xababtv/clip/AmorphousTenderDonutLitty-UoZgpQrPk9FCXYgo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #xababtv #fail #darwin",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "xababtv",
+    "fail",
+    "darwin"
+  ],
+  "tiktok": "Darwin Award 🏆 #gta6 #gtavi #fyp",
+  "instagram": "Darwin Award 🏆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 44.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Ah ja!",
+          "XABABTV"
+        ],
+        [
+          7,
+          12,
+          "Ich glaub, die Quest ist erledigt, oder? Ja.",
+          "XABABTV"
+        ],
+        [
+          25,
+          30,
+          "Hat das keiner kommen sehen?",
+          "XABABTV"
+        ],
+        [
+          41,
+          44.8,
+          "Dass du ihn auf den Rücken nimmst und er dich umbringt?",
+          "XABABTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xababtv",
+  "credit": "Clip: xababtv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

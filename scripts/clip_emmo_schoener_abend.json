@@ -1,0 +1,58 @@
+{
+  "id": "clip_emmo_schoener_abend",
+  "source": "https://www.twitch.tv/emmo/clip/AmazingInnocentJellyfishPipeHype-ORHP2McTonLODgET",
+  "layout": "fill",
+  "hook": "EIN SCHÖNER ABEND",
+  "hook_full": true,
+  "title": "emmo erlebt in GTA 6 einen ungewöhnlichen Abend #shorts",
+  "description": "Die machen sich einen schönen Abend. Original-Clip: emmo – https://www.twitch.tv/emmo/clip/AmazingInnocentJellyfishPipeHype-ORHP2McTonLODgET\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #emmo #nacht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "emmo",
+    "nacht",
+    "lustig"
+  ],
+  "tiktok": "Ein schöner Abend 🌙 #gta6 #gtavi #fyp",
+  "instagram": "Ein schöner Abend 🌙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          7,
+          "Die machen sich einen schönen Abend, auf jeden Fall.",
+          "EMMO"
+        ],
+        [
+          9,
+          11,
+          "Braucht ihr nachts noch was?",
+          "EMMO"
+        ],
+        [
+          11,
+          13,
+          "Äh, äh ...",
+          "EMMO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "emmo",
+  "credit": "Clip: emmo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

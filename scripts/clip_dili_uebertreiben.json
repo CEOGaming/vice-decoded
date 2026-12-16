@@ -1,0 +1,52 @@
+{
+  "id": "clip_dili_uebertreiben",
+  "source": "https://www.twitch.tv/dili/clip/CrepuscularAbstruseKathyChocolateRain-sKKV1P76tcR6LFib",
+  "layout": "fill",
+  "hook": "MUSS NICHT ÜBERTREIBEN",
+  "hook_full": true,
+  "title": "dili findet in GTA 6, man muss nicht übertreiben #shorts",
+  "description": "Alter, muss doch nicht so übertreiben. Original-Clip: dili – https://www.twitch.tv/dili/clip/CrepuscularAbstruseKathyChocolateRain-sKKV1P76tcR6LFib\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dili #lucia #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dili",
+    "lucia",
+    "lustig"
+  ],
+  "tiktok": "Muss nicht übertreiben 😅 #gta6 #gtavi #fyp",
+  "instagram": "Muss nicht übertreiben 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Hallo.",
+          "DILI"
+        ],
+        [
+          21,
+          24.2,
+          "Alter, muss doch nicht so übertreiben!",
+          "DILI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dili",
+  "credit": "Clip: dili (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
