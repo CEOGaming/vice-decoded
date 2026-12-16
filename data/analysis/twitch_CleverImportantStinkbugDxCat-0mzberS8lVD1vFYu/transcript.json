@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ach so, das ist doch meine gepanzerte Karre hier."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Na vielleicht kann die ja besser..."
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Ist der jetzt selber dagegen gefahren?"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Das ist doch der für Penner."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Und ich hab jetzt was damit zu tun?"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Penner."
+    }
+  ]
+}

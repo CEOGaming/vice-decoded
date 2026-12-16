@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.5,
+      "text": "This makes an immediate pursuit."
+    },
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "text": "You're a fanatic."
+    },
+    {
+      "start": 3.5,
+      "end": 7.0,
+      "text": "Hey, they definitely haven't seen this one."
+    }
+  ]
+}

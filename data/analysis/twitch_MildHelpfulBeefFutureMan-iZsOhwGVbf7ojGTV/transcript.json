@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.3,
+      "end": 11.2,
+      "text": "Hey, what am I doing? It'll say Randy if I do this. Oh my god. Yeah, we're here. All righty"
+    },
+    {
+      "start": 12.1,
+      "end": 36.7,
+      "text": "We're done"
+    },
+    {
+      "start": 41.0,
+      "end": 44.4,
+      "text": "So we're doing like a sneak mission and the radio just blasted"
+    }
+  ]
+}

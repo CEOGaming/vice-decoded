@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Wann verfolgt ihr mich hier ein bisschen obenhin?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.8,
+      "text": "Penner!"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "Penner!"
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "Oh la schön, da bist du nicht!"
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "Oh Scheiße!"
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Bin ich auch da hinterher geflogen!"
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Penner!"
+    }
+  ]
+}
