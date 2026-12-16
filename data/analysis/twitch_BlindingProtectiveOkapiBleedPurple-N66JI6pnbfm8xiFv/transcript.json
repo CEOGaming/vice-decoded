@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "You know that, right?"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Of course."
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Yes, baby. Me and you together, bruh."
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "Free."
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Yeah, we go, baby."
+    },
+    {
+      "start": 9.9,
+      "end": 20.5,
+      "text": "Oh, shit."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Oh, fuck."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Jesse!"
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "Jesse!"
+    },
+    {
+      "start": 26.5,
+      "end": 43.4,
+      "text": "Jesse, no!"
+    },
+    {
+      "start": 43.4,
+      "end": 47.6,
+      "text": "Jesse, no!"
+    }
+  ]
+}
