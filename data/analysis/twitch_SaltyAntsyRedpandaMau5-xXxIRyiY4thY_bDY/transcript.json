@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "no era la gama"
+    },
+    {
+      "start": 2.0,
+      "end": 5.3,
+      "text": "no era la gama"
+    },
+    {
+      "start": 5.3,
+      "end": 16.8,
+      "text": "el vehículo que viva está ahí"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "está ahí"
+    },
+    {
+      "start": 18.8,
+      "end": 23.8,
+      "text": "ah verga todo pero está viendo el teléfono"
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "verga"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Oh my god, Lucía get in the car. Lucía get in the car. We gotta go. We're in the fucking hood. Get in the car!"
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "text": "Lucía get in the car."
+    },
+    {
+      "start": 11.0,
+      "end": 15.5,
+      "text": "Lucía, Lucía please. Lucía please get in the car. Lucía please. They got shot!"
+    }
+  ]
+}

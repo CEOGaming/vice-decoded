@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Okay, let me see one."
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "I can't, buddy."
+    },
+    {
+      "start": 19.3,
+      "end": 30.1,
+      "text": "As well."
+    }
+  ]
+}

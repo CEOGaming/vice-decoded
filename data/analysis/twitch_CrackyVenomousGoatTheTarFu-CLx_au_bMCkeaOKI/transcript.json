@@ -1,0 +1,70 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "¿Tienes no Choros?"
+    },
+    {
+      "start": 1.2,
+      "end": 2.7,
+      "text": "Ya lo he visto."
+    },
+    {
+      "start": 2.7,
+      "end": 3.7,
+      "text": "Lo estoy buscando."
+    },
+    {
+      "start": 3.7,
+      "end": 5.2,
+      "text": "Ya lo digo."
+    },
+    {
+      "start": 5.2,
+      "end": 6.7,
+      "text": "Hay un apartamento ahí."
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Puede no estar en casa."
+    },
+    {
+      "start": 8.7,
+      "end": 11.2,
+      "text": "Si tuviera un poco de dinero o algo..."
+    },
+    {
+      "start": 11.2,
+      "end": 12.7,
+      "text": "...puedo..."
+    },
+    {
+      "start": 12.7,
+      "end": 15.2,
+      "text": "...dejar mi memoria. ¿Sabes?"
+    },
+    {
+      "start": 23.8,
+      "end": 25.1,
+      "text": "¿Dónde es Choros?"
+    },
+    {
+      "start": 25.1,
+      "end": 26.2,
+      "text": "No me enfocas."
+    },
+    {
+      "start": 26.2,
+      "end": 29.2,
+      "text": "Bueno, no puedo estar aquí contando todo su negocio."
+    },
+    {
+      "start": 29.2,
+      "end": 30.2,
+      "text": "¡Hey!"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ce petit brouillard là, c'est fou."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Ouais."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Oh !"
+    },
+    {
+      "start": 12.9,
+      "end": 30.5,
+      "text": "Sondage, what the fuck, what the fuck."
+    },
+    {
+      "start": 30.5,
+      "end": 32.5,
+      "text": "Vous êtes plutôt sur du what ou du eux ?"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Oh !"
+    },
+    {
+      "start": 34.5,
+      "end": 42.3,
+      "text": "Maya, tu es t'attrapeuse."
+    },
+    {
+      "start": 42.3,
+      "end": 43.3,
+      "text": "Abuse."
+    },
+    {
+      "start": 44.3,
+      "end": 48.3,
+      "text": "Les gars, c'était effrayant, mais sacrément stylé."
+    },
+    {
+      "start": 49.3,
+      "end": 51.3,
+      "text": "What the fuck."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 7.3,
+      "text": "Halt die Gehe."
+    },
+    {
+      "start": 7.3,
+      "end": 26.9,
+      "text": "Das ist ein Ful-Stuff mehr."
+    },
+    {
+      "start": 39.1,
+      "end": 41.1,
+      "text": "Hast du gesehen, Habibi?"
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "Ein Bitte macht mir das gesehen, Mann."
+    },
+    {
+      "start": 55.0,
+      "end": 58.0,
+      "text": "Mach Clip schnell. Geht es noch? Kann man das gut machen so?"
+    }
+  ]
+}

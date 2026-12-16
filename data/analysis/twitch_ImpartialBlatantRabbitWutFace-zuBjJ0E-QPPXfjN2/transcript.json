@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 13.0,
+      "text": "Oh my god, oh my god."
+    },
+    {
+      "start": 13.0,
+      "end": 16.9,
+      "text": "This guy!"
+    },
+    {
+      "start": 16.9,
+      "end": 17.9,
+      "text": "This guy!"
+    },
+    {
+      "start": 17.9,
+      "end": 23.9,
+      "text": "We need to do this."
+    },
+    {
+      "start": 23.9,
+      "end": 27.5,
+      "text": "We have to redo that whole hide."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.5,
+      "end": 16.1,
+      "text": "Scooter bro"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Stop bro"
+    },
+    {
+      "start": 30.4,
+      "end": 37.9,
+      "text": "You killed Scooter bro"
+    }
+  ]
+}

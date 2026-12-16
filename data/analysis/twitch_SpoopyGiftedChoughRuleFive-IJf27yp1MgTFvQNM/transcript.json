@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 5.9,
+      "text": "Oh, oh, no, he's probably having a little identity crisis"
+    },
+    {
+      "start": 8.1,
+      "end": 14.2,
+      "text": "I know being free is a big change, but you can do whatever you want now. Oh shit"
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "What about the trim"
+    },
+    {
+      "start": 32.7,
+      "end": 34.7,
+      "text": "I got you"
+    }
+  ]
+}
