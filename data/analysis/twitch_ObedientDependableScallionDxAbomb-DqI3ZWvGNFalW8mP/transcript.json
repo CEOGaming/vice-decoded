@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "a bug on the wall"
+    },
+    {
+      "start": 5.7,
+      "end": 11.0,
+      "text": "oh no it's blood oh thank god okay I thought it was a bug on the wall okay"
+    },
+    {
+      "start": 11.0,
+      "end": 20.5,
+      "text": "it's blood okay oh I felt sick I thought it was a bug"
+    }
+  ]
+}
