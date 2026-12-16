@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 7.1,
+      "text": "Vamos en coche. Sí, vamos a ir en coche, no cariño, pero ese coche no va."
+    },
+    {
+      "start": 7.1,
+      "end": 10.8,
+      "text": "Vamos en moto, vamos en una moto así de cherry."
+    },
+    {
+      "start": 17.9,
+      "end": 19.2,
+      "text": "¿Qué acaba de pasar?"
+    },
+    {
+      "start": 23.5,
+      "end": 27.6,
+      "text": "Habéis visto que ha pasado algo raro y Lucía estaba empotrada contra el muro."
+    }
+  ]
+}

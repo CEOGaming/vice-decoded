@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "ça glisse, attention ça glisse"
+    },
+    {
+      "start": 10.9,
+      "end": 12.4,
+      "text": "Lucia"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "elle est tellement tombée, elle est là"
+    },
+    {
+      "start": 21.5,
+      "end": 22.7,
+      "text": "oh c'est"
+    },
+    {
+      "start": 22.7,
+      "end": 29.9,
+      "text": "regardez-moi ça, elle sprint elle sprint, oh la vache, la vitesse de Lucia"
+    },
+    {
+      "start": 30.4,
+      "end": 31.5,
+      "text": "BAM"
+    },
+    {
+      "start": 31.5,
+      "end": 42.8,
+      "text": "Je crois que tant qu'on reste dans la zone l'ours il va pas partir, on ne pense pas qu'on verra bret arriver"
+    },
+    {
+      "start": 43.9,
+      "end": 52.4,
+      "text": "Non Lucia, non, ok Lucia j'arrive, j'arrive Lucia j'arrive"
+    }
+  ]
+}

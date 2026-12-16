@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "text": "Está aquí"
+    },
+    {
+      "start": 6.3,
+      "end": 14.1,
+      "text": "Es muy complicado pillarlo"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "Se acaba de dar una paloma"
+    },
+    {
+      "start": 16.1,
+      "end": 21.0,
+      "text": "Lo habéis visto"
+    },
+    {
+      "start": 21.0,
+      "end": 26.5,
+      "text": "Se ha dado una paloma"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Lo habéis visto no"
+    }
+  ]
+}

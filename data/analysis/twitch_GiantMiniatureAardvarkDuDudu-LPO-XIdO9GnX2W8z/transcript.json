@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 10.4,
+      "text": "Oh, no way."
+    },
+    {
+      "start": 10.4,
+      "end": 11.4,
+      "text": "Jason!"
+    },
+    {
+      "start": 11.4,
+      "end": 20.1,
+      "text": "I hope someone clips that."
+    },
+    {
+      "start": 20.1,
+      "end": 30.1,
+      "text": "Oh, we made a dent in that."
+    }
+  ]
+}

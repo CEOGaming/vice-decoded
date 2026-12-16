@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 7.7,
+      "text": "J'aime pas que c'est bon de rire question"
+    },
+    {
+      "start": 8.7,
+      "end": 16.1,
+      "text": "Alors"
+    },
+    {
+      "start": 22.4,
+      "end": 25.4,
+      "text": "Je connais pas cette marque, c'est quoi c'est, ils font des motos"
+    },
+    {
+      "start": 25.4,
+      "end": 30.1,
+      "text": "J'aime les minors"
+    },
+    {
+      "start": 32.1,
+      "end": 40.1,
+      "text": "Oh non il n'engue les tits, oh non zut"
+    },
+    {
+      "start": 40.1,
+      "end": 46.0,
+      "text": "Clipez pas, clipez pas les gars, ne clipez pas non"
+    }
+  ]
+}

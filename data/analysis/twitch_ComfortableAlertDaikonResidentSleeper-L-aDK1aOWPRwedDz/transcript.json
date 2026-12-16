@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Um..."
+    },
+    {
+      "start": 12.2,
+      "end": 24.7,
+      "text": "Can you talk on the phone?"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Why are you not going to call me again?"
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Oh, what am I doing?"
+    }
+  ]
+}
