@@ -1,0 +1,64 @@
+{
+  "id": "clip_catsen_eiserne_lunge",
+  "source": "https://www.twitch.tv/catsen/clip/BlatantQuaintTardigradeTheThing-5XKKjKKQnApqEhD-",
+  "layout": "fill",
+  "hook": "WAS IST IN DER EISERNEN LUNGE?",
+  "hook_full": true,
+  "title": "catsen findet in GTA 6 ein Alien in einer eisernen Lunge #shorts",
+  "description": "Was ist in dieser eisernen Lunge? Original-Clip: catsen – https://www.twitch.tv/catsen/clip/BlatantQuaintTardigradeTheThing-5XKKjKKQnApqEhD-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #catsen #alien #geheimnis",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "catsen",
+    "alien",
+    "geheimnis"
+  ],
+  "tiktok": "Was ist da drin? 👽 #gta6 #gtavi #fyp",
+  "instagram": "Was ist da drin? 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 58.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10,
+          "Was ist wohl in dieser eisernen Lunge? Oh mein Gott!",
+          "CATSEN"
+        ],
+        [
+          12,
+          18,
+          "Geh aus dem Weg! Ich will ein Foto machen!",
+          "CATSEN"
+        ],
+        [
+          21,
+          27,
+          "Hol dir einen Strahlenanzug!",
+          "CATSEN"
+        ],
+        [
+          27,
+          33,
+          "Mit Strahlenanzug kommst du wohl durch den mittleren Raum.",
+          "CATSEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "catsen",
+  "credit": "Clip: catsen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

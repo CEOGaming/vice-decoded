@@ -1,0 +1,46 @@
+{
+  "id": "clip_snapscube_handling",
+  "source": "https://www.twitch.tv/snapscube/clip/ObeseAntediluvianHummingbirdBleedPurple-WM3hqB4q-GwKTPeJ",
+  "layout": "fill",
+  "hook": "FÄHRT SICH SUPER",
+  "hook_full": true,
+  "title": "snapscube lobt in GTA 6 das Handling seines Autos #shorts",
+  "description": "Das Auto fährt sich super. Original-Clip: snapscube – https://www.twitch.tv/snapscube/clip/ObeseAntediluvianHummingbirdBleedPurple-WM3hqB4q-GwKTPeJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #snapscube #auto #drift",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "snapscube",
+    "auto",
+    "drift"
+  ],
+  "tiktok": "Fährt sich super 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Fährt sich super 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          7,
+          "Oh Gott, warte, das Auto fährt sich super!",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "snapscube",
+  "credit": "Clip: snapscube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

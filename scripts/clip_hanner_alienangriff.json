@@ -1,0 +1,64 @@
+{
+  "id": "clip_hanner_alienangriff",
+  "source": "https://www.twitch.tv/hanner/clip/RudeColorfulHedgehogCoolStoryBro-UplC39_S8LT2fEym",
+  "layout": "fill",
+  "hook": "ALIEN-ANGRIFF",
+  "hook_full": true,
+  "title": "hanner erlebt in GTA 6 einen Alien-Angriff #shorts",
+  "description": "Oh mein Gott, das ist es! Original-Clip: hanner – https://www.twitch.tv/hanner/clip/RudeColorfulHedgehogCoolStoryBro-UplC39_S8LT2fEym\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hanner #alien #angriff",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hanner",
+    "alien",
+    "angriff"
+  ],
+  "tiktok": "Alien-Angriff 👽 #gta6 #gtavi #fyp",
+  "instagram": "Alien-Angriff 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Oh mein Gott! Oh mein Gott! Das ist es!",
+          "HANNER"
+        ],
+        [
+          4,
+          6,
+          "Woah!",
+          "HANNER"
+        ],
+        [
+          6,
+          9,
+          "Du schaffst das!",
+          "HANNER"
+        ],
+        [
+          22,
+          23.8,
+          "Heilige ...!",
+          "HANNER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hanner",
+  "credit": "Clip: hanner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_twaimzzz_granate",
+  "source": "https://www.twitch.tv/twaimzzz/clip/DiligentWrongPeppermintPlanking-iy2dtf38d9piYL9P",
+  "layout": "fill",
+  "hook": "GRANATE REIN!",
+  "hook_full": true,
+  "title": "twaimzzz wirft in GTA 6 eine Granate beim Überfall #shorts",
+  "description": "Mein Fehler, Bro. Original-Clip: twaimzzz – https://www.twitch.tv/twaimzzz/clip/DiligentWrongPeppermintPlanking-iy2dtf38d9piYL9P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #twaimzzz #granate #ueberfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "twaimzzz",
+    "granate",
+    "ueberfall"
+  ],
+  "tiktok": "Granate rein! 💣 #gta6 #gtavi #fyp",
+  "instagram": "Granate rein! 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Granate rein!",
+          "TWAIMZZZ"
+        ],
+        [
+          9,
+          14,
+          "Jason, was war das? Mein Fehler, Bro.",
+          "TWAIMZZZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "twaimzzz",
+  "credit": "Clip: twaimzzz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_chiblee_heimatplanet",
+  "source": "https://www.twitch.tv/chiblee/clip/BoringDullReindeerDancingBaby-GtsGTTb5JES_VTBU",
+  "layout": "fill",
+  "hook": "MEIN TRUCK! NEIN!",
+  "hook_full": true,
+  "title": "chiblees Truck fliegt in GTA 6 zurück auf seinen Heimatplaneten #shorts",
+  "description": "Perfekt. Nein! Mein Truck! Original-Clip: chiblee – https://www.twitch.tv/chiblee/clip/BoringDullReindeerDancingBaby-GtsGTTb5JES_VTBU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chiblee #truck #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chiblee",
+    "truck",
+    "fail"
+  ],
+  "tiktok": "Mein Truck! Nein! 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Mein Truck! Nein! 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Oh, perfekt. Nein! Mein Truck!",
+          "CHIBLEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chiblee",
+  "credit": "Clip: chiblee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

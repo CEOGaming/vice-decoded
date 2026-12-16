@@ -1,0 +1,64 @@
+{
+  "id": "clip_catsen_gruselig",
+  "source": "https://www.twitch.tv/catsen/clip/FairDependableCaribouOSkomodo-NL3qGMmNrYmmA_DZ",
+  "layout": "fill",
+  "hook": "DIESES SPIEL IST GRUSELIG",
+  "hook_full": true,
+  "title": "catsen erschreckt sich in GTA 6 in einem dunklen Raum #shorts",
+  "description": "Das hat mich erschreckt. Original-Clip: catsen – https://www.twitch.tv/catsen/clip/FairDependableCaribouOSkomodo-NL3qGMmNrYmmA_DZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #catsen #gruselig #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "catsen",
+    "gruselig",
+    "schreck"
+  ],
+  "tiktok": "Dieses Spiel ist gruselig 😱 #gta6 #gtavi #fyp",
+  "instagram": "Dieses Spiel ist gruselig 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          8,
+          "Oh mein Gott!",
+          "CATSEN"
+        ],
+        [
+          17,
+          19,
+          "Oh mein Gott!",
+          "CATSEN"
+        ],
+        [
+          19,
+          22,
+          "Jason?",
+          "CATSEN"
+        ],
+        [
+          56,
+          60,
+          "Verdammt, hat mich das erschreckt!",
+          "CATSEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "catsen",
+  "credit": "Clip: catsen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

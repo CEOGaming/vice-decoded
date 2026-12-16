@@ -1,0 +1,70 @@
+{
+  "id": "clip_hailpharaoh_nachtflug",
+  "source": "https://www.twitch.tv/hailpharaoh/clip/AgreeableGrossWaterTwitchRaid-Pc7QtnhAe-m5e1SD",
+  "layout": "fill",
+  "hook": "GEH WIEDER AN!",
+  "hook_full": true,
+  "title": "hailpharaoh fliegt in GTA 6 nachts und der Motor geht aus #shorts",
+  "description": "Geh wieder an! Original-Clip: hailpharaoh – https://www.twitch.tv/hailpharaoh/clip/AgreeableGrossWaterTwitchRaid-Pc7QtnhAe-m5e1SD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hailpharaoh #flugzeug #nacht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hailpharaoh",
+    "flugzeug",
+    "nacht"
+  ],
+  "tiktok": "Geh wieder an! ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Geh wieder an! ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 44.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Was zur Hölle ist hier los?",
+          "HAILPHARAOH"
+        ],
+        [
+          5,
+          10,
+          "Ich bin da. Da ist es, Leute.",
+          "HAILPHARAOH"
+        ],
+        [
+          17,
+          20,
+          "Geh wieder an!",
+          "HAILPHARAOH"
+        ],
+        [
+          33,
+          37,
+          "Alles gut. Alles gut, Leute.",
+          "HAILPHARAOH"
+        ],
+        [
+          37,
+          40,
+          "Ach komm!",
+          "HAILPHARAOH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hailpharaoh",
+  "credit": "Clip: hailpharaoh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

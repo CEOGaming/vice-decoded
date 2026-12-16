@@ -1,0 +1,64 @@
+{
+  "id": "clip_fuslie_auto_gefunden",
+  "source": "https://www.twitch.tv/fuslie/clip/SeductiveColorfulCrowBigBrother-O7hZ9qGNp-95NJwc",
+  "layout": "fill",
+  "hook": "AUTO GEFUNDEN",
+  "hook_full": true,
+  "title": "fuslie findet in GTA 6 ihr Auto auf ungewöhnliche Weise #shorts",
+  "description": "Wenigstens weiß ich jetzt, wo das Auto ist. Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/SeductiveColorfulCrowBigBrother-O7hZ9qGNp-95NJwc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fuslie #auto #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fuslie",
+    "auto",
+    "fail"
+  ],
+  "tiktok": "Auto gefunden 💥 #gta6 #gtavi #fyp",
+  "instagram": "Auto gefunden 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          12,
+          14,
+          "Was? Ich bin gestorben?",
+          "FUSLIE"
+        ],
+        [
+          14,
+          20,
+          "Warte, was? Ich hab das Auto in die Luft gejagt?",
+          "FUSLIE"
+        ],
+        [
+          20,
+          23,
+          "Oh, da ist das Auto. Wenigstens weiß ich jetzt, wo es ist.",
+          "FUSLIE"
+        ],
+        [
+          23,
+          25.6,
+          "Ich wusste nicht mal, wo das Auto war.",
+          "FUSLIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

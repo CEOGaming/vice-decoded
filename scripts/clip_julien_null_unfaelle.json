@@ -1,0 +1,58 @@
+{
+  "id": "clip_julien_null_unfaelle",
+  "source": "https://www.twitch.tv/julien/clip/PopularSmoggyBaguetteTwitchRaid-6ZWei4Cd-fuBbHIB",
+  "layout": "fill",
+  "hook": "NULL UNFÄLLE HEUTE",
+  "hook_full": true,
+  "title": "julien will in GTA 6 null Unfälle bauen #shorts",
+  "description": "Der größte Crash, den ich je hatte. Original-Clip: julien – https://www.twitch.tv/julien/clip/PopularSmoggyBaguetteTwitchRaid-6ZWei4Cd-fuBbHIB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #julien #unfall #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "julien",
+    "unfall",
+    "fail"
+  ],
+  "tiktok": "Null Unfälle heute 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Null Unfälle heute 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 53.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Mein Ziel heute: null Unfälle. Ich glaub, das schaffen wir.",
+          "JULIEN"
+        ],
+        [
+          8,
+          14,
+          "Perfekte Bilanz, niemanden berührt. Das war aber unsere Ausfahrt.",
+          "JULIEN"
+        ],
+        [
+          50,
+          53.1,
+          "Das war der größte Crash, den ich je in dem Spiel hatte.",
+          "JULIEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "julien",
+  "credit": "Clip: julien (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

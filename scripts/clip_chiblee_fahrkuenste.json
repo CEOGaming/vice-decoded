@@ -1,0 +1,58 @@
+{
+  "id": "clip_chiblee_fahrkuenste",
+  "source": "https://www.twitch.tv/chiblee/clip/RelentlessShyCheesecakeYouWHY-WoWNmHl5-H3NRuJt",
+  "layout": "fill",
+  "hook": "ICH FAHRE SO GUT",
+  "hook_full": true,
+  "title": "chiblee prahlt in GTA 6 mit seinen Fahrkünsten #shorts",
+  "description": "Ich fahre so gut. Ich schwöre. Original-Clip: chiblee – https://www.twitch.tv/chiblee/clip/RelentlessShyCheesecakeYouWHY-WoWNmHl5-H3NRuJt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chiblee #fahren #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chiblee",
+    "fahren",
+    "fail"
+  ],
+  "tiktok": "Ich fahre so gut 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Ich fahre so gut 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Ich fahre so gut. Das war nicht mal ein Clip, ich schwöre.",
+          "CHIBLEE"
+        ],
+        [
+          11,
+          18,
+          "Ich bin gestorben, aber das Fahren davor war echt gut.",
+          "CHIBLEE"
+        ],
+        [
+          18,
+          28,
+          "Der Erste mit einem Rad-Schlag in den Tod. Hör auf, das zu sagen, das ist ein Fluch!",
+          "CHIBLEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chiblee",
+  "credit": "Clip: chiblee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

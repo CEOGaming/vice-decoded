@@ -1,0 +1,64 @@
+{
+  "id": "clip_gooffkings_perfekter_plan",
+  "source": "https://www.twitch.tv/gooffkings/clip/BlueSmokyLEDDoubleRainbow-SFbU71RoH4r0DkXb",
+  "layout": "fill",
+  "hook": "DER PERFEKTE PLAN",
+  "hook_full": true,
+  "title": "Der perfekte Plan geht in GTA 6 schief #shorts",
+  "description": "Das sollte klappen. Original-Clip: gooffkings – https://www.twitch.tv/gooffkings/clip/BlueSmokyLEDDoubleRainbow-SFbU71RoH4r0DkXb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gooffkings #plan #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gooffkings",
+    "plan",
+    "fail"
+  ],
+  "tiktok": "Der perfekte Plan 🧠 #gta6 #gtavi #fyp",
+  "instagram": "Der perfekte Plan 🧠\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Alles klar, das sollte klappen. Das sollte klappen.",
+          "GOOFFKINGS"
+        ],
+        [
+          15,
+          20,
+          "Oh. Bist du blöd?",
+          "NPC"
+        ],
+        [
+          20,
+          24,
+          "Trottel!",
+          "NPC"
+        ],
+        [
+          24,
+          26.6,
+          "Du Idiot!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gooffkings",
+  "credit": "Clip: gooffkings (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

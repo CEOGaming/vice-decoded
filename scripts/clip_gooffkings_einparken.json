@@ -1,0 +1,64 @@
+{
+  "id": "clip_gooffkings_einparken",
+  "source": "https://www.twitch.tv/gooffkings/clip/CrispyCrypticTurtleCurseLit-GagVV1PZDej7hmyj",
+  "layout": "fill",
+  "hook": "EINPARKEN WIE AUSTIN POWERS",
+  "hook_full": true,
+  "title": "Einparken in GTA 6 wie Austin Powers #shorts",
+  "description": "Super Einparken. Moment. Original-Clip: gooffkings – https://www.twitch.tv/gooffkings/clip/CrispyCrypticTurtleCurseLit-GagVV1PZDej7hmyj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #gooffkings #parken #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "gooffkings",
+    "parken",
+    "fail"
+  ],
+  "tiktok": "Einparken wie Austin Powers 🅿️ #gta6 #gtavi #fyp",
+  "instagram": "Einparken wie Austin Powers 🅿️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          10,
+          "Oh, tolles Einparken. Super Einparken, Austin Powers!",
+          "GOOFFKINGS"
+        ],
+        [
+          10,
+          14,
+          "Oh mein Gott. Moment.",
+          "GOOFFKINGS"
+        ],
+        [
+          14,
+          18,
+          "Gib mir eine Sekunde. Nein.",
+          "GOOFFKINGS"
+        ],
+        [
+          18,
+          20.8,
+          "Hab mich nur ein bisschen verdreht.",
+          "GOOFFKINGS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gooffkings",
+  "credit": "Clip: gooffkings (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

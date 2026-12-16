@@ -1,0 +1,52 @@
+{
+  "id": "clip_hanner_vermieter",
+  "source": "https://www.twitch.tv/hanner/clip/KindWiseMochaCoolStoryBob-bTt3CpX2MLy-Ab_L",
+  "layout": "fill",
+  "hook": "DER NEUE VERMIETER",
+  "hook_full": true,
+  "title": "Jason und Lucia reden in GTA 6 über den neuen Vermieter #shorts",
+  "description": "Er lässt uns hier wohnen. Original-Clip: hanner – https://www.twitch.tv/hanner/clip/KindWiseMochaCoolStoryBob-bTt3CpX2MLy-Ab_L\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hanner #lucia #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hanner",
+    "lucia",
+    "jason"
+  ],
+  "tiktok": "Der neue Vermieter 🏠 #gta6 #gtavi #fyp",
+  "instagram": "Der neue Vermieter 🏠\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          8,
+          "Na los, Babe. Was hältst du vom neuen Vermieter?",
+          "JASON"
+        ],
+        [
+          8,
+          13,
+          "Er lässt uns hier wohnen, oder? Ziemlich cool.",
+          "JASON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hanner",
+  "credit": "Clip: hanner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
