@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Wie soll ich hier wieder ausparken?"
+    },
+    {
+      "start": 7.5,
+      "end": 10.5,
+      "text": "Wie habe ich mich in diese Situation gebracht?"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Und wie komme ich hier wieder raus?"
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "Guck mal mal an!"
+    }
+  ]
+}

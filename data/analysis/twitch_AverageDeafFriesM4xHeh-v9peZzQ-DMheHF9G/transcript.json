@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Yeah"
+    },
+    {
+      "start": 6.0,
+      "end": 8.1,
+      "text": "And that's time"
+    },
+    {
+      "start": 8.9,
+      "end": 13.2,
+      "text": "Oh good PB by 15 fucking seconds"
+    },
+    {
+      "start": 16.1,
+      "end": 29.0,
+      "text": "Oh my fuck"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Was ist das?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ich habe dir gesagt, 20 Minuten pro Tag."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Wind, Pank, Schiff."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Ein einziger Schatz."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Gut."
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "Das ist weil du mir einen falschen Hubschrauber hast."
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "besser."
+    },
+    {
+      "start": 17.0,
+      "end": 19.5,
+      "text": "Nicht gut."
+    },
+    {
+      "start": 19.5,
+      "end": 20.5,
+      "text": "Langsamer."
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "Okay."
+    }
+  ]
+}

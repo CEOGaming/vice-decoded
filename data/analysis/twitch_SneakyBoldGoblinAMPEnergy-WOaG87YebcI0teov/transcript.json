@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 8.1,
+      "text": "Wie soll ich hier wieder ausparken?"
+    },
+    {
+      "start": 8.1,
+      "end": 14.7,
+      "text": "Wie habe ich mich in diese Situation gebracht?"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Und wie komme ich hier wieder raus?"
+    },
+    {
+      "start": 16.7,
+      "end": 20.7,
+      "text": "Guck mal mal an."
+    },
+    {
+      "start": 20.7,
+      "end": 27.1,
+      "text": "Kann ich nicht!"
+    },
+    {
+      "start": 27.1,
+      "end": 33.1,
+      "text": "Nicht mal richtig abstürzt, kann ich?"
+    },
+    {
+      "start": 33.1,
+      "end": 36.1,
+      "text": "Was mache ich denn jetzt?"
+    },
+    {
+      "start": 36.1,
+      "end": 41.1,
+      "text": "Hä? Ich komme hier nicht wieder raus."
+    }
+  ]
+}

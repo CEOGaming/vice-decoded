@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Hallo"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Aller muss da nicht so übertreiben"
+    }
+  ]
+}

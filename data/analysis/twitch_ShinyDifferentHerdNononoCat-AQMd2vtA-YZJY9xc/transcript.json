@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 12.6,
+      "text": "It's my fault. It's my fault. It's my fault."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "That's right."
+    }
+  ]
+}

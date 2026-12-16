@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "No, but they'll have it first and goal."
+    },
+    {
+      "start": 3.5,
+      "end": 8.7,
+      "text": "Oh, my God."
+    },
+    {
+      "start": 8.7,
+      "end": 11.4,
+      "text": "You see that?"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "You see that?"
+    },
+    {
+      "start": 12.4,
+      "end": 15.4,
+      "text": "That was insane."
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "That was big."
+    }
+  ]
+}

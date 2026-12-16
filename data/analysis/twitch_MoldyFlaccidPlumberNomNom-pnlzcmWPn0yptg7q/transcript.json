@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.0,
+      "text": "Je peux pas passer."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Après avoir commis un crime mais j'ai pas passé."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "J'ai pas commis une crime."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "On ne me sent pas dur à longtemps."
+    }
+  ]
+}

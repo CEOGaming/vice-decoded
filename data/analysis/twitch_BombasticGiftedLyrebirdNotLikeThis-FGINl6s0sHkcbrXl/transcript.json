@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "Got a million"
+    },
+    {
+      "start": 21.3,
+      "end": 24.3,
+      "text": "How much should I be taking hang on"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "All right, let's go."
+    },
+    {
+      "start": 3.8,
+      "end": 5.4,
+      "text": "Let's go to Capri."
+    },
+    {
+      "start": 5.4,
+      "end": 24.2,
+      "text": "Everybody say good night to Walker, please."
+    },
+    {
+      "start": 24.2,
+      "end": 26.6,
+      "text": "I did that on purpose so I could also say good night"
+    },
+    {
+      "start": 26.6,
+      "end": 27.7,
+      "text": "to Walker."
+    },
+    {
+      "start": 27.7,
+      "end": 30.1,
+      "text": "Good night, Walker, sweet dreams."
+    }
+  ]
+}

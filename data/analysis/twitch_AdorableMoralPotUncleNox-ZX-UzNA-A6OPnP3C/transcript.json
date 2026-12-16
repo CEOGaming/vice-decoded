@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "He's sitting in the video next to the doll."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Look out!"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Oh, get it, get it!"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Thank you, thank you!"
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "text": "Drop the ball and give it back to me."
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "Drop the ball."
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "Drop the ball."
+    },
+    {
+      "start": 26.4,
+      "end": 29.4,
+      "text": "The defense is getting excited when they see the quarterback get an empty back."
+    }
+  ]
+}

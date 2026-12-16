@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 1.8,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 1.8,
+      "end": 5.3,
+      "text": "We have one glass to explain to Brian in A,"
+    },
+    {
+      "start": 5.3,
+      "end": 9.8,
+      "text": "whether this happened or B, we were able to grab that cast"
+    },
+    {
+      "start": 9.8,
+      "end": 11.8,
+      "text": "with them assholes back there."
+    },
+    {
+      "start": 11.8,
+      "end": 12.8,
+      "text": "Yeah."
+    },
+    {
+      "start": 12.8,
+      "end": 14.3,
+      "text": "I didn't think about it like that."
+    },
+    {
+      "start": 14.3,
+      "end": 15.8,
+      "text": "I was just trying to save your ass."
+    },
+    {
+      "start": 15.8,
+      "end": 16.8,
+      "text": "Oh, you did?"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "Well, let me ask you this."
+    },
+    {
+      "start": 18.8,
+      "end": 21.8,
+      "text": "You even thought about what you're going to tell Brian?"
+    },
+    {
+      "start": 21.8,
+      "end": 23.8,
+      "text": "Oh, well, I'm going to do it."
+    }
+  ]
+}

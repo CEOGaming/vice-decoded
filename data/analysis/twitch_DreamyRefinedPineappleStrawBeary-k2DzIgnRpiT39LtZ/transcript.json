@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "At least at the beginning."
+    },
+    {
+      "start": 12.6,
+      "end": 13.6,
+      "text": "That doesn't..."
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "That's not real!"
+    }
+  ]
+}

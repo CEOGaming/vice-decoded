@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "cocodrilo americano adulto"
+    },
+    {
+      "start": 3.8,
+      "end": 9.8,
+      "text": "lo metemos una pata de cocodrilo a ver qué pasa qué pasa"
+    },
+    {
+      "start": 9.8,
+      "end": 10.7,
+      "text": "cocodrilo"
+    },
+    {
+      "start": 10.7,
+      "end": 13.0,
+      "text": "¡Tira! ¡Tira pa' allá! ¡Venga! ¡Ustia!"
+    },
+    {
+      "start": 13.0,
+      "end": 18.7,
+      "text": "¡Venga va! ¡Tira pa' allá! ¡Venga!"
+    },
+    {
+      "start": 18.7,
+      "end": 26.2,
+      "text": "¡Pas por! ¡Al arrecio eh! ¡No, no, no, tranquilo, tranquilo, tranquilo, tranquilo!"
+    }
+  ]
+}

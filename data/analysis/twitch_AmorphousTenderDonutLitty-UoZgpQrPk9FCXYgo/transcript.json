@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Ah ouais !"
+    },
+    {
+      "start": 7.0,
+      "end": 18.6,
+      "text": "Je pense que la quête de Kayle est terminée, hein. Ouais."
+    },
+    {
+      "start": 25.2,
+      "end": 40.2,
+      "text": "Mais personne avait prévu ça ?"
+    },
+    {
+      "start": 41.2,
+      "end": 44.0,
+      "text": "Personne avait prévu ça ? Que tu puisses le prendre sur le dos et qu'il te tue ?"
+    }
+  ]
+}

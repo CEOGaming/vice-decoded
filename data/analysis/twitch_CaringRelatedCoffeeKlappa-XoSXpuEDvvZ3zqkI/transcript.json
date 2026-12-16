@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "L'intégralité de Justice en vinile quoi"
+    },
+    {
+      "start": 2.0,
+      "end": 10.7,
+      "text": "Ça rien là"
+    },
+    {
+      "start": 10.7,
+      "end": 25.0,
+      "text": "Ah ouais"
+    },
+    {
+      "start": 25.0,
+      "end": 30.4,
+      "text": "Eh bé"
+    }
+  ]
+}

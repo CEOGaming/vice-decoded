@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "You open up the dirty window"
+    },
+    {
+      "start": 3.0,
+      "end": 7.0,
+      "text": "In the sun, you're down, you're down"
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Reaching for something in the distance"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "So close you can almost taste it"
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "Release your inhibition"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Fuck"
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "Feel the rain on your skin"
+    },
+    {
+      "start": 20.0,
+      "end": 23.0,
+      "text": "No one else can heal it for you"
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "You can speak the words on your lips"
+    }
+  ]
+}

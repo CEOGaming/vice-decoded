@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 3.4,
+      "text": "Oh my god, you're there!"
+    },
+    {
+      "start": 3.4,
+      "end": 3.9,
+      "text": "Please!"
+    },
+    {
+      "start": 3.9,
+      "end": 4.4,
+      "text": "What the f-"
+    },
+    {
+      "start": 7.9,
+      "end": 9.4,
+      "text": "What is this?"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 29.3,
+      "end": 30.8,
+      "text": "Wait, who was that? It's fucking Cal!"
+    },
+    {
+      "start": 32.3,
+      "end": 33.8,
+      "text": "It's fucking zombie Cal!"
+    },
+    {
+      "start": 38.6,
+      "end": 40.1,
+      "text": "No, no, I don't-"
+    }
+  ]
+}

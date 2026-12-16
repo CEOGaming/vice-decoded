@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "les X-Men, les quatre fantastiques, les Avengers, les New Avengers, on va tous les rassembler,"
+    },
+    {
+      "start": 5.6,
+      "end": 13.0,
+      "text": "on va prendre des anciens super-héros, on va tous les rassembler et vas-y, on fait une"
+    },
+    {
+      "start": 13.0,
+      "end": 17.0,
+      "text": "mixture, on met un peu de sauce et vas-y, tiens, mangez."
+    },
+    {
+      "start": 17.0,
+      "end": 21.9,
+      "text": "Ah non respectez plus."
+    },
+    {
+      "start": 21.9,
+      "end": 26.4,
+      "text": "Mais c'est que vous devez leur donner raison parce qu'ils vont taper au box-o-fi sauf"
+    },
+    {
+      "start": 26.4,
+      "end": 29.4,
+      "text": "C'est les têtes de B.I.T.S."
+    }
+  ]
+}

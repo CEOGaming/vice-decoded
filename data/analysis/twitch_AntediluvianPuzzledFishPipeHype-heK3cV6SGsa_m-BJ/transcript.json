@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.5,
+      "text": "Das ist das Arschloch."
+    },
+    {
+      "start": 5.5,
+      "end": 8.5,
+      "text": "Ich schnauze voll."
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Oh, ja."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Oh, ja."
+    },
+    {
+      "start": 24.0,
+      "end": 27.0,
+      "text": "Hier kam Dizzy."
+    },
+    {
+      "start": 29.0,
+      "end": 36.5,
+      "text": "Ich fand die Kunst eh erst nicht."
+    },
+    {
+      "start": 36.5,
+      "end": 43.2,
+      "text": "Ja, tut wer, ha?"
+    },
+    {
+      "start": 48.5,
+      "end": 50.5,
+      "text": "Ah."
+    },
+    {
+      "start": 50.5,
+      "end": 52.5,
+      "text": "Ihr Kleinstficker."
+    }
+  ]
+}

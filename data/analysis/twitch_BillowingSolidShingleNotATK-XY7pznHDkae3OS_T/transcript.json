@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 8.2,
+      "text": "Ale ta piosenka jest tragiczna, wyłączam tego spotify, bo to taki gnu i leci."
+    },
+    {
+      "start": 8.2,
+      "end": 16.7,
+      "text": "Patrzcie, co ja wam puszczam."
+    },
+    {
+      "start": 16.7,
+      "end": 31.6,
+      "text": "Coco Nut. Co to jest za... Michael Jackson?"
+    },
+    {
+      "start": 32.6,
+      "end": 35.6,
+      "text": "Co to jest za stacja? Czy to jest radio?"
+    },
+    {
+      "start": 36.6,
+      "end": 39.6,
+      "text": "To jest Coco Teo, jakieś Bro."
+    }
+  ]
+}

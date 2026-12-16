@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.5,
+      "text": "ahí. Ya están todos en naranja, ¿no? Poran todos en verde, son todos en verde. Ahí está."
+    },
+    {
+      "start": 10.5,
+      "end": 21.9,
+      "text": "La puerta, dos, tres. Tienes que crecer la puerta. En una hay un tigre y en otra dos"
+    },
+    {
+      "start": 21.9,
+      "end": 31.1,
+      "text": "premios, elige. Está lo mejor lo que yo sería mirarlo, ¿no? Por saber lo que le pido."
+    },
+    {
+      "start": 31.1,
+      "end": 41.2,
+      "text": "Ah, pierde la gracia. La del medio. Vamos a la del medio, venga. Esta no era. Esta"
+    },
+    {
+      "start": 41.2,
+      "end": 51.0,
+      "text": "no era. Vamos a ver esta. Era esta. Uf. Ok."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 14.5,
+      "text": "cuando me han traído los alianos"
+    },
+    {
+      "start": 14.5,
+      "end": 24.5,
+      "text": "hay que buscar ese sitio"
+    },
+    {
+      "start": 24.5,
+      "end": 34.5,
+      "text": "el de latraco"
+    },
+    {
+      "start": 34.5,
+      "end": 39.5,
+      "text": "recuerda las señales, esas cabían un montón de señales cuando estuvió a robar los pins"
+    },
+    {
+      "start": 39.5,
+      "end": 42.5,
+      "text": "si, si, si, ya se guarda"
+    }
+  ]
+}

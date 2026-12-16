@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 6.1,
+      "text": "Ça va être full menace ? Ah, hier je me suis fait menacer de mort, tranquille, il y aurait des petites menaces de mort à être chile."
+    },
+    {
+      "start": 6.1,
+      "end": 10.1,
+      "text": "On calme ! Putain."
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Et ouvre ton parachute !"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "La belle trace."
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "Pour la même discussion qu'aujourd'hui, pour rejouer..."
+    }
+  ]
+}

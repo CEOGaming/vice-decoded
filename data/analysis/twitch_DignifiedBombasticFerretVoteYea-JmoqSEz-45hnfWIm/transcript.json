@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "On va avoir de la grenade dessus !"
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Let's go !"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "J'en ai eu un."
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "La grenade !"
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "Grenade !"
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "Merde."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Et là, elle peine trop loin."
+    },
+    {
+      "start": 13.2,
+      "end": 27.3,
+      "text": "Et là..."
+    },
+    {
+      "start": 27.3,
+      "end": 28.3,
+      "text": "Bon."
+    },
+    {
+      "start": 28.3,
+      "end": 29.3,
+      "text": "Putain..."
+    }
+  ]
+}

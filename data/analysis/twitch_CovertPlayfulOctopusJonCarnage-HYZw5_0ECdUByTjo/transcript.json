@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Qu'est-ce qu'on fait ? Qu'est-ce qu'on fait ? Qu'est-ce qu'on fait ?"
+    },
+    {
+      "start": 22.7,
+      "end": 23.7,
+      "text": "Des cascades encore ?"
+    },
+    {
+      "start": 27.3,
+      "end": 28.3,
+      "text": "On va essayer de faire des cascades."
+    }
+  ]
+}

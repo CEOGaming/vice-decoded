@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 9.3,
+      "text": "Ło! Widzieliście jak on wstał?"
+    },
+    {
+      "start": 9.3,
+      "end": 13.6,
+      "text": "On się zrestartował, czy co?"
+    },
+    {
+      "start": 13.6,
+      "end": 19.3,
+      "text": "Weźcie to tam, cofnijcie, bo to..."
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "Zobił breg dęsa i tyłem wstał."
+    }
+  ]
+}

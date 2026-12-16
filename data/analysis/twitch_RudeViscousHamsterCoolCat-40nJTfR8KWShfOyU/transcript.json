@@ -1,0 +1,70 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Nos tienen vigilado."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Qué barbaridad."
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "Tienen todo el sistema monitorizado."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "¿Y esto qué coño es? La tierra."
+    },
+    {
+      "start": 12.0,
+      "end": 15.7,
+      "text": "¿Interactuar?"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "¡Gira a la izquierda!"
+    },
+    {
+      "start": 20.3,
+      "end": 38.0,
+      "text": "¿A ver?"
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "O sea, te está dando la localización de algo, ¿eh?"
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "text": "Creo yo."
+    },
+    {
+      "start": 42.0,
+      "end": 44.0,
+      "text": "¿No?"
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "text": "¿Eso es una pista?"
+    },
+    {
+      "start": 46.0,
+      "end": 48.0,
+      "text": "¿Esto es algo abandonado?"
+    },
+    {
+      "start": 48.0,
+      "end": 59.6,
+      "text": "No hay que ser panante."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.3,
+      "text": "Commune with me, Manzatis."
+    },
+    {
+      "start": 4.0,
+      "end": 6.8,
+      "text": "Commune! Be one with me."
+    },
+    {
+      "start": 8.4,
+      "end": 11.6,
+      "text": "Fear the power of the Manzatis."
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "Yes."
+    },
+    {
+      "start": 14.2,
+      "end": 16.0,
+      "text": "Fear the power."
+    },
+    {
+      "start": 21.4,
+      "end": 23.8,
+      "text": "Oh yes, shall we run?"
+    },
+    {
+      "start": 24.6,
+      "end": 30.8,
+      "text": "Fears are already eroding from the crystal."
+    }
+  ]
+}

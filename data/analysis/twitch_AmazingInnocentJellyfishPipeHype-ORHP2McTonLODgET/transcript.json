@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "Die machen sie einen schönen Abend auf jeden Fall."
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Ich weiß nicht, was es sein hingegönnt."
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Braucht ihr jetzt nachts noch eine Lauscht?"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Äh, äh..."
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Ich weiß nicht, wie ich mich schüttet."
+    }
+  ]
+}

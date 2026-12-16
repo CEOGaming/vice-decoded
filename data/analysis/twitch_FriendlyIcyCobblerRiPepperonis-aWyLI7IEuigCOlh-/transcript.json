@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 9.2,
+      "text": "Il y avait un mec vers moi."
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Oh! Oh!"
+    },
+    {
+      "start": 11.2,
+      "end": 16.5,
+      "text": "Oui! Oui!"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Oh my god! Oh my god!"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "C'est bien de se bouger!"
+    }
+  ]
+}

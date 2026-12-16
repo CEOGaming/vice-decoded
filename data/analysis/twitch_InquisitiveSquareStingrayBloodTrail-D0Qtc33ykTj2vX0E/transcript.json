@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.9,
+      "text": "I'll get there in literally two minutes."
+    },
+    {
+      "start": 4.9,
+      "end": 7.0,
+      "text": "I cannot do a Donald Duck voice, even if I try."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "I could try as hard as I could and it wouldn't work."
+    },
+    {
+      "start": 10.0,
+      "end": 17.5,
+      "text": "You want me to try?"
+    },
+    {
+      "start": 17.5,
+      "end": 24.8,
+      "text": "I'm gonna say, I'll say hello."
+    },
+    {
+      "start": 24.8,
+      "end": 26.7,
+      "text": "No, it's impossible."
+    },
+    {
+      "start": 26.7,
+      "end": 28.2,
+      "text": "I don't know how people do it."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Putain mais c'est pas vrai !"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Je croyais qu'il allait tourner quoi !"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Oh là là, ça rallonge la sauce !"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "C'est pas plus..."
+    }
+  ]
+}

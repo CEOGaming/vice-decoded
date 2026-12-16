@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Vá para o C4, compre o container"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Dá pra pedir na rede, se quiser"
+    },
+    {
+      "start": 8.9,
+      "end": 46.3,
+      "text": "Agora ninguém, a moto do moto veio"
+    },
+    {
+      "start": 47.3,
+      "end": 51.5,
+      "text": "Ah, porra!"
+    },
+    {
+      "start": 52.5,
+      "end": 54.5,
+      "text": "Olha os caras num carro da moto, viado"
+    },
+    {
+      "start": 55.5,
+      "end": 57.5,
+      "text": "É, é a nova moto, eu acho lá"
+    }
+  ]
+}

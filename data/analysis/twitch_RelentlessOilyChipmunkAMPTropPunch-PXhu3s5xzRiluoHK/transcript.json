@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "It's so bad."
+    },
+    {
+      "start": 1.0,
+      "end": 10.7,
+      "text": "A helmet would not have stopped that!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "Are you delusional?"
+    },
+    {
+      "start": 11.7,
+      "end": 18.0,
+      "text": "Yeah, a helmet."
+    },
+    {
+      "start": 18.0,
+      "end": 24.4,
+      "text": "A helmet would have helped out real nice in a situation like that."
+    },
+    {
+      "start": 24.4,
+      "end": 29.3,
+      "text": "Yeah."
+    },
+    {
+      "start": 29.3,
+      "end": 30.3,
+      "text": "Yeah."
+    },
+    {
+      "start": 30.3,
+      "end": 47.9,
+      "text": "See, that's when a helmet really is gonna, cause it's gonna go over like a speed bump."
+    },
+    {
+      "start": 47.9,
+      "end": 54.6,
+      "text": "There's a crack sound from fucking Ultimate Spider-Man when you break someone's back as"
+    },
+    {
+      "start": 54.6,
+      "end": 59.9,
+      "text": "Venom that played."
+    }
+  ]
+}

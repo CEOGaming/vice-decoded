@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Oui, oui, oui. Enfin bon, je la connais la chanson, hein."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Wouin, wouin, wouin..."
+    },
+    {
+      "start": 5.0,
+      "end": 9.2,
+      "text": "Pas un pont, pas un pont. Arrêtez-vous et puis au final, vous vous abandonnez au bout de deux heures,"
+    },
+    {
+      "start": 9.2,
+      "end": 12.2,
+      "text": "au bout de deux minutes de recherche. Je vous connais. Je ne vous connais pas."
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Pas un pont. Oh les méchants, il faut que l'on le voit."
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "Après putain, mais tu tournes ou tu tournes pas ?"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Ah ah ah ah ah ah ah ah ah ah ah !"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "Ah, o Mups! Ai, meio de cara. Fala, Mups!"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Salve, Tucano! Beleza?"
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "text": "Vale!"
+    },
+    {
+      "start": 7.1,
+      "end": 11.1,
+      "text": "Que revisão, amor! E quem mostra a identifica?"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Irmão, Leon!"
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "Leon?"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "Afuxo, você tá ouvindo o Afuxo!"
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Você que se tá com fone na cabeça!"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "Aí, na cozinha, tá ligado?"
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "Eu não recebeu que saudade você, meu paisão!"
+    },
+    {
+      "start": 23.1,
+      "end": 24.1,
+      "text": "Vai ter o próximo, hein!"
+    },
+    {
+      "start": 24.1,
+      "end": 27.6,
+      "text": "Que caralho!"
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "Meu nome é Neclas!"
+    }
+  ]
+}
