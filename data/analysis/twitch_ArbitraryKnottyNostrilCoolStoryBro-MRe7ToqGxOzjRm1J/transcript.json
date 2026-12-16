@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hmm"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "What's the car that looks good"
+    },
+    {
+      "start": 5.6,
+      "end": 19.2,
+      "text": "That looks kind of cool what I didn't do it. Are you okay, bro?"
+    },
+    {
+      "start": 25.2,
+      "end": 31.8,
+      "text": "Three stars what's was that Jason? I mean Jason did that what the hell"
+    }
+  ]
+}

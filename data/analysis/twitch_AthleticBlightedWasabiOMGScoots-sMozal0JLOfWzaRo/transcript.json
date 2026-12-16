@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "you are not a registered driver if you wish to become a registered driver check"
+    },
+    {
+      "start": 5.4,
+      "end": 9.9,
+      "text": "out our latest range of vehicles at your nearest showroom whatever your style"
+    },
+    {
+      "start": 9.9,
+      "end": 16.2,
+      "text": "there's something for everyone I'm sorry manual control has been deactivated for"
+    },
+    {
+      "start": 16.2,
+      "end": 19.9,
+      "text": "your safety and security please refrain from touching the wheel while"
+    },
+    {
+      "start": 19.9,
+      "end": 30.1,
+      "text": "anti-theft protocol is active"
+    }
+  ]
+}

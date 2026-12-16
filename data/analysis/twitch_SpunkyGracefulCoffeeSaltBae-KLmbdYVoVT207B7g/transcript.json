@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Oh my lord"
+    },
+    {
+      "start": 6.2,
+      "end": 12.3,
+      "text": "It is so large. Oh, it's smiling. Oh"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Guy doing what it loved"
+    }
+  ]
+}

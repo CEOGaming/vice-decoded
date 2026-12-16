@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "I'm gonna spear you"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Come on, I'm just trying to talk"
+    },
+    {
+      "start": 9.7,
+      "end": 13.6,
+      "text": "Are you not supposed to do that? Oh"
+    },
+    {
+      "start": 14.5,
+      "end": 18.7,
+      "text": "The game didn't like that. I wasn't hitting him. I just tried to stop him"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Dude"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.9,
+      "end": 17.4,
+      "text": "Oh putain c'est pas possible"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Là je me rends compte de la différence avec l'autre shop"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Mais quand tu veux tourner là"
+    },
+    {
+      "start": 21.4,
+      "end": 25.4,
+      "text": "C'est une dingue celui-ci"
+    },
+    {
+      "start": 25.4,
+      "end": 55.6,
+      "text": "C'est que c'est un tremplin"
+    },
+    {
+      "start": 55.6,
+      "end": 59.2,
+      "text": "Oh je suis une gueule amitié la vie de ma mère"
+    }
+  ]
+}

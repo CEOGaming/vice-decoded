@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 9.8,
+      "text": "C'est chou dans trois minutes. Bah super. Je ne vais pas voler la voiture, non, t'inquiète."
+    },
+    {
+      "start": 13.2,
+      "end": 35.9,
+      "text": "Personne ne va me voler ma voiture. Alors il est vrai que c'est pas"
+    },
+    {
+      "start": 37.8,
+      "end": 47.2,
+      "text": "pas le meilleur bateau pour les... Non, s'il te plaît, non, non, lui donne pas raison, lui donne pas raison, non."
+    },
+    {
+      "start": 47.7,
+      "end": 49.7,
+      "text": "Je t'en conjure pas comme ça."
+    },
+    {
+      "start": 52.4,
+      "end": 53.9,
+      "text": "Non."
+    },
+    {
+      "start": 53.9,
+      "end": 57.3,
+      "text": "Non, il faut pas donner raison, bon reste longue du chat, c'est pas possible."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "I"
+    },
+    {
+      "start": 2.5,
+      "end": 5.1,
+      "text": "Didn't mean to hit her by the way. Oh my gosh, Joe. Oh"
+    },
+    {
+      "start": 6.5,
+      "end": 19.7,
+      "text": "There's no water. There's jump for it, Jason"
+    },
+    {
+      "start": 21.2,
+      "end": 22.9,
+      "text": "Jump for it Jason"
+    },
+    {
+      "start": 22.9,
+      "end": 32.8,
+      "text": "That's a boat"
+    },
+    {
+      "start": 32.8,
+      "end": 37.1,
+      "text": "Bro, that was the most embarrassing getaway. I think I've had all right. We need to lock in. Let's go do a mission"
+    },
+    {
+      "start": 37.9,
+      "end": 42.8,
+      "text": "We lock in it's it's late. We've lost now another two hundred dollars"
+    },
+    {
+      "start": 44.2,
+      "end": 46.2,
+      "text": "We're spiraling"
+    }
+  ]
+}

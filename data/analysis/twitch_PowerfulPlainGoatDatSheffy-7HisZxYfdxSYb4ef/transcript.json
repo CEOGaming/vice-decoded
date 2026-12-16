@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "It's time, Lucia. She's ready."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "She's out here straddling Willy."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Average Miami gal experience."
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "Bro, she really is living her best life. Look at this girl. I'm actually inspired."
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Oh my god."
+    },
+    {
+      "start": 17.0,
+      "end": 45.1,
+      "text": "They didn't attack humans."
+    },
+    {
+      "start": 46.1,
+      "end": 48.1,
+      "text": "I guess only in captivity."
+    }
+  ]
+}

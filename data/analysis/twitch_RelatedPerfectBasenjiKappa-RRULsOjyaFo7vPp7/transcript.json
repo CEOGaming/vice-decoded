@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "I can do better. I can actually do better than this."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 5.0,
+      "end": 14.7,
+      "text": "Locked into a pole."
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "We've got to find a-"
+    },
+    {
+      "start": 15.7,
+      "end": 17.6,
+      "text": "You know how like my car is worth like-"
+    },
+    {
+      "start": 39.8,
+      "end": 42.8,
+      "text": "That went so bad so quick. Oh my god."
+    }
+  ]
+}

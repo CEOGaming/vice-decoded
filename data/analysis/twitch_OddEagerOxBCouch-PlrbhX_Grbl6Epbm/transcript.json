@@ -1,0 +1,80 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 1.3,
+      "text": "Wygląda na to, że jesteśmy dobra."
+    },
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Nie jest to dobra, ale nie dobra."
+    },
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "Dziękuję."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Wyglądasz na nas?"
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "text": "Wyglądasz na ciebie."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Chodzimy wam trochę kawałek."
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "A..."
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "Chodzimy."
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Może masz to?"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "To nie jest niebezpieczny SMG."
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "Można zrobić dużo z tym."
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Co ty chcesz?"
+    },
+    {
+      "start": 20.3,
+      "end": 24.4,
+      "text": "Myślałem, że chcę kawałek."
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "Musiałam czekać, że chcesz."
+    },
+    {
+      "start": 26.4,
+      "end": 27.4,
+      "text": "Jason, chodźmy."
+    }
+  ]
+}

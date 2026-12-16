@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "Hey"
+    },
+    {
+      "start": 34.6,
+      "end": 46.5,
+      "text": "Why you leave me hanging like that? Well shit, I'll catch you later then fam"
+    },
+    {
+      "start": 46.5,
+      "end": 51.2,
+      "text": "Yeah"
+    },
+    {
+      "start": 56.4,
+      "end": 58.4,
+      "text": "Great not that I could have created"
+    }
+  ]
+}

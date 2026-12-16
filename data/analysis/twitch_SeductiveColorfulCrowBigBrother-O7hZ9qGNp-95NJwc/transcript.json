@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "What? I died?"
+    },
+    {
+      "start": 13.9,
+      "end": 19.9,
+      "text": "What? Wait, what? I blew up the car?"
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "Oh, there the car."
+    },
+    {
+      "start": 20.9,
+      "end": 23.0,
+      "text": "Oh, well, at least I know where the car is."
+    },
+    {
+      "start": 23.0,
+      "end": 24.9,
+      "text": "I didn't even know where the car was."
+    },
+    {
+      "start": 24.9,
+      "end": 25.9,
+      "text": "I see, I see."
+    }
+  ]
+}

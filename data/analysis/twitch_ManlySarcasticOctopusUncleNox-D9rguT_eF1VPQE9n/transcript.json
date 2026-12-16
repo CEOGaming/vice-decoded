@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "¡Pero no! ¡Pero no! ¡Por favor!"
+    },
+    {
+      "start": 3.2,
+      "end": 6.1,
+      "text": "¡Jay! ¡Ay, Dios! ¡Va al lado de ti! ¡Para!"
+    }
+  ]
+}

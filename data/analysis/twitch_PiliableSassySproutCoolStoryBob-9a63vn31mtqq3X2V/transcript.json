@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eso también le pasó a un amigo, güey"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Eso le pasó a un amigo, güey"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "¿Qué pasó, güey?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Me corrieron, güey"
+    },
+    {
+      "start": 10.0,
+      "end": 16.4,
+      "text": "¡Oh!"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Lo viste, güey"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Lo viste, güey"
+    },
+    {
+      "start": 20.4,
+      "end": 30.8,
+      "text": "No"
+    }
+  ]
+}

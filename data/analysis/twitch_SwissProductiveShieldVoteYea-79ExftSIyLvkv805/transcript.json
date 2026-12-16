@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 7.6,
+      "text": "I'm so serious. Look at this. I'm I'm about to weave through an opening in the lineup and they all fucking lurch forward"
+    },
+    {
+      "start": 8.3,
+      "end": 16.3,
+      "text": "It's sorry. It's gonna take a sec. Hold on"
+    },
+    {
+      "start": 17.4,
+      "end": 22.5,
+      "text": "Look at this. Hold on"
+    },
+    {
+      "start": 23.0,
+      "end": 36.4,
+      "text": "Here it is. Here it is. See ya"
+    },
+    {
+      "start": 37.3,
+      "end": 39.3,
+      "text": "What?"
+    }
+  ]
+}

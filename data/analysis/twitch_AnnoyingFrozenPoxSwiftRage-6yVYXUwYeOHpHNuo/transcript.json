@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Get rid of the knife!"
+    },
+    {
+      "start": 4.0,
+      "end": 7.4,
+      "text": "No! Don't do that!"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "We got a car! We got a car!"
+    },
+    {
+      "start": 10.4,
+      "end": 13.4,
+      "text": "We got a car man! We got a fucking car!"
+    }
+  ]
+}

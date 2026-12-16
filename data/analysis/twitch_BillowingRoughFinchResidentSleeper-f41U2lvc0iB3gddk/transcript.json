@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "God, I love this bike."
+    },
+    {
+      "start": 2.2,
+      "end": 3.6,
+      "text": "It's so good."
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Do we're foomin'."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "You know, I wonder if the engine's max-upgraded"
+    },
+    {
+      "start": 14.2,
+      "end": 15.0,
+      "text": "on this thing or not."
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Oh God, I'm threading the needle."
+    },
+    {
+      "start": 16.0,
+      "end": 16.9,
+      "text": "Ooh!"
+    },
+    {
+      "start": 16.9,
+      "end": 17.7,
+      "text": "Ah!"
+    }
+  ]
+}

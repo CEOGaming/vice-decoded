@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "¡Gah!"
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "¿Llevarás faldita? Así es."
+    },
+    {
+      "start": 6.1,
+      "end": 9.8,
+      "text": "Así es."
+    },
+    {
+      "start": 9.8,
+      "end": 12.8,
+      "text": "Voy a llevar, voy a llevar faldita."
+    },
+    {
+      "start": 12.8,
+      "end": 19.1,
+      "text": "¡Nah!"
+    },
+    {
+      "start": 19.1,
+      "end": 23.1,
+      "text": "¡Gio, gracias por la racha de 300 streams, mi niño!"
+    },
+    {
+      "start": 23.1,
+      "end": 24.1,
+      "text": "Besote."
+    },
+    {
+      "start": 24.1,
+      "end": 25.1,
+      "text": "Voy llegando y ya te va..."
+    }
+  ]
+}

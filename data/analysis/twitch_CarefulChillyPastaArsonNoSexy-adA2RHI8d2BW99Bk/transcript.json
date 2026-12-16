@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "Is there a fuckin' baby in the back?"
+    },
+    {
+      "start": 1.4,
+      "end": 2.1,
+      "text": "The fuck?"
+    },
+    {
+      "start": 3.9,
+      "end": 4.4,
+      "text": "I-"
+    },
+    {
+      "start": 5.1,
+      "end": 11.7,
+      "text": "WHAT THE HELL, PRICE?!"
+    },
+    {
+      "start": 11.7,
+      "end": 19.0,
+      "text": "WHAT HAPPENED?!"
+    },
+    {
+      "start": 19.0,
+      "end": 20.4,
+      "text": "Take the car, asshole!"
+    },
+    {
+      "start": 20.4,
+      "end": 28.6,
+      "text": "You little bastard!"
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "Seriously?"
+    }
+  ]
+}

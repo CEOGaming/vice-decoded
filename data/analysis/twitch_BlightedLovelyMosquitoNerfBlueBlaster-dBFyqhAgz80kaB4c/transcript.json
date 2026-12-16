@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.3,
+      "text": "Oh my god. Stop it bro. Hey, appreciate it."
+    },
+    {
+      "start": 11.1,
+      "end": 17.5,
+      "text": "Kobe! Kobe! Kobe! Come on!"
+    },
+    {
+      "start": 17.5,
+      "end": 21.5,
+      "text": "First fucking shot of the game. Get the fuck out of here bro."
+    }
+  ]
+}

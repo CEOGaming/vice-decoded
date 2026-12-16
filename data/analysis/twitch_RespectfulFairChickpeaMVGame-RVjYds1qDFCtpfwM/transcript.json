@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.3,
+      "text": "You think you can walk to the front of the car and request a fix? Oh, that's kind of cool"
+    },
+    {
+      "start": 11.7,
+      "end": 16.4,
+      "text": "Why would she say that I could go over there and punch her in the face right now?"
+    },
+    {
+      "start": 18.1,
+      "end": 20.0,
+      "text": "That's rude"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "That's so rude"
+    },
+    {
+      "start": 22.8,
+      "end": 28.4,
+      "text": "She'll buff it out respond. Yeah, what's wrong with that? You need to stop getting mad at me in this car"
+    }
+  ]
+}

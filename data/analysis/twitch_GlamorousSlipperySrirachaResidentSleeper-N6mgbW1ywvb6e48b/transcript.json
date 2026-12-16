@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.9,
+      "text": "soy loco"
+    },
+    {
+      "start": 12.8,
+      "end": 16.6,
+      "text": "¿Qué es su puta madre?"
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "¿Qué has sustojo?"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "ibas a quedarme una puta arma"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "¿Qué es su puta madre?"
+    },
+    {
+      "start": 31.9,
+      "end": 32.9,
+      "text": "No va"
+    },
+    {
+      "start": 34.9,
+      "end": 35.9,
+      "text": "no va"
+    },
+    {
+      "start": 38.9,
+      "end": 40.9,
+      "text": "Me he hecho llorar ahora."
+    }
+  ]
+}

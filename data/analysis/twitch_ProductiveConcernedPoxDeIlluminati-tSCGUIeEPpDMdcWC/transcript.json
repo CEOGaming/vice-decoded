@@ -1,0 +1,60 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "¿Qué haces?"
+    },
+    {
+      "start": 0.5,
+      "end": 2.0,
+      "text": "Me meto en la base de nuestro jefe."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Dinámica."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "¿Quieres unirlo?"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "¿Estás hueliendo allí?"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "No, no."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Nunca he huelido."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Bien."
+    },
+    {
+      "start": 46.4,
+      "end": 47.4,
+      "text": "¡Hijo de su!"
+    },
+    {
+      "start": 49.4,
+      "end": 51.4,
+      "text": "Espérense, espérense, espérense."
+    },
+    {
+      "start": 51.4,
+      "end": 53.4,
+      "text": "Esa es la mente iba a cargar casolito."
+    }
+  ]
+}

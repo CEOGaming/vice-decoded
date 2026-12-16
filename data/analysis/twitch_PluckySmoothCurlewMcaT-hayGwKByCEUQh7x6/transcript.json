@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 9.9,
+      "text": "Necesito verla"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Oye ando, manejo tan mal, vayan a la verdad"
+    },
+    {
+      "start": 11.9,
+      "end": 22.2,
+      "text": "No sabía que eso estaba ahí"
+    },
+    {
+      "start": 22.2,
+      "end": 30.6,
+      "text": "A ver te arreglo el..."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 13.8,
+      "text": "I want to say I just so many bad things I want to say so many bad things. I want to say to you"
+    },
+    {
+      "start": 14.4,
+      "end": 17.8,
+      "text": "There's so many bad things I want to say to you. I would say the meanest things you've ever heard in your life"
+    },
+    {
+      "start": 17.8,
+      "end": 23.0,
+      "text": "I want to say the meanest things you've ever heard in your life right now like the like think of the meanest things"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "They've been said to you. I want to triple it"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hello boys"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Thank you"
+    },
+    {
+      "start": 8.4,
+      "end": 11.1,
+      "text": "K on this call geocaine just subscribed"
+    },
+    {
+      "start": 16.0,
+      "end": 18.4,
+      "text": "Thank you for acknowledging my superior penis"
+    }
+  ]
+}

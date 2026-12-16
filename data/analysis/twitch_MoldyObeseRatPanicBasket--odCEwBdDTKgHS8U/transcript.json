@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "That's not what I wanted"
+    },
+    {
+      "start": 4.8,
+      "end": 10.9,
+      "text": "For the gasoline"
+    }
+  ]
+}
