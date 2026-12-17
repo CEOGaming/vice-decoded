@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "I took the wrong place. I took the wrong turn."
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "Fuck it!"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Yeah! Oh shit!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Oh my god, I'm dying."
+    },
+    {
+      "start": 19.4,
+      "end": 26.4,
+      "text": "I think my driving skills can be summarized pretty easily in this game with impatient."
+    },
+    {
+      "start": 26.4,
+      "end": 27.4,
+      "text": "Yeah."
+    }
+  ]
+}

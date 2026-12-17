@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Nicht nur das, glaube es mir. Nicht nur das."
+    },
+    {
+      "start": 2.0,
+      "end": 15.6,
+      "text": "Oh, da!"
+    },
+    {
+      "start": 15.6,
+      "end": 32.4,
+      "text": "Oh, da sieht er durch."
+    },
+    {
+      "start": 37.2,
+      "end": 45.4,
+      "text": "Was ist das denn, Digger?"
+    },
+    {
+      "start": 45.4,
+      "end": 57.6,
+      "text": "Einer hat Schaden bekommen."
+    },
+    {
+      "start": 57.6,
+      "end": 59.6,
+      "text": "Du hast bei allen Tätosstudios ein neues Tätodesign frei."
+    }
+  ]
+}

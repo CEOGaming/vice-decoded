@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "What do you mean I'll be there? We're going together."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Wait, what? Why did I get more money?"
+    },
+    {
+      "start": 4.0,
+      "end": 53.9,
+      "text": "No, no, no, no. It's my own money."
+    }
+  ]
+}

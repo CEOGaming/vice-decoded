@@ -1,0 +1,20 @@
+{
+  "language": "hu",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "El is visszük a rendinek."
+    },
+    {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Jó ne!"
+    },
+    {
+      "start": 10.6,
+      "end": 25.6,
+      "text": "Profisot férvegyök."
+    }
+  ]
+}

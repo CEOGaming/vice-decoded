@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 17.7,
+      "text": "Is that a dead person?"
+    },
+    {
+      "start": 17.7,
+      "end": 18.7,
+      "text": "I don't-"
+    },
+    {
+      "start": 18.7,
+      "end": 33.4,
+      "text": "Oh, yeah, they're dead."
+    },
+    {
+      "start": 33.4,
+      "end": 39.4,
+      "text": "Oh shit! Oh shit! Oh shit! Oh shit! Oh shit!"
+    },
+    {
+      "start": 39.4,
+      "end": 49.8,
+      "text": "Well, how the fuck am I gonna get back up to him now?"
+    },
+    {
+      "start": 49.8,
+      "end": 54.5,
+      "text": "K-"
+    },
+    {
+      "start": 54.5,
+      "end": 57.1,
+      "text": "Can you even-"
+    },
+    {
+      "start": 57.1,
+      "end": 59.1,
+      "text": "Can I even get back up to him?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "Okay, good."
+    },
+    {
+      "start": 8.1,
+      "end": 26.2,
+      "text": "Yes, boy!"
+    },
+    {
+      "start": 26.2,
+      "end": 32.9,
+      "text": "All right!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Sure"
+    },
+    {
+      "start": 22.8,
+      "end": 27.2,
+      "text": "Oh my god, what the fuck is he wearing what are you?"
+    },
+    {
+      "start": 28.1,
+      "end": 33.5,
+      "text": "What is this underwear? I've got the egg. I've got the egg. No, why is he in a G-Street?"
+    },
+    {
+      "start": 33.5,
+      "end": 36.1,
+      "text": "Why? Why? Why is his pants like that?"
+    },
+    {
+      "start": 41.4,
+      "end": 43.4,
+      "text": "Stand it or I've got a weird addition."
+    },
+    {
+      "start": 48.3,
+      "end": 59.9,
+      "text": "Sonam, I promise"
+    }
+  ]
+}

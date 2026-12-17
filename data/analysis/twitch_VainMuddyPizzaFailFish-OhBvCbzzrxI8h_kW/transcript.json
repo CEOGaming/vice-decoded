@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hmm"
+    },
+    {
+      "start": 3.2,
+      "end": 6.0,
+      "text": "Ok, normalement c'est terminé là, allez c'est parti"
+    },
+    {
+      "start": 8.4,
+      "end": 12.0,
+      "text": "On est jamais tranquille hein"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "Quelqu'un a pris le lait fric"
+    },
+    {
+      "start": 26.0,
+      "end": 29.2,
+      "text": "Mais Tommy dans l'histoire, putain mais Tommy j'ai l'impression que... oh non"
+    },
+    {
+      "start": 30.2,
+      "end": 32.2,
+      "text": "Vous dis pas qu'on va se faire arrêter là ?"
+    },
+    {
+      "start": 33.2,
+      "end": 35.2,
+      "text": "Arrête, mais n'importe quoi"
+    },
+    {
+      "start": 35.2,
+      "end": 39.9,
+      "text": "C'est ok"
+    }
+  ]
+}

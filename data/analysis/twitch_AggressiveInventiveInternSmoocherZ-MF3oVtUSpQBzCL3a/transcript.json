@@ -4,42 +4,57 @@
     {
       "start": 2.7,
       "end": 3.7,
-      "text": "Jesus."
+      "text": "Jesus"
     },
     {
       "start": 3.7,
+      "end": 6.7,
+      "text": "I've learned so much from you in the last 38 months"
+    },
+    {
+      "start": 6.7,
       "end": 9.7,
-      "text": "I've learned so much from you in the last thirty-eight months, namely how not to play video games."
+      "text": "Namely how not to play video games"
     },
     {
       "start": 9.7,
       "end": 14.7,
-      "text": "Here's to thirty-eight more months of struggle streams to educate all of us."
+      "text": "Here's to 38 more months of struggle streams to educate all of us"
     },
     {
       "start": 14.7,
       "end": 18.4,
-      "text": "Happy birthday."
+      "text": "Happy birthday"
     },
     {
       "start": 18.4,
+      "end": 20.4,
+      "text": "I didn't like some of that, actually Mona"
+    },
+    {
+      "start": 20.4,
       "end": 21.4,
-      "text": "I didn't like some of that, actually, Mona. I didn't like some of that."
+      "text": "I didn't like some of that"
     },
     {
       "start": 21.4,
+      "end": 23.4,
+      "text": "Thank you for the 38 months and"
+    },
+    {
+      "start": 23.4,
       "end": 25.4,
-      "text": "Thank you for the thirty-eight months and thank you for the..."
+      "text": "Thank you for the"
     },
     {
       "start": 25.4,
       "end": 27.4,
-      "text": "Tier two."
+      "text": "Tier 2"
     },
     {
       "start": 27.4,
-      "end": 30.4,
-      "text": "You know, I'm a big up-tier kind of guy."
+      "end": 29.4,
+      "text": "You know I'm a big up-tier kind of guy"
     }
   ]
 }

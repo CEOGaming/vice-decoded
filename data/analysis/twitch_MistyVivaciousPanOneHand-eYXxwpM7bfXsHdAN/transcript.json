@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 5.9,
+      "text": "I was like, excuse me? What is the name of this?"
+    },
+    {
+      "start": 7.9,
+      "end": 10.7,
+      "text": "I guess I don't own a gunshot or a freaking"
+    },
+    {
+      "start": 11.7,
+      "end": 15.3,
+      "text": "Shotgun. I thought I did. This means I don't"
+    }
+  ]
+}

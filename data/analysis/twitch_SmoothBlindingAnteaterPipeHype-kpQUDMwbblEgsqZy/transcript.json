@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.4,
+      "text": "Fique em cima!"
+    },
+    {
+      "start": 14.4,
+      "end": 18.1,
+      "text": "Desculpe, não faça a posta!"
+    },
+    {
+      "start": 18.1,
+      "end": 21.9,
+      "text": "Não faça a posta, não faça a posta!"
+    }
+  ]
+}

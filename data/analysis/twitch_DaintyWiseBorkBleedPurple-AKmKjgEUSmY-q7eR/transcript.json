@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.5,
+      "end": 10.5,
+      "text": "Don't move, don't move, don't move."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "All right, toss it."
+    },
+    {
+      "start": 12.5,
+      "end": 19.0,
+      "text": "That motherfucker look like he vegan."
+    }
+  ]
+}

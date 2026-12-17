@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay, follow me. I'll get us out of here."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Okay, so wait!"
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "I'm gonna put all those lessons together to get through this shit, bro."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Yeah, I got the fuck out of here, man."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "So wait, what the hell happened?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Why did he shoot this guy?"
+    },
+    {
+      "start": 12.0,
+      "end": 24.8,
+      "text": "That is so insanely unfair."
+    }
+  ]
+}

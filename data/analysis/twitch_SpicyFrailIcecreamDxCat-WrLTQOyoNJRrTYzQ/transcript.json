@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Like, I gotta get a new mic thing."
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "This one just stopped tightening."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Mama, that's what happens."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "You get older, you get looser."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Keep using that hole."
+    }
+  ]
+}

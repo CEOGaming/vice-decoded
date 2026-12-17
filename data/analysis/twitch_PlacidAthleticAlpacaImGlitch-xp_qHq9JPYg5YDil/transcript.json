@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Ça va, c'est pas exagéré."
+    },
+    {
+      "start": 5.2,
+      "end": 14.0,
+      "text": "Elle l'a rangée ou ça crème solaire là ?"
+    },
+    {
+      "start": 16.0,
+      "end": 22.4,
+      "text": "Elle l'a rangée ou ?"
+    },
+    {
+      "start": 22.4,
+      "end": 29.0,
+      "text": "Vous pouvez me le clipper s'il vous plaît parce qu'il est bizarre son Vanity Case."
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "J'en vais ça curieux."
+    }
+  ]
+}

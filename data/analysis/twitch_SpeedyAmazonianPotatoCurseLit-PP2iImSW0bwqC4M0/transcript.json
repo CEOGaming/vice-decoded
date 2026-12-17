@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.0,
+      "end": 14.6,
+      "text": "Okay, this is..."
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Okay."
+    },
+    {
+      "start": 16.6,
+      "end": 26.7,
+      "text": "Yeah, the fucking guy's not in a good shape!"
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "This was... I should probably should have fucking repaired it!"
+    },
+    {
+      "start": 28.7,
+      "end": 34.2,
+      "text": "Sorry!"
+    },
+    {
+      "start": 34.2,
+      "end": 38.7,
+      "text": "Okay, how much we got? 4 stars."
+    },
+    {
+      "start": 38.7,
+      "end": 40.7,
+      "text": "Alright, it's on like Donkey Kong."
+    },
+    {
+      "start": 40.7,
+      "end": 42.7,
+      "text": "We gotta get away now."
+    },
+    {
+      "start": 42.7,
+      "end": 46.9,
+      "text": "We might have to get a new car."
+    },
+    {
+      "start": 46.9,
+      "end": 48.9,
+      "text": "Oh my fucking orbit!"
+    }
+  ]
+}

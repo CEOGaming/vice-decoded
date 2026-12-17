@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "abandonner le bisous de la fin non mais c'est horrible"
+    },
+    {
+      "start": 4.1,
+      "end": 7.5,
+      "text": "non mais c'est horrible"
+    },
+    {
+      "start": 8.1,
+      "end": 9.7,
+      "text": "et là tu descends pas"
+    },
+    {
+      "start": 9.7,
+      "end": 15.4,
+      "text": "il faut quand même y aller pour rater le QTE"
+    },
+    {
+      "start": 16.0,
+      "end": 22.7,
+      "text": "non vous avez vu cette fin mais c'est horrible"
+    },
+    {
+      "start": 22.8,
+      "end": 29.4,
+      "text": "vous avez vu ça mais c'est horrible"
+    },
+    {
+      "start": 33.6,
+      "end": 41.4,
+      "text": "pardon je m'épose mais c'est pas possible j'ai vu ça chez domingo non mais c'est pas possible"
+    }
+  ]
+}

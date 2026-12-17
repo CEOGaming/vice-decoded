@@ -1,0 +1,40 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Oh! Oh, oh, oh!"
+    },
+    {
+      "start": 2.2,
+      "end": 4.6,
+      "text": "Si, era un po' pelo, era un po-, era un po' pelo!"
+    },
+    {
+      "start": 4.6,
+      "end": 7.0,
+      "text": "Era un po' pelo, era un po' pelo, lo so, lo so, lo so..."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Era un po' rischi, era un po' rischi..."
+    },
+    {
+      "start": 12.2,
+      "end": 14.4,
+      "text": "Ma tanto le bosse stanno qua dentro, quindi..."
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Quanti anni è che non lo sentivo?"
+    },
+    {
+      "start": 27.3,
+      "end": 29.9,
+      "text": "Quanto tempo ha che non lo sentivo, automatico?"
+    }
+  ]
+}

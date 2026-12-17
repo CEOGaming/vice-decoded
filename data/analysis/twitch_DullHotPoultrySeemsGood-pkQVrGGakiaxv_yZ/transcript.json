@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.4,
+      "text": "Pooh!"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Moruch geistes Krakowisch schnell!"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Verpiss dich!"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Aha!"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Aha! Moruch! Spiele einfach!"
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "Ich spiele einfach!"
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "Ich spiele einfach!"
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "Ich spiele einfach!"
+    },
+    {
+      "start": 17.4,
+      "end": 21.3,
+      "text": "Ich spiele einfach!"
+    }
+  ]
+}

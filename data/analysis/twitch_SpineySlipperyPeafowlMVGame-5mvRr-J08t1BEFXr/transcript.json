@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 12.5,
+      "text": "Je ne sais pas ce qu'il fait."
+    },
+    {
+      "start": 12.5,
+      "end": 26.4,
+      "text": "Mais après, avant il faut juste rester là et attend pas."
+    },
+    {
+      "start": 27.4,
+      "end": 32.4,
+      "text": "Apparemment c'est ça."
+    },
+    {
+      "start": 32.4,
+      "end": 34.4,
+      "text": "Je zone devant le train. Arrête."
+    },
+    {
+      "start": 34.4,
+      "end": 37.4,
+      "text": "C'est pour ça que ça ne part pas depuis tout à l'heure ?"
+    },
+    {
+      "start": 37.4,
+      "end": 42.9,
+      "text": "Oh putain !"
+    },
+    {
+      "start": 42.9,
+      "end": 45.9,
+      "text": "Ça fait 20 minutes que j'attends que le train démarre."
+    },
+    {
+      "start": 45.9,
+      "end": 47.9,
+      "text": "Mais je je zone."
+    },
+    {
+      "start": 47.9,
+      "end": 51.8,
+      "text": "Ah vas-y j'en peux plus."
+    },
+    {
+      "start": 51.8,
+      "end": 53.8,
+      "text": "Franchement c'est..."
+    },
+    {
+      "start": 53.8,
+      "end": 55.8,
+      "text": "C'est déprime."
+    },
+    {
+      "start": 55.8,
+      "end": 57.8,
+      "text": "Je vous jure il est déprime."
+    },
+    {
+      "start": 57.8,
+      "end": 59.8,
+      "text": "Ah il m'a déprimé."
+    }
+  ]
+}

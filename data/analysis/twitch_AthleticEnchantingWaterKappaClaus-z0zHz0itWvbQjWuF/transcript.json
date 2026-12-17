@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich habe doch nur einen Schuss gehabt!"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Ja klar, ist wie so eine Panzerfaust."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Ist in Ordnung, Junge."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Ist okay."
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Was ist mein Girl?"
+    },
+    {
+      "start": 21.7,
+      "end": 22.7,
+      "text": "Was ist dein Girl?"
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Was Sie ganz schön unterhalten hier heute?"
+    }
+  ]
+}

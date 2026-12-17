@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Let's pass the day and hope the guy calls me tomorrow."
+    },
+    {
+      "start": 4.0,
+      "end": 16.8,
+      "text": "I don't know, I got scared because the car was there."
+    },
+    {
+      "start": 16.8,
+      "end": 17.8,
+      "text": "Sorry."
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "Sorry."
+    }
+  ]
+}

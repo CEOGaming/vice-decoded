@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.8,
+      "text": "C'est la traque, c'est la plus rapide du jeu. Une longue route."
+    },
+    {
+      "start": 6.1,
+      "end": 29.4,
+      "text": "Terminé le jeu à 100%. Ah, c'était tellement long, c'était tellement long."
+    },
+    {
+      "start": 31.6,
+      "end": 33.6,
+      "text": "Elle avait fait un strike, par contre, le dernier, hein."
+    },
+    {
+      "start": 34.0,
+      "end": 38.6,
+      "text": "Je vous dis, la traque, c'est la plus rapide du jeu. 100% du jeu."
+    },
+    {
+      "start": 39.0,
+      "end": 44.8,
+      "text": "Il nous reste un trophée à avoir, il nous reste un trophée à avoir pour le platine. Il nous reste un trophée à avoir."
+    },
+    {
+      "start": 45.1,
+      "end": 48.8,
+      "text": "Il faut qu'on fasse la mission de 6 inconnus et détraqués."
+    },
+    {
+      "start": 49.2,
+      "end": 54.8,
+      "text": "Et vous m'avez dit, il y a une mission à Port Gellorne avec des disparus. Vous savez comment on l'approche la mission avec les disparus de Port Gellorne ?"
+    }
+  ]
+}

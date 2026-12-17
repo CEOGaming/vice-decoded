@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.3,
+      "text": "Catwan pausen wir doch nicht."
+    },
+    {
+      "start": 5.3,
+      "end": 10.1,
+      "text": "Du kommst blocks und ab."
+    },
+    {
+      "start": 10.1,
+      "end": 13.9,
+      "text": "Ich will dich nicht in den Loch sch soldern."
+    },
+    {
+      "start": 13.9,
+      "end": 18.9,
+      "text": "Ich will dich nicht in den Loch sch soldern."
+    },
+    {
+      "start": 18.9,
+      "end": 23.2,
+      "text": "Wer mir stört, muss verletzt werden."
+    },
+    {
+      "start": 23.2,
+      "end": 23.9,
+      "text": "Du kommst block und ab."
+    },
+    {
+      "start": 23.9,
+      "end": 25.0,
+      "text": "Mach mal was!"
+    },
+    {
+      "start": 25.0,
+      "end": 29.1,
+      "text": "Du kommst block und ab."
+    },
+    {
+      "start": 29.1,
+      "end": 33.6,
+      "text": "Verlust mich!"
+    }
+  ]
+}

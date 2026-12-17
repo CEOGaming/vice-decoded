@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 15.2,
+      "text": "I can't. Maybe I lost and we want to meet up. She's gonna come pick me up."
+    },
+    {
+      "start": 15.2,
+      "end": 35.2,
+      "text": "Just has been located, setback is still at large."
+    },
+    {
+      "start": 35.2,
+      "end": 36.2,
+      "text": "Did we drop off?"
+    },
+    {
+      "start": 36.2,
+      "end": 40.2,
+      "text": "You wanna head back? You know where we're going."
+    },
+    {
+      "start": 40.2,
+      "end": 50.5,
+      "text": "Oh come on. Oh dear. Oh flip. I need to go here to be honest."
+    },
+    {
+      "start": 50.5,
+      "end": 51.5,
+      "text": "Oh no."
+    }
+  ]
+}

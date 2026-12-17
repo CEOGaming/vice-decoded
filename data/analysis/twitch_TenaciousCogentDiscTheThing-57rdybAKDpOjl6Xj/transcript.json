@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Is that the same guy? Is that the guy?"
+    },
+    {
+      "start": 2.5,
+      "end": 26.3,
+      "text": "There is."
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "There's no way dude!"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Are we serious?"
+    },
+    {
+      "start": 30.3,
+      "end": 32.3,
+      "text": "There is no way."
+    },
+    {
+      "start": 32.3,
+      "end": 36.2,
+      "text": "Well that's what they get."
+    },
+    {
+      "start": 36.2,
+      "end": 38.2,
+      "text": "That's what they get for crashing into the back of my car."
+    },
+    {
+      "start": 38.2,
+      "end": 40.2,
+      "text": "How fucking dare they?"
+    },
+    {
+      "start": 40.2,
+      "end": 42.2,
+      "text": "Oh that's so funny."
+    },
+    {
+      "start": 42.2,
+      "end": 44.2,
+      "text": "Are they still in the car?"
+    },
+    {
+      "start": 44.2,
+      "end": 47.8,
+      "text": "They're probably so..."
+    },
+    {
+      "start": 47.8,
+      "end": 49.8,
+      "text": "Hang on."
+    },
+    {
+      "start": 49.8,
+      "end": 51.8,
+      "text": "Sir, can I..."
+    }
+  ]
+}

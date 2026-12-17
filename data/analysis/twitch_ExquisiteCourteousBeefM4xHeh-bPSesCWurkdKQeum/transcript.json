@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 20.4,
+      "text": "This is a shit, yo, let's get those fucks."
+    },
+    {
+      "start": 20.4,
+      "end": 26.8,
+      "text": "Mommy, he ain't even a good doctor."
+    },
+    {
+      "start": 26.8,
+      "end": 32.4,
+      "text": "Justin R.P.?"
+    },
+    {
+      "start": 32.4,
+      "end": 50.2,
+      "text": "Go, baby, hit them."
+    },
+    {
+      "start": 50.2,
+      "end": 54.8,
+      "text": "Come on, mommy, let's get these shit pieces of shit."
+    },
+    {
+      "start": 54.8,
+      "end": 56.2,
+      "text": "Yo, mommy, let's go."
+    },
+    {
+      "start": 56.2,
+      "end": 58.4,
+      "text": "Let's get those fucks."
+    }
+  ]
+}

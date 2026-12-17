@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.9,
+      "text": "Trop bien."
+    },
+    {
+      "start": 2.9,
+      "end": 4.8,
+      "text": "Bah écoutez, je vais vous laisser la main d'atima."
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "Moi je vais aller manger tranquillou."
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Et je vous souhaite une bonne soirée."
+    },
+    {
+      "start": 12.8,
+      "end": 16.1,
+      "text": "Tes braiseurs sont dans les stats."
+    },
+    {
+      "start": 16.1,
+      "end": 19.4,
+      "text": "Mais j'avais vu, c'était 97."
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Votre vacances, merci les stars !"
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "Passer de bonnes..."
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "de bonnes semaines, de bons jours,"
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "de fêtes, de fin d'année."
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Bon courage."
+    }
+  ]
+}

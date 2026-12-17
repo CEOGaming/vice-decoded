@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 8.1,
+      "text": "I guess we can see, where was that other one?"
+    },
+    {
+      "start": 8.1,
+      "end": 9.1,
+      "text": "Thank you, Cabillionaire."
+    },
+    {
+      "start": 9.1,
+      "end": 10.2,
+      "text": "Thank you for the support."
+    }
+  ]
+}
