@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Yeah, in the fire."
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Damn, that's a bit slow."
+    }
+  ]
+}

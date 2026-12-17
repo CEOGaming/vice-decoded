@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.8,
+      "text": "This box is cool Gigi may have used it today"
+    },
+    {
+      "start": 6.2,
+      "end": 12.4,
+      "text": "To eat food on top of it while she was sitting here, so there's some crumbs on top of it"
+    },
+    {
+      "start": 13.7,
+      "end": 15.8,
+      "text": "Do I have evidence of that claim?"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "She'll kill me if I show y'all"
+    }
+  ]
+}

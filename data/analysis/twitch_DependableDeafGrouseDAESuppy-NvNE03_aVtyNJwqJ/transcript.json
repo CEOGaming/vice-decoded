@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Mais..."
+    },
+    {
+      "start": 2.7,
+      "end": 5.2,
+      "text": "Mon bateau il est envers, mon 5 !"
+    },
+    {
+      "start": 5.2,
+      "end": 19.5,
+      "text": "Mandele les gars !"
+    },
+    {
+      "start": 19.5,
+      "end": 22.0,
+      "text": "Génial, je me retrouve là comme un connard quoi !"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "Super !"
+    }
+  ]
+}

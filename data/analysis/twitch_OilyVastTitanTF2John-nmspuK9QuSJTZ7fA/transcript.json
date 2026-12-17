@@ -1,0 +1,40 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm going back to sleep. You?"
+    },
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "No, I'm up."
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Ok."
+    },
+    {
+      "start": 5.9,
+      "end": 8.9,
+      "text": "Ti è che Jason si è senza grasso e è spiegabile perché non mi allieno."
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "Yep."
+    },
+    {
+      "start": 10.9,
+      "end": 17.6,
+      "text": "No, no, allora. Non provi più stanchezza."
+    },
+    {
+      "start": 18.6,
+      "end": 20.6,
+      "text": "Ah, va bene, perché mi sono..."
+    }
+  ]
+}

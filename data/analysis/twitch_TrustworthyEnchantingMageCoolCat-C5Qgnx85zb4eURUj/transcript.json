@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "She know what?"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "She know what?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "She know what?"
+    },
+    {
+      "start": 6.9,
+      "end": 10.7,
+      "text": "What?"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "She know what?"
+    }
+  ]
+}

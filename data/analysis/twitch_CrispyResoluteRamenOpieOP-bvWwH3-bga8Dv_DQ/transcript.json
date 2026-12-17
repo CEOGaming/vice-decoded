@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich muss da noch eben kurz was ausprobieren."
+    },
+    {
+      "start": 2.0,
+      "end": 5.9,
+      "text": "Alter."
+    },
+    {
+      "start": 5.9,
+      "end": 6.9,
+      "text": "Oha."
+    },
+    {
+      "start": 6.9,
+      "end": 10.2,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 10.2,
+      "end": 14.2,
+      "text": "Ist der geflogen?"
+    },
+    {
+      "start": 14.2,
+      "end": 27.4,
+      "text": "Ich hab zu viel Spaß daran."
+    }
+  ]
+}
