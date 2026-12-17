@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 12.0,
+      "end": 23.4,
+      "text": "Was war das?"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "Was war das?"
+    },
+    {
+      "start": 25.4,
+      "end": 32.5,
+      "text": "Kann das mal jemand kippen bitte für mich?"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ah..."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh, she..."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Ah, eu não..."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Não, eu não ia contar isso!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Ah, eu não..."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Ah, não, mano, nossa senhora..."
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Caralho, isso é..."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Nossa, se você retrou..."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "É isso aí, é isso aí, é isso aí."
+    }
+  ]
+}

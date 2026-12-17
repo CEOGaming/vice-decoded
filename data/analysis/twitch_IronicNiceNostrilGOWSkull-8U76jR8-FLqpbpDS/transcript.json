@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Oh, espere!"
+    },
+    {
+      "start": 2.7,
+      "end": 4.2,
+      "text": "Que tal, querido?"
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "Você quer isso?"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Vamos, levá-lo!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Vamos!"
+    }
+  ]
+}

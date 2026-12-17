@@ -1,0 +1,45 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "A? W środku jest?"
+    },
+    {
+      "start": 6.9,
+      "end": 8.4,
+      "text": "Ja co, opłatniki spalewam?"
+    },
+    {
+      "start": 23.3,
+      "end": 26.3,
+      "text": "Kurde, my musimy chyba ugniatać, słuchajcie."
+    },
+    {
+      "start": 26.8,
+      "end": 29.3,
+      "text": "Ja nie mam z tym napadem nic wspólnego."
+    },
+    {
+      "start": 30.3,
+      "end": 31.3,
+      "text": "Przecież tam co ty wyprawiasz?"
+    },
+    {
+      "start": 35.4,
+      "end": 36.4,
+      "text": "Bro!"
+    },
+    {
+      "start": 45.3,
+      "end": 46.3,
+      "text": "Ty, co tu się dzieje?"
+    },
+    {
+      "start": 52.3,
+      "end": 53.3,
+      "text": "Boże."
+    }
+  ]
+}

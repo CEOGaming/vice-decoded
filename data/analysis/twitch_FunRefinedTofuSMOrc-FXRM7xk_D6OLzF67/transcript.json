@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 18.2,
+      "text": "lucia subete pues subiste lucia lucia hola y lucia gente hola a cabrón y lucia"
+    },
+    {
+      "start": 18.2,
+      "end": 23.9,
+      "text": "gente qué pasó no la vi dónde está hasta aquí dentro what the fuck"
+    },
+    {
+      "start": 25.5,
+      "end": 31.9,
+      "text": "hermano no la vi meterse qué puta mierda estoy estoy ciego a mí te lo juro que no la vi"
+    },
+    {
+      "start": 31.9,
+      "end": 38.8,
+      "text": "y coño acaba de pasar no vino un diálogo cabrón que yo que debe ser por aquí"
+    }
+  ]
+}

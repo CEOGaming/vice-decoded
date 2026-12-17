@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 6.2,
+      "text": "He's outside, he's outside, I forgot."
+    },
+    {
+      "start": 8.2,
+      "end": 12.2,
+      "text": "Ow, I forgot that was the last thing I had him in."
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "Hi."
+    },
+    {
+      "start": 16.2,
+      "end": 19.2,
+      "text": "You're just out here showing off my goods."
+    }
+  ]
+}

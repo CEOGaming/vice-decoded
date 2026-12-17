@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm doing everything I can to help you."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Don't worry, you're in good hands."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Got any information there?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "I was not right about that."
+    }
+  ]
+}

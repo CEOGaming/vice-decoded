@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.5,
+      "end": 12.5,
+      "text": "Fucking hell! Holy fuck!"
+    },
+    {
+      "start": 13.5,
+      "end": 16.5,
+      "text": "There is a weird glitch in this track."
+    },
+    {
+      "start": 18.5,
+      "end": 23.9,
+      "text": "Holy fuck."
+    },
+    {
+      "start": 23.9,
+      "end": 26.9,
+      "text": "What the fuck?"
+    }
+  ]
+}

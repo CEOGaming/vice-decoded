@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 9.4,
+      "text": "¡Y no, man! ¡Nel! ¡Nel! ¡Séltame! ¡Séltame! ¡Vamos!"
+    },
+    {
+      "start": 9.4,
+      "end": 21.3,
+      "text": "¡Ela cholla, mamate! ¡Namame, Raúl, ni de pedo!"
+    },
+    {
+      "start": 21.3,
+      "end": 27.9,
+      "text": "¡Vamos a salir de esta, wey! ¡Vamos, el avión, carnal!"
+    }
+  ]
+}
