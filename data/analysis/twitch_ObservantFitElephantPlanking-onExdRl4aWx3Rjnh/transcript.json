@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay."
+    },
+    {
+      "start": 2.0,
+      "end": 6.5,
+      "text": "Yo, don't fuckin' move, lady. Be chill. Get out of the fuckin' car!"
+    },
+    {
+      "start": 6.5,
+      "end": 9.0,
+      "text": "Whoa, okay. Oh, go- oh no."
+    },
+    {
+      "start": 9.0,
+      "end": 10.5,
+      "text": "Fuckin' idiot!"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Yeah, fuck you, dumbass."
+    },
+    {
+      "start": 12.5,
+      "end": 15.0,
+      "text": "Pick a fight with me in my Christmas car?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Feel the Christmas spirit!"
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "Give me your stash bag. Fuck you, buddy."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Yeah, holy shit is right. Don't fuck with me."
+    }
+  ]
+}

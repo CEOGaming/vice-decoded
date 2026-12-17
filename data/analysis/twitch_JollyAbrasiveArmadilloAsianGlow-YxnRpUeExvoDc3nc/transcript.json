@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.7,
+      "text": "You're gonna turn them up for me real quick. Fuck them hoes."
+    },
+    {
+      "start": 2.7,
+      "end": 4.1,
+      "text": "Uh-huh. Put that on everything."
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Fuck them hoes, Momo."
+    },
+    {
+      "start": 6.1,
+      "end": 8.5,
+      "text": "Momo, fuck them hoes!"
+    },
+    {
+      "start": 9.5,
+      "end": 13.2,
+      "text": "Yes, Momo! Fuck them hoes!"
+    },
+    {
+      "start": 13.2,
+      "end": 14.2,
+      "text": "Mwah."
+    }
+  ]
+}

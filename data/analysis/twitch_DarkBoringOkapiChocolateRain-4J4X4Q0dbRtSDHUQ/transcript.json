@@ -1,0 +1,25 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Sitten kattokaa."
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Katsotaan tämä."
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "Joo!"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "Joo!"
+    }
+  ]
+}

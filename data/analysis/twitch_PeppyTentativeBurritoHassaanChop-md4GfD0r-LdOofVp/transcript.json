@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "leg extensions"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Yo, what's he doing, bro?"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Guys, what's Jason doing?"
+    },
+    {
+      "start": 30.5,
+      "end": 36.1,
+      "text": "Where is he going?"
+    },
+    {
+      "start": 36.1,
+      "end": 42.6,
+      "text": "Yo, CardioDemon"
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "Fuck"
+    },
+    {
+      "start": 54.8,
+      "end": 56.8,
+      "text": "Listen, are you good? Oh shit, oops"
+    }
+  ]
+}

@@ -8,22 +8,17 @@
     },
     {
       "start": 2.7,
-      "end": 4.2,
-      "text": "Que tal, querido?"
-    },
-    {
-      "start": 4.2,
       "end": 5.2,
-      "text": "Você quer isso?"
+      "text": "O que foi, querida? Você gostou dessa?"
     },
     {
-      "start": 5.2,
+      "start": 5.7,
       "end": 7.2,
-      "text": "Vamos, levá-lo!"
+      "text": "Vamos, levá-la!"
     },
     {
-      "start": 7.2,
-      "end": 8.2,
+      "start": 7.7,
+      "end": 8.7,
       "text": "Vamos!"
     }
   ]

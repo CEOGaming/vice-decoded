@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "I need you to move the vehicle that it's not I didn't drive it here. I hope you want to park it somewhere"
+    },
+    {
+      "start": 5.4,
+      "end": 9.0,
+      "text": "I'll park it. What did I do wrong? I didn't do all that"
+    },
+    {
+      "start": 10.2,
+      "end": 17.6,
+      "text": "Let's keep it moving. We got to keep this area clear. Come on. Let's go move it. I'm going what I have to put my seatbelt on"
+    },
+    {
+      "start": 19.0,
+      "end": 48.8,
+      "text": "I need you to clear the area"
+    },
+    {
+      "start": 57.5,
+      "end": 59.5,
+      "text": "To clear the area"
+    }
+  ]
+}

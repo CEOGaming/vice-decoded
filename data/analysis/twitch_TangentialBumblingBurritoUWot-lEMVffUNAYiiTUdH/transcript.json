@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Is that my exit? Not my exit. Hold on."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "Clean."
+    },
+    {
+      "start": 5.0,
+      "end": 6.5,
+      "text": "Did I just kill Jason?"
+    },
+    {
+      "start": 7.2,
+      "end": 8.5,
+      "text": "Did I just kill Jason?"
+    },
+    {
+      "start": 9.1,
+      "end": 10.7,
+      "text": "I feel like I just killed Jason."
+    },
+    {
+      "start": 22.0,
+      "end": 28.0,
+      "text": "What? Oh, fuck. Guys, but guys, how can I be the worst GTA streamer?"
+    },
+    {
+      "start": 28.0,
+      "end": 33.9,
+      "text": "I'm so good at driving."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "What about your guy?"
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Yeah, I'm thinking about him."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "He's right."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Your guy."
+    },
+    {
+      "start": 4.0,
+      "end": 4.5,
+      "text": "You guys."
+    }
+  ]
+}

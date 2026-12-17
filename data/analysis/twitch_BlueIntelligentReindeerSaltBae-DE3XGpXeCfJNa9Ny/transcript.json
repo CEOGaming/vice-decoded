@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "Yeah, I think we were really just like on the right"
+    },
+    {
+      "start": 4.4,
+      "end": 6.6,
+      "text": "We were on to something going this way last time"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "So let's keep going this way"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Yeah"
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "Holy"
+    },
+    {
+      "start": 58.2,
+      "end": 60.2,
+      "text": "Now"
+    }
+  ]
+}

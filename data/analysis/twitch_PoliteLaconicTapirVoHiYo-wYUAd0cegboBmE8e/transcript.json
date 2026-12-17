@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Pedro, José, Málvarez."
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Uy! La puta!"
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "¡Qué hueputa!"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "¡Qué hueputa!"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "No le di ni una."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "¡No le te mierda!"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "¡Pero si te estoy dando, puto!"
+    }
+  ]
+}

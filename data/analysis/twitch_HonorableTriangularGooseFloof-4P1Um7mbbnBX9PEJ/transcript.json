@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.5,
+      "text": "Well, this is upsetting. I don't like my hair. So we need to leave and like this is not good"
+    },
+    {
+      "start": 6.5,
+      "end": 9.3,
+      "text": "Like I'm wanted absolutely everywhere for just being great"
+    },
+    {
+      "start": 9.3,
+      "end": 15.5,
+      "text": "Which is just really upsetting because like what have I done wrong in my entire life? I've never done anything wrong"
+    }
+  ]
+}

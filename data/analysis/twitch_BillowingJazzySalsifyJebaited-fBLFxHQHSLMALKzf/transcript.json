@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "No, I attack him."
+    },
+    {
+      "start": 16.8,
+      "end": 17.3,
+      "text": "Yeah."
+    },
+    {
+      "start": 35.8,
+      "end": 37.3,
+      "text": "Whoa, what is happening?"
+    },
+    {
+      "start": 37.3,
+      "end": 38.6,
+      "text": "What am I getting shot at?"
+    },
+    {
+      "start": 38.6,
+      "end": 40.3,
+      "text": "What am I getting shot at?"
+    },
+    {
+      "start": 40.3,
+      "end": 42.3,
+      "text": "Where's his phone? Give me his phone!"
+    },
+    {
+      "start": 42.3,
+      "end": 44.3,
+      "text": "Is he shooting me? Who are you?"
+    },
+    {
+      "start": 44.6,
+      "end": 46.0,
+      "text": "Bro, what's wrong with you?"
+    },
+    {
+      "start": 46.1,
+      "end": 47.6,
+      "text": "Who the fuck are you?"
+    },
+    {
+      "start": 47.6,
+      "end": 51.5,
+      "text": "Who are you?"
+    },
+    {
+      "start": 51.5,
+      "end": 52.5,
+      "text": "Where is he?"
+    },
+    {
+      "start": 52.5,
+      "end": 59.3,
+      "text": "Where's his phone?"
+    }
+  ]
+}

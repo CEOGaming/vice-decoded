@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Keep on running!"
+    },
+    {
+      "start": 2.5,
+      "end": 10.8,
+      "text": "Hey, I just started pressing buttons!"
+    }
+  ]
+}

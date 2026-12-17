@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 3.4,
+      "text": "You don't think that that's him, do you? That's crazy"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "What you think"
+    },
+    {
+      "start": 27.5,
+      "end": 34.8,
+      "text": "Whoa, are we friends now?"
+    },
+    {
+      "start": 52.2,
+      "end": 55.2,
+      "text": "Nope, you're in"
+    }
+  ]
+}

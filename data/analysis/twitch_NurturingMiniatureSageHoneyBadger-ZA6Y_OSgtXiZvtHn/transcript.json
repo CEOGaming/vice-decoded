@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 3.7,
+      "text": "Man, we see us! Go, let's go, let's go!"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Ahhhh..."
+    },
+    {
+      "start": 13.7,
+      "end": 20.7,
+      "text": "Man, I just fucking stood there."
+    },
+    {
+      "start": 21.2,
+      "end": 22.8,
+      "text": "Stop! It's okay, Jane."
+    }
+  ]
+}

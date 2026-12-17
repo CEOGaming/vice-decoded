@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Bon, bah je crois que je peux pas poster, c'est dommage."
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Allez, QQ."
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "Ah !"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Ah !"
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "text": "Ah !"
+    }
+  ]
+}

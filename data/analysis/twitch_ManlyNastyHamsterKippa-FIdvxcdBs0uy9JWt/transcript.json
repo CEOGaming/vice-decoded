@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Are you even down with the cause?"
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Yeah, look at the juice. I like monkeys."
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "What?"
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "What?"
+    },
+    {
+      "start": 16.8,
+      "end": 20.1,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 43.2,
+      "end": 45.2,
+      "text": "Yo, someone clip that. Someone clip that."
+    },
+    {
+      "start": 46.2,
+      "end": 47.2,
+      "text": "Someone clip that."
+    },
+    {
+      "start": 49.2,
+      "end": 50.2,
+      "text": "TV, TV clip that."
+    },
+    {
+      "start": 50.2,
+      "end": 52.2,
+      "text": "Or Kendra, whoever wants to clip that."
+    }
+  ]
+}

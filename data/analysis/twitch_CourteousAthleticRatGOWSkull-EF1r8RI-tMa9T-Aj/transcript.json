@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "text": "Bon, mais c'est un clou."
+    },
+    {
+      "start": 2.0,
+      "end": 3.5,
+      "text": "Ah, c'est pas un clou, mon."
+    },
+    {
+      "start": 6.8,
+      "end": 8.3,
+      "text": "On va y aller, là-bas, ça."
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "Yo!"
+    },
+    {
+      "start": 9.3,
+      "end": 10.8,
+      "text": "Il est là-bas, on va t'abandonner."
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "Oh, non!"
+    }
+  ]
+}

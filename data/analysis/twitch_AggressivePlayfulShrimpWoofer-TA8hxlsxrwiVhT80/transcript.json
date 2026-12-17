@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Can I take this airplane?"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "I need an airplane."
+    }
+  ]
+}

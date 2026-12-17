@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "There goes what there go the cops"
+    },
+    {
+      "start": 4.9,
+      "end": 10.2,
+      "text": "Is that my exit not my exit hold on"
+    },
+    {
+      "start": 11.4,
+      "end": 13.2,
+      "text": "clean"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Did I just kill Jason?"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Did I just kill Jason?"
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "Feel like I just killed Jason"
+    }
+  ]
+}

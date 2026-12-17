@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 45.4,
+      "end": 46.6,
+      "text": "Am I doing anything wrong?"
+    },
+    {
+      "start": 46.6,
+      "end": 47.1,
+      "text": "Do I do it?"
+    },
+    {
+      "start": 47.1,
+      "end": 48.6,
+      "text": "Am I supposed to dance more with it?"
+    },
+    {
+      "start": 48.6,
+      "end": 49.6,
+      "text": "I don't wanna..."
+    }
+  ]
+}

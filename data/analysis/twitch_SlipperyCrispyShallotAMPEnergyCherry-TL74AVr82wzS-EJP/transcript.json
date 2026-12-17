@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "It's from dust till dawn"
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Make our own whiskey and our own smoke too"
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "Too many things these old boys can't do"
+    },
+    {
+      "start": 15.0,
+      "end": 39.6,
+      "text": "Who would do such a thing?"
+    },
+    {
+      "start": 39.6,
+      "end": 51.0,
+      "text": "We're good!"
+    },
+    {
+      "start": 51.0,
+      "end": 58.9,
+      "text": "You were. You wanna hang out or something?"
+    },
+    {
+      "start": 58.9,
+      "end": 59.9,
+      "text": "Oh hell yeah!"
+    }
+  ]
+}

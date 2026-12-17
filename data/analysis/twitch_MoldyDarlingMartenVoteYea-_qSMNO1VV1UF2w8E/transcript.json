@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Aquí"
+    },
+    {
+      "start": 4.6,
+      "end": 8.1,
+      "text": "Venga que vaya bien no nada me pido que encima la poliva"
+    },
+    {
+      "start": 10.0,
+      "end": 16.9,
+      "text": "Sí hombre ahora nada sospechos"
+    }
+  ]
+}

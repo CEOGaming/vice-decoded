@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "vamos perder não,vão perder não"
+    },
+    {
+      "start": 4.2,
+      "end": 9.5,
+      "text": "Guente para não perder não"
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "text": "hoi hoi hoi"
+    },
+    {
+      "start": 10.5,
+      "end": 11.5,
+      "text": "Jayce fica louco"
+    },
+    {
+      "start": 21.5,
+      "end": 22.5,
+      "text": "poste o jayce"
+    },
+    {
+      "start": 22.5,
+      "end": 49.9,
+      "text": "hoi"
+    },
+    {
+      "start": 49.9,
+      "end": 53.6,
+      "text": "hoi Jayce,tá foda velho"
+    },
+    {
+      "start": 54.6,
+      "end": 56.6,
+      "text": "tá foda meu parceiro"
+    },
+    {
+      "start": 56.6,
+      "end": 60.0,
+      "text": "que vida cruel hin"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.1,
+      "text": "Why would a police officer? Why do I have two police officers right in front of me? What are the odds?"
+    },
+    {
+      "start": 5.7,
+      "end": 27.1,
+      "text": "I have two officers right in front of me. Oh my god. Get out get out, please please please"
+    },
+    {
+      "start": 27.1,
+      "end": 30.1,
+      "text": "I just got my car now so my car's gonna get impounded again"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 22.1,
+      "text": "Get out and walk into the store, okay."
+    },
+    {
+      "start": 22.1,
+      "end": 32.9,
+      "text": "I'll let you all real be covered in poo."
+    },
+    {
+      "start": 32.9,
+      "end": 47.9,
+      "text": "Am I good?"
+    },
+    {
+      "start": 47.9,
+      "end": 56.8,
+      "text": "Um, oh, I don't, I ain't done this before."
+    },
+    {
+      "start": 56.8,
+      "end": 58.9,
+      "text": "I've never done this before, so I don't know what I'm doing."
+    }
+  ]
+}
