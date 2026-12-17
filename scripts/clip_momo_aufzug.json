@@ -1,0 +1,64 @@
+{
+  "id": "clip_momo_aufzug",
+  "source": "https://www.twitch.tv/momo/clip/NurturingMiniatureSageHoneyBadger-ZA6Y_OSgtXiZvtHn",
+  "layout": "fill",
+  "hook": "EXPRESS-AUFZUG",
+  "hook_full": true,
+  "title": "momo nimmt in GTA 6 den schnellsten Weg nach unten #shorts",
+  "description": "Ich stand einfach nur da. Original-Clip: momo – https://www.twitch.tv/momo/clip/NurturingMiniatureSageHoneyBadger-ZA6Y_OSgtXiZvtHn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #momo #sprung #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "momo",
+    "sprung",
+    "fail"
+  ],
+  "tiktok": "Express-Aufzug 🛗 #gta6 #gtavi #fyp",
+  "instagram": "Express-Aufzug 🛗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Los, los, los!",
+          "MOMO"
+        ],
+        [
+          11,
+          14,
+          "Aaaah ...",
+          "MOMO"
+        ],
+        [
+          14,
+          19,
+          "Mann, ich stand einfach nur da.",
+          "MOMO"
+        ],
+        [
+          21,
+          24,
+          "Stopp! Alles gut.",
+          "MOMO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "momo",
+  "credit": "Clip: momo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

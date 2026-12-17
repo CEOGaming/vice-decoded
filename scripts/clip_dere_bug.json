@@ -1,0 +1,52 @@
+{
+  "id": "clip_dere_bug",
+  "source": "https://www.twitch.tv/dere011/clip/PeppySteamyPlumagePogChamp-Fs48KtA0neOFNzV4",
+  "layout": "fill",
+  "hook": "ICH HAB EINEN BUG GEFUNDEN",
+  "hook_full": true,
+  "title": "dere011 findet in GTA 6 einen fliegenden Bug #shorts",
+  "description": "Ich hab einen Bug gefunden. Original-Clip: dere011 – https://www.twitch.tv/dere011/clip/PeppySteamyPlumagePogChamp-Fs48KtA0neOFNzV4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dere011 #bug #fliegen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dere011",
+    "bug",
+    "fliegen"
+  ],
+  "tiktok": "Ich hab einen Bug gefunden 🐛 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab einen Bug gefunden 🐛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 8.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Wow, das ...",
+          "DERE011"
+        ],
+        [
+          6,
+          8.6,
+          "Okay, ich hab einen Bug gefunden.",
+          "DERE011"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dere011",
+  "credit": "Clip: dere011 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

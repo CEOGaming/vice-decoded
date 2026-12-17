@@ -1,0 +1,58 @@
+{
+  "id": "clip_samwitch_angeln",
+  "source": "https://www.twitch.tv/samwitch/clip/YummyTrustworthyIguanaPunchTrees-P0OOoD7D9LoMHG68",
+  "layout": "fill",
+  "hook": "ICH HASSE ANGEL-MINISPIELE",
+  "hook_full": true,
+  "title": "Samwitch kämpft in GTA 6 mit dem Angel-Minispiel #shorts",
+  "description": "Ich hasse Angel-Minispiele. Original-Clip: Samwitch – https://www.twitch.tv/samwitch/clip/YummyTrustworthyIguanaPunchTrees-P0OOoD7D9LoMHG68\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #samwitch #angeln #minispiel",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "samwitch",
+    "angeln",
+    "minispiel"
+  ],
+  "tiktok": "Ich hasse Angel-Minispiele 🎣 #gta6 #gtavi #fyp",
+  "instagram": "Ich hasse Angel-Minispiele 🎣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Ja, hab dich, komm schon, komm schon ... verloren.",
+          "SAMWITCH"
+        ],
+        [
+          8,
+          13,
+          "Ich hasse Angel-Minispiele. Hab ich schon immer gesagt.",
+          "SAMWITCH"
+        ],
+        [
+          13,
+          19,
+          "Die machen nie Spaß. Ich bin immer schlecht darin.",
+          "SAMWITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Samwitch",
+  "credit": "Clip: Samwitch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

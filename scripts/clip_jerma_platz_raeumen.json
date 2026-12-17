@@ -1,0 +1,70 @@
+{
+  "id": "clip_jerma_platz_raeumen",
+  "source": "https://www.twitch.tv/jerma985/clip/TenderEntertainingStingrayMoreCowbell-BTRFn4OvAdibAzZ1",
+  "layout": "fill",
+  "hook": "BITTE DEN PLATZ RÄUMEN",
+  "hook_full": true,
+  "title": "Jerma985 soll in GTA 6 sein Auto wegfahren #shorts",
+  "description": "Ich bin das nicht hierher gefahren. Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/TenderEntertainingStingrayMoreCowbell-BTRFn4OvAdibAzZ1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma #polizei #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma",
+    "polizei",
+    "auto"
+  ],
+  "tiktok": "Bitte den Platz räumen 🚧 #gta6 #gtavi #fyp",
+  "instagram": "Bitte den Platz räumen 🚧\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Fahren Sie das Fahrzeug weg. Ich bin das nicht hierher gefahren!",
+          "JERMA985"
+        ],
+        [
+          5,
+          10,
+          "Ich park es um. Was hab ich falsch gemacht?",
+          "JERMA985"
+        ],
+        [
+          10,
+          19,
+          "Weitergehen. Der Bereich muss frei bleiben. Ich muss mich noch anschnallen!",
+          "JERMA985"
+        ],
+        [
+          19,
+          23,
+          "Räumen Sie den Bereich.",
+          "NPC"
+        ],
+        [
+          58,
+          60,
+          "Bereich räumen.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

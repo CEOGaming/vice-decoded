@@ -1,0 +1,39 @@
+{
+  "id": "clip_sunglitters_jason",
+  "source": "https://www.twitch.tv/sunglitters/clip/FilthyHardBisonHumbleLife-lml8bJc-VxMpg8cb",
+  "layout": "fill",
+  "hook": "JAAASON!",
+  "hook_full": true,
+  "title": "sunglitters ruft in GTA 6 verzweifelt nach Jason #shorts",
+  "description": "Jason! Original-Clip: sunglitters – https://www.twitch.tv/sunglitters/clip/FilthyHardBisonHumbleLife-lml8bJc-VxMpg8cb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sunglitters #jason #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sunglitters",
+    "jason",
+    "polizei"
+  ],
+  "tiktok": "Jaaason! 😱 #gta6 #gtavi #fyp",
+  "instagram": "Jaaason! 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 7.1,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sunglitters",
+  "credit": "Clip: sunglitters (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

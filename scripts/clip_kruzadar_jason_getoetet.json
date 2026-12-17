@@ -1,0 +1,76 @@
+{
+  "id": "clip_kruzadar_jason_getoetet",
+  "source": "https://www.twitch.tv/kruzadar/clip/TangentialBumblingBurritoUWot-lEMVffUNAYiiTUdH",
+  "layout": "fill",
+  "hook": "HAB ICH JASON GETÖTET?",
+  "hook_full": true,
+  "title": "Kruzadar glaubt in GTA 6, er hat Jason getötet #shorts",
+  "description": "Ich fahre so gut. Original-Clip: Kruzadar – https://www.twitch.tv/kruzadar/clip/TangentialBumblingBurritoUWot-lEMVffUNAYiiTUdH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kruzadar #fahren #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kruzadar",
+    "fahren",
+    "fail"
+  ],
+  "tiktok": "Hab ich Jason getötet? 😵 #gta6 #gtavi #fyp",
+  "instagram": "Hab ich Jason getötet? 😵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ist das meine Ausfahrt? Nicht meine Ausfahrt. Moment.",
+          "KRUZADAR"
+        ],
+        [
+          3,
+          5,
+          "Sauber.",
+          "KRUZADAR"
+        ],
+        [
+          5,
+          9,
+          "Hab ich gerade Jason getötet?",
+          "KRUZADAR"
+        ],
+        [
+          9,
+          13,
+          "Ich glaub, ich hab gerade Jason getötet.",
+          "KRUZADAR"
+        ],
+        [
+          22,
+          28,
+          "Was? Leute, wie kann ich der schlechteste GTA-Streamer sein?",
+          "KRUZADAR"
+        ],
+        [
+          28,
+          32,
+          "Ich fahre so gut.",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kruzadar",
+  "credit": "Clip: Kruzadar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

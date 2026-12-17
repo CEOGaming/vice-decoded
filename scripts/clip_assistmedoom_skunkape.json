@@ -1,0 +1,64 @@
+{
+  "id": "clip_assistmedoom_skunkape",
+  "source": "https://www.twitch.tv/assistmedoom/clip/DeliciousTenaciousPorcupineSMOrc-lWYPRedQA4GHc05m",
+  "layout": "fill",
+  "hook": "SIND WIR JETZT FREUNDE?",
+  "hook_full": true,
+  "title": "assistmedoom begegnet in GTA 6 dem Skunk Ape #shorts",
+  "description": "Sind wir jetzt Freunde? Original-Clip: assistmedoom – https://www.twitch.tv/assistmedoom/clip/DeliciousTenaciousPorcupineSMOrc-lWYPRedQA4GHc05m\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #assistmedoom #skunkape #geheimnis",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "assistmedoom",
+    "skunkape",
+    "geheimnis"
+  ],
+  "tiktok": "Sind wir jetzt Freunde? 🦍 #gta6 #gtavi #fyp",
+  "instagram": "Sind wir jetzt Freunde? 🦍\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 56.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Du glaubst doch nicht, dass er das ist? Verrückt.",
+          "ASSISTMEDOOM"
+        ],
+        [
+          18,
+          21,
+          "Was meinst du?",
+          "ASSISTMEDOOM"
+        ],
+        [
+          28,
+          33,
+          "Woah, sind wir jetzt Freunde?",
+          "ASSISTMEDOOM"
+        ],
+        [
+          52,
+          56,
+          "Nein, du bist drin.",
+          "ASSISTMEDOOM"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "assistmedoom",
+  "credit": "Clip: assistmedoom (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

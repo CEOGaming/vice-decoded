@@ -1,0 +1,58 @@
+{
+  "id": "clip_attachingboy_sturz",
+  "source": "https://www.twitch.tv/attachingboy/clip/CloudyCorrectPoxArgieB8-k6lo407itKsbHocA",
+  "layout": "fill",
+  "hook": "IMMER DIESE TODE",
+  "hook_full": true,
+  "title": "attachingboy stirbt in GTA 6 mal wieder seltsam #shorts",
+  "description": "Schon wieder ein komischer Tod. Original-Clip: attachingboy – https://www.twitch.tv/attachingboy/clip/CloudyCorrectPoxArgieB8-k6lo407itKsbHocA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #attachingboy #sturz #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "attachingboy",
+    "sturz",
+    "fail"
+  ],
+  "tiktok": "Immer diese Tode 💀 #gta6 #gtavi #fyp",
+  "instagram": "Immer diese Tode 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Komm mit! Wir schauen, was da ist!",
+          "ATTACHINGBOY"
+        ],
+        [
+          6,
+          8,
+          "Was ist da?",
+          "ATTACHINGBOY"
+        ],
+        [
+          8,
+          10,
+          "Oh Mist, Mist!",
+          "ATTACHINGBOY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "attachingboy",
+  "credit": "Clip: attachingboy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

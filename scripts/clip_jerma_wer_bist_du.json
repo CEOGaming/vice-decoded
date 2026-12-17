@@ -1,0 +1,76 @@
+{
+  "id": "clip_jerma_wer_bist_du",
+  "source": "https://www.twitch.tv/jerma985/clip/BillowingJazzySalsifyJebaited-fBLFxHQHSLMALKzf",
+  "layout": "fill",
+  "hook": "WER BIST DU DENN?",
+  "hook_full": true,
+  "title": "Jerma985 wird in GTA 6 plötzlich beschossen #shorts",
+  "description": "Wer bist du denn? Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/BillowingJazzySalsifyJebaited-fBLFxHQHSLMALKzf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma #schiesserei #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma",
+    "schiesserei",
+    "chaos"
+  ],
+  "tiktok": "Wer bist du denn? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Wer bist du denn? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 56.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Nein, ich greif ihn an.",
+          "JERMA985"
+        ],
+        [
+          36,
+          40,
+          "Woah, was passiert hier? Warum werd ich beschossen?",
+          "JERMA985"
+        ],
+        [
+          40,
+          42,
+          "Wo ist sein Handy? Gib mir sein Handy!",
+          "JERMA985"
+        ],
+        [
+          42,
+          46,
+          "Schießt der auf mich? Wer bist du?",
+          "JERMA985"
+        ],
+        [
+          46,
+          52,
+          "Bro, was ist los mit dir? Wer bist du?",
+          "JERMA985"
+        ],
+        [
+          52,
+          56,
+          "Wo ist er? Wo ist sein Handy?",
+          "JERMA985"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

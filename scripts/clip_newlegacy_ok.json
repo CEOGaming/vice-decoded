@@ -1,0 +1,46 @@
+{
+  "id": "clip_newlegacy_ok",
+  "source": "https://www.twitch.tv/newlegacyinc/clip/DifficultHelplessSpindleCoolCat-GZVuYCB3dQqzEZwi",
+  "layout": "fill",
+  "hook": "OKAY... *STIRBT*",
+  "hook_full": true,
+  "title": "newlegacyinc stirbt in GTA 6 direkt nach einem Okay #shorts",
+  "description": "Okay. Original-Clip: newlegacyinc – https://www.twitch.tv/newlegacyinc/clip/DifficultHelplessSpindleCoolCat-GZVuYCB3dQqzEZwi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #newlegacy #bus #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "newlegacy",
+    "bus",
+    "wasted"
+  ],
+  "tiktok": "Okay... stirbt 💀 #gta6 #gtavi #fyp",
+  "instagram": "Okay... stirbt 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10,
+          "Okay. Ich dachte schon, vielleicht bringt mich das um.",
+          "NEWLEGACYINC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "newlegacyinc",
+  "credit": "Clip: newlegacyinc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

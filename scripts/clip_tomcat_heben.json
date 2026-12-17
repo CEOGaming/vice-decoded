@@ -1,0 +1,70 @@
+{
+  "id": "clip_tomcat_heben",
+  "source": "https://www.twitch.tv/thetomcat_10/clip/OnerousAttractiveOtterSMOrc-LfhjkeMhKWclAUgz",
+  "layout": "fill",
+  "hook": "HEBEN UND SCHIEBEN",
+  "hook_full": true,
+  "title": "thetomcat_10 arbeitet in GTA 6 als Gepäckträger am Flughafen #shorts",
+  "description": "Dafür hab ich trainiert. Original-Clip: thetomcat_10 – https://www.twitch.tv/thetomcat_10/clip/OnerousAttractiveOtterSMOrc-LfhjkeMhKWclAUgz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tomcat #flughafen #gepaeck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tomcat",
+    "flughafen",
+    "gepaeck"
+  ],
+  "tiktok": "Heben und schieben 🧳 #gta6 #gtavi #fyp",
+  "instagram": "Heben und schieben 🧳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Heben und schieben.",
+          "THETOMCAT_10"
+        ],
+        [
+          3,
+          10,
+          "Dafür hab ich trainiert: Kettlebells ...",
+          "THETOMCAT_10"
+        ],
+        [
+          10,
+          17,
+          "... Kreuzheben, Slam Ball, Medizinball. Immer funktional.",
+          "THETOMCAT_10"
+        ],
+        [
+          18,
+          24,
+          "Sag am Terminal, du musst auf Toilette, und verschwinde.",
+          "NPC"
+        ],
+        [
+          24,
+          26,
+          "Ja, okay.",
+          "THETOMCAT_10"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "thetomcat_10",
+  "credit": "Clip: thetomcat_10 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

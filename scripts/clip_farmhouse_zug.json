@@ -1,0 +1,52 @@
+{
+  "id": "clip_farmhouse_zug",
+  "source": "https://www.twitch.tv/farmhouse78/clip/LaconicPluckyPotVoteNay-oCO1_wYtD5mx8HU3",
+  "layout": "fill",
+  "hook": "ZUG VERPASST",
+  "hook_full": true,
+  "title": "farmhouse78 hat in GTA 6 einen schlechten Moment am Bahnübergang #shorts",
+  "description": "Wir haben den Zug verpasst. Original-Clip: farmhouse78 – https://www.twitch.tv/farmhouse78/clip/LaconicPluckyPotVoteNay-oCO1_wYtD5mx8HU3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #farmhouse78 #zug #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "farmhouse78",
+    "zug",
+    "wasted"
+  ],
+  "tiktok": "Zug verpasst 🚂 #gta6 #gtavi #fyp",
+  "instagram": "Zug verpasst 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          10,
+          "Wir haben den Zug verpasst.",
+          "FARMHOUSE78"
+        ],
+        [
+          23,
+          28,
+          "Na, das war's dann wohl.",
+          "FARMHOUSE78"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "farmhouse78",
+  "credit": "Clip: farmhouse78 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

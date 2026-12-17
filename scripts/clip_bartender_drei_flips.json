@@ -1,0 +1,76 @@
+{
+  "id": "clip_bartender_drei_flips",
+  "source": "https://www.twitch.tv/pissedoffbartender/clip/RepleteKathishPartridgePanicVis-OjieXCiUBJk1TqvP",
+  "layout": "fill",
+  "hook": "DREI FLIPS AM STÜCK",
+  "hook_full": true,
+  "title": "pissedoffbartender schafft in GTA 6 drei Motorrad-Flips am Stück #shorts",
+  "description": "Das Krasseste, was ich je in diesem Spiel machen werde. Original-Clip: pissedoffbartender – https://www.twitch.tv/pissedoffbartender/clip/RepleteKathishPartridgePanicVis-OjieXCiUBJk1TqvP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bartender #motorrad #flip",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bartender",
+    "motorrad",
+    "flip"
+  ],
+  "tiktok": "Drei Flips am Stück 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Drei Flips am Stück 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 46.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Ja, ja, ja!",
+          "PISSEDOFFBARTENDER"
+        ],
+        [
+          4,
+          9,
+          "Ich liebe es, wenn was funktioniert!",
+          "PISSEDOFFBARTENDER"
+        ],
+        [
+          16,
+          19,
+          "Direkt hintereinander!",
+          "PISSEDOFFBARTENDER"
+        ],
+        [
+          21,
+          25,
+          "Wir drängeln uns vor!",
+          "PISSEDOFFBARTENDER"
+        ],
+        [
+          33,
+          38,
+          "Mach drei draus und ab auf den Highway!",
+          "PISSEDOFFBARTENDER"
+        ],
+        [
+          41,
+          46,
+          "Das Krasseste, was ich je in diesem Spiel machen werde!",
+          "PISSEDOFFBARTENDER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pissedoffbartender",
+  "credit": "Clip: pissedoffbartender (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_jerma_nicht_getroffen",
+  "source": "https://www.twitch.tv/jerma985/clip/DiligentPrettySrirachaCharlieBitMe-ue0jW5vQr6-jOiqb",
+  "layout": "fill",
+  "hook": "WIE HAT MICH NICHTS GETROFFEN?",
+  "hook_full": true,
+  "title": "Jerma985 überlebt in GTA 6 einen Unfall auf dem Highway #shorts",
+  "description": "Wie hat mich nichts getroffen? Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/DiligentPrettySrirachaCharlieBitMe-ue0jW5vQr6-jOiqb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma #highway #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma",
+    "highway",
+    "unfall"
+  ],
+  "tiktok": "Wie hat mich nichts getroffen? 😮 #gta6 #gtavi #fyp",
+  "instagram": "Wie hat mich nichts getroffen? 😮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Oh nein! Wie hat mich nichts getroffen? Keine Ahnung!",
+          "JERMA985"
+        ],
+        [
+          22,
+          30,
+          "Oh mein Gott, die schießen auf sie! Steig ein, los, komm schon!",
+          "JERMA985"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

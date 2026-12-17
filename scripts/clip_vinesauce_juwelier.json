@@ -1,0 +1,39 @@
+{
+  "id": "clip_vinesauce_juwelier",
+  "source": "https://www.twitch.tv/vinesauce/clip/BrightRelentlessBananaHassaanChop-orh5eeVWnT9rWmt2",
+  "layout": "fill",
+  "hook": "MIT DEM TRAKTOR ZUM JUWELIER",
+  "hook_full": true,
+  "title": "Vinesauce fährt in GTA 6 mit dem Traktor zum Juwelier #shorts",
+  "description": "Der Plan hat funktioniert. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/BrightRelentlessBananaHassaanChop-orh5eeVWnT9rWmt2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #traktor #juwelier",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "traktor",
+    "juwelier"
+  ],
+  "tiktok": "Mit dem Traktor zum Juwelier 🚜 #gta6 #gtavi #fyp",
+  "instagram": "Mit dem Traktor zum Juwelier 🚜\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 43.9,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

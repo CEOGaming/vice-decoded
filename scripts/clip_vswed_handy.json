@@ -1,0 +1,64 @@
+{
+  "id": "clip_vswed_handy",
+  "source": "https://www.twitch.tv/vswed/clip/OriginalBlindingLardNerfBlueBlaster-QA5cdljw1eFZYDHu",
+  "layout": "fill",
+  "hook": "HANDY AM STEUER",
+  "hook_full": true,
+  "title": "vswed schaut in GTA 6 beim Fahren aufs Handy #shorts",
+  "description": "Man kann fahren und aufs Handy schauen? Original-Clip: vswed – https://www.twitch.tv/vswed/clip/OriginalBlindingLardNerfBlueBlaster-QA5cdljw1eFZYDHu\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vswed #handy #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vswed",
+    "handy",
+    "unfall"
+  ],
+  "tiktok": "Handy am Steuer 📱 #gta6 #gtavi #fyp",
+  "instagram": "Handy am Steuer 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Wie zum Teufel macht man das Radio an?",
+          "VSWED"
+        ],
+        [
+          3,
+          6,
+          "Oh mein Gott! Man kann fahren und aufs Handy schauen?",
+          "VSWED"
+        ],
+        [
+          6,
+          7,
+          "Hey!",
+          "VSWED"
+        ],
+        [
+          7,
+          10,
+          "Hahaha!",
+          "VSWED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vswed",
+  "credit": "Clip: vswed (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

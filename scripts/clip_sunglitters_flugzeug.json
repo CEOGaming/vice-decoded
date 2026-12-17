@@ -1,0 +1,52 @@
+{
+  "id": "clip_sunglitters_flugzeug",
+  "source": "https://www.twitch.tv/sunglitters/clip/AggressivePlayfulShrimpWoofer-TA8hxlsxrwiVhT80",
+  "layout": "fill",
+  "hook": "ICH BRAUCHE EIN FLUGZEUG",
+  "hook_full": true,
+  "title": "sunglitters will in GTA 6 einfach ein Flugzeug nehmen #shorts",
+  "description": "Darf ich das Flugzeug nehmen? Original-Clip: sunglitters – https://www.twitch.tv/sunglitters/clip/AggressivePlayfulShrimpWoofer-TA8hxlsxrwiVhT80\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sunglitters #flugzeug #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sunglitters",
+    "flugzeug",
+    "lucia"
+  ],
+  "tiktok": "Ich brauche ein Flugzeug ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Ich brauche ein Flugzeug ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Darf ich dieses Flugzeug nehmen?",
+          "SUNGLITTERS"
+        ],
+        [
+          3,
+          6,
+          "Ich brauche ein Flugzeug.",
+          "SUNGLITTERS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sunglitters",
+  "credit": "Clip: sunglitters (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

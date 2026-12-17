@@ -1,0 +1,70 @@
+{
+  "id": "clip_darkviper_boote",
+  "source": "https://www.twitch.tv/darkviperau/clip/CovertPreciousArmadilloWholeWheat-FFwyKSrZByOn_yPy",
+  "layout": "fill",
+  "hook": "SCHIEB EINFACH DIE BOOTE",
+  "hook_full": true,
+  "title": "DarkViperAU verzweifelt in GTA 6 an einer Boots-Mechanik #shorts",
+  "description": "Schieb einfach die Boote! Original-Clip: DarkViperAU – https://www.twitch.tv/darkviperau/clip/CovertPreciousArmadilloWholeWheat-FFwyKSrZByOn_yPy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #darkviper #boot #mechanik",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "darkviper",
+    "boot",
+    "mechanik"
+  ],
+  "tiktok": "Schieb einfach die Boote 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Schieb einfach die Boote 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 29.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Wer macht ein Spiel, wo alles zeitkritisch ist, und man kann die Zeit nicht vorspulen?",
+          "DARKVIPER"
+        ],
+        [
+          6,
+          12,
+          "Ja, die Gezeiten haben sich vielleicht auch geändert.",
+          "DARKVIPER"
+        ],
+        [
+          12,
+          16,
+          "Schieb einfach die Boote!",
+          "DARKVIPER"
+        ],
+        [
+          16,
+          19,
+          "Ich werd verrückt!",
+          "DARKVIPER"
+        ],
+        [
+          19,
+          26,
+          "Diese Mechanik muss überarbeitet werden. Tut mir leid.",
+          "DARKVIPER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DarkViperAU",
+  "credit": "Clip: DarkViperAU (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

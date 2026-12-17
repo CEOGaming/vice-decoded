@@ -1,0 +1,58 @@
+{
+  "id": "clip_jerma_fotoshooting",
+  "source": "https://www.twitch.tv/jerma985/clip/CreativePunchyPotatoOpieOP-I0BS5l5FqyLiQOLk",
+  "layout": "fill",
+  "hook": "DAS FOTOSHOOTING",
+  "hook_full": true,
+  "title": "Jerma985 macht in GTA 6 ein katastrophales Fotoshooting #shorts",
+  "description": "Das ist wirklich furchtbar. Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/CreativePunchyPotatoOpieOP-I0BS5l5FqyLiQOLk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma #foto #kamera",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma",
+    "foto",
+    "kamera"
+  ],
+  "tiktok": "Das Fotoshooting 📸 #gta6 #gtavi #fyp",
+  "instagram": "Das Fotoshooting 📸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Der macht das mit Absicht!",
+          "JERMA985"
+        ],
+        [
+          33,
+          40,
+          "Moment, hab ich mit den ganzen Fotos gerade alles kaputt gemacht?",
+          "JERMA985"
+        ],
+        [
+          50,
+          56,
+          "Oh nein, oh nein, das ist echt furchtbar!",
+          "JERMA985"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

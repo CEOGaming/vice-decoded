@@ -1,0 +1,58 @@
+{
+  "id": "clip_kingmorteezy_feuer",
+  "source": "https://www.twitch.tv/kingmorteezy/clip/FunnyModernSharkNinjaGrumpy-Xq5zRFKFo8KB9KSs",
+  "layout": "fill",
+  "hook": "WAS WAR DAS?",
+  "hook_full": true,
+  "title": "Bei kingmorteezy fängt in GTA 6 plötzlich alles Feuer #shorts",
+  "description": "Was war das? Original-Clip: kingmorteezy – https://www.twitch.tv/kingmorteezy/clip/FunnyModernSharkNinjaGrumpy-Xq5zRFKFo8KB9KSs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kingmorteezy #feuer #halle",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kingmorteezy",
+    "feuer",
+    "halle"
+  ],
+  "tiktok": "Was war das? 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Was war das? 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 37.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          12,
+          15,
+          "Was war das?",
+          "KINGMORTEEZY"
+        ],
+        [
+          23,
+          25,
+          "Was war das?",
+          "KINGMORTEEZY"
+        ],
+        [
+          25,
+          29,
+          "Kann das mal jemand für mich clippen, bitte?",
+          "KINGMORTEEZY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kingmorteezy",
+  "credit": "Clip: kingmorteezy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
