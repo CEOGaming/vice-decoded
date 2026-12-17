@@ -1,0 +1,52 @@
+{
+  "id": "clip_mieze_mach_was",
+  "source": "https://www.twitch.tv/4lph4mieze/clip/PluckyObedientBasenjiEleGiggle-QLnFfyBMLnEepe5G",
+  "layout": "fill",
+  "hook": "MACH MAL WAS!",
+  "hook_full": true,
+  "title": "4lph4mieze kommt in GTA 6 nicht durch die Menge #shorts",
+  "description": "Mach mal was! Original-Clip: 4lph4mieze – https://www.twitch.tv/4lph4mieze/clip/PluckyObedientBasenjiEleGiggle-QLnFfyBMLnEepe5G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #4lph4mieze #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "4lph4mieze",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Mach mal was! 😤 #gta6 #gtavi #fyp",
+  "instagram": "Mach mal was! 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Pausieren wir doch nicht.",
+          "4LPH4MIEZE"
+        ],
+        [
+          24,
+          25,
+          "Mach mal was!",
+          "4LPH4MIEZE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "4lph4mieze",
+  "credit": "Clip: 4lph4mieze (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

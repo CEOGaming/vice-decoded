@@ -1,0 +1,52 @@
+{
+  "id": "clip_viollina_angeln",
+  "source": "https://www.twitch.tv/viollina/clip/ProductiveSuspiciousAlpacaWTRuck-zoq0MODNyu9JYhnv",
+  "layout": "fill",
+  "hook": "EIN AUTO GEANGELT",
+  "hook_full": true,
+  "title": "viollina fischt in GTA 6 ein Auto aus dem Wasser #shorts",
+  "description": "Heute angeln gewesen. Ein Auto gefangen! Original-Clip: viollina – https://www.twitch.tv/viollina/clip/ProductiveSuspiciousAlpacaWTRuck-zoq0MODNyu9JYhnv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #viollina #angeln #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "viollina",
+    "angeln",
+    "auto"
+  ],
+  "tiktok": "Ein Auto geangelt 🎣 #gta6 #gtavi #fyp",
+  "instagram": "Ein Auto geangelt 🎣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Oh!",
+          "VIOLLINA"
+        ],
+        [
+          15,
+          19,
+          "Für ein Auto, Mann!",
+          "VIOLLINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "viollina",
+  "credit": "Clip: viollina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

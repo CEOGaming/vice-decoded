@@ -1,0 +1,52 @@
+{
+  "id": "clip_stokes_fahrschule",
+  "source": "https://www.twitch.tv/stokes/clip/ResourcefulMuddyShieldCharlieBitMe-dkhxqh84MR-eo_Iq",
+  "layout": "fill",
+  "hook": "SO FÄHRT MAN NICHT",
+  "hook_full": true,
+  "title": "stokes zeigt in GTA 6 in 60 Sekunden, wie man nicht fährt #shorts",
+  "description": "Große Ladung kommt durch. Original-Clip: stokes – https://www.twitch.tv/stokes/clip/ResourcefulMuddyShieldCharlieBitMe-dkhxqh84MR-eo_Iq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stokes #fahren #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stokes",
+    "fahren",
+    "chaos"
+  ],
+  "tiktok": "So fährt man nicht 🚙 #gta6 #gtavi #fyp",
+  "instagram": "So fährt man nicht 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Große Ladung kommt durch!",
+          "STOKES"
+        ],
+        [
+          33,
+          36,
+          "Großer Knaller!",
+          "STOKES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "stokes",
+  "credit": "Clip: stokes (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

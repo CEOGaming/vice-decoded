@@ -1,0 +1,46 @@
+{
+  "id": "clip_peter_ghostface",
+  "source": "https://www.twitch.tv/peter/clip/PlacidArtisticCamelRedCoat-jBUlKxUvO7-h4nq3",
+  "layout": "fill",
+  "hook": "AAAH, GHOSTFACE!",
+  "hook_full": true,
+  "title": "Peter erschreckt sich in GTA 6 auf dem Boot #shorts",
+  "description": "Ich war noch nie auf diesem See. Original-Clip: Peter – https://www.twitch.tv/peter/clip/PlacidArtisticCamelRedCoat-jBUlKxUvO7-h4nq3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #peter #boot #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "peter",
+    "boot",
+    "schreck"
+  ],
+  "tiktok": "Aaah, Ghostface! 😱 #gta6 #gtavi #fyp",
+  "instagram": "Aaah, Ghostface! 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ich mach das, weil ich mir diesen See noch nie angeschaut hab, okay?",
+          "PETER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Peter",
+  "credit": "Clip: Peter (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_sackzi_boot_kopfueber",
+  "source": "https://www.twitch.tv/sackzi/clip/DependableDeafGrouseDAESuppy-NvNE03_aVtyNJwqJ",
+  "layout": "fill",
+  "hook": "MEIN BOOT IST KOPFÜBER",
+  "hook_full": true,
+  "title": "Sackzis Boot landet in GTA 6 kopfüber #shorts",
+  "description": "Mein Boot liegt kopfüber! Original-Clip: Sackzi – https://www.twitch.tv/sackzi/clip/DependableDeafGrouseDAESuppy-NvNE03_aVtyNJwqJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sackzi #boot #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sackzi",
+    "boot",
+    "fail"
+  ],
+  "tiktok": "Mein Boot ist kopfüber 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Mein Boot ist kopfüber 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Mein Boot liegt kopfüber!",
+          "SACKZI"
+        ],
+        [
+          20,
+          24,
+          "Super, jetzt steh ich hier wie ein Idiot!",
+          "SACKZI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Sackzi",
+  "credit": "Clip: Sackzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

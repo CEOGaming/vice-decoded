@@ -1,0 +1,58 @@
+{
+  "id": "clip_tone_stunt",
+  "source": "https://www.twitch.tv/tone/clip/ThirstyHeartlessCaribouRuleFive-j_CDsHR1MvZGEQW5",
+  "layout": "fill",
+  "hook": "ALLES ABSICHT",
+  "hook_full": true,
+  "title": "Tone macht in GTA 6 einen Stunt, der zufällig klappt #shorts",
+  "description": "Am besten annehmen, dass alles Absicht war. Original-Clip: Tone – https://www.twitch.tv/tone/clip/ThirstyHeartlessCaribouRuleFive-j_CDsHR1MvZGEQW5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tone #stunt #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tone",
+    "stunt",
+    "auto"
+  ],
+  "tiktok": "Alles Absicht 😎 #gta6 #gtavi #fyp",
+  "instagram": "Alles Absicht 😎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Was ist passiert?",
+          "TONE"
+        ],
+        [
+          15,
+          17,
+          "Bei seinen Stunts fragen wir nie nach.",
+          "NPC"
+        ],
+        [
+          17,
+          20.6,
+          "Am besten annehmen, dass alles Absicht war.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Tone",
+  "credit": "Clip: Tone (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

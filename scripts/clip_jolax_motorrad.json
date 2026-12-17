@@ -1,0 +1,46 @@
+{
+  "id": "clip_jolax_motorrad",
+  "source": "https://www.twitch.tv/jolaxtv/clip/GracefulBoxyWhaleDoggo-rGfF65Dy9no3Q3G1",
+  "layout": "fill",
+  "hook": "DAS REGLE ICH",
+  "hook_full": true,
+  "title": "JolaxTV fährt in GTA 6 mit dem Motorrad in einen Laster #shorts",
+  "description": "Ich regel das. Original-Clip: JolaxTV – https://www.twitch.tv/jolaxtv/clip/GracefulBoxyWhaleDoggo-rGfF65Dy9no3Q3G1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jolaxtv #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jolaxtv",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Das regle ich 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Das regle ich 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich regel das.",
+          "JOLAXTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "JolaxTV",
+  "credit": "Clip: JolaxTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

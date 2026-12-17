@@ -1,0 +1,76 @@
+{
+  "id": "clip_sackzi_zug",
+  "source": "https://www.twitch.tv/sackzi/clip/SpineySlipperyPeafowlMVGame-5mvRr-J08t1BEFXr",
+  "layout": "fill",
+  "hook": "20 MINUTEN AUF DEN ZUG",
+  "hook_full": true,
+  "title": "Sackzi wartet in GTA 6 ewig auf den Zug, weil Jason im Weg steht #shorts",
+  "description": "Ich warte seit 20 Minuten auf den Zug. Original-Clip: Sackzi – https://www.twitch.tv/sackzi/clip/SpineySlipperyPeafowlMVGame-5mvRr-J08t1BEFXr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sackzi #zug #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sackzi",
+    "zug",
+    "fail"
+  ],
+  "tiktok": "20 Minuten auf den Zug 🚂 #gta6 #gtavi #fyp",
+  "instagram": "20 Minuten auf den Zug 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich weiß nicht, was er macht.",
+          "SACKZI"
+        ],
+        [
+          32,
+          34,
+          "Ich steh vor dem Zug. Stopp.",
+          "SACKZI"
+        ],
+        [
+          34,
+          37,
+          "Deswegen fährt er die ganze Zeit nicht los?",
+          "SACKZI"
+        ],
+        [
+          37,
+          40,
+          "Oh Mann!",
+          "SACKZI"
+        ],
+        [
+          43,
+          48,
+          "Ich warte seit 20 Minuten, dass der Zug losfährt!",
+          "SACKZI"
+        ],
+        [
+          52,
+          60,
+          "Ehrlich, das ist deprimierend. Ich schwör's.",
+          "SACKZI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Sackzi",
+  "credit": "Clip: Sackzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

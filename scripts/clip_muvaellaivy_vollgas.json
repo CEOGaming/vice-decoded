@@ -1,0 +1,64 @@
+{
+  "id": "clip_muvaellaivy_vollgas",
+  "source": "https://www.twitch.tv/muvaellaivy/clip/ZealousToughBottleTakeNRG-aLhUtO22Yd_Mdfgn",
+  "layout": "fill",
+  "hook": "IMMER VOLLGAS",
+  "hook_full": true,
+  "title": "muvaellaivy fährt in GTA 6 nur Vollgas #shorts",
+  "description": "Nein, Baby, immer Vollgas! Original-Clip: muvaellaivy – https://www.twitch.tv/muvaellaivy/clip/ZealousToughBottleTakeNRG-aLhUtO22Yd_Mdfgn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #muvaellaivy #vollgas #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "muvaellaivy",
+    "vollgas",
+    "motorrad"
+  ],
+  "tiktok": "Immer Vollgas 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Immer Vollgas 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Okay, benutz vielleicht mal die Bremse.",
+          "MUVAELLAIVY"
+        ],
+        [
+          3,
+          5,
+          "Nein, Baby, immer Vollgas!",
+          "MUVAELLAIVY"
+        ],
+        [
+          5,
+          8,
+          "Juhu!",
+          "MUVAELLAIVY"
+        ],
+        [
+          8,
+          14,
+          "Oh warte, nein, nein, nein, nein, nein!",
+          "MUVAELLAIVY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muvaellaivy",
+  "credit": "Clip: muvaellaivy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

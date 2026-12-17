@@ -1,0 +1,46 @@
+{
+  "id": "clip_apollo_ins_loch",
+  "source": "https://www.twitch.tv/apollolol/clip/GeniusPuzzledTitanNotLikeThis-iziax1QnsaVWQrv1",
+  "layout": "fill",
+  "hook": "DIREKT INS LOCH",
+  "hook_full": true,
+  "title": "Lucia fällt in GTA 6 direkt ins Loch #shorts",
+  "description": "Direkt in unser Loch. Original-Clip: apollolol – https://www.twitch.tv/apollolol/clip/GeniusPuzzledTitanNotLikeThis-iziax1QnsaVWQrv1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #apollolol #lucia #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "apollolol",
+    "lucia",
+    "fail"
+  ],
+  "tiktok": "Direkt ins Loch 🕳️ #gta6 #gtavi #fyp",
+  "instagram": "Direkt ins Loch 🕳️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Oh mein Gott, direkt in unser Loch!",
+          "APOLLOLOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "apollolol",
+  "credit": "Clip: apollolol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

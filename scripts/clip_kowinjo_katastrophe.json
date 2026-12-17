@@ -1,0 +1,76 @@
+{
+  "id": "clip_kowinjo_katastrophe",
+  "source": "https://www.twitch.tv/kowinjo/clip/ResourcefulBrainyNikudonStrawBeary-EYzp9-h9jiNf4_oo",
+  "layout": "fill",
+  "hook": "AUF GRAS KANN ER NICHT",
+  "hook_full": true,
+  "title": "kowinjo erlebt in GTA 6 eine Katastrophe am Bahnübergang #shorts",
+  "description": "Auf Gras kann er nicht fahren. Original-Clip: kowinjo – https://www.twitch.tv/kowinjo/clip/ResourcefulBrainyNikudonStrawBeary-EYzp9-h9jiNf4_oo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kowinjo #zug #katastrophe",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kowinjo",
+    "zug",
+    "katastrophe"
+  ],
+  "tiktok": "Auf Gras kann er nicht 🚂 #gta6 #gtavi #fyp",
+  "instagram": "Auf Gras kann er nicht 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Da ist es doch. Nein! Hab ich nicht gesehen.",
+          "KOWINJO"
+        ],
+        [
+          8,
+          12,
+          "Auf Gras kann er nicht fahren.",
+          "KOWINJO"
+        ],
+        [
+          20,
+          24,
+          "Wie bei mir, auf Gras kann ich nicht fahren.",
+          "KOWINJO"
+        ],
+        [
+          24,
+          31,
+          "Wenn ihr keinen vernünftigen Untergrund habt: immer vorsichtig.",
+          "KOWINJO"
+        ],
+        [
+          41,
+          48,
+          "Jetzt hab ich den besten versteckten Weg genommen, und genau da steht 'ne Karre.",
+          "KOWINJO"
+        ],
+        [
+          48,
+          54,
+          "Die wollen mich. Ich kann nicht mehr fahren.",
+          "KOWINJO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kowinjo",
+  "credit": "Clip: kowinjo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

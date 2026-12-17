@@ -1,0 +1,52 @@
+{
+  "id": "clip_pokelawls_yeet",
+  "source": "https://www.twitch.tv/pokelawls/clip/GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
+  "layout": "fill",
+  "hook": "YEET",
+  "hook_full": true,
+  "title": "pokelawls springt in GTA 6 mit dem E-Scooter vom Dach #shorts",
+  "description": "Hahaha! Original-Clip: pokelawls – https://www.twitch.tv/pokelawls/clip/GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pokelawls #scooter #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pokelawls",
+    "scooter",
+    "sprung"
+  ],
+  "tiktok": "Yeet 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Yeet 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          12,
+          "Wann mach ich mal wieder Trolling in PUBG und Fortnite? Vielleicht bald.",
+          "POKELAWLS"
+        ],
+        [
+          17,
+          22,
+          "Hahahahaha!",
+          "POKELAWLS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pokelawls",
+  "credit": "Clip: pokelawls (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

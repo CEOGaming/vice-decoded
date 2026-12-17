@@ -1,0 +1,46 @@
+{
+  "id": "clip_blackmatter_raeder",
+  "source": "https://www.twitch.tv/blackmatter214/clip/CoyLongInternItsBoshyTime-OwuN2Q9DpKu65BUD",
+  "layout": "fill",
+  "hook": "BESSER ALS SIE AUSSEHEN",
+  "hook_full": true,
+  "title": "blackmatter214 schafft in GTA 6 eine Offroad-Prüfung #shorts",
+  "description": "Die Räder fahren besser, als sie aussehen. Original-Clip: blackmatter214 – https://www.twitch.tv/blackmatter214/clip/CoyLongInternItsBoshyTime-OwuN2Q9DpKu65BUD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #blackmatter #offroad #skill",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "blackmatter",
+    "offroad",
+    "skill"
+  ],
+  "tiktok": "Besser als sie aussehen 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Besser als sie aussehen 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Die Räder fahren hoffentlich besser, als sie aussehen!",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "blackmatter214",
+  "credit": "Clip: blackmatter214 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

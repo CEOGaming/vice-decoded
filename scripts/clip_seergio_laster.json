@@ -1,0 +1,58 @@
+{
+  "id": "clip_seergio_laster",
+  "source": "https://www.twitch.tv/seergiorp/clip/CovertShyTarsierTebowing-I4rgOtoaRSHswvQB",
+  "layout": "fill",
+  "hook": "SCHAU, WAS DU GEMACHT HAST",
+  "hook_full": true,
+  "title": "seergiorp kippt in GTA 6 einen Laster um #shorts",
+  "description": "Schau dir das an, Alter! Original-Clip: seergiorp – https://www.twitch.tv/seergiorp/clip/CovertShyTarsierTebowing-I4rgOtoaRSHswvQB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #seergio #laster #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "seergio",
+    "laster",
+    "crash"
+  ],
+  "tiktok": "Schau, was du gemacht hast 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Schau, was du gemacht hast 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          10,
+          14,
+          "Schau dir das an, Alter!",
+          "SEERGIORP"
+        ],
+        [
+          14,
+          21,
+          "Schau, was der Typ gemacht hat! Schau, was du gemacht hast!",
+          "SEERGIORP"
+        ],
+        [
+          32,
+          34,
+          "Raus! Raus!",
+          "SEERGIORP"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "seergiorp",
+  "credit": "Clip: seergiorp (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

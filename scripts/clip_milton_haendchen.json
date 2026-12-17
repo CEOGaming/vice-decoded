@@ -1,0 +1,58 @@
+{
+  "id": "clip_milton_haendchen",
+  "source": "https://www.twitch.tv/miltontpike1/clip/CleverInexpensiveShingleTBCheesePull-JiI3LQjuT6qjaV3P",
+  "layout": "fill",
+  "hook": "KEIN HÄNDCHENHALTEN!",
+  "hook_full": true,
+  "title": "miltontpike1 spielt in GTA 6 die Händchenhalten-Polizei #shorts",
+  "description": "Kein Händchenhalten hier! Original-Clip: miltontpike1 – https://www.twitch.tv/miltontpike1/clip/CleverInexpensiveShingleTBCheesePull-JiI3LQjuT6qjaV3P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #miltontpike1 #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "miltontpike1",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Kein Händchenhalten! 🚫 #gta6 #gtavi #fyp",
+  "instagram": "Kein Händchenhalten! 🚫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Was zur Hölle?",
+          "MILTONTPIKE1"
+        ],
+        [
+          3,
+          5,
+          "Oh, Leute halten Händchen.",
+          "MILTONTPIKE1"
+        ],
+        [
+          5,
+          8,
+          "Nicht in der Öffentlichkeit!",
+          "MILTONTPIKE1"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "miltontpike1",
+  "credit": "Clip: miltontpike1 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

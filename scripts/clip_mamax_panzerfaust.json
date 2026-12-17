@@ -1,0 +1,64 @@
+{
+  "id": "clip_mamax_panzerfaust",
+  "source": "https://www.twitch.tv/mamaxsamedi/clip/AthleticEnchantingWaterKappaClaus-z0zHz0itWvbQjWuF",
+  "layout": "fill",
+  "hook": "WIE EINE PANZERFAUST",
+  "hook_full": true,
+  "title": "MamaxSamedi hat in GTA 6 nur einen Schuss #shorts",
+  "description": "Ich hatte doch nur einen Schuss! Original-Clip: MamaxSamedi – https://www.twitch.tv/mamaxsamedi/clip/AthleticEnchantingWaterKappaClaus-z0zHz0itWvbQjWuF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mamaxsamedi #schuss #roadtrip",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mamaxsamedi",
+    "schuss",
+    "roadtrip"
+  ],
+  "tiktok": "Wie eine Panzerfaust 💥 #gta6 #gtavi #fyp",
+  "instagram": "Wie eine Panzerfaust 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich hatte doch nur einen Schuss!",
+          "MAMAXSAMEDI"
+        ],
+        [
+          2,
+          5,
+          "Ja klar, das ist wie so eine Panzerfaust.",
+          "MAMAXSAMEDI"
+        ],
+        [
+          5,
+          9,
+          "Ist in Ordnung, Junge. Ist okay.",
+          "MAMAXSAMEDI"
+        ],
+        [
+          20,
+          25,
+          "Was ist mit meinem Mädel? Unterhaltet ihr euch gut heute?",
+          "MAMAXSAMEDI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MamaxSamedi",
+  "credit": "Clip: MamaxSamedi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

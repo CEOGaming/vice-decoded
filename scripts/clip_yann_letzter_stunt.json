@@ -1,0 +1,64 @@
+{
+  "id": "clip_yann_letzter_stunt",
+  "source": "https://www.twitch.tv/yann/clip/TangibleDreamyNeanderthalTBTacoLeft-xFKigWTSImZ1W0VC",
+  "layout": "fill",
+  "hook": "DER LETZTE VON 130 STUNTS",
+  "hook_full": true,
+  "title": "Yann schafft in GTA 6 den letzten von 130 Stunts #shorts",
+  "description": "Stunt geschafft! Original-Clip: Yann – https://www.twitch.tv/yann/clip/TangibleDreamyNeanderthalTBTacoLeft-xFKigWTSImZ1W0VC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #yann #stunts #100prozent",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "yann",
+    "stunts",
+    "100prozent"
+  ],
+  "tiktok": "Der letzte von 130 Stunts 🏆 #gta6 #gtavi #fyp",
+  "instagram": "Der letzte von 130 Stunts 🏆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 46.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          9,
+          "Großer Moment: Ich mache gleich den allerletzten der 130 Stunts in GTA VI.",
+          "YANN"
+        ],
+        [
+          9,
+          16,
+          "Ich musste mich nur hier mit dem Cheetah hinstellen.",
+          "YANN"
+        ],
+        [
+          23,
+          28,
+          "Das ist der letzte von 130. Ich fahr in niemanden rein.",
+          "YANN"
+        ],
+        [
+          28,
+          36,
+          "Stunt geschafft! Ich hab vergessen, die Musik anzumachen. Typisch ich.",
+          "YANN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Yann",
+  "credit": "Clip: Yann (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

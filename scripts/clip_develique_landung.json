@@ -1,0 +1,76 @@
+{
+  "id": "clip_develique_landung",
+  "source": "https://www.twitch.tv/develique/clip/ModernFrigidPizzaHeyGuys-GYv-oF9Kw29YYdQw",
+  "layout": "fill",
+  "hook": "LANDUNG GESCHAFFT ... IRGENDWIE",
+  "hook_full": true,
+  "title": "develique landet in GTA 6 ein großes Flugzeug im Wasser #shorts",
+  "description": "Schau dir meinen Daumen an. Original-Clip: develique – https://www.twitch.tv/develique/clip/ModernFrigidPizzaHeyGuys-GYv-oF9Kw29YYdQw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #develique #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "develique",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Landung geschafft 🛬 #gta6 #gtavi #fyp",
+  "instagram": "Landung geschafft 🛬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 60.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich seh gar nichts.",
+          "DEVELIQUE"
+        ],
+        [
+          21,
+          25,
+          "Danach müssen wir auf eine kleine Karibikinsel.",
+          "DEVELIQUE"
+        ],
+        [
+          25,
+          30,
+          "Wir werden überall gesucht.",
+          "DEVELIQUE"
+        ],
+        [
+          36,
+          39,
+          "Das ist ein großes Flugzeug.",
+          "DEVELIQUE"
+        ],
+        [
+          39,
+          46,
+          "Schau dir meinen Daumen an, so fest hab ich hochgezogen!",
+          "DEVELIQUE"
+        ],
+        [
+          46,
+          52,
+          "Guck mal. Ich hab so fest gedrückt.",
+          "DEVELIQUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "develique",
+  "credit": "Clip: develique (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

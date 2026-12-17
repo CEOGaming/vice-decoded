@@ -1,0 +1,70 @@
+{
+  "id": "clip_shads_fassrolle",
+  "source": "https://www.twitch.tv/shads_fluff/clip/DifficultBenevolentWerewolfGrammarKing-QSqQb8lC7TYHURCh",
+  "layout": "fill",
+  "hook": "MACH EINE FASSROLLE!",
+  "hook_full": true,
+  "title": "shads_fluff macht in GTA 6 eine Fassrolle mit dem Auto #shorts",
+  "description": "Mein Fahrstil in einem Wort: ungeduldig. Original-Clip: shads_fluff – https://www.twitch.tv/shads_fluff/clip/DifficultBenevolentWerewolfGrammarKing-QSqQb8lC7TYHURCh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #shads #fassrolle #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "shads",
+    "fassrolle",
+    "auto"
+  ],
+  "tiktok": "Mach eine Fassrolle! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Mach eine Fassrolle! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich bin falsch abgebogen.",
+          "SHADS_FLUFF"
+        ],
+        [
+          4,
+          8,
+          "Egal!",
+          "SHADS_FLUFF"
+        ],
+        [
+          8,
+          10,
+          "Ja! Oh Mist!",
+          "SHADS_FLUFF"
+        ],
+        [
+          10,
+          14,
+          "Oh mein Gott, ich sterbe.",
+          "SHADS_FLUFF"
+        ],
+        [
+          19,
+          26,
+          "Mein Fahrstil in diesem Spiel lässt sich mit einem Wort beschreiben: ungeduldig.",
+          "SHADS_FLUFF"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "shads_fluff",
+  "credit": "Clip: shads_fluff (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
