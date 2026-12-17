@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "Ey, die brauchen aber lange, ne? Ey, was ist das, das Flugzeug drin, ne?"
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "Hast du das gesehen?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Ah, Scheiße!"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Nein!"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Oh, ich hab eine Kacke!"
+    },
+    {
+      "start": 9.3,
+      "end": 13.6,
+      "text": "Oh, bitte!"
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 14.6,
+      "end": 15.6,
+      "text": "Wooo!"
+    }
+  ]
+}

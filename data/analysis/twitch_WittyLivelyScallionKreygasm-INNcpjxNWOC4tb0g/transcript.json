@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "Lou take it back take it back"
+    },
+    {
+      "start": 4.2,
+      "end": 5.8,
+      "text": "Lou Lou"
+    },
+    {
+      "start": 5.8,
+      "end": 23.8,
+      "text": "Let's get out of here. What?"
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "Brother, what the freaking hell was that man?"
+    },
+    {
+      "start": 27.0,
+      "end": 29.9,
+      "text": "Brother are you are you kidding me, man? No, bro"
+    }
+  ]
+}

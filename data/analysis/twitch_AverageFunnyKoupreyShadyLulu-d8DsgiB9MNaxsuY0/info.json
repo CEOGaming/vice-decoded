@@ -1,0 +1,23 @@
+{
+  "id": "twitch_AverageFunnyKoupreyShadyLulu-d8DsgiB9MNaxsuY0",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/dunc/clip/AverageFunnyKoupreyShadyLulu-d8DsgiB9MNaxsuY0",
+  "title": "Body Check !!!",
+  "creator": "Dunc",
+  "creator_login": "dunc",
+  "creator_url": "https://twitch.tv/Dunc",
+  "views": 1117,
+  "duration": 25.2,
+  "language": "en",
+  "created_at": "2026-12-16T06:34:01Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c2464fc3-f7d0-4809-a813-f596086e8a08/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 16.86,
+  "facecam": [
+    0.5785,
+    0.4713,
+    0.4215,
+    0.5
+  ]
+}

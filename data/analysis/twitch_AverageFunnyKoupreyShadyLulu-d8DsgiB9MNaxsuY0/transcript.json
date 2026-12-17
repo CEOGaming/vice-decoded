@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.4,
+      "end": 9.2,
+      "text": "Oh damn dude! Who the hell was that lady?"
+    },
+    {
+      "start": 9.2,
+      "end": 15.9,
+      "text": "What's that? Did you see her? She rammed me with my bike and then shot me in the head. She was hardcore."
+    },
+    {
+      "start": 16.4,
+      "end": 20.9,
+      "text": "Oh damn peeps, I thought I was a hardcore biker lady. She was hard freakin' core."
+    },
+    {
+      "start": 20.9,
+      "end": 24.1,
+      "text": "She let you ram into me and then outside shot me."
+    }
+  ]
+}
