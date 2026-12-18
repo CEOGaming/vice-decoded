@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "¡Lo odio! ¡Lo odio! ¡Lo odio! ¡Ahí está! ¡Por esto lo odio! ¡Por esto! ¡Qué coño haces, tío!"
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "¡Qué locura, hombre! ¡Qué locura!"
+    },
+    {
+      "start": 13.0,
+      "end": 23.5,
+      "text": "Jason, ¡mira! ¡Mira el tanque con seguido gordo! ¡Ven, súbete!"
+    },
+    {
+      "start": 23.5,
+      "end": 31.4,
+      "text": "¡Esto es locura, eh!"
+    }
+  ]
+}
