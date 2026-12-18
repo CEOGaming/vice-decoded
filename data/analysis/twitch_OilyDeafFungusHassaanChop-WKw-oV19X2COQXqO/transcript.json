@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 6.8,
+      "text": "I'll just call it Doom day from now on."
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "Rated mature."
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "Doom day video game one."
+    },
+    {
+      "start": 9.8,
+      "end": 15.9,
+      "text": "Well, it was a car kind of quick."
+    },
+    {
+      "start": 15.9,
+      "end": 25.8,
+      "text": "Oh my, why'd you get up there?"
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "You got up at the worst time, Lucia."
+    }
+  ]
+}

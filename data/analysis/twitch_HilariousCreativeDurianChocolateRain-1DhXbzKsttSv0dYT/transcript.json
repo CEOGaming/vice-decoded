@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Não é carro desse carro, né?"
+    },
+    {
+      "start": 6.9,
+      "end": 9.4,
+      "text": "Ó, porque esse carro não quer dar um rei aqui, mano!"
+    },
+    {
+      "start": 10.6,
+      "end": 13.1,
+      "text": "Elas entraram ali, que droga, que drogui."
+    },
+    {
+      "start": 13.1,
+      "end": 23.4,
+      "text": "Como é cheio isso aqui?"
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Calma."
+    }
+  ]
+}

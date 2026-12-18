@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 5.1,
+      "text": "¡Ay, chuchillo ven!"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "¿Qué no te he visto en la puerta?"
+    }
+  ]
+}

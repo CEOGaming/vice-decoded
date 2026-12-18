@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Legt das an meinem Controller?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Kann doch nicht sein."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Du bist zu langsam?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Wie zu langsam?"
+    },
+    {
+      "start": 8.0,
+      "end": 11.7,
+      "text": "Gibst du auf Gas?"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Oh."
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Hey, ich wusste irgendwie nicht, dass ich Gas geben muss."
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "Ich..."
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "Ich habe jetzt ja keinen Gas dabei gegeben."
+    }
+  ]
+}

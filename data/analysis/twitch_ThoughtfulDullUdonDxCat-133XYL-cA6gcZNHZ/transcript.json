@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.4,
+      "text": "Yo, that shit was mad funny."
+    },
+    {
+      "start": 12.4,
+      "end": 16.4,
+      "text": "Why she ran over like that?"
+    },
+    {
+      "start": 18.4,
+      "end": 22.4,
+      "text": "Girls, please clip that."
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "I literally can't."
+    },
+    {
+      "start": 26.4,
+      "end": 29.4,
+      "text": "That shit was too fucking funny."
+    }
+  ]
+}
