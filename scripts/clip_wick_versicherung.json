@@ -1,0 +1,39 @@
+{
+  "id": "clip_wick_versicherung",
+  "source": "https://www.twitch.tv/wicktalkpodcast/clip/PeppyExcitedPheasantMVGame-qtlSj9-KwIVm_RXP",
+  "layout": "fill",
+  "hook": "ICH HAB VERSICHERUNG",
+  "hook_full": true,
+  "title": "WickTalkPodcast rammt in GTA 6 einfach alles, er ist ja versichert #shorts",
+  "description": "Nimm ruhig, ich bin versichert. Original-Clip: WickTalkPodcast – https://www.twitch.tv/wicktalkpodcast/clip/PeppyExcitedPheasantMVGame-qtlSj9-KwIVm_RXP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wicktalk #versicherung #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wicktalk",
+    "versicherung",
+    "crash"
+  ],
+  "tiktok": "Ich bin versichert 😎 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin versichert 😎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.3,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "WickTalkPodcast",
+  "credit": "Clip: WickTalkPodcast (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

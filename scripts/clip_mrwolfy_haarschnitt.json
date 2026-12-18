@@ -1,0 +1,70 @@
+{
+  "id": "clip_mrwolfy_haarschnitt",
+  "source": "https://www.twitch.tv/mrw01fy/clip/TalentedSuperBaboonBabyRage-CLUH-rfPYWqApzEW",
+  "layout": "fill",
+  "hook": "ICH WILL NUR ZUM FRISEUR",
+  "hook_full": true,
+  "title": "MrW01fy greift in GTA 6 aus Versehen einen Polizisten an #shorts",
+  "description": "Ich wollte nur Jasons Hand halten. Original-Clip: MrW01fy – https://www.twitch.tv/mrw01fy/clip/TalentedSuperBaboonBabyRage-CLUH-rfPYWqApzEW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mrw01fy #polizei #friseur",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mrw01fy",
+    "polizei",
+    "friseur"
+  ],
+  "tiktok": "Ich will nur zum Friseur 💇 #gta6 #gtavi #fyp",
+  "instagram": "Ich will nur zum Friseur 💇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Heute nicht, Officer. Wir warten ab.",
+          "NPC"
+        ],
+        [
+          5,
+          10,
+          "Ich wollte nur Jasons Hand halten.",
+          "MRW01FY"
+        ],
+        [
+          14,
+          20,
+          "Ich will nur zum Friseur!",
+          "MRW01FY"
+        ],
+        [
+          20,
+          26,
+          "Oh nein, ich will nur meinen Haarschnitt!",
+          "MRW01FY"
+        ],
+        [
+          26,
+          30,
+          "Ich wollte nur seine Hand halten.",
+          "MRW01FY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MrW01fy",
+  "credit": "Clip: MrW01fy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

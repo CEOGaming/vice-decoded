@@ -1,0 +1,58 @@
+{
+  "id": "clip_alpha_temu_jason",
+  "source": "https://www.twitch.tv/alphasn0ww0lf200/clip/BombasticIncredulousMarjoramTTours-a7-dpvTBl9FYPR3-",
+  "layout": "fill",
+  "hook": "JASON UND LUCIA VON TEMU",
+  "hook_full": true,
+  "title": "alphasn0ww0lf200 trifft in GTA 6 die Billig-Version von Jason und Lucia #shorts",
+  "description": "Die Temu-Version von Jason und Lucia. Original-Clip: alphasn0ww0lf200 – https://www.twitch.tv/alphasn0ww0lf200/clip/BombasticIncredulousMarjoramTTours-a7-dpvTBl9FYPR3-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alphasn0ww0lf200 #temu #npc",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alphasn0ww0lf200",
+    "temu",
+    "npc"
+  ],
+  "tiktok": "Jason und Lucia von Temu 😂 #gta6 #gtavi #fyp",
+  "instagram": "Jason und Lucia von Temu 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Okay, ich komm ja schon.",
+          "ALPHASN0WW0LF200"
+        ],
+        [
+          8,
+          10,
+          "Beruhig dich, beruhig dich.",
+          "ALPHASN0WW0LF200"
+        ],
+        [
+          10,
+          13,
+          "Beruhig dich, ja.",
+          "ALPHASN0WW0LF200"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alphasn0ww0lf200",
+  "credit": "Clip: alphasn0ww0lf200 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

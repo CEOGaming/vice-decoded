@@ -1,0 +1,58 @@
+{
+  "id": "clip_cedrilc_strandstunt",
+  "source": "https://www.twitch.tv/cedrilc/clip/FrozenPlayfulMonkeyDansGame-b6c5DH_Lh_LxyswU",
+  "layout": "fill",
+  "hook": "WAS WAR DAS?!",
+  "hook_full": true,
+  "title": "cedrilc springt in GTA 6 mit dem Motorrad über den Strand #shorts",
+  "description": "Oh mein Gott, was war das? Original-Clip: cedrilc – https://www.twitch.tv/cedrilc/clip/FrozenPlayfulMonkeyDansGame-b6c5DH_Lh_LxyswU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #cedrilc #stunt #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "cedrilc",
+    "stunt",
+    "motorrad"
+  ],
+  "tiktok": "Strandstunt 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Strandstunt 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Oh mein Gott!",
+          "CEDRILC"
+        ],
+        [
+          7,
+          9,
+          "Oh mein Gott!",
+          "CEDRILC"
+        ],
+        [
+          9,
+          10.1,
+          "Was war das?",
+          "CEDRILC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cedrilc",
+  "credit": "Clip: cedrilc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

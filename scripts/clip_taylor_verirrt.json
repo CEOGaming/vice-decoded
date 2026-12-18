@@ -1,0 +1,52 @@
+{
+  "id": "clip_taylor_verirrt",
+  "source": "https://www.twitch.tv/taylor_tdf/clip/DeafBlindingDotterelWTRuck-pitpCHLjeNwzLPli",
+  "layout": "fill",
+  "hook": "ICH HAB MICH VERIRRT",
+  "hook_full": true,
+  "title": "Taylor_TDF wird in GTA 6 von einer Frau angequatscht #shorts",
+  "description": "Ich hab mich hier verirrt. Original-Clip: Taylor_TDF – https://www.twitch.tv/taylor_tdf/clip/DeafBlindingDotterelWTRuck-pitpCHLjeNwzLPli\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #taylortdf #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "taylortdf",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Ich hab mich verirrt 🙈 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab mich verirrt 🙈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Vertrau mir, verfolg das mal ...",
+          "TAYLOR_TDF"
+        ],
+        [
+          2,
+          6,
+          "Quatsch, ich hab mich hier verirrt.",
+          "TAYLOR_TDF"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Taylor_TDF",
+  "credit": "Clip: Taylor_TDF (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

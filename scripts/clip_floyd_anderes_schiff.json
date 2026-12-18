@@ -1,0 +1,52 @@
+{
+  "id": "clip_floyd_anderes_schiff",
+  "source": "https://www.twitch.tv/floydschov/clip/SpineyDifficultGarageMau5-kQg6B1jhlzLXlkWs",
+  "layout": "fill",
+  "hook": "NOCH EIN SCHIFF?!",
+  "hook_full": true,
+  "title": "FloydSchov taucht in GTA 6 und erschreckt sich vor einem Wrack #shorts",
+  "description": "Wie kann hier noch ein Schiff sein? Original-Clip: FloydSchov – https://www.twitch.tv/floydschov/clip/SpineyDifficultGarageMau5-kQg6B1jhlzLXlkWs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #floydschov #tauchen #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "floydschov",
+    "tauchen",
+    "schreck"
+  ],
+  "tiktok": "Gruselig da unten 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Gruselig da unten 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Wie kann hier noch ein Schiff sein?",
+          "FLOYDSCHOV"
+        ],
+        [
+          10,
+          13,
+          "Ich hab mich so er...",
+          "FLOYDSCHOV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "FloydSchov",
+  "credit": "Clip: FloydSchov (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

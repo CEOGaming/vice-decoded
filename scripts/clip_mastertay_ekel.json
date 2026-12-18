@@ -1,0 +1,46 @@
+{
+  "id": "clip_mastertay_ekel",
+  "source": "https://www.twitch.tv/mastertay/clip/HandsomeExcitedPterodactylRitzMitz-YBZ0Oe5kQKmlnrQV",
+  "layout": "fill",
+  "hook": "STADTVERKEHR MIT TAY",
+  "hook_full": true,
+  "title": "MasterTay fährt in GTA 6 durch Vice City #shorts",
+  "description": "Ich dachte, ich hab was gehört. Original-Clip: MasterTay – https://www.twitch.tv/mastertay/clip/HandsomeExcitedPterodactylRitzMitz-YBZ0Oe5kQKmlnrQV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mastertay #fahren #vicecity",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mastertay",
+    "fahren",
+    "vicecity"
+  ],
+  "tiktok": "Unterwegs in Vice City 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Unterwegs in Vice City 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Ich dachte, ich hab was gehört.",
+          "MASTERTAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MasterTay",
+  "credit": "Clip: MasterTay (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

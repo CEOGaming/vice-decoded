@@ -1,0 +1,76 @@
+{
+  "id": "clip_dili_jedes_mal",
+  "source": "https://www.twitch.tv/dili/clip/FlirtyAmericanTiger4Head-TmJnhNpVJcHwWroR",
+  "layout": "fill",
+  "hook": "JEDES MAL IST WAS",
+  "hook_full": true,
+  "title": "Dili hat in GTA 6 wieder einmal Pech #shorts",
+  "description": "Jedes Mal muss was sein. Original-Clip: Dili – https://www.twitch.tv/dili/clip/FlirtyAmericanTiger4Head-TmJnhNpVJcHwWroR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dili #pech #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dili",
+    "pech",
+    "fail"
+  ],
+  "tiktok": "Jedes Mal ist was 😩 #gta6 #gtavi #fyp",
+  "instagram": "Jedes Mal ist was 😩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 55.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          10,
+          "Oh Mist.",
+          "DILI"
+        ],
+        [
+          12,
+          14,
+          "Wie passiert das immer?",
+          "DILI"
+        ],
+        [
+          14,
+          16,
+          "Wie?",
+          "DILI"
+        ],
+        [
+          16,
+          20,
+          "Ich versteh das nicht.",
+          "DILI"
+        ],
+        [
+          32,
+          34,
+          "Jedes Mal muss was sein.",
+          "DILI"
+        ],
+        [
+          34,
+          38,
+          "Immer haben wir Pech.",
+          "DILI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Dili",
+  "credit": "Clip: Dili (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

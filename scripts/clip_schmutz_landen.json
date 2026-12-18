@@ -1,0 +1,64 @@
+{
+  "id": "clip_schmutz_landen",
+  "source": "https://www.twitch.tv/schmutz133/clip/FunnyPiliableWerewolfDoggo-grYiV2bBJPP7oQXX",
+  "layout": "fill",
+  "hook": "LANDEN IST NICHT SCHWER",
+  "hook_full": true,
+  "title": "Schmutz133 zeigt in GTA 6, wie einfach Landen ist #shorts",
+  "description": "Guck mal, der Profi. Original-Clip: Schmutz133 – https://www.twitch.tv/schmutz133/clip/FunnyPiliableWerewolfDoggo-grYiV2bBJPP7oQXX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schmutz133 #landen #profi",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schmutz133",
+    "landen",
+    "profi"
+  ],
+  "tiktok": "Landen ist nicht schwer ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Landen ist nicht schwer ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Ist Landen schwer?",
+          "SCHMUTZ133"
+        ],
+        [
+          9,
+          14,
+          "Nee, Landen ist nicht so schwer.",
+          "SCHMUTZ133"
+        ],
+        [
+          14,
+          20,
+          "Guck mal, der Profi, Digga. Der Profi.",
+          "SCHMUTZ133"
+        ],
+        [
+          21,
+          26.1,
+          "Okay. Landen ist nicht so schwer.",
+          "SCHMUTZ133"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Schmutz133",
+  "credit": "Clip: Schmutz133 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "clip_luxlo_banane",
+  "source": "https://www.twitch.tv/luxlo/clip/CrunchySmoothDonutThunBeast-GqN4YheFaCzMKAns",
+  "layout": "fill",
+  "hook": "BANANE ODER WAFFE?",
+  "hook_full": true,
+  "title": "luxlo überfällt in GTA 6 einen Laden mit einer Banane #shorts",
+  "description": "Das ist keine Waffe, das ist eine Banane. Original-Clip: luxlo – https://www.twitch.tv/luxlo/clip/CrunchySmoothDonutThunBeast-GqN4YheFaCzMKAns\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #luxlo #banane #ueberfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "luxlo",
+    "banane",
+    "ueberfall"
+  ],
+  "tiktok": "Überfall mit Banane 🍌 #gta6 #gtavi #fyp",
+  "instagram": "Überfall mit Banane 🍌\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Der hat eine Banane.",
+          "VERKÄUFER"
+        ],
+        [
+          2,
+          5,
+          "Nein, das ist eine Waffe. Gib mir das Geld!",
+          "LUXLO"
+        ],
+        [
+          5,
+          8,
+          "Raus hier, oder ich ruf die Polizei!",
+          "VERKÄUFER"
+        ],
+        [
+          8,
+          13,
+          "Mit einer Banane gibt's höchstens einen blauen Fleck.",
+          "VERKÄUFER"
+        ],
+        [
+          13,
+          16,
+          "Kann ich dann ein paar Orangen mitnehmen?",
+          "LUXLO"
+        ],
+        [
+          21,
+          25,
+          "War wenigstens keine echte Waffe, oder?",
+          "LUXLO"
+        ],
+        [
+          36,
+          40,
+          "Hallo? Bitte.",
+          "LUXLO"
+        ],
+        [
+          40,
+          42,
+          "Ich hab übrigens eine echte Waffe.",
+          "LUXLO"
+        ],
+        [
+          42,
+          45,
+          "Rück das Geld raus.",
+          "LUXLO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "luxlo",
+  "credit": "Clip: luxlo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

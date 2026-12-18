@@ -1,0 +1,64 @@
+{
+  "id": "clip_taylor_kann_nicht_sein",
+  "source": "https://www.twitch.tv/taylor_tdf/clip/SpineySlickSheepDeIlluminati-auh_2xgp2yoLJJax",
+  "layout": "fill",
+  "hook": "KANN NICHT SEIN",
+  "hook_full": true,
+  "title": "Taylor_TDF baut in GTA 6 einen Unfall auf der Autobahn #shorts",
+  "description": "Kann nicht sein, Digga. Original-Clip: Taylor_TDF – https://www.twitch.tv/taylor_tdf/clip/SpineySlickSheepDeIlluminati-auh_2xgp2yoLJJax\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #taylortdf #unfall #autobahn",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "taylortdf",
+    "unfall",
+    "autobahn"
+  ],
+  "tiktok": "Kann nicht sein 😳 #gta6 #gtavi #fyp",
+  "instagram": "Kann nicht sein 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh, oh, oh, oh!",
+          "TAYLOR_TDF"
+        ],
+        [
+          2,
+          5,
+          "Nee.",
+          "TAYLOR_TDF"
+        ],
+        [
+          11,
+          14,
+          "Nee.",
+          "TAYLOR_TDF"
+        ],
+        [
+          17,
+          20.6,
+          "Kann nicht sein, nee, kann nicht sein.",
+          "TAYLOR_TDF"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Taylor_TDF",
+  "credit": "Clip: Taylor_TDF (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

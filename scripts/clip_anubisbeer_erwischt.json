@@ -1,0 +1,58 @@
+{
+  "id": "clip_anubisbeer_erwischt",
+  "source": "https://www.twitch.tv/anubisbeer/clip/WonderfulSplendidFinchDatSheffy-w7zeMv6UPDTUv0eV",
+  "layout": "fill",
+  "hook": "HAB IHN!",
+  "hook_full": true,
+  "title": "AnubisBeer liefert sich in GTA 6 eine Schießerei #shorts",
+  "description": "Hab ihn! Original-Clip: AnubisBeer – https://www.twitch.tv/anubisbeer/clip/WonderfulSplendidFinchDatSheffy-w7zeMv6UPDTUv0eV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #anubisbeer #action #schiesserei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "anubisbeer",
+    "action",
+    "schiesserei"
+  ],
+  "tiktok": "Hab ihn! 🔫 #gta6 #gtavi #fyp",
+  "instagram": "Hab ihn! 🔫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Worauf wartest du?",
+          "PARTNER"
+        ],
+        [
+          3,
+          5,
+          "Hey!",
+          "ANUBISBEER"
+        ],
+        [
+          15,
+          18,
+          "Hab ihn!",
+          "ANUBISBEER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AnubisBeer",
+  "credit": "Clip: AnubisBeer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

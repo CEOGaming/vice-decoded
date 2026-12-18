@@ -1,0 +1,58 @@
+{
+  "id": "clip_fettman_wo_ist_er",
+  "source": "https://www.twitch.tv/fettman3000/clip/FuriousFitLionTBCheesePull-1PC8PQq8y5tS7exS",
+  "layout": "fill",
+  "hook": "WO IST ER?",
+  "hook_full": true,
+  "title": "fettman3000 erschreckt sich in GTA 6 in einem dunklen Haus #shorts",
+  "description": "Oh Gott, wo ist er? Original-Clip: fettman3000 – https://www.twitch.tv/fettman3000/clip/FuriousFitLionTBCheesePull-1PC8PQq8y5tS7exS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fettman3000 #horror #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fettman3000",
+    "horror",
+    "schreck"
+  ],
+  "tiktok": "Kurz erschrocken 😱 #gta6 #gtavi #fyp",
+  "instagram": "Kurz erschrocken 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 39.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Oh Gott. Wo ist er?",
+          "FETTMAN3000"
+        ],
+        [
+          11,
+          14,
+          "Was ist das denn?",
+          "FETTMAN3000"
+        ],
+        [
+          28,
+          30,
+          "Der ist ja ganz krank.",
+          "FETTMAN3000"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fettman3000",
+  "credit": "Clip: fettman3000 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
