@@ -1,0 +1,58 @@
+{
+  "id": "clip_rayydc_flugzeug_absicht",
+  "source": "https://www.twitch.tv/rayydc/clip/CreativeTubularSandstormPMSTwin-IcqVqBDHAFRRBnlH",
+  "layout": "fill",
+  "hook": "DAS IST MIT ABSICHT",
+  "hook_full": true,
+  "title": "rayydc crasht in GTA 6 mit dem Flugzeug in den Wald #shorts",
+  "description": "Das Flugzeug macht das mit Absicht. Original-Clip: rayydc – https://www.twitch.tv/rayydc/clip/CreativeTubularSandstormPMSTwin-IcqVqBDHAFRRBnlH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rayydc #flugzeug #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rayydc",
+    "flugzeug",
+    "crash"
+  ],
+  "tiktok": "Das Flugzeug hasst mich ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Das Flugzeug hasst mich ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Du blödes Flugzeug!",
+          "RAYYDC"
+        ],
+        [
+          2,
+          6,
+          "Das ist mit Absicht!",
+          "RAYYDC"
+        ],
+        [
+          16,
+          18,
+          "Und jetzt geht's nach oben?",
+          "RAYYDC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rayydc",
+  "credit": "Clip: rayydc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

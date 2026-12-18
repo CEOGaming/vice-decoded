@@ -1,0 +1,46 @@
+{
+  "id": "clip_ladyleo_keine_ausfahrt",
+  "source": "https://www.twitch.tv/itsladyleo/clip/ExpensiveFantasticCheesecakeWoofer-QNASe0_nfjmACnZS",
+  "layout": "fill",
+  "hook": "DAS IST KEINE AUSFAHRT",
+  "hook_full": true,
+  "title": "itsladyleo nimmt in GTA 6 die falsche Ausfahrt #shorts",
+  "description": "Das ist keine Ausfahrt. Original-Clip: itsladyleo – https://www.twitch.tv/itsladyleo/clip/ExpensiveFantasticCheesecakeWoofer-QNASe0_nfjmACnZS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #itsladyleo #ausfahrt #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "itsladyleo",
+    "ausfahrt",
+    "crash"
+  ],
+  "tiktok": "Das ist keine Ausfahrt 🛣️ #gta6 #gtavi #fyp",
+  "instagram": "Das ist keine Ausfahrt 🛣️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Wer Fragen hat, fragt einfach.",
+          "ITSLADYLEO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "itsladyleo",
+  "credit": "Clip: itsladyleo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

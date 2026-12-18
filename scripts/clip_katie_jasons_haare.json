@@ -1,0 +1,64 @@
+{
+  "id": "clip_katie_jasons_haare",
+  "source": "https://www.twitch.tv/ohkatiemarie/clip/FurryTamePangolinThisIsSparta-S0O7Je8r7bImFO7U",
+  "layout": "fill",
+  "hook": "ABGELENKT VON JASONS HAAREN",
+  "hook_full": true,
+  "title": "ohkatiemarie baut in GTA 6 einen Unfall, weil sie auf Jasons Haare schaut #shorts",
+  "description": "Ich war abgelenkt. Original-Clip: ohkatiemarie – https://www.twitch.tv/ohkatiemarie/clip/FurryTamePangolinThisIsSparta-S0O7Je8r7bImFO7U\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ohkatiemarie #jason #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ohkatiemarie",
+    "jason",
+    "unfall"
+  ],
+  "tiktok": "Jasons Haare sind schuld 💇 #gta6 #gtavi #fyp",
+  "instagram": "Jasons Haare sind schuld 💇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Läuft super. Mir geht's super.",
+          "OHKATIEMARIE"
+        ],
+        [
+          4,
+          10,
+          "Ich hab auf Jasons Haare geschaut. Oh nein.",
+          "OHKATIEMARIE"
+        ],
+        [
+          10,
+          17,
+          "Die sehen so majestätisch aus. Ich war abgelenkt.",
+          "OHKATIEMARIE"
+        ],
+        [
+          17,
+          24,
+          "Hält das Auto den Sprung noch aus?",
+          "OHKATIEMARIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ohkatiemarie",
+  "credit": "Clip: ohkatiemarie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

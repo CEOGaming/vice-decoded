@@ -1,0 +1,64 @@
+{
+  "id": "clip_phillyc_geht_noch",
+  "source": "https://www.twitch.tv/phillyc86/clip/ThankfulCrowdedAirGuitarYee-LzCH72xUn-sWUSGR",
+  "layout": "fill",
+  "hook": "GEHT NOCH, ALLES GUT",
+  "hook_full": true,
+  "title": "phillyc86 fährt in GTA 6 mit einem kaputten Auto weiter #shorts",
+  "description": "Geht noch, alles gut. Original-Clip: phillyc86 – https://www.twitch.tv/phillyc86/clip/ThankfulCrowdedAirGuitarYee-LzCH72xUn-sWUSGR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #phillyc86 #auto #kaputt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "phillyc86",
+    "auto",
+    "kaputt"
+  ],
+  "tiktok": "Geht noch, alles gut 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Geht noch, alles gut 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Nein, im Ernst? Oh Mist.",
+          "PHILLYC86"
+        ],
+        [
+          7,
+          11,
+          "Ernsthaft, du verarschst mich, oder?",
+          "PHILLYC86"
+        ],
+        [
+          11,
+          19,
+          "Geht noch, alles gut, funktioniert.",
+          "PHILLYC86"
+        ],
+        [
+          19,
+          26,
+          "Ups, geht noch. Damit können wir arbeiten.",
+          "PHILLYC86"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "phillyc86",
+  "credit": "Clip: phillyc86 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

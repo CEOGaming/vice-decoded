@@ -1,0 +1,58 @@
+{
+  "id": "clip_cyberpunk_laster",
+  "source": "https://www.twitch.tv/der_cyberpunk/clip/CrunchySoftBisonPogChamp-6PxdyZ_d9V5P19Uk",
+  "layout": "fill",
+  "hook": "LASTER-PROFI UNTERWEGS",
+  "hook_full": true,
+  "title": "der_cyberpunk fährt in GTA 6 Laster und redet über Plätzchen #shorts",
+  "description": "Plätzchen-Talk im Laster. Original-Clip: der_cyberpunk – https://www.twitch.tv/der_cyberpunk/clip/CrunchySoftBisonPogChamp-6PxdyZ_d9V5P19Uk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dercyberpunk #laster #fahren",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dercyberpunk",
+    "laster",
+    "fahren"
+  ],
+  "tiktok": "Laster und Plätzchen 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Laster und Plätzchen 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          9,
+          "Ist das Rezept von den Mädchen geblieben?",
+          "DER_CYBERPUNK"
+        ],
+        [
+          9,
+          14,
+          "Von den ...",
+          "DER_CYBERPUNK"
+        ],
+        [
+          14,
+          20,
+          "Von den Plätzchen!",
+          "DER_CYBERPUNK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "der_cyberpunk",
+  "credit": "Clip: der_cyberpunk (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

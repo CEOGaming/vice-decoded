@@ -1,0 +1,88 @@
+{
+  "id": "clip_momba_kann_fahren",
+  "source": "https://www.twitch.tv/momba_gaming/clip/HonestEasyRadicchioStinkyCheese-GyXSqshfFuF0imgU",
+  "layout": "fill",
+  "hook": "DER KANN FAHREN",
+  "hook_full": true,
+  "title": "momba_gaming flieht in GTA 6 vor der Polizei und scheitert #shorts",
+  "description": "Steig ins Auto! Original-Clip: momba_gaming – https://www.twitch.tv/momba_gaming/clip/HonestEasyRadicchioStinkyCheese-GyXSqshfFuF0imgU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mombagaming #polizei #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mombagaming",
+    "polizei",
+    "flucht"
+  ],
+  "tiktok": "Steig ins Auto! 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Steig ins Auto! 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 37.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          2,
+          "Mist, Polizei!",
+          "MOMBA_GAMING"
+        ],
+        [
+          3,
+          8,
+          "Retten wir es!",
+          "MOMBA_GAMING"
+        ],
+        [
+          8,
+          12,
+          "Steig ins Auto!",
+          "MOMBA_GAMING"
+        ],
+        [
+          22,
+          25,
+          "Oh mein Gott!",
+          "MOMBA_GAMING"
+        ],
+        [
+          25,
+          27,
+          "Steig ins Auto!",
+          "MOMBA_GAMING"
+        ],
+        [
+          27,
+          30,
+          "Ich hab vielleicht ...",
+          "MOMBA_GAMING"
+        ],
+        [
+          30,
+          34,
+          "Auto steckt fest ...",
+          "MOMBA_GAMING"
+        ],
+        [
+          34,
+          37.1,
+          "Oh Gott, gescheitert.",
+          "MOMBA_GAMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "momba_gaming",
+  "credit": "Clip: momba_gaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_vinesauce_weg",
+  "source": "https://www.twitch.tv/vinesauce/clip/EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0",
+  "layout": "fill",
+  "hook": "WO IST ES HIN?",
+  "hook_full": true,
+  "title": "Vinesauce sucht in GTA 6 den perfekten Glitch, dann ist alles weg #shorts",
+  "description": "Wo ist es hin? Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/EagerInnocentTildePeteZaroll-m8QcElDqYN2bsLM0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #glitch #weg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "glitch",
+    "weg"
+  ],
+  "tiktok": "Einfach weg 😳 #gta6 #gtavi #fyp",
+  "instagram": "Einfach weg 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 32.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1,
+          "Nicht schubsen.",
+          "VINESAUCE"
+        ],
+        [
+          1,
+          7,
+          "Fünf Minuten noch, Chad.",
+          "VINESAUCE"
+        ],
+        [
+          7,
+          11,
+          "Stell dir das Chaos hier vor.",
+          "VINESAUCE"
+        ],
+        [
+          11,
+          15,
+          "Wenn ich den richtigen Glitch finde ...",
+          "VINESAUCE"
+        ],
+        [
+          30,
+          32.5,
+          "Wo ist es hin?",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

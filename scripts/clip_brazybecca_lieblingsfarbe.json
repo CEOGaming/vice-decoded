@@ -1,0 +1,58 @@
+{
+  "id": "clip_brazybecca_lieblingsfarbe",
+  "source": "https://www.twitch.tv/brazybecca/clip/FancyTentativeHerdVoHiYo--GdoC6ctzFyLtuHW",
+  "layout": "fill",
+  "hook": "DAS WAR KEINE ABSICHT",
+  "hook_full": true,
+  "title": "brazybecca baut in GTA 6 versehentlich einen Unfall #shorts",
+  "description": "Das war keine Absicht. Original-Clip: brazybecca – https://www.twitch.tv/brazybecca/clip/FancyTentativeHerdVoHiYo--GdoC6ctzFyLtuHW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #brazybecca #unfall #fahren",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "brazybecca",
+    "unfall",
+    "fahren"
+  ],
+  "tiktok": "War keine Absicht 🚗 #gta6 #gtavi #fyp",
+  "instagram": "War keine Absicht 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Okay, Optimus, deine Lieblingsfarbe?",
+          "BRAZYBECCA"
+        ],
+        [
+          2,
+          5,
+          "Ich nehm ihn.",
+          "BRAZYBECCA"
+        ],
+        [
+          10,
+          13,
+          "Das war keine Absicht.",
+          "BRAZYBECCA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "brazybecca",
+  "credit": "Clip: brazybecca (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

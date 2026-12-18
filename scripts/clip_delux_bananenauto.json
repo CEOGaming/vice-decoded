@@ -1,0 +1,52 @@
+{
+  "id": "clip_delux_bananenauto",
+  "source": "https://www.twitch.tv/delux/clip/CuriousHomelyLobsterPMSTwin-6DBX54JfWegKV5rw",
+  "layout": "fill",
+  "hook": "DAS BANANENAUTO",
+  "hook_full": true,
+  "title": "Delux fährt in GTA 6 ein Rennen im Bananenauto #shorts",
+  "description": "Bruder! Ein Küsschen! Original-Clip: Delux – https://www.twitch.tv/delux/clip/CuriousHomelyLobsterPMSTwin-6DBX54JfWegKV5rw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #delux #rennen #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "delux",
+    "rennen",
+    "auto"
+  ],
+  "tiktok": "Das Bananenauto 🍌 #gta6 #gtavi #fyp",
+  "instagram": "Das Bananenauto 🍌\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          10,
+          11,
+          "Bruder!",
+          "DELUX"
+        ],
+        [
+          11,
+          13,
+          "Ein Küsschen!",
+          "DELUX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Delux",
+  "credit": "Clip: Delux (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

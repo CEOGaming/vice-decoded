@@ -1,0 +1,64 @@
+{
+  "id": "clip_vinesauce_fahrrad",
+  "source": "https://www.twitch.tv/vinesauce/clip/CourageousBoxyStingrayEleGiggle-hvviF7TgCK-sGnTY",
+  "layout": "fill",
+  "hook": "MEIN TREUES FAHRRAD",
+  "hook_full": true,
+  "title": "Vinesauce flieht in GTA 6 mit dem Fahrrad #shorts",
+  "description": "Wo ist mein Fahrrad? Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/CourageousBoxyStingrayEleGiggle-hvviF7TgCK-sGnTY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #fahrrad #flucht",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "fahrrad",
+    "flucht"
+  ],
+  "tiktok": "Mein treues Fahrrad 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Mein treues Fahrrad 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Wo ist mein Fahrrad?",
+          "VINESAUCE"
+        ],
+        [
+          2,
+          6,
+          "Mein treues Fahrrad.",
+          "VINESAUCE"
+        ],
+        [
+          19,
+          21,
+          "Oh, die Waffe.",
+          "VINESAUCE"
+        ],
+        [
+          21,
+          24,
+          "Die kriegen mich nicht. Oh nein!",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

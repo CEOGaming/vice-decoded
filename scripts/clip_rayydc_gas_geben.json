@@ -1,0 +1,82 @@
+{
+  "id": "clip_rayydc_gas_geben",
+  "source": "https://www.twitch.tv/rayydc/clip/SpicyEphemeralToadOneHand-Yc92qq4EypcQRKun",
+  "layout": "fill",
+  "hook": "ICH MUSS GAS GEBEN?",
+  "hook_full": true,
+  "title": "rayydc merkt in GTA 6 zu spät, dass man Gas geben muss #shorts",
+  "description": "Laggt mein Controller? Nein, ich hab nur kein Gas gegeben. Original-Clip: rayydc – https://www.twitch.tv/rayydc/clip/SpicyEphemeralToadOneHand-Yc92qq4EypcQRKun\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rayydc #fliegen #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rayydc",
+    "fliegen",
+    "fail"
+  ],
+  "tiktok": "Gas geben? Nie gehört ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Gas geben? Nie gehört ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Laggt mein Controller?",
+          "RAYYDC"
+        ],
+        [
+          2,
+          4,
+          "Das kann doch nicht sein.",
+          "RAYYDC"
+        ],
+        [
+          4,
+          6,
+          "Du bist zu langsam?",
+          "FREUND"
+        ],
+        [
+          6,
+          8,
+          "Wie, zu langsam?",
+          "RAYYDC"
+        ],
+        [
+          8,
+          12,
+          "Gibst du Gas?",
+          "FREUND"
+        ],
+        [
+          14,
+          20,
+          "Ich wusste nicht, dass ich Gas geben muss.",
+          "RAYYDC"
+        ],
+        [
+          26,
+          30,
+          "Ich hab gar kein Gas gegeben.",
+          "RAYYDC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rayydc",
+  "credit": "Clip: rayydc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

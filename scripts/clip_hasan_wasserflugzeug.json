@@ -1,0 +1,70 @@
+{
+  "id": "clip_hasan_wasserflugzeug",
+  "source": "https://www.twitch.tv/hasanabi/clip/MotionlessAmazonianSwordFrankerZ-QYzR7MUBQ0tyV39o",
+  "layout": "fill",
+  "hook": "KEIN WASSERFLUGZEUG",
+  "hook_full": true,
+  "title": "HasanAbi sucht in GTA 6 verzweifelt einen Landeplatz #shorts",
+  "description": "Das ist kein Wasserflugzeug! Original-Clip: HasanAbi – https://www.twitch.tv/hasanabi/clip/MotionlessAmazonianSwordFrankerZ-QYzR7MUBQ0tyV39o\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hasanabi #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hasanabi",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Wo soll ich landen? ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Wo soll ich landen? ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Wo soll ich landen? Das ist furchtbar.",
+          "HASANABI"
+        ],
+        [
+          6,
+          8,
+          "Hier kann man nirgends landen.",
+          "HASANABI"
+        ],
+        [
+          8,
+          10,
+          "Das ist kein Wasserflugzeug!",
+          "HASANABI"
+        ],
+        [
+          10,
+          14,
+          "Was ist das für ein riesiger Fisch unter mir?",
+          "HASANABI"
+        ],
+        [
+          37,
+          42,
+          "Oh mein Gott!",
+          "HASANABI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "HasanAbi",
+  "credit": "Clip: HasanAbi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_jaboody_touchdown",
+  "source": "https://www.twitch.tv/jaboodyshow/clip/RelentlessPeacefulLettucePartyTime-X2UjsR4-mhP7SVwm",
+  "layout": "fill",
+  "hook": "TOUCHDOWN!",
+  "hook_full": true,
+  "title": "JaboodyShow landet in GTA 6 ein Flugzeug, irgendwie #shorts",
+  "description": "Touchdown! Original-Clip: JaboodyShow – https://www.twitch.tv/jaboodyshow/clip/RelentlessPeacefulLettucePartyTime-X2UjsR4-mhP7SVwm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jaboodyshow #flugzeug #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jaboodyshow",
+    "flugzeug",
+    "landung"
+  ],
+  "tiktok": "Touchdown! ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Touchdown! ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 21.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Ich versuch's einfach, oh mein Gott.",
+          "JABOODYSHOW"
+        ],
+        [
+          16,
+          21,
+          "Er klang so glücklich. Touchdown!",
+          "JABOODYSHOW"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "JaboodyShow",
+  "credit": "Clip: JaboodyShow (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_dougdoug_fahrrad",
+  "source": "https://www.twitch.tv/dougdoug/clip/ResourcefulQuaintLocustPanicVis-7QXDV6ESprLuduzE",
+  "layout": "fill",
+  "hook": "GERETTET DURCH SCHLECHTES FAHREN",
+  "hook_full": true,
+  "title": "DougDoug wird in GTA 6 durch schlechtes Fahren gerettet #shorts",
+  "description": "Ich hab nur ein Fahrrad geklaut. Original-Clip: DougDoug – https://www.twitch.tv/dougdoug/clip/ResourcefulQuaintLocustPanicVis-7QXDV6ESprLuduzE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dougdoug #polizei #fahren",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dougdoug",
+    "polizei",
+    "fahren"
+  ],
+  "tiktok": "Nur ein Fahrrad geklaut 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein Fahrrad geklaut 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Was kostet Benzin?",
+          "DOUGDOUG"
+        ],
+        [
+          4,
+          6,
+          "Vier Dollar?",
+          "DOUGDOUG"
+        ],
+        [
+          6,
+          9,
+          "Warum ist die Polizei schon hinter dir her?",
+          "DOUGDOUG"
+        ],
+        [
+          9,
+          11,
+          "Ich hab ein Fahrrad geklaut.",
+          "DOUGDOUG"
+        ],
+        [
+          11,
+          13.4,
+          "Oh mein Gott!",
+          "DOUGDOUG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DougDoug",
+  "credit": "Clip: DougDoug (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

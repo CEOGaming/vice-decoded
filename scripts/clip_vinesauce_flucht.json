@@ -1,0 +1,58 @@
+{
+  "id": "clip_vinesauce_flucht",
+  "source": "https://www.twitch.tv/vinesauce/clip/MagnificentInquisitiveOysterSwiftRage-amPi0Vot0AaVjGSN",
+  "layout": "fill",
+  "hook": "DIE PERFEKTE FLUCHT",
+  "hook_full": true,
+  "title": "Vinesauce flieht in GTA 6 mit einem Kranwagen #shorts",
+  "description": "Die perfekte Flucht. Original-Clip: Vinesauce – https://www.twitch.tv/vinesauce/clip/MagnificentInquisitiveOysterSwiftRage-amPi0Vot0AaVjGSN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #vinesauce #flucht #kranwagen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "vinesauce",
+    "flucht",
+    "kranwagen"
+  ],
+  "tiktok": "Die perfekte Flucht 🚨 #gta6 #gtavi #fyp",
+  "instagram": "Die perfekte Flucht 🚨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 37.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Weiter so!",
+          "VINESAUCE"
+        ],
+        [
+          17,
+          21,
+          "Jetzt kriegt ihr mich nicht!",
+          "VINESAUCE"
+        ],
+        [
+          34,
+          37.1,
+          "Die perfekte Flucht.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinesauce",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

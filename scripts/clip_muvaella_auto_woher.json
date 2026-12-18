@@ -1,0 +1,52 @@
+{
+  "id": "clip_muvaella_auto_woher",
+  "source": "https://www.twitch.tv/muvaellaivy/clip/UglyQuaintFerretBrainSlug-AM0MC8h-Kh6c3LaD",
+  "layout": "fill",
+  "hook": "WOHER KAM DAS AUTO?",
+  "hook_full": true,
+  "title": "muvaellaivy springt in GTA 6 und ein Auto taucht aus dem Nichts auf #shorts",
+  "description": "Woher kam das Auto? Original-Clip: muvaellaivy – https://www.twitch.tv/muvaellaivy/clip/UglyQuaintFerretBrainSlug-AM0MC8h-Kh6c3LaD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #muvaellaivy #sprung #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "muvaellaivy",
+    "sprung",
+    "auto"
+  ],
+  "tiktok": "Woher kam das Auto? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Woher kam das Auto? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Bitte, bitte klappen.",
+          "MUVAELLAIVY"
+        ],
+        [
+          8,
+          12.7,
+          "Bitte! Bitte!",
+          "MUVAELLAIVY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muvaellaivy",
+  "credit": "Clip: muvaellaivy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
