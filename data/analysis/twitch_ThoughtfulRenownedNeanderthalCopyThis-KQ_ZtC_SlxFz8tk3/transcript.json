@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "9!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "AHH!"
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "I said it's 9, I'm clipped for the win!"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "O-oh."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "OHH!"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "I'm so drunk, I'm gonna..."
+    }
+  ]
+}
