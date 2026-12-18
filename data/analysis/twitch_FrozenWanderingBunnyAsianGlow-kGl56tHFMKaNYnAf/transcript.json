@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "I'm broke again."
+    },
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "text": "Come on."
+    },
+    {
+      "start": 3.5,
+      "end": 6.8,
+      "text": "Did he just come on me?"
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "Oh, that..."
+    }
+  ]
+}

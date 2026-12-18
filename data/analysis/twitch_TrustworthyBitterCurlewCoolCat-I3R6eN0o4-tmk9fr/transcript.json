@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Ich krieg keine Luft"
+    },
+    {
+      "start": 10.3,
+      "end": 13.6,
+      "text": "Piele"
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Nein, Piele, Piele"
+    },
+    {
+      "start": 14.6,
+      "end": 19.6,
+      "text": "Piele, Piele, Piele, schau. Ihre Schwester hat auch so eine Schwäferbrecherin, gell?"
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "Piele, Aßen, Aßen, Piele"
+    },
+    {
+      "start": 23.6,
+      "end": 26.6,
+      "text": "Okay, stop, Pause, Pause, Pause, Pause"
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "Aßen, Aßen, Piele, Piele"
+    }
+  ]
+}

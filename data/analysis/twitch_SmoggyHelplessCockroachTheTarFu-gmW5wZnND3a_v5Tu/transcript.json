@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.6,
+      "text": "Es por tu perfil criminal que el Jason mata, porque sí."
+    },
+    {
+      "start": 8.0,
+      "end": 8.9,
+      "text": "¿De verdad?"
+    },
+    {
+      "start": 19.6,
+      "end": 21.2,
+      "text": "¿Qué pasa? No entiendo nada."
+    },
+    {
+      "start": 21.3,
+      "end": 24.0,
+      "text": "Entiendo que lo que ha conducido a los ciclistas,"
+    },
+    {
+      "start": 24.1,
+      "end": 26.5,
+      "text": "lo entiendo perfectamente, pero tiene un límite, ¿no?"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "¿Me sigues?"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Lucía, me sig..."
+    }
+  ]
+}

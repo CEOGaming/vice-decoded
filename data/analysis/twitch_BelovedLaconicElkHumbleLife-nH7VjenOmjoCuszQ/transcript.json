@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 1.7,
+      "text": "He's back now."
+    },
+    {
+      "start": 1.7,
+      "end": 6.0,
+      "text": "Ah la la la la."
+    },
+    {
+      "start": 6.0,
+      "end": 8.7,
+      "text": "Mike, y'all can't catch up to me if you tried."
+    },
+    {
+      "start": 8.7,
+      "end": 9.9,
+      "text": "ваш"
+    },
+    {
+      "start": 9.9,
+      "end": 22.1,
+      "text": "Without that badge, no ma'am."
+    }
+  ]
+}

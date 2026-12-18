@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 8.0,
+      "text": "What's he doing?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "What's out of the game?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "No where to go, just surrender!"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "What's out of the game?"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "It's only one guy!"
+    }
+  ]
+}

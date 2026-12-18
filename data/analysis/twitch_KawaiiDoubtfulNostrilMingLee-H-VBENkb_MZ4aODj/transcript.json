@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.7,
+      "end": 9.1,
+      "text": "Watch your hands."
+    },
+    {
+      "start": 9.1,
+      "end": 9.6,
+      "text": "Ow!"
+    },
+    {
+      "start": 26.1,
+      "end": 26.9,
+      "text": "Oh, my..."
+    },
+    {
+      "start": 26.9,
+      "end": 27.5,
+      "text": "Hi."
+    }
+  ]
+}

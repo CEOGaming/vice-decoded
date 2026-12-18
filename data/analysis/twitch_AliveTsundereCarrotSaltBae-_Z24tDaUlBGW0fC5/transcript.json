@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Did I just swing it, bitch?"
+    },
+    {
+      "start": 7.0,
+      "end": 8.9,
+      "text": "Oh, it's not over."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Oh, it's not over."
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Stop hitting me, asshole."
+    },
+    {
+      "start": 12.9,
+      "end": 17.1,
+      "text": "I'm pissed."
+    },
+    {
+      "start": 17.1,
+      "end": 22.6,
+      "text": "Oh my god."
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "Oh my god, I'm pissed."
+    },
+    {
+      "start": 24.6,
+      "end": 27.6,
+      "text": "What the fuck is the train doing?"
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "Ugly's actually."
+    }
+  ]
+}

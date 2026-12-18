@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Is that a cop?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Come on!"
+    },
+    {
+      "start": 4.0,
+      "end": 20.0,
+      "text": "Why can't I shoot?"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Oh my god."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Okay."
+    }
+  ]
+}

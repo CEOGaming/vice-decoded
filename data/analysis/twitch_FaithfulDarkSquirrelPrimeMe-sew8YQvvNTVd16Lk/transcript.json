@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "A ver, aquí va."
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "Sí, hace mierda."
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Matasón, matasón."
+    },
+    {
+      "start": 24.7,
+      "end": 25.7,
+      "text": "¡Como a mí!"
+    },
+    {
+      "start": 26.4,
+      "end": 27.9,
+      "text": "¡Son putas, mami!"
+    },
+    {
+      "start": 36.1,
+      "end": 37.6,
+      "text": "¡Puta! ¿Qué pasó?"
+    },
+    {
+      "start": 40.9,
+      "end": 41.9,
+      "text": "Puta clip."
+    }
+  ]
+}

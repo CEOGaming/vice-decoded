@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "Shit, there's cops!"
+    },
+    {
+      "start": 2.5,
+      "end": 3.2,
+      "text": "OHHHH"
+    },
+    {
+      "start": 3.2,
+      "end": 7.7,
+      "text": "Let's save it, let's save it, let's save it"
+    },
+    {
+      "start": 7.7,
+      "end": 22.3,
+      "text": "Get in the car!"
+    },
+    {
+      "start": 22.3,
+      "end": 23.5,
+      "text": "OHHHH MY GOD"
+    },
+    {
+      "start": 23.5,
+      "end": 24.9,
+      "text": "HAHAHAHA"
+    },
+    {
+      "start": 24.9,
+      "end": 26.0,
+      "text": "GET IN THE CAR!"
+    },
+    {
+      "start": 26.0,
+      "end": 27.3,
+      "text": "GET IN THE CAR!"
+    },
+    {
+      "start": 27.3,
+      "end": 28.5,
+      "text": "Oh my god, I might have killed..."
+    },
+    {
+      "start": 28.5,
+      "end": 29.5,
+      "text": "I might have killed..."
+    },
+    {
+      "start": 29.5,
+      "end": 33.9,
+      "text": "Got this car stuck..."
+    },
+    {
+      "start": 33.9,
+      "end": 35.0,
+      "text": "Oh my god, I failed it"
+    }
+  ]
+}

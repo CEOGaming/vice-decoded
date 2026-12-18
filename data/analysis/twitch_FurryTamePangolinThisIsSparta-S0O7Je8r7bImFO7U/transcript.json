@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "We're doing great. I'm doing awesome"
+    },
+    {
+      "start": 3.8,
+      "end": 8.1,
+      "text": "Whoa Jason. Oh, I was looking at Jason's hair. Oh, no"
+    },
+    {
+      "start": 9.7,
+      "end": 14.2,
+      "text": "It just looks so majestic. I I was distracted"
+    },
+    {
+      "start": 16.6,
+      "end": 27.9,
+      "text": "Oh cars on its last leg is it gonna handle this jump cinema"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "How can you track down a criminal, who's never in the same car?"
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "text": "Check out this trick."
+    },
+    {
+      "start": 14.2,
+      "end": 15.7,
+      "text": "I call it the Rizzler."
+    }
+  ]
+}

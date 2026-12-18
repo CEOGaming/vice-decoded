@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 1.9,
+      "text": "Oh"
+    },
+    {
+      "start": 1.9,
+      "end": 3.3,
+      "text": "What's this?"
+    },
+    {
+      "start": 3.3,
+      "end": 19.4,
+      "text": "You got your phone. Oh, no. Are you stupid? It's a rich house. I should steal some shit"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "I go in this way"
+    },
+    {
+      "start": 23.6,
+      "end": 35.6,
+      "text": "Wait, what's that? Oh, yeah. Oh, yeah, let's go steal some shit. Oh"
+    }
+  ]
+}

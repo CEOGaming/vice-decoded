@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Where's my bicycle?"
+    },
+    {
+      "start": 2.5,
+      "end": 3.7,
+      "text": "My trusty bicycle."
+    },
+    {
+      "start": 18.6,
+      "end": 19.2,
+      "text": "Hehehe."
+    },
+    {
+      "start": 19.4,
+      "end": 20.2,
+      "text": "Oh, the gun."
+    },
+    {
+      "start": 21.4,
+      "end": 22.8,
+      "text": "They still can't- oh no!"
+    }
+  ]
+}

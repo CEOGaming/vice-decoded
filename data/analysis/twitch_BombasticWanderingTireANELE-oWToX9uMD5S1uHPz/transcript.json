@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "You're gonna have a body!"
+    },
+    {
+      "start": 2.4,
+      "end": 9.6,
+      "text": "Oh, does that bead at the bottom look good?"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Tio, please, Tio."
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "A little bit less."
+    }
+  ]
+}

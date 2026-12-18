@@ -1,0 +1,100 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Shut up and listen when the Frenchman is speaking."
+    },
+    {
+      "start": 3.0,
+      "end": 3.5,
+      "text": "Ah!"
+    },
+    {
+      "start": 3.5,
+      "end": 6.5,
+      "text": "Stop!"
+    },
+    {
+      "start": 6.5,
+      "end": 7.0,
+      "text": "No."
+    },
+    {
+      "start": 7.0,
+      "end": 10.2,
+      "text": "Oh, you stop!"
+    },
+    {
+      "start": 10.2,
+      "end": 10.7,
+      "text": "Stop!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "What is the assie, Jen?"
+    },
+    {
+      "start": 11.7,
+      "end": 12.2,
+      "text": "Eek!"
+    },
+    {
+      "start": 12.2,
+      "end": 15.3,
+      "text": "Oh!"
+    },
+    {
+      "start": 15.3,
+      "end": 15.8,
+      "text": "No!"
+    },
+    {
+      "start": 15.8,
+      "end": 16.3,
+      "text": "Oh, no!"
+    },
+    {
+      "start": 16.3,
+      "end": 20.2,
+      "text": "I'm finally fired up!"
+    },
+    {
+      "start": 20.2,
+      "end": 21.2,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 21.2,
+      "end": 22.2,
+      "text": "What the?"
+    },
+    {
+      "start": 22.2,
+      "end": 23.7,
+      "text": "Lucia brought the knife out."
+    },
+    {
+      "start": 23.7,
+      "end": 27.2,
+      "text": "Get out!"
+    },
+    {
+      "start": 27.2,
+      "end": 28.2,
+      "text": "Glasses though?"
+    },
+    {
+      "start": 28.2,
+      "end": 29.2,
+      "text": "I'm not kidding, man."
+    },
+    {
+      "start": 29.2,
+      "end": 30.2,
+      "text": "You gotta get lost."
+    }
+  ]
+}

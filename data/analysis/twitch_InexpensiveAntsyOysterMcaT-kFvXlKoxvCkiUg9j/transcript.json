@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Me quedo aquí y aquí, ¿no?"
+    },
+    {
+      "start": 13.9,
+      "end": 14.9,
+      "text": "¡Guapísimo!"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "¡Guapísimo, guapísimo!"
+    },
+    {
+      "start": 17.9,
+      "end": 20.9,
+      "text": "Mira la puta referencia ahí a Big Smoke, ¿eh?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "¡Mortal, mortal, mortal!"
+    },
+    {
+      "start": 22.9,
+      "end": 25.9,
+      "text": "Merece la pena, merece la pena fallar la misión si daba que pa' ver a..."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 16.8,
+      "text": "Keep up the skill!"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "Can't get me now!"
+    },
+    {
+      "start": 18.8,
+      "end": 33.7,
+      "text": "Can't get me now!"
+    },
+    {
+      "start": 33.7,
+      "end": 35.7,
+      "text": "The perfect getaway."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Don't shove it."
+    },
+    {
+      "start": 1.2,
+      "end": 6.9,
+      "text": "Five more minutes, Chad, five more minutes."
+    },
+    {
+      "start": 6.9,
+      "end": 9.5,
+      "text": "Just imagine the carnage that could take place here."
+    },
+    {
+      "start": 10.6,
+      "end": 29.5,
+      "text": "If I get the right glitch, where is it?"
+    },
+    {
+      "start": 29.5,
+      "end": 30.4,
+      "text": "Where did it go?"
+    }
+  ]
+}

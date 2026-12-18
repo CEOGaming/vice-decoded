@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 6.3,
+      "end": 10.3,
+      "text": "¿Qué saco ahora le vas a dar? Me falta creo que... ¿cuántas misiones le faltan una o dos?"
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "Santiago?"
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "¿What?"
+    },
+    {
+      "start": 26.3,
+      "end": 27.3,
+      "text": "Ok"
+    }
+  ]
+}

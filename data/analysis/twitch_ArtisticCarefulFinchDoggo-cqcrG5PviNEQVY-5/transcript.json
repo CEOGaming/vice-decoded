@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "la compte de 5 000 dollars"
+    },
+    {
+      "start": 4.2,
+      "end": 6.8,
+      "text": "carburant fait mais tu m'étonnes je fais que rouler frère je sais pas où aller"
+    },
+    {
+      "start": 7.4,
+      "end": 13.5,
+      "text": "combien de trophées pour ouvrir l'épicerie épicerie c'est"
+    },
+    {
+      "start": 14.1,
+      "end": 18.3,
+      "text": "35 trophées les gars c'est 35 trophées l'épicerie j'ai vraiment hâte de l'ouvrir"
+    },
+    {
+      "start": 19.9,
+      "end": 24.7,
+      "text": "ventez sacs moi j'avoue en attendant on met au sac c'est à lui en plus"
+    },
+    {
+      "start": 25.3,
+      "end": 27.0,
+      "text": "Tiron"
+    },
+    {
+      "start": 27.0,
+      "end": 29.5,
+      "text": "5 000 dollars pas mal en vrai"
+    }
+  ]
+}

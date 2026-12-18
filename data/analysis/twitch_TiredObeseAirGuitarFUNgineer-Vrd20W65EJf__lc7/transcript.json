@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 1.0,
+      "end": 7.6,
+      "text": "Damn!"
+    },
+    {
+      "start": 7.6,
+      "end": 14.9,
+      "text": "I think it's time to take all my breadcups out of my stomach hurt."
+    },
+    {
+      "start": 14.9,
+      "end": 16.2,
+      "text": "Shit!"
+    }
+  ]
+}

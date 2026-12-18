@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "¡Uy! ¡Momento!"
+    },
+    {
+      "start": 5.4,
+      "end": 9.0,
+      "text": "¡Grande Jason!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Ahí voy contigo"
+    }
+  ]
+}

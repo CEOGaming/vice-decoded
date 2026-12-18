@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm gonna have to bring another vehicle"
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Well, no, let's bring ah"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Get the fuck away from me"
+    },
+    {
+      "start": 7.6,
+      "end": 20.7,
+      "text": "Don't need to thank me. Yeah, me too is like no need to thank me ma'am"
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "All the days work"
+    },
+    {
+      "start": 25.4,
+      "end": 29.9,
+      "text": "Anyway, I was gonna call my fucking car with my loot"
+    }
+  ]
+}

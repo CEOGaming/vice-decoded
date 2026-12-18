@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Don't leave me in here alone!"
+    },
+    {
+      "start": 2.3,
+      "end": 3.3,
+      "text": "What?"
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "Please!"
+    },
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "Do what?"
+    },
+    {
+      "start": 5.3,
+      "end": 24.1,
+      "text": "I'm just gonna assume that this is what you guys want of me?"
+    },
+    {
+      "start": 24.1,
+      "end": 25.1,
+      "text": "It is within me?"
+    },
+    {
+      "start": 25.1,
+      "end": 27.1,
+      "text": "Where is he?"
+    },
+    {
+      "start": 27.1,
+      "end": 30.1,
+      "text": "Okay, said."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "No le veis si no le pide"
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Esta vez no la pide"
+    },
+    {
+      "start": 25.2,
+      "end": 27.2,
+      "text": "Esta vez no la pide"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "Pide"
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "Esta vez no la pide"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.1,
+      "text": "You're really gonna make me get security. I'm not fucking around here"
+    },
+    {
+      "start": 4.1,
+      "end": 8.6,
+      "text": "Please screw it dude. What you're gonna do? I don't care. Okay"
+    },
+    {
+      "start": 15.1,
+      "end": 20.2,
+      "text": "He's so lucky"
+    },
+    {
+      "start": 31.1,
+      "end": 45.0,
+      "text": "Where is it where's the kitty litter yeah, you know, that's right"
+    },
+    {
+      "start": 48.8,
+      "end": 55.1,
+      "text": "Oh, no, I should feel large it covers"
+    }
+  ]
+}

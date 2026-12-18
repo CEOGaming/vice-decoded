@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.7,
+      "text": "Oh, no, oh, no, oh, no"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "That was badass"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "That was badass"
+    },
+    {
+      "start": 18.1,
+      "end": 20.7,
+      "text": "Yeah, I just love getting body slammed"
+    },
+    {
+      "start": 21.7,
+      "end": 25.9,
+      "text": "Wait, somebody said I just murdered an innocent nurse what did I"
+    },
+    {
+      "start": 39.7,
+      "end": 42.0,
+      "text": "Get some high power"
+    }
+  ]
+}

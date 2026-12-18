@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "text": "Fuck you dude!"
+    },
+    {
+      "start": 3.9,
+      "end": 22.7,
+      "text": "Everybody's always acting up when the marriage shows up."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Like, what's up with you guys?"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "You guys have tiny, shitty cars."
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "It's okay. It's okay."
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "You don't need to try to step up to the big dog."
+    },
+    {
+      "start": 30.7,
+      "end": 32.7,
+      "text": "Everybody knows you're gonna win."
+    },
+    {
+      "start": 32.7,
+      "end": 34.7,
+      "text": "Hey, come on."
+    },
+    {
+      "start": 36.7,
+      "end": 38.7,
+      "text": "You don't need to buck."
+    }
+  ]
+}
