@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 6.3,
+      "text": "¿Cuál es mi precioso? ¿Como este patch?"
+    },
+    {
+      "start": 6.3,
+      "end": 14.2,
+      "text": "¿Como este precioso?"
+    },
+    {
+      "start": 15.2,
+      "end": 17.2,
+      "text": "Golum, Golum"
+    },
+    {
+      "start": 17.2,
+      "end": 20.2,
+      "text": "Se llevaron mi precioso Golum"
+    },
+    {
+      "start": 20.2,
+      "end": 23.2,
+      "text": "Golum, Golum"
+    },
+    {
+      "start": 23.2,
+      "end": 26.2,
+      "text": "Se llevaron mi precioso Golum"
+    }
+  ]
+}

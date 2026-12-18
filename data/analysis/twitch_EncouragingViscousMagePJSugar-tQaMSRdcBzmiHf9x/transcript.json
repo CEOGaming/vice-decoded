@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.5,
+      "text": "Er kriegt dann Lebtänzen und schläft."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Er kriegt dann Lebtänzen und schnacht."
+    },
+    {
+      "start": 9.5,
+      "end": 12.5,
+      "text": "Was mit dem eigentlich falsch?"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Oder?"
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Was mit dem falsch?"
+    }
+  ]
+}

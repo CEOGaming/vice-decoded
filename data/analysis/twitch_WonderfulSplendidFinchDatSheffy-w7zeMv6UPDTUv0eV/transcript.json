@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 2.8,
+      "text": "What the fuck are you waiting for?"
+    },
+    {
+      "start": 2.8,
+      "end": 3.3,
+      "text": "Hey!"
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "It's not his shit!"
+    },
+    {
+      "start": 4.3,
+      "end": 4.8,
+      "text": "Hey!"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "He's a guy now!"
+    },
+    {
+      "start": 14.9,
+      "end": 15.4,
+      "text": "Got him!"
+    }
+  ]
+}

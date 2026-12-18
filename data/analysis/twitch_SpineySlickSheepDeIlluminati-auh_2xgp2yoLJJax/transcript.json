@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Oh, oh, oh, oh, oh, oh, oh"
+    },
+    {
+      "start": 2.2,
+      "end": 10.1,
+      "text": "Nee"
+    },
+    {
+      "start": 11.1,
+      "end": 19.2,
+      "text": "Nee"
+    },
+    {
+      "start": 19.2,
+      "end": 21.2,
+      "text": "Kann nicht sein, ne, kann nicht sein"
+    }
+  ]
+}

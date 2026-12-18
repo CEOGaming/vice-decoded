@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.0,
+      "text": "Can't you take a compliment? I like the way you look."
+    },
+    {
+      "start": 5.8,
+      "end": 13.3,
+      "text": "Okay, let me make my intentions clear. I'm only in town for a week. That makes me a limited edition. I own a 120-foot yacht."
+    },
+    {
+      "start": 13.3,
+      "end": 19.2,
+      "text": "I'm staying in a penthouse on Starfish Island. I have a beautiful lodge up on the mountains back home. You'd love it."
+    },
+    {
+      "start": 19.2,
+      "end": 26.0,
+      "text": "I have an extensive collection of rare wines, and I own a zoo. The only thing I'm missing is you."
+    }
+  ]
+}
