@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Yeah, how the fuck am I gonna like?"
+    },
+    {
+      "start": 3.5,
+      "end": 5.0,
+      "text": "How the fuck am I gonna drive?"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "And shoot, bro?"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Are you serious?"
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "Wait, wait, wait, unless..."
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Oh my god, that guy should go in front of me."
+    },
+    {
+      "start": 18.1,
+      "end": 19.1,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 20.1,
+      "end": 22.1,
+      "text": "Wait, I can't control the car?"
+    },
+    {
+      "start": 22.1,
+      "end": 24.7,
+      "text": "Why is it so jumpy?"
+    },
+    {
+      "start": 25.7,
+      "end": 26.7,
+      "text": "Wee."
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "Wee."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Wee."
+    }
+  ]
+}

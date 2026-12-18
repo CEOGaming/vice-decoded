@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Mira, mira, mira, mira, mira, mira, mira."
+    },
+    {
+      "start": 5.1,
+      "end": 8.6,
+      "text": "Y yo... Y que cada huella es un pelín diferente, os dais cuenta."
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Mira, mira, mira, mira, como se deforma la arena."
+    },
+    {
+      "start": 11.1,
+      "end": 14.6,
+      "text": "¿Qué, dónde coño vas, tío?"
+    },
+    {
+      "start": 14.6,
+      "end": 17.6,
+      "text": "Y mira, mira, la zapatilla con restos de arena."
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Mira la arena a los pantalones del Jason."
+    },
+    {
+      "start": 19.6,
+      "end": 25.7,
+      "text": "Loco, loco, eh."
+    },
+    {
+      "start": 25.7,
+      "end": 29.8,
+      "text": "Loco loquillo, tío."
+    }
+  ]
+}

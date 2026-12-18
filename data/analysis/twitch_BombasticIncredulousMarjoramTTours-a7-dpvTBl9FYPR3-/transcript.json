@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Okay, I'll just fucking come"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Chill out chill out"
+    },
+    {
+      "start": 10.5,
+      "end": 14.3,
+      "text": "Chill out, yeah"
+    }
+  ]
+}

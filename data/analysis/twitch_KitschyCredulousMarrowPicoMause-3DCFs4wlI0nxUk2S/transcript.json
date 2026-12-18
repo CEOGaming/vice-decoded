@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 20.9,
+      "text": "I'm pissed. I'm pissed."
+    },
+    {
+      "start": 26.1,
+      "end": 31.6,
+      "text": "Get on this bike right now."
+    },
+    {
+      "start": 31.6,
+      "end": 33.6,
+      "text": "Are you actually?"
+    },
+    {
+      "start": 33.6,
+      "end": 35.6,
+      "text": "Oh."
+    },
+    {
+      "start": 35.6,
+      "end": 37.6,
+      "text": "My god!"
+    },
+    {
+      "start": 37.6,
+      "end": 50.6,
+      "text": "Who fucked that up?"
+    },
+    {
+      "start": 50.6,
+      "end": 58.3,
+      "text": "I'm sorry."
+    }
+  ]
+}

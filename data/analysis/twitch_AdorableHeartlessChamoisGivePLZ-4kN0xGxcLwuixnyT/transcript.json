@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 14.2,
+      "text": "Non. Comment je prends le train ?"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Il est juste dans le train, je suis dans le train."
+    },
+    {
+      "start": 16.6,
+      "end": 26.9,
+      "text": "C'est bon. Ok, j'ai juste à attendre après, là."
+    },
+    {
+      "start": 29.1,
+      "end": 34.5,
+      "text": "Putain, il y a trop de monde ici, là. Et moi, je me positionne où ?"
+    },
+    {
+      "start": 34.6,
+      "end": 36.6,
+      "text": "Je peux pas m'asseoir ? Il est où, Jason ?"
+    },
+    {
+      "start": 41.0,
+      "end": 42.5,
+      "text": "Mais Jason, il ne vient pas."
+    },
+    {
+      "start": 45.2,
+      "end": 48.2,
+      "text": "Alors, il faut aller là. Ensuite, il faut aller où ?"
+    }
+  ]
+}

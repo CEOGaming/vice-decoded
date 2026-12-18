@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "E levador dentro de casa-me."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Bacarros."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Crazy!"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Ok, aqui vamos nós então."
+    }
+  ]
+}

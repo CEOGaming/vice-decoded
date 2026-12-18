@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "¡Ay! ¿Pero por qué?"
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "No, no, pero..."
+    }
+  ]
+}

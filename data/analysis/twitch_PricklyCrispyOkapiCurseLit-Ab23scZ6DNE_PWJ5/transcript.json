@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 5.1,
+      "text": "That's pretty cool. I would eat that cereal, too."
+    },
+    {
+      "start": 5.1,
+      "end": 11.2,
+      "text": "Oh, how convenient."
+    },
+    {
+      "start": 11.2,
+      "end": 14.2,
+      "text": "They're cranberry flavored panties."
+    },
+    {
+      "start": 14.2,
+      "end": 18.2,
+      "text": "If you know, you know."
+    },
+    {
+      "start": 18.2,
+      "end": 21.2,
+      "text": "I'm not gonna say anything."
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "Angelos? Oh, come on!"
+    },
+    {
+      "start": 23.2,
+      "end": 29.7,
+      "text": "Why does he have to be so fruity?"
+    }
+  ]
+}

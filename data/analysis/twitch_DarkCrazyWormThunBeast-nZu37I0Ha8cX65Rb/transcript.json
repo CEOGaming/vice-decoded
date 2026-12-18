@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "So they smell like downplay."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Hi, can I buy this?"
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "text": "Uh, Haggles."
+    },
+    {
+      "start": 33.1,
+      "end": 34.1,
+      "text": "Huh."
+    },
+    {
+      "start": 48.1,
+      "end": 50.1,
+      "text": "You trying to be a reseller?"
+    }
+  ]
+}

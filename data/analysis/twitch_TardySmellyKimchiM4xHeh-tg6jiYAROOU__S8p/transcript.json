@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 10.2,
+      "text": "I think I bumped into something on the way home. It's just a little scratch. I swear"
+    },
+    {
+      "start": 11.7,
+      "end": 36.4,
+      "text": "It's a tiny scratch. Oh, fuck. I wrecked it now. I don't have any money for a tow"
+    },
+    {
+      "start": 36.4,
+      "end": 42.6,
+      "text": "I'm gonna just leave that there. I'll walk home bit more than a scratch"
+    },
+    {
+      "start": 44.2,
+      "end": 50.8,
+      "text": "It's not even that far I can walk it. Hold on. Let's see. Oh, that's nothing"
+    },
+    {
+      "start": 51.1,
+      "end": 58.5,
+      "text": "I've just got to wait until the days over so I get free repairs"
+    },
+    {
+      "start": 59.7,
+      "end": 61.7,
+      "text": "You"
+    }
+  ]
+}

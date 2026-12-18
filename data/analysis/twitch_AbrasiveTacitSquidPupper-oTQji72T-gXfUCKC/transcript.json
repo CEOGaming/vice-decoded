@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.4,
+      "text": "this I guess he likes the music hey you want to feel it's okay"
+    },
+    {
+      "start": 10.4,
+      "end": 21.5,
+      "text": "huh go ahead no no no it's a good one come on no it's a good one"
+    },
+    {
+      "start": 21.5,
+      "end": 25.4,
+      "text": "castel to me thanks maybe another time"
+    }
+  ]
+}

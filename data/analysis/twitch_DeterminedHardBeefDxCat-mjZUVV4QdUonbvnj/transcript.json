@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Alors comment on va se poser là dedans ? C'est une vraie question ça."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Là on est à 500 mètres du truc."
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "Là on peut pas se poser en ville en fait du coup."
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Je réfléchis un petit peu."
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "Eh bien on est posé."
+    },
+    {
+      "start": 19.0,
+      "end": 22.9,
+      "text": "On en coupe tout, coupe tout."
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Le problème c'est qu'on est un peu haut là."
+    },
+    {
+      "start": 26.9,
+      "end": 33.2,
+      "text": "Bon mais on verra bien."
+    }
+  ]
+}

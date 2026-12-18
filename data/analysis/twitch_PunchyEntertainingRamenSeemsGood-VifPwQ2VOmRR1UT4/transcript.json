@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Me están disparando"
+    },
+    {
+      "start": 10.9,
+      "end": 13.8,
+      "text": "Don't you fucking move y estoy cayendo a caída libre sabes"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Don't you fucking move"
+    },
+    {
+      "start": 19.6,
+      "end": 21.6,
+      "text": "Encontrarme en el bosque"
+    }
+  ]
+}

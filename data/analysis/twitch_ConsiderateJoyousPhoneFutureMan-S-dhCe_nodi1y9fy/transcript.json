@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Il va bientôt faire jour !"
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "Vraie quête Saili-Chip, on doit trouver les gars."
+    },
+    {
+      "start": 11.5,
+      "end": 18.3,
+      "text": "Saili-Chip c'est genre un bateau de plongée en vrai."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Il respire grave fort et de ouf."
+    }
+  ]
+}

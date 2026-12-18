@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.2,
+      "text": "Yep, yeah, I was favorite. I'm pretty sure he'll drink anything. Nice"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Look, I think you should just"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "The beers"
+    },
+    {
+      "start": 18.4,
+      "end": 23.9,
+      "text": "Shit the beer shit the beers"
+    }
+  ]
+}

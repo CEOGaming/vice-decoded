@@ -1,0 +1,80 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Tää on erittäin hyvä."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Mä voit sinua?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Joo, mene sen..."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Tänä haluan katsomaan tämän lopun."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Mä haluan vain tämän lopun..."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Hyvä, kuten 24-luvun on,"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "mitä tämä yksitys on..."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "...tänä hienoja..."
+    },
+    {
+      "start": 26.0,
+      "end": 28.2,
+      "text": "Mä katoin vaari, näki on muuut se."
+    }
+  ]
+}

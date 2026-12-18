@@ -1,0 +1,90 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "What's the color of the truck?"
+    },
+    {
+      "start": 3.0,
+      "end": 8.3,
+      "text": "Come with us to get our Starbucks."
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Ta and ice."
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Ta and ice."
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "No cat marshmallow matcha."
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Matcha."
+    },
+    {
+      "start": 14.3,
+      "end": 15.3,
+      "text": "With almond milk."
+    },
+    {
+      "start": 15.3,
+      "end": 16.3,
+      "text": "Almond milk."
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "text": "To pump the sugar-free vanilla."
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "Light marshmallow kofo."
+    },
+    {
+      "start": 21.3,
+      "end": 22.3,
+      "text": "Kofo."
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "No cookie crumbles."
+    },
+    {
+      "start": 24.3,
+      "end": 25.3,
+      "text": "No cookie crumbles."
+    },
+    {
+      "start": 25.3,
+      "end": 28.3,
+      "text": "And guess the accents from Nellay."
+    },
+    {
+      "start": 28.3,
+      "end": 35.2,
+      "text": "L.A. baby."
+    },
+    {
+      "start": 35.2,
+      "end": 37.2,
+      "text": "That's right."
+    },
+    {
+      "start": 37.2,
+      "end": 39.2,
+      "text": "What's the color of the truck?"
+    }
+  ]
+}

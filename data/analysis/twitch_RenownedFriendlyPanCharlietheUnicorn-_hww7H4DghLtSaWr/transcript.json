@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 26.4,
+      "text": "Je m'attendais à rien mais j'ai quand même déçu, je le jure, je le jure, qu'est ce qu'il fout lui ?"
+    },
+    {
+      "start": 26.8,
+      "end": 31.7,
+      "text": "Il est con quoi."
+    },
+    {
+      "start": 31.7,
+      "end": 40.8,
+      "text": "Oula ! Il y a du brouillard là ! Oula là !"
+    },
+    {
+      "start": 42.9,
+      "end": 46.1,
+      "text": "Oula là ! Oula là ! Oula là !"
+    }
+  ]
+}

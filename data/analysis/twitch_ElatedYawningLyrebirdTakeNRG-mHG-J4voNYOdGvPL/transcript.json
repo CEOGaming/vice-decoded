@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.7,
+      "text": "Put it over there, there."
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Okay."
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Oh, come here, come here."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "I'm going to go here, there."
+    },
+    {
+      "start": 12.7,
+      "end": 17.0,
+      "text": "Be careful!"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "I'm going to run, I'm going to run."
+    },
+    {
+      "start": 19.0,
+      "end": 26.4,
+      "text": "No."
+    },
+    {
+      "start": 26.4,
+      "end": 30.4,
+      "text": "Clip, clip, clip, clip."
+    }
+  ]
+}

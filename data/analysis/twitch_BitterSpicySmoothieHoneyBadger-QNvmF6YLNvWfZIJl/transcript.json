@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 13.3,
+      "text": "Let's go, I can't find it."
+    },
+    {
+      "start": 13.3,
+      "end": 15.5,
+      "text": "Oh, that was one of your favorite,"
+    },
+    {
+      "start": 15.5,
+      "end": 17.4,
+      "text": "so what are your favorite books and your favorite books?"
+    },
+    {
+      "start": 17.4,
+      "end": 20.8,
+      "text": "Yeah, so Little Blue Mando."
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "This is in honor of Little Blue Mando."
+    },
+    {
+      "start": 22.8,
+      "end": 24.2,
+      "text": "Oh, show them, you gotta show it up there."
+    },
+    {
+      "start": 24.2,
+      "end": 25.0,
+      "text": "Yeah, you have to."
+    },
+    {
+      "start": 25.0,
+      "end": 26.9,
+      "text": "We named them."
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "This is Little Blue Mando."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 8.9,
+      "text": "Okay, well, I see an opportunity to maybe do something a little bit..."
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "Oh, man."
+    },
+    {
+      "start": 9.9,
+      "end": 10.9,
+      "text": "Stay safe."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "That showed up."
+    },
+    {
+      "start": 11.9,
+      "end": 14.9,
+      "text": "We'll get us there quick."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Gotcha."
+    },
+    {
+      "start": 15.9,
+      "end": 16.9,
+      "text": "Oh."
+    },
+    {
+      "start": 16.9,
+      "end": 20.9,
+      "text": "I was kidding."
+    },
+    {
+      "start": 20.9,
+      "end": 28.9,
+      "text": "I just did."
+    }
+  ]
+}

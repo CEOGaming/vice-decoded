@@ -1,0 +1,75 @@
+{
+  "language": "nl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "WUZE!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.3,
+      "text": "HAHAHAHA"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Wat een kantig dit is!"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Hey, ben jij wel gaan rappelen?"
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "Woohoo!"
+    },
+    {
+      "start": 9.3,
+      "end": 12.8,
+      "text": "Dit is geen energie."
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "IZE!"
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "OPA!"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "HAHAHAHA"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "KANTIG NEE"
+    },
+    {
+      "start": 18.8,
+      "end": 22.5,
+      "text": "ANZE!"
+    },
+    {
+      "start": 22.5,
+      "end": 25.5,
+      "text": "WUZE!"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "OPA!"
+    },
+    {
+      "start": 27.5,
+      "end": 29.9,
+      "text": "BOOS!"
+    }
+  ]
+}

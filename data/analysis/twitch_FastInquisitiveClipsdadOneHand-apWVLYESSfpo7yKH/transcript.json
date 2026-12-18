@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 4.4,
+      "text": "Bueno, estoy preguntando al chincheto, ¿vale? 100 pavos ¿de quién?"
+    },
+    {
+      "start": 4.5,
+      "end": 9.0,
+      "text": "¡Joder, soy muy rápido!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.9,
+      "text": "Alex Rebu también, muchas gracias por los 100 pavazos."
+    },
+    {
+      "start": 11.9,
+      "end": 14.6,
+      "text": "Hostias, las calentadas que os pegáis. Gracias, señores."
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "Muchísimas gracias."
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Todo va íntegramente para jugar a terapias,"
+    },
+    {
+      "start": 17.9,
+      "end": 20.7,
+      "text": "menos un 20% que ha acordado con ello que va ahí para mí, ¿vale?"
+    }
+  ]
+}

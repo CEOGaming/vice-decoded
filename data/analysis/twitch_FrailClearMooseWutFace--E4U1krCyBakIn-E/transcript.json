@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 7.3,
+      "text": "No!"
+    },
+    {
+      "start": 7.3,
+      "end": 13.2,
+      "text": "I'm broke again."
+    },
+    {
+      "start": 13.2,
+      "end": 16.5,
+      "text": "Come on."
+    },
+    {
+      "start": 16.5,
+      "end": 34.4,
+      "text": "Did he just come on me?"
+    },
+    {
+      "start": 34.4,
+      "end": 36.4,
+      "text": "I want this one, I want the white one."
+    },
+    {
+      "start": 36.4,
+      "end": 38.4,
+      "text": "I'm just going to move along."
+    },
+    {
+      "start": 38.4,
+      "end": 42.2,
+      "text": "Oh my gosh!"
+    },
+    {
+      "start": 42.2,
+      "end": 44.2,
+      "text": "Look at the little croppies!"
+    },
+    {
+      "start": 44.2,
+      "end": 46.2,
+      "text": "They're crocheted!"
+    },
+    {
+      "start": 46.2,
+      "end": 48.2,
+      "text": "So pretty!"
+    }
+  ]
+}

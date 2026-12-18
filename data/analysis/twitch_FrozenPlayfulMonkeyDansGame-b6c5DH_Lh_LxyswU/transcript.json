@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "aufrufe da"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "verlangen von uns allen geld"
+    },
+    {
+      "start": 4.0,
+      "end": 7.4,
+      "text": "oh mein gott"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "oh mein gott"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "was war das für"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Oh, shit."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "What the fuck is going on?"
+    },
+    {
+      "start": 16.5,
+      "end": 19.5,
+      "text": "O que caralho é que aconteceu? Desculpe-me o bloco do meu francês, pá."
+    }
+  ]
+}

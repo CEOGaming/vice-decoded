@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Laura, you always like to go around picking fights with all the NPCs."
+    },
+    {
+      "start": 5.0,
+      "end": 7.3,
+      "text": "I know, I know that, I know that."
+    },
+    {
+      "start": 8.9,
+      "end": 9.7,
+      "text": "I know it."
+    },
+    {
+      "start": 12.3,
+      "end": 15.9,
+      "text": "They're really testing my nerves, you know I'm not okay with the nerves."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.3,
+      "text": "Ya laf."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Ne was that?"
+    },
+    {
+      "start": 6.3,
+      "end": 10.4,
+      "text": "Pistum gigis!"
+    }
+  ]
+}
