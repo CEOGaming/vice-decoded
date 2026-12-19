@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 17.5,
+      "text": "você obrigada a pegar a direção é aí fudeu um pouco"
+    },
+    {
+      "start": 17.5,
+      "end": 27.1,
+      "text": "ai, eu to vendo"
+    },
+    {
+      "start": 27.1,
+      "end": 47.2,
+      "text": "eu não consigo, não complexo né"
+    },
+    {
+      "start": 47.2,
+      "end": 54.7,
+      "text": "obrigado amigo, você é um amigo"
+    },
+    {
+      "start": 54.7,
+      "end": 59.7,
+      "text": "eu to só tentando assim ir pra qualquer outro lugar e tal"
+    }
+  ]
+}

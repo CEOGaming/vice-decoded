@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Yo, she's trying to jack me."
+    },
+    {
+      "start": 13.0,
+      "end": 29.1,
+      "text": "Sorry, bitch."
+    },
+    {
+      "start": 31.1,
+      "end": 33.1,
+      "text": "That's the way I like it."
+    },
+    {
+      "start": 33.1,
+      "end": 35.1,
+      "text": "Don't be a snitch."
+    },
+    {
+      "start": 35.1,
+      "end": 39.9,
+      "text": "Lesson learned."
+    },
+    {
+      "start": 39.9,
+      "end": 45.3,
+      "text": "Wait, what the fuck did he do?"
+    },
+    {
+      "start": 45.3,
+      "end": 47.3,
+      "text": "He fucked up my door."
+    },
+    {
+      "start": 49.3,
+      "end": 51.3,
+      "text": "Dude, that dude fucked up my door."
+    },
+    {
+      "start": 51.3,
+      "end": 54.6,
+      "text": "Come on, man."
+    },
+    {
+      "start": 54.6,
+      "end": 56.6,
+      "text": "He fucked up my door, man."
+    }
+  ]
+}

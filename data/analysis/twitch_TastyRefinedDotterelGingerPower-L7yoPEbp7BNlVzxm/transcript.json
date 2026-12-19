@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "I'm so stupid I should have gone for that"
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Guys how ugly"
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "I'm sorry. No"
+    },
+    {
+      "start": 26.4,
+      "end": 31.2,
+      "text": "No"
+    },
+    {
+      "start": 31.2,
+      "end": 35.5,
+      "text": "You take the piss"
+    },
+    {
+      "start": 35.5,
+      "end": 37.5,
+      "text": "Now I've not got money"
+    },
+    {
+      "start": 39.1,
+      "end": 41.1,
+      "text": "What the fuck have I done to her? Oh?"
+    },
+    {
+      "start": 41.8,
+      "end": 43.8,
+      "text": "My god, no"
+    },
+    {
+      "start": 43.8,
+      "end": 47.0,
+      "text": "We have makeup or not. I haven't got enough money. Oh great"
+    },
+    {
+      "start": 47.9,
+      "end": 54.4,
+      "text": "It's fine. Let's just focus on the missions. Okay"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 5.6,
+      "text": "Hey, now, come on, drop some of the guns."
+    },
+    {
+      "start": 5.6,
+      "end": 8.6,
+      "text": "We're out of weapons, too."
+    },
+    {
+      "start": 8.6,
+      "end": 21.3,
+      "text": "This is Dr. Goldstein."
+    },
+    {
+      "start": 21.3,
+      "end": 22.3,
+      "text": "Money is in the red."
+    },
+    {
+      "start": 22.3,
+      "end": 25.3,
+      "text": "A full shot fired at one bank on Harvard State Avenue."
+    },
+    {
+      "start": 25.3,
+      "end": 29.7,
+      "text": "Do we want to do a follow-up?"
+    }
+  ]
+}

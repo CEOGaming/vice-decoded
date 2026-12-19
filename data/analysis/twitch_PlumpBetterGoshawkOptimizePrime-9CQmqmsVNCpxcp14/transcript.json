@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 6.7,
+      "text": "I'm gonna do it then. I'm gonna do it then."
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Get a room, you two."
+    },
+    {
+      "start": 8.7,
+      "end": 12.7,
+      "text": "Yeah, okay. This ain't for me."
+    },
+    {
+      "start": 12.7,
+      "end": 18.7,
+      "text": "Yeah, yeah, I fold so. I fold so exactly."
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "I fold so."
+    }
+  ]
+}

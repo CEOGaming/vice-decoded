@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "You're throwing up those implants?"
+    },
+    {
+      "start": 2.4,
+      "end": 9.1,
+      "text": "Uh..."
+    },
+    {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Bloody..."
+    },
+    {
+      "start": 10.1,
+      "end": 11.1,
+      "text": "Mary..."
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "Bloody..."
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Mary..."
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "Oh yeah, you can do it."
+    }
+  ]
+}

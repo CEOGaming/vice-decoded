@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.3,
+      "text": "Shit!"
+    },
+    {
+      "start": 2.1,
+      "end": 2.7,
+      "text": "No!"
+    },
+    {
+      "start": 2.7,
+      "end": 3.7,
+      "text": "You're fucked!"
+    },
+    {
+      "start": 3.7,
+      "end": 23.6,
+      "text": "Fuck, thank you!"
+    },
+    {
+      "start": 23.6,
+      "end": 25.2,
+      "text": "You're saving my fussy ass!"
+    },
+    {
+      "start": 26.4,
+      "end": 27.7,
+      "text": "Let's clip that."
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "Let's do it, why not?"
+    }
+  ]
+}

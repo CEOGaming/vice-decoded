@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.4,
+      "text": "Guck mal, das ist ein Koffer."
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Der ist abgestürzt, oder?"
+    },
+    {
+      "start": 10.4,
+      "end": 19.3,
+      "text": "Ja, doch, der ist abgestürzt."
+    },
+    {
+      "start": 19.3,
+      "end": 25.6,
+      "text": "Alle, die englisch raus sind, sind abgestürzt."
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "text": "Oh, how crazy that was."
+    }
+  ]
+}
