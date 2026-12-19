@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 12.6,
+      "text": "Ah mais vous, c'est dans les zones là, y'a quoi ?"
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "Brut, allez, venez, on court !"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "COURT ! COURT ! COURT !"
+    },
+    {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Putain !"
+    },
+    {
+      "start": 17.6,
+      "end": 18.6,
+      "text": "COURT !"
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "text": "Ils sont grave relou, on était derrière la police !"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "On les a même pas remarqués !"
+    }
+  ]
+}

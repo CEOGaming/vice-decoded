@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "You want to honk at me buddy?"
+    },
+    {
+      "start": 2.5,
+      "end": 14.2,
+      "text": "Give me your shit. Give me your shit. Your shit is mine, bitch."
+    },
+    {
+      "start": 15.0,
+      "end": 17.2,
+      "text": "Your shit is mine, bitch."
+    },
+    {
+      "start": 18.0,
+      "end": 21.4,
+      "text": "Don't fuck with me."
+    },
+    {
+      "start": 22.4,
+      "end": 24.4,
+      "text": "I am a menace to society."
+    },
+    {
+      "start": 25.4,
+      "end": 29.1,
+      "text": "You do not know how menacing I am. I am."
+    }
+  ]
+}

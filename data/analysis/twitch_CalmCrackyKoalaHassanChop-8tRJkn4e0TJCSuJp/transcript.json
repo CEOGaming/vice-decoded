@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 25.3,
+      "text": "Wir sollten die Flagg zuerst lauern, bevor wir das vergessen."
+    },
+    {
+      "start": 25.3,
+      "end": 26.3,
+      "text": "Okay."
+    },
+    {
+      "start": 26.3,
+      "end": 33.5,
+      "text": "Was bringt denn das Liederlicht, ist das für Mario Rainer?"
+    },
+    {
+      "start": 33.5,
+      "end": 35.4,
+      "text": "Ich glaube, das ist für Mario Rainer."
+    },
+    {
+      "start": 35.4,
+      "end": 37.4,
+      "text": "Oh, ich bin so gut."
+    },
+    {
+      "start": 37.4,
+      "end": 39.4,
+      "text": "Oh, da ist hier nichts."
+    }
+  ]
+}

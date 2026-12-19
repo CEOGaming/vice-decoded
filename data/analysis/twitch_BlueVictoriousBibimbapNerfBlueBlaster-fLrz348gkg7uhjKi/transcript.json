@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Als hätte sie dazu gelernt"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Warum fällt sie denn runter"
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "We did it"
+    }
+  ]
+}

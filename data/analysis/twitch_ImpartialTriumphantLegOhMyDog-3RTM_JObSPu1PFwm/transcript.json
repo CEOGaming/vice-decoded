@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 6.9,
+      "end": 10.3,
+      "text": "Oh shit! Oh shit!"
+    },
+    {
+      "start": 10.3,
+      "end": 16.7,
+      "text": "Scheiße, das wusste ich nicht. Scheiße!"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Oh manne!"
+    }
+  ]
+}

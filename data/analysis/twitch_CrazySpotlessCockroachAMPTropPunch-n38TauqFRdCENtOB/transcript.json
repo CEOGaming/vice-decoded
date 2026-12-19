@@ -1,0 +1,30 @@
+{
+  "language": "da",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Men trold, er det Gryvthand, han har suttet jule aften, har I hørt?"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Okay, man."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Og det er der."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Look it out of your hair."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Hey, that's funny."
+    }
+  ]
+}

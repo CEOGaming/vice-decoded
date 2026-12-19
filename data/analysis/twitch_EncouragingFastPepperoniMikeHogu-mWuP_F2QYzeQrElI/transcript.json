@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.9,
+      "text": "Good, stay on him, okay?"
+    },
+    {
+      "start": 1.9,
+      "end": 3.3,
+      "text": "Or whatever that was, the bumper."
+    },
+    {
+      "start": 3.3,
+      "end": 14.3,
+      "text": "Look, look!"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "Don't stand on the back of them!"
+    }
+  ]
+}

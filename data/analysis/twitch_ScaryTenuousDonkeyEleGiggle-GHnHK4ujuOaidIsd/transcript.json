@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Time to get physical!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Fuck you!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Stop that, okay?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "I don't have the rent, just..."
+    }
+  ]
+}

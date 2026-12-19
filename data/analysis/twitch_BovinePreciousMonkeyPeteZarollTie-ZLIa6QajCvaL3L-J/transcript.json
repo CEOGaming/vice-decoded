@@ -1,0 +1,20 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Tak, to będzie."
+    },
+    {
+      "start": 5.0,
+      "end": 16.1,
+      "text": "Yes!"
+    },
+    {
+      "start": 16.1,
+      "end": 25.8,
+      "text": "Na nisko było."
+    }
+  ]
+}

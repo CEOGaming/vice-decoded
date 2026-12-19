@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "I will use this control"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "What's going on?"
+    }
+  ]
+}

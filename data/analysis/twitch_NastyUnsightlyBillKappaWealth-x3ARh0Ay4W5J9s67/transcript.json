@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 6.6,
+      "text": "Yes!"
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "The suspects are still at large."
+    },
+    {
+      "start": 8.6,
+      "end": 13.8,
+      "text": "We already lost."
+    }
+  ]
+}

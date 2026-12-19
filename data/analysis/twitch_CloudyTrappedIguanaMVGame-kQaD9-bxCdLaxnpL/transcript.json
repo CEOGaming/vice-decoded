@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Ich bin echt gespannt."
+    },
+    {
+      "start": 6.3,
+      "end": 9.3,
+      "text": "Ich bin echt das Letzte, was das vorhanden geht."
+    }
+  ]
+}

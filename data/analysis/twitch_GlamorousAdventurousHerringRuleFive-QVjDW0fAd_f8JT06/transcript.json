@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "T'as pas eu la paix"
+    },
+    {
+      "start": 2.0,
+      "end": 3.2,
+      "text": "Ah ah!"
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "F*** on a!"
+    },
+    {
+      "start": 4.7,
+      "end": 8.2,
+      "text": "AHHHHH!"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Et voilà! Et voilà! Et voilà!"
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Et voilà!"
+    },
+    {
+      "start": 14.6,
+      "end": 17.4,
+      "text": "Evoila!"
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "Et bah voilà, et bah voilà!"
+    }
+  ]
+}

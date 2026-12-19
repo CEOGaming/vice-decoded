@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Garlic, what the fuck, dude?"
+    },
+    {
+      "start": 2.3,
+      "end": 3.9,
+      "text": "What other colors do you want?"
+    },
+    {
+      "start": 4.9,
+      "end": 8.2,
+      "text": "You could have, you could have light pink,"
+    },
+    {
+      "start": 9.6,
+      "end": 12.9,
+      "text": "just like purple, or you could have all bubblegum pink,"
+    },
+    {
+      "start": 14.6,
+      "end": 16.1,
+      "text": "or like the other colors too."
+    },
+    {
+      "start": 16.1,
+      "end": 18.9,
+      "text": "We also have blue and red and orange and yellow."
+    }
+  ]
+}

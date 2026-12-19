@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 2.0,
+      "text": "Yeah!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Sorry, we thought you were..."
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Wait, where's our statue?"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Clearly not on me."
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "What's in the bird?"
+    },
+    {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "This bag?"
+    },
+    {
+      "start": 18.1,
+      "end": 19.1,
+      "text": "Show us what's in the bird."
+    },
+    {
+      "start": 19.1,
+      "end": 20.1,
+      "text": "This bag?"
+    },
+    {
+      "start": 20.1,
+      "end": 21.1,
+      "text": "There's no prawns."
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "Just my gifts from Annabelle."
+    },
+    {
+      "start": 23.1,
+      "end": 27.1,
+      "text": "My darling, it is too much."
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "I saw you admire it."
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "Isn't that delicious?"
+    },
+    {
+      "start": 31.1,
+      "end": 36.8,
+      "text": "No, exactly."
+    },
+    {
+      "start": 36.8,
+      "end": 38.8,
+      "text": "Can we have a sec?"
+    },
+    {
+      "start": 38.8,
+      "end": 40.8,
+      "text": "Yes, I'll have that."
+    }
+  ]
+}

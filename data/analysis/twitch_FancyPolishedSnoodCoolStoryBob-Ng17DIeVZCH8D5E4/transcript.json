@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "That's right."
+    },
+    {
+      "start": 2.0,
+      "end": 13.1,
+      "text": "You're watching the area for valuables? Why am I in here? I think this is my house!"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "My god!"
+    },
+    {
+      "start": 16.1,
+      "end": 18.1,
+      "text": "Oh my lord!"
+    },
+    {
+      "start": 19.1,
+      "end": 23.1,
+      "text": "Shit, I'm in boxer shorts. What is he doing? Get in there you fucking..."
+    },
+    {
+      "start": 23.1,
+      "end": 24.1,
+      "text": "Oh my god."
+    },
+    {
+      "start": 24.1,
+      "end": 28.1,
+      "text": "Okay, we need to start again. I really did not go into this game knowing what I was doing."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 10.0,
+      "text": "Okay. Wo ist er? Ich glaube, wir haben Jason verloren. Ah nee, wir hören den. Oh fuck."
+    },
+    {
+      "start": 10.0,
+      "end": 23.3,
+      "text": "Ach Bandit, das habe ich wieder verkackt. Der ist aber richtig schnell."
+    },
+    {
+      "start": 23.3,
+      "end": 24.3,
+      "text": "Gibt es dir gut?"
+    },
+    {
+      "start": 27.3,
+      "end": 45.3,
+      "text": "Oh Gott, der Arme. Oh, das sieht echt übel aus. Oh, das ist Liebe."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 6.3,
+      "text": "Oh là, on va y galère pour là."
+    },
+    {
+      "start": 6.3,
+      "end": 14.5,
+      "text": "Euh..."
+    },
+    {
+      "start": 14.5,
+      "end": 18.6,
+      "text": "On va y rouler encore."
+    },
+    {
+      "start": 18.6,
+      "end": 25.1,
+      "text": "Exceptionnelle là."
+    },
+    {
+      "start": 25.1,
+      "end": 28.4,
+      "text": "On va faire un truc exceptionnel."
+    },
+    {
+      "start": 28.4,
+      "end": 29.4,
+      "text": "Les gars, vous pouvez clipper ça ?"
+    }
+  ]
+}

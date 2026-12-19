@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Ah, hier habt ihr ein Tracer unten. Kann ich hier irgendwo..."
+    },
+    {
+      "start": 5.2,
+      "end": 6.7,
+      "text": "Nein, ich habe gedacht, hier hat es ein..."
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "Oh nein!"
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Nein!"
+    }
+  ]
+}

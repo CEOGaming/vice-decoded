@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 4.1,
+      "text": "All right, thank you for the resale, but I appreciate that"
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Wait now I'm scared"
+    },
+    {
+      "start": 14.4,
+      "end": 18.8,
+      "text": "Yeah, the Dodo likes her. What are you doing? What are you doing?"
+    },
+    {
+      "start": 21.5,
+      "end": 25.0,
+      "text": "I don't think it can fly yet. Dodo's can't fly, can they?"
+    },
+    {
+      "start": 39.4,
+      "end": 41.4,
+      "text": "I actually don't know. You have my money"
+    },
+    {
+      "start": 48.1,
+      "end": 50.1,
+      "text": "My son!"
+    },
+    {
+      "start": 51.5,
+      "end": 53.5,
+      "text": "My son!"
+    },
+    {
+      "start": 55.4,
+      "end": 59.6,
+      "text": "Pro, now I just have Tommy. Thomas?"
+    }
+  ]
+}

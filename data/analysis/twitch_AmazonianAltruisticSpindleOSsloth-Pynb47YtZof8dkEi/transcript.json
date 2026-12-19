@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 1.9,
+      "text": "Can't you give back the coke?"
+    },
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Can't give back the coke."
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "The only could have been Tiger Food, man."
+    },
+    {
+      "start": 5.9,
+      "end": 6.9,
+      "text": "He said himself a shit."
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Tiger Food, you say?"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "They got Elder Jaren Smith."
+    }
+  ]
+}

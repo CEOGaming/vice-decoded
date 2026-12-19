@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "What? What?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Okay, yeah, here."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Now, here."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Kiss my ass, baby."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Goddamn town."
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "text": "I just find time to stop and stretch my legs, and what happens?"
+    }
+  ]
+}

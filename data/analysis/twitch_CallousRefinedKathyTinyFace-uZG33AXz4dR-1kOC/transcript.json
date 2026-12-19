@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "I have to write a speech"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "What is happening"
+    }
+  ]
+}

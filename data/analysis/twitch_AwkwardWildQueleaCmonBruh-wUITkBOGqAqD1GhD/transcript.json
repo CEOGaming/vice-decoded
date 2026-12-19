@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.4,
+      "text": "Well, I thought I might help you with the car okay"
+    },
+    {
+      "start": 6.2,
+      "end": 12.7,
+      "text": "Okay, oh shit pay attention. Oh my god. Oh my god"
+    },
+    {
+      "start": 15.6,
+      "end": 19.0,
+      "text": "Yeah, I'm fine. Yo, what's up? You ain't seen shit"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 10.8,
+      "text": "Mais quel fourbe !"
+    },
+    {
+      "start": 10.8,
+      "end": 19.8,
+      "text": "Le truc qui m'a pourchassé"
+    },
+    {
+      "start": 19.8,
+      "end": 22.8,
+      "text": "Pour me foutre un coup de pied dans les rotules"
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "La presse barrée en fourbes"
+    }
+  ]
+}

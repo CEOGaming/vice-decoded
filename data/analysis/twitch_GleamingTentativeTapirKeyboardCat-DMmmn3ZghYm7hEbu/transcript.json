@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Je vous promets rien."
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Bah elle t'es déjà impeccable alors..."
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "Mais putain !"
+    }
+  ]
+}

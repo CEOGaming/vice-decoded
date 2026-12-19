@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "What the fuck, you guys?"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Not the fuckers, what's the fuck?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Bruh."
+    },
+    {
+      "start": 6.9,
+      "end": 32.4,
+      "text": "Bruh."
+    },
+    {
+      "start": 32.4,
+      "end": 34.4,
+      "text": "Yo, what's your- what's your-"
+    },
+    {
+      "start": 34.4,
+      "end": 36.4,
+      "text": "What's your- what's your-"
+    },
+    {
+      "start": 36.4,
+      "end": 38.4,
+      "text": "I can get you all kinds of-"
+    }
+  ]
+}

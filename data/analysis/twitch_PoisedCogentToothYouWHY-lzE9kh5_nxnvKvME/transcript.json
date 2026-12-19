@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Registered driver you are not a registered driver. If you wish to become a registered driver"
+    },
+    {
+      "start": 5.5,
+      "end": 7.8,
+      "text": "Oh my god, check out our latest range of vehicles"
+    },
+    {
+      "start": 9.7,
+      "end": 11.9,
+      "text": "Whatever your style there's something"
+    },
+    {
+      "start": 17.7,
+      "end": 25.1,
+      "text": "Holy oh my god get out of there run stupid Tesla. I got you baited. Oh my god"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Hey"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "You"
+    }
+  ]
+}

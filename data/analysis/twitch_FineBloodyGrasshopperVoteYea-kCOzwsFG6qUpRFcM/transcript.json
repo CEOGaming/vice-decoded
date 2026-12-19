@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 14.4,
+      "text": "les lents, il est là-bas, on va voir, il est ici, c'est le, c'est pas grave si je vais là, si je vais un petit peu à droite, c'est pas grave"
+    },
+    {
+      "start": 14.4,
+      "end": 24.0,
+      "text": "ça cache un peu l'osu, il n'y a pas trop loin Raphael, c'est là le stun je crois, non c'est pas du tout là"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "ok ok, là c'est bon ou quoi ?"
+    },
+    {
+      "start": 41.4,
+      "end": 47.4,
+      "text": "ok c'est bien, c'est bien, c'est bien parti, c'est mal parti, c'est bien parti non ?"
+    },
+    {
+      "start": 47.4,
+      "end": 50.4,
+      "text": "les arbres, oh oui ! ça va"
+    }
+  ]
+}

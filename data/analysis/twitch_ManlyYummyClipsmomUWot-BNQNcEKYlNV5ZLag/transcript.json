@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "Comme un malade. Mon malade, c'est..."
+    },
+    {
+      "start": 3.1,
+      "end": 6.1,
+      "text": "En fait, je ne m'aime même pas d'alarmes. C'est ça!"
+    },
+    {
+      "start": 6.1,
+      "end": 14.9,
+      "text": "De quoi, Wadlorn? Bon, tabarnac! Tu as tu vu comment t'es..."
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "... sort de chambre?"
+    },
+    {
+      "start": 17.9,
+      "end": 20.9,
+      "text": "T'as tourné comme un estide mongol!"
+    },
+    {
+      "start": 20.9,
+      "end": 23.9,
+      "text": "Fuck you! Je m'en callis!"
+    },
+    {
+      "start": 23.9,
+      "end": 26.9,
+      "text": "Tu as tu vu comment il y a toi? Il me rentrait dans le tannin!"
+    },
+    {
+      "start": 26.9,
+      "end": 29.9,
+      "text": "Non, non! La callis de Mardus!"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 13.2,
+      "text": "No, no, no, what the hell is this, buddy?"
+    },
+    {
+      "start": 13.2,
+      "end": 17.7,
+      "text": "What the hell?"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Bro."
+    },
+    {
+      "start": 19.7,
+      "end": 22.7,
+      "text": "Nah, bro, you got it, bro."
+    }
+  ]
+}

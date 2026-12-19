@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.0,
+      "text": "Hello, I can't answer the phone and drive to remote. That happens. That happens"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Yeah, hey"
+    }
+  ]
+}
