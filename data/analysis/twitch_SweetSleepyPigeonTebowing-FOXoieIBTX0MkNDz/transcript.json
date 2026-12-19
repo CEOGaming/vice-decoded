@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.1,
+      "text": "There's just peacocks walking around in Florida?"
+    },
+    {
+      "start": 9.1,
+      "end": 12.1,
+      "text": "What? A stunning animal."
+    },
+    {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "What a truly stunning creature."
+    },
+    {
+      "start": 20.1,
+      "end": 23.1,
+      "text": "Just absolutely stunning."
+    },
+    {
+      "start": 23.1,
+      "end": 27.1,
+      "text": "Imagine being that beautiful. Imagine being that beautiful."
+    }
+  ]
+}

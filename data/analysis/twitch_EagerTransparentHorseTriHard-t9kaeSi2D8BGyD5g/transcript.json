@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.9,
+      "text": "All right, where's this alcoholic lady at?"
+    },
+    {
+      "start": 1.9,
+      "end": 25.3,
+      "text": "Is it right here?"
+    },
+    {
+      "start": 25.3,
+      "end": 26.3,
+      "text": "I thought she was here."
+    },
+    {
+      "start": 26.3,
+      "end": 27.1,
+      "text": "What happened?"
+    },
+    {
+      "start": 27.1,
+      "end": 27.9,
+      "text": "Where is she?"
+    },
+    {
+      "start": 37.2,
+      "end": 39.2,
+      "text": "It's like she knew what I was gonna do."
+    }
+  ]
+}

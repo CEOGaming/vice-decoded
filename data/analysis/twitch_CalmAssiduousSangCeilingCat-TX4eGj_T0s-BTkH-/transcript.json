@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.3,
+      "text": "All right, so this is just a this is just silly goofy"
+    },
+    {
+      "start": 5.0,
+      "end": 7.6,
+      "text": "This is silly goofy. We'll wait till we get over there"
+    },
+    {
+      "start": 8.6,
+      "end": 12.0,
+      "text": "It's all gonna be fine. I don't think the heat is on us anymore"
+    },
+    {
+      "start": 16.9,
+      "end": 25.6,
+      "text": "Come on get out of the car"
+    },
+    {
+      "start": 31.5,
+      "end": 39.3,
+      "text": "Let's see are you with us? Oh, what is going on?"
+    },
+    {
+      "start": 40.5,
+      "end": 43.4,
+      "text": "Does nobody like contact an Etsy witch?"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.9,
+      "text": "I don't know where she is"
+    },
+    {
+      "start": 1.9,
+      "end": 20.5,
+      "text": "She's fine"
+    },
+    {
+      "start": 20.5,
+      "end": 24.4,
+      "text": "She was not there"
+    },
+    {
+      "start": 24.4,
+      "end": 31.0,
+      "text": "She was not was next to the to the fucking chair"
+    },
+    {
+      "start": 31.8,
+      "end": 33.8,
+      "text": "She was next to the fucking chair"
+    }
+  ]
+}

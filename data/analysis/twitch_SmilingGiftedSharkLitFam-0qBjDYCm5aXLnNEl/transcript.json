@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "You doing okay?"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Where's he going dressed like that?"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "It's not what I meant to do I meant to..."
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "I meant to do..."
+    },
+    {
+      "start": 19.8,
+      "end": 21.8,
+      "text": "Oh, this is really..."
+    }
+  ]
+}

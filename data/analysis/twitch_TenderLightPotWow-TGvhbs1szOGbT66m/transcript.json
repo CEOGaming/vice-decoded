@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Oh, that's a bike!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "No!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Oh, the worst of this."
+    },
+    {
+      "start": 11.0,
+      "end": 14.9,
+      "text": "He's better driving, too, it's fine."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Oh, shit."
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Oh, no, the signs win!"
+    }
+  ]
+}

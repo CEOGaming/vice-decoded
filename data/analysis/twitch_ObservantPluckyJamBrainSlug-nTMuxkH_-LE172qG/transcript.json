@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 4.4,
+      "text": "Almost there. Take a left up ahead."
+    },
+    {
+      "start": 5.4,
+      "end": 8.1,
+      "text": "Okay."
+    },
+    {
+      "start": 8.1,
+      "end": 13.1,
+      "text": "Here's the situation. This car is on every traffic ham for the last five miles."
+    },
+    {
+      "start": 13.1,
+      "end": 16.1,
+      "text": "With your face, front and center."
+    },
+    {
+      "start": 16.1,
+      "end": 21.1,
+      "text": "Now, in a couple minutes, there's gonna be a whole lot of cops here."
+    },
+    {
+      "start": 21.1,
+      "end": 24.1,
+      "text": "And it won't be for a traffic violation."
+    },
+    {
+      "start": 24.1,
+      "end": 28.1,
+      "text": "Hmm. So sounds like you're saying I should get out of here."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "What's up?"
+    },
+    {
+      "start": 6.6,
+      "end": 17.0,
+      "text": "Why are you speed-matching me? Is this a player? Is this me driving? Am I? What car am I driving?"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "I'm the car behind me. I"
+    },
+    {
+      "start": 21.1,
+      "end": 24.5,
+      "text": "Have to be the one driving, but I'm driving the car behind me"
+    }
+  ]
+}

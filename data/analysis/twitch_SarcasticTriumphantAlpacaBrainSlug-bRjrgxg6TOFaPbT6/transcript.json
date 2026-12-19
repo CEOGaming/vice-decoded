@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.1,
+      "text": "I don't really know, uh, trying to figure that out."
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Dammit, you see what you do?"
+    },
+    {
+      "start": 6.1,
+      "end": 10.1,
+      "text": "Drive through the fucking intersection and I turn into an airplane."
+    },
+    {
+      "start": 10.1,
+      "end": 13.1,
+      "text": "Look, my bumper is still sliding down the road."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Did you see that?"
+    }
+  ]
+}

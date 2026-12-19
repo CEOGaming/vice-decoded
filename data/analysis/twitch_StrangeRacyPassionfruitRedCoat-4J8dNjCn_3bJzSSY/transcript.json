@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 12.4,
+      "text": "Yeah, I want an autograph"
+    },
+    {
+      "start": 24.5,
+      "end": 27.2,
+      "text": "No, I don't I don't really know what happens"
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "text": "I'm just trying to cross"
+    },
+    {
+      "start": 46.4,
+      "end": 51.5,
+      "text": "The clip oh no, that's a clip token hold on let me fix tree"
+    },
+    {
+      "start": 56.1,
+      "end": 58.1,
+      "text": "listen uh"
+    },
+    {
+      "start": 59.1,
+      "end": 61.1,
+      "text": "I was going"
+    }
+  ]
+}

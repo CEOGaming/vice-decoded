@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 4.3,
+      "text": "Come on. Put a towel over there, shit man."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Ah, give it a rest already!"
+    },
+    {
+      "start": 6.3,
+      "end": 7.8,
+      "text": "What's going on?"
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "It's not what I meant to do. I meant to..."
+    },
+    {
+      "start": 9.8,
+      "end": 11.3,
+      "text": "I meant to do..."
+    },
+    {
+      "start": 11.3,
+      "end": 12.8,
+      "text": "Oh, this is really hard."
+    }
+  ]
+}

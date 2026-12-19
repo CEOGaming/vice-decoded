@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 3.8,
+      "text": "We are your new car"
+    },
+    {
+      "start": 6.6,
+      "end": 10.7,
+      "text": "Okay, I don't see any cars that I like though"
+    }
+  ]
+}

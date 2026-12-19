@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.3,
+      "text": "Mano, não existe esse acidente aí. Esse carro é meu! Não existe esse acidente, velho."
+    },
+    {
+      "start": 7.3,
+      "end": 11.1,
+      "text": "Atropelar o meu..."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "A ver, acabou o respeito, mano."
+    }
+  ]
+}

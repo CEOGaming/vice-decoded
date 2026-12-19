@@ -1,0 +1,60 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "xxx!!!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "e isso! e isso!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "já dormi minha via"
+    },
+    {
+      "start": 8.0,
+      "end": 11.5,
+      "text": "deixa eu pegar essa carteira"
+    },
+    {
+      "start": 11.5,
+      "end": 15.7,
+      "text": "o que você tem ai também"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "cês dao esse carro"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "por que trabalha em banco, tá ruim ai"
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "que não"
+    },
+    {
+      "start": 23.7,
+      "end": 25.7,
+      "text": "volta de... voltam meu véi"
+    },
+    {
+      "start": 25.7,
+      "end": 27.7,
+      "text": "a bora nessa sala aqui"
+    },
+    {
+      "start": 29.7,
+      "end": 31.7,
+      "text": "a bora na..."
+    }
+  ]
+}

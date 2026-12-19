@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "We're gonna be sliding all around I'm gonna"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Yep, yep"
+    },
+    {
+      "start": 7.8,
+      "end": 11.2,
+      "text": "Yep, I can't get through this"
+    },
+    {
+      "start": 12.2,
+      "end": 23.4,
+      "text": "What in tarnation? Okay, hold on stuck in a fucking maze. How did I get stuck in here?"
+    },
+    {
+      "start": 25.7,
+      "end": 34.3,
+      "text": "What are the odds what are the odd help help, okay anyway"
+    }
+  ]
+}

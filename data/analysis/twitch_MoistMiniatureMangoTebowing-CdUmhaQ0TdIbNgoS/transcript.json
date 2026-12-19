@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "Eu sei, ele é o primeiro."
+    },
+    {
+      "start": 1.7,
+      "end": 4.2,
+      "text": "Mas nós podemos fazer algo para ele, né?"
+    },
+    {
+      "start": 4.2,
+      "end": 7.7,
+      "text": "Ele sabe que isso não é para sempre, certo?"
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "Não espere, cara!"
+    },
+    {
+      "start": 18.3,
+      "end": 19.3,
+      "text": "Vamos!"
+    }
+  ]
+}

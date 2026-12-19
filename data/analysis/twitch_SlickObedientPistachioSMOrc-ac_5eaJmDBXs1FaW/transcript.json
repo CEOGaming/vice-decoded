@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "My fault"
+    },
+    {
+      "start": 4.0,
+      "end": 10.0,
+      "text": "My fault my fault my fault. I thought you were clipping me saying the most normal thing I've said on stream"
+    },
+    {
+      "start": 10.5,
+      "end": 14.9,
+      "text": "Okay, low-key. Now to think about it"
+    },
+    {
+      "start": 15.8,
+      "end": 22.5,
+      "text": "Jason's pretty bad too. I don't know them because we're El Bahrain"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.3,
+      "text": "No, let's go let's go, let's go then dummy"
+    },
+    {
+      "start": 3.6,
+      "end": 7.9,
+      "text": "Call me a dummy call me a dummy. Call me a dummy call me a dummy call me a dummy call me a dummy"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Call me a dummy call me"
+    },
+    {
+      "start": 10.4,
+      "end": 13.0,
+      "text": "Okay, you all want it, huh? You all want it?"
+    },
+    {
+      "start": 13.0,
+      "end": 17.3,
+      "text": "Well, so how what would you do if I just did this well, would you do if I just did this?"
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "What would you do if I just did this?"
+    },
+    {
+      "start": 19.7,
+      "end": 31.7,
+      "text": "That's what I thought so let me slologist the fucking call and I will be on my way. Oh shit"
+    },
+    {
+      "start": 32.2,
+      "end": 54.3,
+      "text": "God I was doing so good"
+    },
+    {
+      "start": 54.3,
+      "end": 60.0,
+      "text": "It's my fault. I shouldn't have opened the door before I slimmed gym day. I should have"
+    }
+  ]
+}

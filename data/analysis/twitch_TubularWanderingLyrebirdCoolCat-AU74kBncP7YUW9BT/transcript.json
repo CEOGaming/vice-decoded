@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Qu'est ce qu'il y a ?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Qu'est ce qu'il y a ?"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Nique ta mère !"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Attends, excuse-moi !"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Ého !"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Ah, m'as dit Nique ta mère ?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Qu'est ce qu'il y a ?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Pardon !"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Attends !"
+    }
+  ]
+}

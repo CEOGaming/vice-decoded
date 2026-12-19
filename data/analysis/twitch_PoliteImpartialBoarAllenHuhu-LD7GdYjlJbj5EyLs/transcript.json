@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "This shit is wild."
+    },
+    {
+      "start": 7.1,
+      "end": 11.9,
+      "text": "Stay home!"
+    }
+  ]
+}

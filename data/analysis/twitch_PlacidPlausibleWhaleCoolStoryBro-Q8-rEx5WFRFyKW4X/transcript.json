@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Okay. I brought an extra set of hands."
+    },
+    {
+      "start": 3.7,
+      "end": 4.7,
+      "text": "This is Jason."
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "Uh, welcome to the..."
+    }
+  ]
+}

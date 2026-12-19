@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Día"
+    },
+    {
+      "start": 2.4,
+      "end": 5.9,
+      "text": "Día de qué?"
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Esa luna, loco"
+    },
+    {
+      "start": 7.9,
+      "end": 28.2,
+      "text": "Esa caliente"
+    },
+    {
+      "start": 30.2,
+      "end": 33.2,
+      "text": "Es como un chito apelotando a la chita de esa mierda"
+    },
+    {
+      "start": 39.4,
+      "end": 49.0,
+      "text": "Ay la puta madre"
+    }
+  ]
+}

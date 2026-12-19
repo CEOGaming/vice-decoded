@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 3.9,
+      "text": "You want a proof?"
+    },
+    {
+      "start": 3.9,
+      "end": 9.8,
+      "text": "Come grab this stick. I'll give you proof. Grab the stick. You want me grab your stick?"
+    },
+    {
+      "start": 11.2,
+      "end": 14.8,
+      "text": "I don't usually do this, but you'll keep crossing paths with it until"
+    },
+    {
+      "start": 16.2,
+      "end": 23.9,
+      "text": "Detect you. God damn he's handsome. You want to keep that pretty? He's so handsome. It reminds me of Jamal."
+    },
+    {
+      "start": 23.9,
+      "end": 29.3,
+      "text": "Take this stick and hit that truck. Hit it. Yep. Hard."
+    }
+  ]
+}

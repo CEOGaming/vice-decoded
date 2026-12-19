@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "¡Tenemos que salir de aquí y moverlo!"
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "¡S**t!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Parece ser que tenía un último coletazo"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "¡Estoy tomando esta s**t y estoy estupendo!"
+    }
+  ]
+}

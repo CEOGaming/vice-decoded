@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm working the meat heads!"
+    },
+    {
+      "start": 2.0,
+      "end": 10.6,
+      "text": "In touch!"
+    },
+    {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Alright, found."
+    },
+    {
+      "start": 11.6,
+      "end": 15.6,
+      "text": "Getting back to the gym?"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "How'd you guess?"
+    },
+    {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "You're cool."
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "We'll drop you around the corner by the freezer."
+    },
+    {
+      "start": 19.6,
+      "end": 28.3,
+      "text": "Oh hell no, I'm fucking out of here."
+    },
+    {
+      "start": 28.3,
+      "end": 29.3,
+      "text": "What?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "My potatoes are here. This is perfect"
+    },
+    {
+      "start": 3.6,
+      "end": 9.2,
+      "text": "Okay, uh, I'm just gonna leave it going because I'll let the heat die down while I may have K"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Yes, this is great"
+    }
+  ]
+}

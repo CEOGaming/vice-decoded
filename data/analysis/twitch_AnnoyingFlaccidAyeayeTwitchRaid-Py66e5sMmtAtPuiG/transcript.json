@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Is there a dumpster lawyer?"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Is there a dumpster lawyer?"
+    },
+    {
+      "start": 30.0,
+      "end": 33.5,
+      "text": "Um..."
+    }
+  ]
+}

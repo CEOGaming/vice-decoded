@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Ok, sí, llegó. Solo es un salto de fe, Miles."
+    },
+    {
+      "start": 3.3,
+      "end": 5.0,
+      "text": "Hey, what's up, danger?"
+    },
+    {
+      "start": 12.5,
+      "end": 18.5,
+      "text": "Digo, pensé que llegaba."
+    },
+    {
+      "start": 19.2,
+      "end": 23.0,
+      "text": "O sea, pensé que iba a hacer un salto cinemática o algo así, pero no."
+    }
+  ]
+}

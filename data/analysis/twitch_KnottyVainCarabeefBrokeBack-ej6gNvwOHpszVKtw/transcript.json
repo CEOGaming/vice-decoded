@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.9,
+      "text": "A Southern accent? Another one? Okay. Let me focus for this."
+    },
+    {
+      "start": 4.9,
+      "end": 13.9,
+      "text": "Howdy, sugar."
+    },
+    {
+      "start": 13.9,
+      "end": 17.5,
+      "text": "That's kinda good, no?"
+    },
+    {
+      "start": 17.5,
+      "end": 20.5,
+      "text": "I feel like you get better from the first time already."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Are we in the lobby yet? Wait, are we in the lobby yet?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Trish!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Band is cut off on my stream again."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Oh, yes!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Again! Oh, yes!"
+    },
+    {
+      "start": 10.0,
+      "end": 13.9,
+      "text": "Again!"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Every week, Mike Wazowski."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Every week, Mike Wazowski."
+    }
+  ]
+}
