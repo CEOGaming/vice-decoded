@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "auto de cristal, si"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "oye estoy loca porque se termina de despegar esta madre"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "ya que se despegue ya"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "me tiene nerviosa esa brisierra"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "al fin"
+    }
+  ]
+}

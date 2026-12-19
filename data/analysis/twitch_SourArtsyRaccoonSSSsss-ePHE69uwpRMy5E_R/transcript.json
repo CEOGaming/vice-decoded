@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Que coisa!"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "O que que é a paz?"
+    },
+    {
+      "start": 22.3,
+      "end": 26.4,
+      "text": "Nossa, que estranho isso!"
+    },
+    {
+      "start": 26.4,
+      "end": 30.2,
+      "text": "Uma coisa que parece..."
+    }
+  ]
+}
