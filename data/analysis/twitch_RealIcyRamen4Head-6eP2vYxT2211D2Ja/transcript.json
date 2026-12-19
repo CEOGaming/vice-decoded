@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 12.3,
+      "text": "Hey, what am I doing?"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "What?"
+    },
+    {
+      "start": 18.4,
+      "end": 31.8,
+      "text": "Bro, what the fuck? There we go take it take it. All right, where the stuff at?"
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "text": "Where the stuff at?"
+    },
+    {
+      "start": 35.4,
+      "end": 40.3,
+      "text": "Let me get some cigarettes. I haven't got nothing"
+    },
+    {
+      "start": 41.3,
+      "end": 54.1,
+      "text": "All right, let me get some weed. Come on. Oh shit. All right. Come on. Come on. All right. Come on"
+    },
+    {
+      "start": 55.0,
+      "end": 58.3,
+      "text": "All right. Come on. What else is there? What else can I get?"
+    },
+    {
+      "start": 58.3,
+      "end": 60.5,
+      "text": "That's it"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 10.0,
+      "end": 19.5,
+      "text": "I've always been the kind of guy who loves my life"
+    },
+    {
+      "start": 19.5,
+      "end": 22.9,
+      "text": "and never dies"
+    },
+    {
+      "start": 22.9,
+      "end": 34.0,
+      "text": "I've always been the kind to ride the way you live"
+    },
+    {
+      "start": 34.0,
+      "end": 43.9,
+      "text": "Okay, period. You know, I really like this. This is really nice."
+    },
+    {
+      "start": 43.9,
+      "end": 47.4,
+      "text": "Thank you, sir. You're not getting the tip. You ain't shit, though."
+    }
+  ]
+}

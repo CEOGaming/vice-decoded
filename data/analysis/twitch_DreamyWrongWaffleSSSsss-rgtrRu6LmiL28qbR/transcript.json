@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.2,
+      "text": "I want, I want, I want, I want, I want."
+    },
+    {
+      "start": 7.2,
+      "end": 9.1,
+      "text": "I'm just playing, I'm just playing."
+    },
+    {
+      "start": 11.1,
+      "end": 12.4,
+      "text": "What the heck, bro?"
+    },
+    {
+      "start": 12.4,
+      "end": 13.2,
+      "text": "All right."
+    }
+  ]
+}

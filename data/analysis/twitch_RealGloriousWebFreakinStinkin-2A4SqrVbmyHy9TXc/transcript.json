@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm kind of in a rush here though."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'm gonna fuck it, is you so?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "You need some help? Be the fuck?"
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "Don't you want to thank me for not pistol whipping your ass?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "You don't know who you fucking with, huh?"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "You can find out real quick."
+    },
+    {
+      "start": 13.0,
+      "end": 20.9,
+      "text": "Get the fuck out!"
+    }
+  ]
+}
