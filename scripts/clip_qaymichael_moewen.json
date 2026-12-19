@@ -1,0 +1,52 @@
+{
+  "id": "clip_qaymichael_moewen",
+  "source": "https://www.twitch.tv/qaymichael/clip/CautiousRoundBatBudStar-sOD_50fJCu2QBsgd",
+  "layout": "fill",
+  "hook": "AUTO VOLLER MÖWEN",
+  "hook_full": true,
+  "title": "qaymichael findet in GTA 6 ein Auto voller Möwen #shorts",
+  "description": "Ein Auto voller Möwen? Original-Clip: qaymichael – https://www.twitch.tv/qaymichael/clip/CautiousRoundBatBudStar-sOD_50fJCu2QBsgd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #qaymichael #moewen #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "qaymichael",
+    "moewen",
+    "lustig"
+  ],
+  "tiktok": "Auto voller Möwen 🐦 #gta6 #gtavi #fyp",
+  "instagram": "Auto voller Möwen 🐦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 15.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ach, ugh.",
+          "QAYMICHAEL"
+        ],
+        [
+          4,
+          8,
+          "Oh du meine Güte.",
+          "QAYMICHAEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "qaymichael",
+  "credit": "Clip: qaymichael (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_ranboo_ins_licht",
+  "source": "https://www.twitch.tv/ranboolive/clip/KitschySparklyClipsmomStoneLightning-rImxBIkhqxjIOh3P",
+  "layout": "fill",
+  "hook": "SCHON WIEDER?!",
+  "hook_full": true,
+  "title": "Ranboo crasht in GTA 6 schon wieder #shorts",
+  "description": "Ins Licht! Original-Clip: Ranboo – https://www.twitch.tv/ranboolive/clip/KitschySparklyClipsmomStoneLightning-rImxBIkhqxjIOh3P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ranboo #crash #schonwieder",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ranboo",
+    "crash",
+    "schonwieder"
+  ],
+  "tiktok": "Schon wieder?! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Schon wieder?! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ins Licht.",
+          "RANBOO"
+        ],
+        [
+          3,
+          6,
+          "Ins Licht.",
+          "RANBOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ranboo",
+  "credit": "Clip: Ranboo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

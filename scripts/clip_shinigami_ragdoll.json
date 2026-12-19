@@ -1,0 +1,46 @@
+{
+  "id": "clip_shinigami_ragdoll",
+  "source": "https://www.twitch.tv/shinigamieater/clip/NastyTubularDovePeteZaroll-d3APcIu0MsuJ8_Hm",
+  "layout": "fill",
+  "hook": "VERRÜCKTE RAGDOLL",
+  "hook_full": true,
+  "title": "ShinigamiEater fliegt in GTA 6 vom Boot ins Wasser #shorts",
+  "description": "Ich bin nicht wirklich unschuldig. Original-Clip: ShinigamiEater – https://www.twitch.tv/shinigamieater/clip/NastyTubularDovePeteZaroll-d3APcIu0MsuJ8_Hm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #shinigamieater #ragdoll #boot",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "shinigamieater",
+    "ragdoll",
+    "boot"
+  ],
+  "tiktok": "Verrückte Ragdoll 🤸 #gta6 #gtavi #fyp",
+  "instagram": "Verrückte Ragdoll 🤸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich bin nicht wirklich unschuldig. Ich nehm dich mit.",
+          "SHINIGAMIEATER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ShinigamiEater",
+  "credit": "Clip: ShinigamiEater (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

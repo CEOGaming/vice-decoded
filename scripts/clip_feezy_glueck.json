@@ -1,0 +1,64 @@
+{
+  "id": "clip_feezy_glueck",
+  "source": "https://www.twitch.tv/easybeingfeezy/clip/BlindingHonestGarageBabyRage-O20KijQ2JAOKFD7I",
+  "layout": "fill",
+  "hook": "SO VIEL GLÜCK",
+  "hook_full": true,
+  "title": "easybeingfeezy springt in GTA 6 mit dem Motorrad und hat riesiges Glück #shorts",
+  "description": "Ich hatte so viel Glück. Original-Clip: easybeingfeezy – https://www.twitch.tv/easybeingfeezy/clip/BlindingHonestGarageBabyRage-O20KijQ2JAOKFD7I\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #easybeingfeezy #sprung #glueck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "easybeingfeezy",
+    "sprung",
+    "glueck"
+  ],
+  "tiktok": "So viel Glück 🍀 #gta6 #gtavi #fyp",
+  "instagram": "So viel Glück 🍀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          18,
+          "Keine Ahnung, wie ich da heil rausgekommen bin.",
+          "EASYBEINGFEEZY"
+        ],
+        [
+          18,
+          21,
+          "Ich hatte so viel Glück.",
+          "EASYBEINGFEEZY"
+        ],
+        [
+          21,
+          26,
+          "Ich dachte, ich knall gegen den Laster und den Baum.",
+          "EASYBEINGFEEZY"
+        ],
+        [
+          26,
+          30,
+          "So viel Glück, Digga.",
+          "EASYBEINGFEEZY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "easybeingfeezy",
+  "credit": "Clip: easybeingfeezy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

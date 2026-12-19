@@ -1,0 +1,46 @@
+{
+  "id": "clip_sneegsnag_typisch_jason",
+  "source": "https://www.twitch.tv/sneegsnag/clip/BombasticPeacefulCookieHeyGuys-oIh8KJ1oVKmmJ0Ge",
+  "layout": "fill",
+  "hook": "TYPISCH JASON",
+  "hook_full": true,
+  "title": "sneegsnag sieht in GTA 6 Jason wieder einmal scheitern #shorts",
+  "description": "Ach, Jason. Original-Clip: sneegsnag – https://www.twitch.tv/sneegsnag/clip/BombasticPeacefulCookieHeyGuys-oIh8KJ1oVKmmJ0Ge\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sneegsnag #jason #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sneegsnag",
+    "jason",
+    "fail"
+  ],
+  "tiktok": "Typisch Jason 🤦 #gta6 #gtavi #fyp",
+  "instagram": "Typisch Jason 🤦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          25,
+          27,
+          "Ach, Jason.",
+          "SNEEGSNAG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sneegsnag",
+  "credit": "Clip: sneegsnag (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

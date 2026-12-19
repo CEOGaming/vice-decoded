@@ -1,0 +1,70 @@
+{
+  "id": "clip_theron_hintertuer",
+  "source": "https://www.twitch.tv/theronpuyot/clip/ManlyProtectiveGoblinPeteZaroll-aNs6PheBWcepckx5",
+  "layout": "fill",
+  "hook": "DURCH DIE HINTERTÜR",
+  "hook_full": true,
+  "title": "theronpuyot plant in GTA 6 einen Banküberfall #shorts",
+  "description": "Wir gehen durch die Hintertür. Original-Clip: theronpuyot – https://www.twitch.tv/theronpuyot/clip/ManlyProtectiveGoblinPeteZaroll-aNs6PheBWcepckx5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #theronpuyot #bank #plan",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "theronpuyot",
+    "bank",
+    "plan"
+  ],
+  "tiktok": "Durch die Hintertür 🏦 #gta6 #gtavi #fyp",
+  "instagram": "Durch die Hintertür 🏦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "In die Bank. Mal sehen. Überall Kameras.",
+          "THERONPUYOT"
+        ],
+        [
+          5,
+          8,
+          "Okay, ich hab einen guten Plan.",
+          "THERONPUYOT"
+        ],
+        [
+          8,
+          12,
+          "Durch die Hintertür.",
+          "THERONPUYOT"
+        ],
+        [
+          12,
+          18,
+          "Ja, sie hat die Menge im Griff. Perfekt.",
+          "THERONPUYOT"
+        ],
+        [
+          18,
+          22,
+          "Wow, die hat's drauf.",
+          "THERONPUYOT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "theronpuyot",
+  "credit": "Clip: theronpuyot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

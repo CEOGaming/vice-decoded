@@ -1,0 +1,70 @@
+{
+  "id": "clip_jerma_welcher_bin_ich",
+  "source": "https://www.twitch.tv/jerma985/clip/SnappySparklyInternJebaited-fzsgCmKLlbqNy_X7",
+  "layout": "fill",
+  "hook": "WELCHER BIN ICH?!",
+  "hook_full": true,
+  "title": "Jerma985 weiß in GTA 6 nicht mehr, welches Auto er fährt #shorts",
+  "description": "Ich fahre das Auto hinter mir? Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/SnappySparklyInternJebaited-fzsgCmKLlbqNy_X7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma985 #verwirrt #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma985",
+    "verwirrt",
+    "auto"
+  ],
+  "tiktok": "Welcher bin ich? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Welcher bin ich? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          7,
+          "Was ist los?",
+          "JERMA985"
+        ],
+        [
+          7,
+          12,
+          "Warum fährst du genau neben mir? Ist das ein Spieler?",
+          "JERMA985"
+        ],
+        [
+          12,
+          18,
+          "Fahr ich das? Welches Auto fahr ich?",
+          "JERMA985"
+        ],
+        [
+          18,
+          21,
+          "Ich bin das Auto hinter mir.",
+          "JERMA985"
+        ],
+        [
+          21,
+          27.4,
+          "Ich muss es sein, aber ich fahr das Auto hinter mir.",
+          "JERMA985"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_jerma_jumpscare",
+  "source": "https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA",
+  "layout": "fill",
+  "hook": "JUMPSCARE!",
+  "hook_full": true,
+  "title": "Jerma985 bekommt in GTA 6 einen Jumpscare #shorts",
+  "description": "Was zur Hölle? Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/SucculentFrigidCheesecakeVoteNay-AxdwbrG-oWz3XSTA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma985 #jumpscare #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma985",
+    "jumpscare",
+    "schreck"
+  ],
+  "tiktok": "Jumpscare 😱 #gta6 #gtavi #fyp",
+  "instagram": "Jumpscare 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Lass dir Zeit, Baby.",
+          "JERMA985"
+        ],
+        [
+          4,
+          7,
+          "Was zur Hölle?",
+          "JERMA985"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

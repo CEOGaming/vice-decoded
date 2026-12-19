@@ -1,0 +1,64 @@
+{
+  "id": "clip_kingmorteezy_clip_das",
+  "source": "https://www.twitch.tv/kingmorteezy/clip/CarelessPuzzledLyrebirdFunRun-Y3H9f1DHIzUhNKWw",
+  "layout": "fill",
+  "hook": "CLIPPT DAS BITTE!",
+  "hook_full": true,
+  "title": "KingMorteezy fliegt in GTA 6 mit dem Auto über den Flugplatz #shorts",
+  "description": "Klippt das bitte, ich brauch das Video! Original-Clip: KingMorteezy – https://www.twitch.tv/kingmorteezy/clip/CarelessPuzzledLyrebirdFunRun-Y3H9f1DHIzUhNKWw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kingmorteezy #crash #flugplatz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kingmorteezy",
+    "crash",
+    "flugplatz"
+  ],
+  "tiktok": "Clippt das bitte! 🎥 #gta6 #gtavi #fyp",
+  "instagram": "Clippt das bitte! 🎥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Alles Müll. Hier ist noch ein Jet, der ist sogar offen.",
+          "KINGMORTEEZY"
+        ],
+        [
+          4,
+          7,
+          "Merk ich mir. Heli bringt mir nix.",
+          "KINGMORTEEZY"
+        ],
+        [
+          7,
+          12,
+          "Warum dreht der? Huuu, hab ich den erwischt!",
+          "KINGMORTEEZY"
+        ],
+        [
+          25,
+          30,
+          "Ey, clippt das bitte, ich brauch das Video!",
+          "KINGMORTEEZY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KingMorteezy",
+  "credit": "Clip: KingMorteezy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

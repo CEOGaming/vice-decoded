@@ -1,0 +1,52 @@
+{
+  "id": "clip_ludawissy_power",
+  "source": "https://www.twitch.tv/ludawissy/clip/FaintMiniatureChipmunkKevinTurtle-RNsz7XZknTPox_SD",
+  "layout": "fill",
+  "hook": "ZU VIEL POWER",
+  "hook_full": true,
+  "title": "ludawissy spürt in GTA 6 die Power des Motorrads, bis es kracht #shorts",
+  "description": "Ich spür die Power! Original-Clip: ludawissy – https://www.twitch.tv/ludawissy/clip/FaintMiniatureChipmunkKevinTurtle-RNsz7XZknTPox_SD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ludawissy #motorrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ludawissy",
+    "motorrad",
+    "crash"
+  ],
+  "tiktok": "Zu viel Power 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Zu viel Power 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Großes Ding. Warte mal.",
+          "LUDAWISSY"
+        ],
+        [
+          4,
+          10,
+          "Ooh, ich spür die Power! Woo!",
+          "LUDAWISSY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ludawissy",
+  "credit": "Clip: ludawissy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

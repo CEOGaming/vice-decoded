@@ -1,0 +1,58 @@
+{
+  "id": "clip_magicsword_okay",
+  "source": "https://www.twitch.tv/magicsword/clip/KindDifferentStarlingGrammarKing-JwplwXrgEJnrN8uh",
+  "layout": "fill",
+  "hook": "GEHT ES IHR GUT?",
+  "hook_full": true,
+  "title": "MagicSword baut in GTA 6 einen heftigen Unfall #shorts",
+  "description": "Oh mein Gott! Original-Clip: MagicSword – https://www.twitch.tv/magicsword/clip/KindDifferentStarlingGrammarKing-JwplwXrgEJnrN8uh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #magicsword #unfall #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "magicsword",
+    "unfall",
+    "auto"
+  ],
+  "tiktok": "Geht es ihr gut? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Geht es ihr gut? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Oh Mi...",
+          "MAGICSWORD"
+        ],
+        [
+          6,
+          10,
+          "Oh mein Gott, oh mein Gott!",
+          "MAGICSWORD"
+        ],
+        [
+          11,
+          13.7,
+          "Oh du meine Güte!",
+          "MAGICSWORD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MagicSword",
+  "credit": "Clip: MagicSword (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

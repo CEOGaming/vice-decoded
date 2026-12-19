@@ -1,0 +1,64 @@
+{
+  "id": "clip_jerma_chaos",
+  "source": "https://www.twitch.tv/jerma985/clip/FreezingHeadstrongRabbitPRChase-qSl-0ADibpfCzvOn",
+  "layout": "fill",
+  "hook": "PERFEKT GEWÜRZTES CHAOS",
+  "hook_full": true,
+  "title": "Jerma985 erklärt, warum GTA 6 so lustig ist #shorts",
+  "description": "So etwas geht in keinem anderen Spiel. Original-Clip: Jerma985 – https://www.twitch.tv/jerma985/clip/FreezingHeadstrongRabbitPRChase-qSl-0ADibpfCzvOn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jerma985 #chaos #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jerma985",
+    "chaos",
+    "lustig"
+  ],
+  "tiktok": "Perfekt gewürztes Chaos 🌶️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekt gewürztes Chaos 🌶️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Das Spiel ist so lustig. Das geht in keinem anderen Spiel.",
+          "JERMA985"
+        ],
+        [
+          7,
+          12,
+          "Glaubt mir, das geht in keinem anderen Videospiel.",
+          "JERMA985"
+        ],
+        [
+          12,
+          18,
+          "Es ist so oft ein perfekt gewürztes Chaos.",
+          "JERMA985"
+        ],
+        [
+          25,
+          30,
+          "Ein perfekt gewürztes Chaos.",
+          "JERMA985"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jerma985",
+  "credit": "Clip: Jerma985 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

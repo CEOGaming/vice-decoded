@@ -1,0 +1,46 @@
+{
+  "id": "clip_notandi_wind",
+  "source": "https://www.twitch.tv/notandierhoe/clip/BovineSarcasticRavenFreakinStinkin-Bs5JRYtnrsnB4MPz",
+  "layout": "fill",
+  "hook": "DER WIND IST STARK",
+  "hook_full": true,
+  "title": "notandierhoe erlebt in GTA 6 starken Wind #shorts",
+  "description": "Der Wind ist echt stark. Original-Clip: notandierhoe – https://www.twitch.tv/notandierhoe/clip/BovineSarcasticRavenFreakinStinkin-Bs5JRYtnrsnB4MPz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #notandierhoe #wind #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "notandierhoe",
+    "wind",
+    "lustig"
+  ],
+  "tiktok": "Der Wind ist stark 🌬️ #gta6 #gtavi #fyp",
+  "instagram": "Der Wind ist stark 🌬️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Dieses Land hat's echt drauf.",
+          "NOTANDIERHOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "notandierhoe",
+  "credit": "Clip: notandierhoe (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_shea_autos_klauen",
+  "source": "https://www.twitch.tv/shea_noelle/clip/RamshackleFaithfulPonyYee-2TTyB3VOJkv9TduJ",
+  "layout": "fill",
+  "hook": "EINFACH AUTOS KLAUEN",
+  "hook_full": true,
+  "title": "shea_noelle überlegt in GTA 6, ob sie lieber Autos klaut #shorts",
+  "description": "Ich sollte einfach Autos klauen. Original-Clip: shea_noelle – https://www.twitch.tv/shea_noelle/clip/RamshackleFaithfulPonyYee-2TTyB3VOJkv9TduJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sheanoelle #auto #klauen",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sheanoelle",
+    "auto",
+    "klauen"
+  ],
+  "tiktok": "Einfach Autos klauen 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Einfach Autos klauen 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Oh, sind sie nicht.",
+          "SHEA_NOELLE"
+        ],
+        [
+          6,
+          9,
+          "2000 ist gar nicht so schlimm.",
+          "SHEA_NOELLE"
+        ],
+        [
+          9,
+          13.5,
+          "Ich sollte einfach Autos klauen.",
+          "SHEA_NOELLE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "shea_noelle",
+  "credit": "Clip: shea_noelle (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

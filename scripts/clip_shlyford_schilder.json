@@ -1,0 +1,70 @@
+{
+  "id": "clip_shlyford_schilder",
+  "source": "https://www.twitch.tv/shlyford/clip/TenderLightPotWow-TGvhbs1szOGbT66m",
+  "layout": "fill",
+  "hook": "DIE SCHILDER GEWINNEN",
+  "hook_full": true,
+  "title": "shlyford verliert in GTA 6 auf dem Fahrrad gegen die Schilder #shorts",
+  "description": "Die Schilder gewinnen! Original-Clip: shlyford – https://www.twitch.tv/shlyford/clip/TenderLightPotWow-TGvhbs1szOGbT66m\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #shlyford #fahrrad #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "shlyford",
+    "fahrrad",
+    "fail"
+  ],
+  "tiktok": "Die Schilder gewinnen 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Die Schilder gewinnen 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 18.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Oh, ein Fahrrad!",
+          "SHLYFORD"
+        ],
+        [
+          7,
+          9,
+          "Nein!",
+          "SHLYFORD"
+        ],
+        [
+          11,
+          15,
+          "Fährt sogar besser. Alles gut.",
+          "SHLYFORD"
+        ],
+        [
+          15,
+          16,
+          "Oh Mist.",
+          "SHLYFORD"
+        ],
+        [
+          16,
+          18.3,
+          "Oh nein, die Schilder gewinnen!",
+          "SHLYFORD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "shlyford",
+  "credit": "Clip: shlyford (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
