@@ -1,0 +1,82 @@
+{
+  "id": "clip_blutiger_girlypop",
+  "source": "https://www.twitch.tv/blutigeranfaenga/clip/ProudVastJellyfishPeteZaroll-wSPmefovZ3XaNLW-",
+  "layout": "fill",
+  "hook": "PINKE PORSCHE GEFUNDEN",
+  "hook_full": true,
+  "title": "BlutigerAnfaenga findet in GTA 6 zwei pinke Porsche in einer Garage #shorts",
+  "description": "Besondere Porsche haben wir gefunden! Original-Clip: BlutigerAnfaenga – https://www.twitch.tv/blutigeranfaenga/clip/ProudVastJellyfishPeteZaroll-wSPmefovZ3XaNLW-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #blutigeranfaenga #porsche #pink",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "blutigeranfaenga",
+    "porsche",
+    "pink"
+  ],
+  "tiktok": "Pinke Porsche gefunden 💗 #gta6 #gtavi #fyp",
+  "instagram": "Pinke Porsche gefunden 💗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Öffnen.",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          2,
+          4,
+          "Wow!",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          4,
+          8,
+          "Oh mein Gott, geil, Alter!",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          10,
+          12,
+          "Ist das Hammer!",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          12,
+          16,
+          "Guckt euch das Kennzeichen an: Pinky!",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          16,
+          20,
+          "Besondere Porsche haben wir gefunden!",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          22,
+          26,
+          "Ist das geil. Schweineteuer.",
+          "BLUTIGERANFAENGA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BlutigerAnfaenga",
+  "credit": "Clip: BlutigerAnfaenga (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

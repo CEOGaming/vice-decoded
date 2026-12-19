@@ -1,0 +1,46 @@
+{
+  "id": "clip_rocgeezer_rueckwaertssalto",
+  "source": "https://www.twitch.tv/rocgeezer4x/clip/EagerSillyDiamondFreakinStinkin-DRmd24-9qKhYm5Rr",
+  "layout": "fill",
+  "hook": "BESTES ERGEBNIS",
+  "hook_full": true,
+  "title": "rocgeezer4x macht in GTA 6 einen Rückwärtssalto vom Gebäude #shorts",
+  "description": "Das war das beste Ergebnis. Original-Clip: rocgeezer4x – https://www.twitch.tv/rocgeezer4x/clip/EagerSillyDiamondFreakinStinkin-DRmd24-9qKhYm5Rr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rocgeezer #salto #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rocgeezer",
+    "salto",
+    "stunt"
+  ],
+  "tiktok": "Bestes Ergebnis 🤸 #gta6 #gtavi #fyp",
+  "instagram": "Bestes Ergebnis 🤸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 17.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          17,
+          "Das war echt das beste Ergebnis.",
+          "ROCGEEZER4X"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rocgeezer4x",
+  "credit": "Clip: rocgeezer4x (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

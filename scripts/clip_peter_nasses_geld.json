@@ -1,0 +1,58 @@
+{
+  "id": "clip_peter_nasses_geld",
+  "source": "https://www.twitch.tv/peter/clip/EnticingThankfulPineappleFUNgineer-ujWgRt362_MDpTRy",
+  "layout": "fill",
+  "hook": "WARUM IST DAS GELD NASS?",
+  "hook_full": true,
+  "title": "Peter landet in GTA 6 auf der Flucht im Fluss #shorts",
+  "description": "Warum ist das Geld nass? Original-Clip: Peter – https://www.twitch.tv/peter/clip/EnticingThankfulPineappleFUNgineer-ujWgRt362_MDpTRy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #peter #flucht #fluss",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "peter",
+    "flucht",
+    "fluss"
+  ],
+  "tiktok": "Warum ist das Geld nass? 💸 #gta6 #gtavi #fyp",
+  "instagram": "Warum ist das Geld nass? 💸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 37.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Zeit ist um, Mann.",
+          "PETER"
+        ],
+        [
+          6,
+          10,
+          "Wir sind im Fluss gelandet.",
+          "PETER"
+        ],
+        [
+          10,
+          14,
+          "Mal sehen, ob die schwimmen können.",
+          "PETER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Peter",
+  "credit": "Clip: Peter (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

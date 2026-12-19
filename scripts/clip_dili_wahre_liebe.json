@@ -1,0 +1,70 @@
+{
+  "id": "clip_dili_wahre_liebe",
+  "source": "https://www.twitch.tv/dili/clip/NurturingPeacefulPicklesOSsloth-DYauPcr2iNddm6ex",
+  "layout": "fill",
+  "hook": "DAS IST WAHRE LIEBE",
+  "hook_full": true,
+  "title": "Dili landet in GTA 6 mit dem Fallschirm und sucht Jason #shorts",
+  "description": "Oh, das ist Liebe. Original-Clip: Dili – https://www.twitch.tv/dili/clip/NurturingPeacefulPicklesOSsloth-DYauPcr2iNddm6ex\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dili #fallschirm #liebe",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dili",
+    "fallschirm",
+    "liebe"
+  ],
+  "tiktok": "Wahre Liebe 💙 #gta6 #gtavi #fyp",
+  "instagram": "Wahre Liebe 💙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Okay. Wo ist er? Ich glaub, wir haben Jason verloren.",
+          "DILI"
+        ],
+        [
+          5,
+          10,
+          "Ah nee, wir hören ihn. Oh Mist.",
+          "DILI"
+        ],
+        [
+          10,
+          16,
+          "Ach, das hab ich wieder verbockt. Der ist richtig schnell.",
+          "DILI"
+        ],
+        [
+          23,
+          27,
+          "Geht's dir gut?",
+          "DILI"
+        ],
+        [
+          27,
+          35,
+          "Oh Gott, der Arme. Sieht übel aus. Oh, das ist Liebe.",
+          "DILI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Dili",
+  "credit": "Clip: Dili (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_mert_kein_unfall",
+  "source": "https://www.twitch.tv/mertabimula/clip/RichMuddyEggplantNotLikeThis-4h4BBIToW2RvoN_y",
+  "layout": "fill",
+  "hook": "400 METER OHNE UNFALL",
+  "hook_full": true,
+  "title": "MertAbimula versucht in GTA 6, 400 Meter ohne Unfall zu fahren #shorts",
+  "description": "400 Meter ohne Unfall? Original-Clip: MertAbimula – https://www.twitch.tv/mertabimula/clip/RichMuddyEggplantNotLikeThis-4h4BBIToW2RvoN_y\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mertabimula #motorrad #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mertabimula",
+    "motorrad",
+    "unfall"
+  ],
+  "tiktok": "400 Meter ohne Unfall 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "400 Meter ohne Unfall 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Statt 400 Meter Wheelie lieber mal 400 Meter ohne Unfall.",
+          "MERTABIMULA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MertAbimula",
+  "credit": "Clip: MertAbimula (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

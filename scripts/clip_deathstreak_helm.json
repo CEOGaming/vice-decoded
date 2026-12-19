@@ -1,0 +1,58 @@
+{
+  "id": "clip_deathstreak_helm",
+  "source": "https://www.twitch.tv/deathstreakog/clip/AwkwardWildQueleaCmonBruh-wUITkBOGqAqD1GhD",
+  "layout": "fill",
+  "hook": "ZUM GLÜCK MIT HELM",
+  "hook_full": true,
+  "title": "deathstreakog fliegt in GTA 6 vom Motorrad, aber mit Helm #shorts",
+  "description": "Zum Glück hatte ich einen Helm. Original-Clip: deathstreakog – https://www.twitch.tv/deathstreakog/clip/AwkwardWildQueleaCmonBruh-wUITkBOGqAqD1GhD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #deathstreakog #motorrad #helm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "deathstreakog",
+    "motorrad",
+    "helm"
+  ],
+  "tiktok": "Zum Glück mit Helm ⛑️ #gta6 #gtavi #fyp",
+  "instagram": "Zum Glück mit Helm ⛑️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ich dachte, ich helf dir mit dem Auto.",
+          "DEATHSTREAKOG"
+        ],
+        [
+          6,
+          12,
+          "Oh Mist, pass auf! Oh mein Gott!",
+          "DEATHSTREAKOG"
+        ],
+        [
+          16,
+          22.7,
+          "Mir geht's gut. Was geht? Hast nix gesehen.",
+          "DEATHSTREAKOG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "deathstreakog",
+  "credit": "Clip: deathstreakog (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

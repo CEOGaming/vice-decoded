@@ -1,0 +1,64 @@
+{
+  "id": "clip_lumamond_armer_mann",
+  "source": "https://www.twitch.tv/lumamond/clip/MiniaturePleasantDiscThisIsSparta-nAak_gh3kqk5PdeK",
+  "layout": "fill",
+  "hook": "FALSCHER TAG, FALSCHE ZEIT",
+  "hook_full": true,
+  "title": "Lumamond überfällt in GTA 6 einen Goldladen #shorts",
+  "description": "Falscher Tag, falsche Zeit. Original-Clip: Lumamond – https://www.twitch.tv/lumamond/clip/MiniaturePleasantDiscThisIsSparta-nAak_gh3kqk5PdeK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lumamond #ueberfall #laden",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lumamond",
+    "ueberfall",
+    "laden"
+  ],
+  "tiktok": "Falscher Tag, falsche Zeit 💰 #gta6 #gtavi #fyp",
+  "instagram": "Falscher Tag, falsche Zeit 💰\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 25.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Vorne rein, Lage checken.",
+          "LUMAMOND"
+        ],
+        [
+          6,
+          11,
+          "Viel entspannter als gedacht.",
+          "LUMAMOND"
+        ],
+        [
+          11,
+          17,
+          "Der arme Mann. Falscher Tag, falsche Zeit.",
+          "LUMAMOND"
+        ],
+        [
+          17,
+          21,
+          "Was geht ab? Was geht ab?",
+          "LUMAMOND"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Lumamond",
+  "credit": "Clip: Lumamond (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

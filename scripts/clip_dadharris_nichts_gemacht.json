@@ -1,0 +1,46 @@
+{
+  "id": "clip_dadharris_nichts_gemacht",
+  "source": "https://www.twitch.tv/dadharris/clip/PuzzledResourcefulCrocodileEleGiggle-yGPYSFU_VhihUlmn",
+  "layout": "fill",
+  "hook": "ICH HAB NICHTS GEMACHT",
+  "hook_full": true,
+  "title": "DadHarris gerät in GTA 6 mit Sanitätern aneinander #shorts",
+  "description": "Ich hab nichts gemacht! Original-Clip: DadHarris – https://www.twitch.tv/dadharris/clip/PuzzledResourcefulCrocodileEleGiggle-yGPYSFU_VhihUlmn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dadharris #sanitaeter #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dadharris",
+    "sanitaeter",
+    "chaos"
+  ],
+  "tiktok": "Ich hab nichts gemacht 😇 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab nichts gemacht 😇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 38.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Was passiert hier?",
+          "DADHARRIS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "DadHarris",
+  "credit": "Clip: DadHarris (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

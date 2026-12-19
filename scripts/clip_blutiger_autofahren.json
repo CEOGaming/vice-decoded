@@ -1,0 +1,52 @@
+{
+  "id": "clip_blutiger_autofahren",
+  "source": "https://www.twitch.tv/blutigeranfaenga/clip/CloudyTrappedIguanaMVGame-kQaD9-bxCdLaxnpL",
+  "layout": "fill",
+  "hook": "ICH BIN ECHT DAS LETZTE",
+  "hook_full": true,
+  "title": "BlutigerAnfaenga überschlägt sich in GTA 6 auf der Autobahn #shorts",
+  "description": "Ich bin echt das Letzte. Original-Clip: BlutigerAnfaenga – https://www.twitch.tv/blutigeranfaenga/clip/CloudyTrappedIguanaMVGame-kQaD9-bxCdLaxnpL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #blutigeranfaenga #autobahn #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "blutigeranfaenga",
+    "autobahn",
+    "crash"
+  ],
+  "tiktok": "Autofahren und ich 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Autofahren und ich 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 13.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ich bin echt gespannt.",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          6,
+          11,
+          "Ich bin echt das Letzte.",
+          "BLUTIGERANFAENGA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BlutigerAnfaenga",
+  "credit": "Clip: BlutigerAnfaenga (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

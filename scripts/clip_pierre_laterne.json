@@ -1,0 +1,52 @@
+{
+  "id": "clip_pierre_laterne",
+  "source": "https://www.twitch.tv/derpierre65/clip/SmoggyGlamorousAsteriskAsianGlow-q1g_TqKTCwuOxKyh",
+  "layout": "fill",
+  "hook": "GEGEN DIE LATERNE",
+  "hook_full": true,
+  "title": "derpierre65 sieht in GTA 6 einen NPC gegen eine Laterne laufen #shorts",
+  "description": "Ist der gerade gegen die Laterne gelaufen? Original-Clip: derpierre65 – https://www.twitch.tv/derpierre65/clip/SmoggyGlamorousAsteriskAsianGlow-q1g_TqKTCwuOxKyh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #derpierre65 #npc #laterne",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "derpierre65",
+    "npc",
+    "laterne"
+  ],
+  "tiktok": "NPC gegen Laterne 🤦 #gta6 #gtavi #fyp",
+  "instagram": "NPC gegen Laterne 🤦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 10.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Ist der gerade gegen die Laterne gelaufen?",
+          "DERPIERRE65"
+        ],
+        [
+          6,
+          10,
+          "Mann, bist du dumm.",
+          "DERPIERRE65"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "derpierre65",
+  "credit": "Clip: derpierre65 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

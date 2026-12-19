@@ -1,0 +1,88 @@
+{
+  "id": "clip_blutiger_schlafmuetze",
+  "source": "https://www.twitch.tv/blutigeranfaenga/clip/FragileTsundereCrabNomNom-QWySDrUqFBSBgfXM",
+  "layout": "fill",
+  "hook": "SCHLÄFT HIER JEMAND?",
+  "hook_full": true,
+  "title": "BlutigerAnfaenga findet in GTA 6 ein Versteck mit Überraschung #shorts",
+  "description": "Schläft hier jemand? Original-Clip: BlutigerAnfaenga – https://www.twitch.tv/blutigeranfaenga/clip/FragileTsundereCrabNomNom-QWySDrUqFBSBgfXM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #blutigeranfaenga #versteck #garage",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "blutigeranfaenga",
+    "versteck",
+    "garage"
+  ],
+  "tiktok": "Schläft hier jemand? 😴 #gta6 #gtavi #fyp",
+  "instagram": "Schläft hier jemand? 😴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 39.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Schläft hier jemand?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          6,
+          8,
+          "Schnarcht hier jemand?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          8,
+          13,
+          "Verrückt.",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          13,
+          15,
+          "Wo?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          23,
+          25,
+          "Wer ist denn hier?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          25,
+          27,
+          "Was zur Hölle?",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          27,
+          33,
+          "Ey, ist ja geil.",
+          "BLUTIGERANFAENGA"
+        ],
+        [
+          33,
+          39,
+          "Das ist ja mal mega geil.",
+          "BLUTIGERANFAENGA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BlutigerAnfaenga",
+  "credit": "Clip: BlutigerAnfaenga (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

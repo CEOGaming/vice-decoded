@@ -1,0 +1,46 @@
+{
+  "id": "clip_barbarous_wie_angegossen",
+  "source": "https://www.twitch.tv/barbarousking/clip/GlutenFreeHungryAsparagus4Head-RXe6PZET0dKRqrpJ",
+  "layout": "fill",
+  "hook": "PASST WIE ANGEGOSSEN",
+  "hook_full": true,
+  "title": "BarbarousKing quetscht sich in GTA 6 perfekt zwischen zwei Laster #shorts",
+  "description": "Passt wie angegossen! Original-Clip: BarbarousKing – https://www.twitch.tv/barbarousking/clip/GlutenFreeHungryAsparagus4Head-RXe6PZET0dKRqrpJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #barbarousking #laster #perfekt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "barbarousking",
+    "laster",
+    "perfekt"
+  ],
+  "tiktok": "Passt wie angegossen 🧤 #gta6 #gtavi #fyp",
+  "instagram": "Passt wie angegossen 🧤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 7.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          7.6,
+          "Passt wie angegossen!",
+          "BARBAROUSKING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BarbarousKing",
+  "credit": "Clip: BarbarousKing (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_samwitch_ufo",
+  "source": "https://www.twitch.tv/samwitch/clip/ToughEnergeticCrabAllenHuhu-xQ_-BOtKMSVsYvF1",
+  "layout": "fill",
+  "hook": "VON ALIENS ENTFÜHRT",
+  "hook_full": true,
+  "title": "Samwitch wird in GTA 6 von Aliens entführt #shorts",
+  "description": "Komische Dinge passieren. Original-Clip: Samwitch – https://www.twitch.tv/samwitch/clip/ToughEnergeticCrabAllenHuhu-xQ_-BOtKMSVsYvF1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #samwitch #ufo #aliens",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "samwitch",
+    "ufo",
+    "aliens"
+  ],
+  "tiktok": "Von Aliens entführt 🛸 #gta6 #gtavi #fyp",
+  "instagram": "Von Aliens entführt 🛸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 50.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Fahr ich einfach durch den Wald? Oh.",
+          "SAMWITCH"
+        ],
+        [
+          21,
+          27,
+          "Jason ruft mich an. Komische Dinge passieren.",
+          "SAMWITCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Samwitch",
+  "credit": "Clip: Samwitch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "clip_fxbiuu_hantel_bug",
+  "source": "https://www.twitch.tv/fxbiuu/clip/JollyConsiderateTermiteBrokeBack-PWN3LrvQhxoMny1I",
+  "layout": "fill",
+  "hook": "HANTELN AUS DEM NICHTS",
+  "hook_full": true,
+  "title": "fxbiuu findet in GTA 6 einen Bug im Fitnessstudio #shorts",
+  "description": "Die bauen einfach zwei neue aus dem Nichts. Original-Clip: fxbiuu – https://www.twitch.tv/fxbiuu/clip/JollyConsiderateTermiteBrokeBack-PWN3LrvQhxoMny1I\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fxbiuu #bug #fitness",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fxbiuu",
+    "bug",
+    "fitness"
+  ],
+  "tiktok": "Hanteln aus dem Nichts 🏋️ #gta6 #gtavi #fyp",
+  "instagram": "Hanteln aus dem Nichts 🏋️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Kann ich die hier ablegen?",
+          "FXBIUU"
+        ],
+        [
+          6,
+          8,
+          "Ich kann die ablegen und wieder nehmen?",
+          "FXBIUU"
+        ],
+        [
+          11,
+          15,
+          "Neues Paar, oder?",
+          "FXBIUU"
+        ],
+        [
+          15,
+          20,
+          "Ich mach gleich noch eins und werf das auf den Boden.",
+          "FXBIUU"
+        ],
+        [
+          22,
+          24,
+          "Aha, habt ihr das gesehen?",
+          "FXBIUU"
+        ],
+        [
+          24,
+          26,
+          "GTA 6, Jungs.",
+          "FXBIUU"
+        ],
+        [
+          26,
+          29,
+          "Aus dem Nichts zwei neue.",
+          "FXBIUU"
+        ],
+        [
+          29,
+          33,
+          "Das ist unrealistisch, das macht keinen Sinn!",
+          "FXBIUU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fxbiuu",
+  "credit": "Clip: fxbiuu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

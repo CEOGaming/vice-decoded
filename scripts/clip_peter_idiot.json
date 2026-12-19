@@ -1,0 +1,52 @@
+{
+  "id": "clip_peter_idiot",
+  "source": "https://www.twitch.tv/peter/clip/PoliteCoweringLemurSoBayed-dNL6l4IWO36UkgHH",
+  "layout": "fill",
+  "hook": "HAT MICH JEMAND IDIOT GENANNT?",
+  "hook_full": true,
+  "title": "Peter wird in GTA 6 per Megafon beschimpft #shorts",
+  "description": "Hat mich gerade jemand per Megafon Idiot genannt? Original-Clip: Peter – https://www.twitch.tv/peter/clip/PoliteCoweringLemurSoBayed-dNL6l4IWO36UkgHH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #peter #megafon #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "peter",
+    "megafon",
+    "polizei"
+  ],
+  "tiktok": "Per Megafon beleidigt 📢 #gta6 #gtavi #fyp",
+  "instagram": "Per Megafon beleidigt 📢\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 14.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          9,
+          "Sah im Licht anders aus, aber egal.",
+          "PETER"
+        ],
+        [
+          12,
+          14.1,
+          "Hat mich jemand per Megafon Idiot genannt?",
+          "PETER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Peter",
+  "credit": "Clip: Peter (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

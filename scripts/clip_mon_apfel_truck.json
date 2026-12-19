@@ -1,0 +1,94 @@
+{
+  "id": "clip_mon_apfel_truck",
+  "source": "https://www.twitch.tv/mon_official/clip/HealthyLittleHabaneroKreygasm-tszQdlE7dXoim9uo",
+  "layout": "fill",
+  "hook": "DER APFEL FÄLLT NICHT WEIT",
+  "hook_full": true,
+  "title": "Mon_Official fährt in GTA 6 einen Truck mit Riesenapfel #shorts",
+  "description": "Der Apfel fällt nicht weit vom Truck. Original-Clip: Mon_Official – https://www.twitch.tv/mon_official/clip/HealthyLittleHabaneroKreygasm-tszQdlE7dXoim9uo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #monofficial #apfel #truck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "monofficial",
+    "apfel",
+    "truck"
+  ],
+  "tiktok": "Der Apfel fällt nicht weit 🍎 #gta6 #gtavi #fyp",
+  "instagram": "Der Apfel fällt nicht weit 🍎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 47.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Hahaha!",
+          "MON_OFFICIAL"
+        ],
+        [
+          2,
+          6,
+          "Na endlich!",
+          "MON_OFFICIAL"
+        ],
+        [
+          9,
+          13,
+          "Ob der auch runterfallen kann?",
+          "MON_OFFICIAL"
+        ],
+        [
+          20,
+          22,
+          "Das ist ein No-Brainer, oder?",
+          "MON_OFFICIAL"
+        ],
+        [
+          22,
+          28,
+          "Aber damit finden sie mich natürlich schnell.",
+          "MON_OFFICIAL"
+        ],
+        [
+          32,
+          35,
+          "Nein, nicht so früh!",
+          "MON_OFFICIAL"
+        ],
+        [
+          35,
+          40,
+          "Nein! Das ist nicht okay!",
+          "MON_OFFICIAL"
+        ],
+        [
+          40,
+          44,
+          "Der Apfel!",
+          "MON_OFFICIAL"
+        ],
+        [
+          44,
+          47,
+          "Der Apfel fällt nicht weit vom Truck.",
+          "MON_OFFICIAL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Mon_Official",
+  "credit": "Clip: Mon_Official (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
