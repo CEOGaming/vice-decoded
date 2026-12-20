@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.5,
+      "text": "I'm sorry Lucy, I was trying to get you."
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "How about you?"
+    },
+    {
+      "start": 6.5,
+      "end": 11.5,
+      "text": "I'm not here, but when I was contracting, they put us up with some nice places."
+    },
+    {
+      "start": 11.5,
+      "end": 14.5,
+      "text": "But one time I had to stay at this palace in the desert for like a month."
+    },
+    {
+      "start": 14.5,
+      "end": 15.5,
+      "text": "Oh."
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "text": "You."
+    },
+    {
+      "start": 16.5,
+      "end": 17.5,
+      "text": "That's a median."
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "text": "Thought it would."
+    }
+  ]
+}

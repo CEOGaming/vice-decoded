@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "J'ai pas eu..."
+    },
+    {
+      "start": 2.0,
+      "end": 5.9,
+      "text": "Ah putain de merde !"
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Ah non, quelle horreur !"
+    },
+    {
+      "start": 7.9,
+      "end": 13.9,
+      "text": "Ah grave géant !"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Oh mon dieu !"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Oh ya ya ya !"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Non mais attends, c'est une blague !"
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "Oh !"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Attends, faudrait que je le bute !"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Il s'est barré ?"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Putain, il s'est complètement barré."
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "Oh la la la la !"
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "Oh ce dé..."
+    }
+  ]
+}

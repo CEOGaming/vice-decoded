@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "I'm gonna live in another apartment like this"
+    },
+    {
+      "start": 9.1,
+      "end": 14.2,
+      "text": "We're gonna move to Florida"
+    },
+    {
+      "start": 14.3,
+      "end": 15.6,
+      "text": "All right"
+    },
+    {
+      "start": 15.6,
+      "end": 22.9,
+      "text": "That's it for me chat"
+    },
+    {
+      "start": 22.9,
+      "end": 29.6,
+      "text": "That is it for me. I'm gonna go play a little bit of Wow"
+    },
+    {
+      "start": 30.9,
+      "end": 32.9,
+      "text": "Little tiny bit of Wow"
+    },
+    {
+      "start": 36.3,
+      "end": 38.3,
+      "text": "But thank you guys so much. I love you"
+    },
+    {
+      "start": 42.2,
+      "end": 44.2,
+      "text": "What the hell"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Nome de quem?"
+    },
+    {
+      "start": 2.9,
+      "end": 5.9,
+      "text": "Ah, o nome do pai."
+    },
+    {
+      "start": 5.9,
+      "end": 12.9,
+      "text": "Gente, olha lá. Agora eles vão conversar sobre o pai, tá?"
+    },
+    {
+      "start": 12.9,
+      "end": 18.9,
+      "text": "Assim, não vai pausar ter uma cutscene pra falar do pai."
+    },
+    {
+      "start": 18.9,
+      "end": 23.9,
+      "text": "Eles estão dirigindo enquanto eles falam quem é o pai dele."
+    },
+    {
+      "start": 23.9,
+      "end": 26.9,
+      "text": "Jack Duvall."
+    },
+    {
+      "start": 26.9,
+      "end": 29.9,
+      "text": "Nossa, Jack, o cara é Jack."
+    }
+  ]
+}

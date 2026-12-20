@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 13.3,
+      "text": "I'm looking for the one I love to find me today"
+    },
+    {
+      "start": 13.3,
+      "end": 26.6,
+      "text": "Well, Disney movies like the old old ones used to have like this like"
+    },
+    {
+      "start": 28.1,
+      "end": 35.8,
+      "text": "Too much, you know sounds and as a kid, I don't know why it tweaked me out"
+    },
+    {
+      "start": 38.0,
+      "end": 45.8,
+      "text": "Like I didn't like it it made me uncomfortable. There's a"
+    },
+    {
+      "start": 45.8,
+      "end": 58.4,
+      "text": "Yes, no way it used to scare me"
+    }
+  ]
+}

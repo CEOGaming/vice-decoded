@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 15.0,
+      "text": "Perdona, ¿me puedes tener el puto paso? ¿Qué voy a pasar?"
+    },
+    {
+      "start": 15.0,
+      "end": 20.2,
+      "text": "Me cago en todo tu puta madre."
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "¡Hijo de puta!"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "¡Hola, buenas! Déjame."
+    }
+  ]
+}

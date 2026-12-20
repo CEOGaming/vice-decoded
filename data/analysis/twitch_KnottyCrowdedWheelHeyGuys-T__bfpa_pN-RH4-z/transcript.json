@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.4,
+      "text": "Okay, yeah, I did hit four stars"
+    },
+    {
+      "start": 4.1,
+      "end": 8.5,
+      "text": "Yeah, dude. It's a lot easier when you don't have to shoot a bunch of cops"
+    },
+    {
+      "start": 9.8,
+      "end": 12.8,
+      "text": "Branded nobody died by the way. Nobody died. Oh"
+    },
+    {
+      "start": 16.5,
+      "end": 22.8,
+      "text": "Man, this is this place is so hard to get anywhere on foot might have to swim again"
+    },
+    {
+      "start": 26.9,
+      "end": 29.1,
+      "text": "Yeah, they're max stamina. They're mad"
+    }
+  ]
+}

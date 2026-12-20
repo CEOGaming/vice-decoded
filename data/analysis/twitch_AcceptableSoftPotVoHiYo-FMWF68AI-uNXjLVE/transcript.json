@@ -3,13 +3,28 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 15.0,
-      "text": "Let's get the fuck out of here. Wait, did they rob a freaking bank? Why was there a bunch of pink stuff?"
+      "end": 4.0,
+      "text": "Okay, okay, fine."
     },
     {
-      "start": 15.0,
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Let's get the fuck out of here."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Wait, did they rob a freaking bank?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Why was there a bunch of pink stuff?"
+    },
+    {
+      "start": 28.6,
       "end": 29.6,
-      "text": "Dye pack?"
+      "text": "Die pack?"
     }
   ]
 }

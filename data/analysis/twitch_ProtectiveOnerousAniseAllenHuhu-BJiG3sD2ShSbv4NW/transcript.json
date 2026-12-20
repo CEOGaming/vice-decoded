@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 7.0,
+      "text": "Do some squats in your boots and scuba gear."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Uh-huh."
+    },
+    {
+      "start": 13.0,
+      "end": 16.7,
+      "text": "Switch to Lucia."
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "You want to swing a kettlebell?"
+    },
+    {
+      "start": 28.4,
+      "end": 31.4,
+      "text": "If you do one that's laying down, it'll definitely disappear."
+    },
+    {
+      "start": 31.4,
+      "end": 32.4,
+      "text": "Let's hit it."
+    },
+    {
+      "start": 33.4,
+      "end": 38.4,
+      "text": "I'm just thinking that it didn't disappear on the hutch."
+    },
+    {
+      "start": 39.4,
+      "end": 41.4,
+      "text": "This is the best thing ever."
+    },
+    {
+      "start": 53.7,
+      "end": 55.7,
+      "text": "What a fun game."
+    }
+  ]
+}

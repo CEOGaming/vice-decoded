@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ai, vai, vai, olha para isto."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Ai, é foda-se."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Vamos ver foda-se."
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "Bro, é foda-se."
+    }
+  ]
+}

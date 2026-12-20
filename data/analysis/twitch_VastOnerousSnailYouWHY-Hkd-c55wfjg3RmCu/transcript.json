@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Was bist du denn da in der Hühne?"
+    },
+    {
+      "start": 2.1,
+      "end": 3.1,
+      "text": "Na ja."
+    },
+    {
+      "start": 3.1,
+      "end": 6.5,
+      "text": "Ich bin..."
+    },
+    {
+      "start": 6.5,
+      "end": 7.5,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 7.5,
+      "end": 16.8,
+      "text": "Was macht er?"
+    },
+    {
+      "start": 22.2,
+      "end": 25.2,
+      "text": "Steig aus dem Scheißauto aus, Juge!"
+    },
+    {
+      "start": 25.2,
+      "end": 26.2,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "Oh mein Gott!"
+    }
+  ]
+}

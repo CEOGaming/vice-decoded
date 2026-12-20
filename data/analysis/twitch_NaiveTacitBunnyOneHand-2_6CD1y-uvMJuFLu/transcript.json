@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 6.3,
+      "text": "We could whistle him over here and then like take him down quietly"
+    },
+    {
+      "start": 7.3,
+      "end": 8.9,
+      "text": "just like a"
+    },
+    {
+      "start": 8.9,
+      "end": 25.5,
+      "text": "Like a quiet. Where is he going?"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Where is he going?"
+    },
+    {
+      "start": 28.6,
+      "end": 37.0,
+      "text": "Wait, where'd he go?"
+    }
+  ]
+}

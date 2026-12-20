@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.1,
+      "text": "What's the problem? Do it!"
+    },
+    {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "But what's the problem?"
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "What's stressing me out, babe?"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "I'm finally..."
+    },
+    {
+      "start": 15.6,
+      "end": 22.8,
+      "text": "I love you guys."
+    },
+    {
+      "start": 26.8,
+      "end": 29.8,
+      "text": "This is what the ICM gets."
+    }
+  ]
+}

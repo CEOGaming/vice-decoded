@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "He's got he's got body armor"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Jason get in there"
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "Jason"
+    },
+    {
+      "start": 13.7,
+      "end": 17.4,
+      "text": "What are we doing?"
+    },
+    {
+      "start": 18.8,
+      "end": 24.7,
+      "text": "All right, well we're cooked. All right, Jason. I don't know what the hell that was"
+    }
+  ]
+}

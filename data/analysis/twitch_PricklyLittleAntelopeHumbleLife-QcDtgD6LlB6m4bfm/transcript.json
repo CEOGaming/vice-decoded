@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Tiene que salir morado, ¿verdad? Al ladito del nombre."
+    },
+    {
+      "start": 4.8,
+      "end": 5.6,
+      "text": "¡Mierda!"
+    },
+    {
+      "start": 9.1,
+      "end": 10.7,
+      "text": "¿Qué le dijo la pava al pavo?"
+    },
+    {
+      "start": 10.9,
+      "end": 11.6,
+      "text": "¡Apaga la luz!"
+    },
+    {
+      "start": 12.3,
+      "end": 14.2,
+      "text": "¡Te chingué, perra, te arrenetó un puto chiste de mierda!"
+    },
+    {
+      "start": 16.4,
+      "end": 16.9,
+      "text": "¡Pendejo!"
+    },
+    {
+      "start": 17.6,
+      "end": 18.3,
+      "text": "¿Te chingué o no?"
+    },
+    {
+      "start": 18.9,
+      "end": 19.4,
+      "text": "Cabrón."
+    }
+  ]
+}

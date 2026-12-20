@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 4.1,
+      "text": "Hello, my name is Caden and welcome to Jackass."
+    },
+    {
+      "start": 4.1,
+      "end": 7.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Oh fuck!"
+    }
+  ]
+}

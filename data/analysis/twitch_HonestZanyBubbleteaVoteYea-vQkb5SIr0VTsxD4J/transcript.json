@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 34.2,
+      "end": 36.2,
+      "text": "It's just..."
+    },
+    {
+      "start": 44.5,
+      "end": 45.5,
+      "text": "It'll work."
+    },
+    {
+      "start": 45.5,
+      "end": 46.5,
+      "text": "It'll work."
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "Love it!"
+    },
+    {
+      "start": 48.5,
+      "end": 51.5,
+      "text": "I can toy a tissue."
+    },
+    {
+      "start": 51.5,
+      "end": 54.5,
+      "text": "It's gotta work on that."
+    }
+  ]
+}

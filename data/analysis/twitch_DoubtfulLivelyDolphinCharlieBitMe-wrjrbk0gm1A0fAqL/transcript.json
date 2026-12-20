@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Moi il m'offre et moi..."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Moi il m'offre et moi un missionnaire STP"
+    },
+    {
+      "start": 4.0,
+      "end": 6.3,
+      "text": "Oui"
+    },
+    {
+      "start": 6.3,
+      "end": 24.0,
+      "text": "Moi il m'offre et moi un missionnaire STP"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "C'est..."
+    },
+    {
+      "start": 25.0,
+      "end": 33.5,
+      "text": "Je vais me pousser"
+    },
+    {
+      "start": 33.5,
+      "end": 34.5,
+      "text": "Je vais me pousser"
+    },
+    {
+      "start": 34.5,
+      "end": 35.5,
+      "text": "Je vais me pousser"
+    },
+    {
+      "start": 37.5,
+      "end": 38.5,
+      "text": "C'est frère"
+    },
+    {
+      "start": 38.5,
+      "end": 40.5,
+      "text": "T'as fait une césarienne au visage"
+    },
+    {
+      "start": 40.5,
+      "end": 41.5,
+      "text": "Vas-y mec"
+    }
+  ]
+}

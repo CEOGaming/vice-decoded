@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Ja, ich hör was. Warte mal, ich hör was."
+    },
+    {
+      "start": 2.2,
+      "end": 6.8,
+      "text": "Was ist das denn?"
+    },
+    {
+      "start": 6.8,
+      "end": 17.4,
+      "text": "Matteo?"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Matteo hat ein Kabeljobal GTH6?"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Nee, no way."
+    },
+    {
+      "start": 21.4,
+      "end": 29.0,
+      "text": "Hä? Wollen wir uns schon an den Chat?"
+    },
+    {
+      "start": 29.0,
+      "end": 35.6,
+      "text": "Krass. Respekt, Alter. Die gehen ab."
+    },
+    {
+      "start": 36.6,
+      "end": 42.6,
+      "text": "Ja, gut. Die machen jetzt natürlich jetzt ganz oben mit dabei, bei Twitch, ne?"
+    },
+    {
+      "start": 42.6,
+      "end": 44.6,
+      "text": "Ja, braucht einen gar nicht Wunder."
+    }
+  ]
+}

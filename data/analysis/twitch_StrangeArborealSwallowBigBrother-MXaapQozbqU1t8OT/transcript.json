@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 6.4,
+      "text": "Let me see how many cars I have."
+    },
+    {
+      "start": 6.4,
+      "end": 10.7,
+      "text": "I got 72 hours."
+    },
+    {
+      "start": 10.7,
+      "end": 12.8,
+      "text": "I'm going to jump off you bad."
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "All right, parachute."
+    },
+    {
+      "start": 13.8,
+      "end": 16.0,
+      "text": "I will jump off, EOZ."
+    },
+    {
+      "start": 16.0,
+      "end": 17.5,
+      "text": "I am bad."
+    },
+    {
+      "start": 17.5,
+      "end": 18.1,
+      "text": "Ooh, nah."
+    },
+    {
+      "start": 18.1,
+      "end": 19.4,
+      "text": "I got 100."
+    },
+    {
+      "start": 19.4,
+      "end": 20.0,
+      "text": "I got 100."
+    },
+    {
+      "start": 20.0,
+      "end": 20.6,
+      "text": "I got 100."
+    },
+    {
+      "start": 20.6,
+      "end": 22.1,
+      "text": "It's 90."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.5,
+      "text": "Excuse me."
+    },
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "text": "Back up."
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Back up, bro."
+    },
+    {
+      "start": 7.5,
+      "end": 11.1,
+      "text": "Oh my God."
+    }
+  ]
+}

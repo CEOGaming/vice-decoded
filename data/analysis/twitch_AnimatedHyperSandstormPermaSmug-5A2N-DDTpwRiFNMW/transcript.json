@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.6,
+      "end": 14.7,
+      "text": "But I think with this car, the maneuverability is not very good."
+    },
+    {
+      "start": 14.7,
+      "end": 17.9,
+      "text": "Like, when I do a turn, it's a very..."
+    },
+    {
+      "start": 17.9,
+      "end": 21.2,
+      "text": "TURN!"
+    },
+    {
+      "start": 21.2,
+      "end": 28.3,
+      "text": "It's a very, like, it takes a while for it to turn, you know what I mean?"
+    }
+  ]
+}

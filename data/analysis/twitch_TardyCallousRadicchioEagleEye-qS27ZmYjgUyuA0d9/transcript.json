@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.7,
+      "text": "hey you're coming you know what let me call a little president for you grandpa because i'm"
+    },
+    {
+      "start": 5.7,
+      "end": 12.1,
+      "text": "done with you i'm done you think that life goes your way all the time grandpa i think it goes"
+    },
+    {
+      "start": 12.1,
+      "end": 25.4,
+      "text": "your way all the time you grandpa talking about life thinking all right i guess i thought it was"
+    },
+    {
+      "start": 25.4,
+      "end": 29.8,
+      "text": "gonna go my way to grandpa so we on the same page but you know what grandpa"
+    }
+  ]
+}

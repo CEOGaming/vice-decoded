@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 6.5,
+      "text": "Who is..."
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Archie!"
+    }
+  ]
+}

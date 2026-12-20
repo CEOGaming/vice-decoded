@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "de nada, chao, wow, me encantó"
+    },
+    {
+      "start": 6.9,
+      "end": 10.7,
+      "text": "ser feliz en la señora, gente."
+    },
+    {
+      "start": 10.7,
+      "end": 20.0,
+      "text": "Te robó el carro y luego, oh la"
+    },
+    {
+      "start": 20.0,
+      "end": 23.8,
+      "text": "mierda. Ok. Recuerdan cuando les"
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "dije que que me hacía muy feliz"
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "de ser feliz a la gente, bueno,"
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "no me refería a esto. Está bien,"
+    },
+    {
+      "start": 29.8,
+      "end": 32.8,
+      "text": "señor. Está morido."
+    }
+  ]
+}
