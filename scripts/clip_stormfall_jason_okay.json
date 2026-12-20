@@ -1,0 +1,46 @@
+{
+  "id": "clip_stormfall_jason_okay",
+  "source": "https://www.twitch.tv/stormfall33/clip/MildSuperWrenchFUNgineer-gqrPjJOl9CJidwj4",
+  "layout": "fill",
+  "hook": "JASON, ALLES OKAY?",
+  "hook_full": true,
+  "title": "Stormfall33 crasht in GTA 6 und Jason fliegt raus #shorts",
+  "description": "Jason, alles okay? Original-Clip: Stormfall33 – https://www.twitch.tv/stormfall33/clip/MildSuperWrenchFUNgineer-gqrPjJOl9CJidwj4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stormfall33 #jason #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stormfall33",
+    "jason",
+    "crash"
+  ],
+  "tiktok": "Jason, alles okay? 🤕 #gta6 #gtavi #fyp",
+  "instagram": "Jason, alles okay? 🤕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 23.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Oh!",
+          "STORMFALL33"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Stormfall33",
+  "credit": "Clip: Stormfall33 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

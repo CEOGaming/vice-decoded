@@ -1,0 +1,64 @@
+{
+  "id": "clip_jericho_golfcart",
+  "source": "https://www.twitch.tv/jericho/clip/AffluentSmilingCucumberLeeroyJenkins-1h_V_-5ZDdoilY_X",
+  "layout": "fill",
+  "hook": "AB IN DIE SUPPE",
+  "hook_full": true,
+  "title": "Jericho fährt in GTA 6 mit dem Golfwagen ins Wasser #shorts",
+  "description": "Direkt in die Suppe! Original-Clip: Jericho – https://www.twitch.tv/jericho/clip/AffluentSmilingCucumberLeeroyJenkins-1h_V_-5ZDdoilY_X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jericho #golfwagen #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jericho",
+    "golfwagen",
+    "wasser"
+  ],
+  "tiktok": "Ab in die Suppe ⛳ #gta6 #gtavi #fyp",
+  "instagram": "Ab in die Suppe ⛳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 46.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Mist. Das ist echt problematisch. Eklig.",
+          "JERICHO"
+        ],
+        [
+          19,
+          24,
+          "Direkt in die Suppe. Direkt in die Suppe.",
+          "JERICHO"
+        ],
+        [
+          24,
+          30,
+          "Ehrlich, das ist eine super Idee.",
+          "JERICHO"
+        ],
+        [
+          40,
+          46,
+          "Wenn's mich umbringt, werd ich nicht verhaftet.",
+          "JERICHO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jericho",
+  "credit": "Clip: Jericho (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

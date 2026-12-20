@@ -1,0 +1,64 @@
+{
+  "id": "clip_nadia_fahren",
+  "source": "https://www.twitch.tv/nadia/clip/ProductiveImpartialShrewDansGame-_ZnciUQGOZfHhajj",
+  "layout": "fill",
+  "hook": "10 VON 10 FAHRKÜNSTE",
+  "hook_full": true,
+  "title": "Nadia zeigt in GTA 6 ihre besten Fahrkünste #shorts",
+  "description": "Zurück, Bro! Original-Clip: Nadia – https://www.twitch.tv/nadia/clip/ProductiveImpartialShrewDansGame-_ZnciUQGOZfHhajj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nadia #fahren #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nadia",
+    "fahren",
+    "fail"
+  ],
+  "tiktok": "10/10 Fahrkünste 🚗 #gta6 #gtavi #fyp",
+  "instagram": "10/10 Fahrkünste 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Entschuldigung.",
+          "NADIA"
+        ],
+        [
+          2,
+          4,
+          "Zurück.",
+          "NADIA"
+        ],
+        [
+          4,
+          8,
+          "Zurück, Bro.",
+          "NADIA"
+        ],
+        [
+          8,
+          12,
+          "Oh mein Gott.",
+          "NADIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nadia",
+  "credit": "Clip: Nadia (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

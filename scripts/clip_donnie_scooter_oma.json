@@ -1,0 +1,82 @@
+{
+  "id": "clip_donnie_scooter_oma",
+  "source": "https://www.twitch.tv/donnie_oh/clip/LitigiousFurtivePlumagePartyTime-bfT3WyP4wnls6S1h",
+  "layout": "fill",
+  "hook": "DIE STIMME WOLLTE ES SO",
+  "hook_full": true,
+  "title": "Donnie_Oh klaut in GTA 6 einer Oma den Elektroscooter #shorts",
+  "description": "Ich konnte nicht anders, euer Ehren. Original-Clip: Donnie_Oh – https://www.twitch.tv/donnie_oh/clip/LitigiousFurtivePlumagePartyTime-bfT3WyP4wnls6S1h\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #donnieoh #scooter #oma",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "donnieoh",
+    "scooter",
+    "oma"
+  ],
+  "tiktok": "Die Stimme wollte es so 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Die Stimme wollte es so 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 45.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          18,
+          20,
+          "Sorry, Mann, ich mach nur meinen Job.",
+          "DONNIE_OH"
+        ],
+        [
+          20,
+          23,
+          "Hilfe, helft mir!",
+          "OMA"
+        ],
+        [
+          23,
+          25,
+          "Das ist Seniorenmisshandlung!",
+          "OMA"
+        ],
+        [
+          25,
+          30,
+          "Ich hab alles versucht. Ich hab alles versucht.",
+          "DONNIE_OH"
+        ],
+        [
+          30,
+          32,
+          "Wem gehört der Scooter?",
+          "DONNIE_OH"
+        ],
+        [
+          32,
+          39,
+          "Shirley. Die mit dem Hund.",
+          "DONNIE_OH"
+        ],
+        [
+          39,
+          45,
+          "Ich weiß es selber nicht. Ich konnte nicht anders.",
+          "DONNIE_OH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Donnie_Oh",
+  "credit": "Clip: Donnie_Oh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

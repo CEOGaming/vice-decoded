@@ -1,0 +1,76 @@
+{
+  "id": "clip_ranboo_oel",
+  "source": "https://www.twitch.tv/ranboolive/clip/JazzyFamousChickenCharlieBitMe-UqqbrAE48ivxbZan",
+  "layout": "fill",
+  "hook": "VERLIERT MEIN AUTO ÖL?",
+  "hook_full": true,
+  "title": "Ranboo erlebt in GTA 6 einen seltsamen Unfall #shorts",
+  "description": "Verliert mein Auto Öl? Original-Clip: Ranboo – https://www.twitch.tv/ranboolive/clip/JazzyFamousChickenCharlieBitMe-UqqbrAE48ivxbZan\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ranboo #auto #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ranboo",
+    "auto",
+    "unfall"
+  ],
+  "tiktok": "Verliert mein Auto Öl? 🛢️ #gta6 #gtavi #fyp",
+  "instagram": "Verliert mein Auto Öl? 🛢️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 19.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Jason, Jason!",
+          "RANBOO"
+        ],
+        [
+          2,
+          5,
+          "Juhu!",
+          "RANBOO"
+        ],
+        [
+          11,
+          13,
+          "Was ist gerade passiert?",
+          "RANBOO"
+        ],
+        [
+          13,
+          15,
+          "Was war das?",
+          "RANBOO"
+        ],
+        [
+          15,
+          18,
+          "Verliert mein Auto Öl?",
+          "RANBOO"
+        ],
+        [
+          18,
+          19.1,
+          "Super, los geht's.",
+          "RANBOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ranboo",
+  "credit": "Clip: Ranboo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

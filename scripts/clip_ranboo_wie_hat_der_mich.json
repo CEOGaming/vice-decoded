@@ -1,0 +1,76 @@
+{
+  "id": "clip_ranboo_wie_hat_der_mich",
+  "source": "https://www.twitch.tv/ranboolive/clip/DistinctTrappedLapwingOpieOP-MJ-yfVjTZjIYNqA_",
+  "layout": "fill",
+  "hook": "WIE HAT DER MICH ERWISCHT?",
+  "hook_full": true,
+  "title": "Ranboo wird in GTA 6 auf dem Fahrrad erwischt #shorts",
+  "description": "Wie hat der mich so gut erwischt? Original-Clip: Ranboo – https://www.twitch.tv/ranboolive/clip/DistinctTrappedLapwingOpieOP-MJ-yfVjTZjIYNqA_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ranboo #fahrrad #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ranboo",
+    "fahrrad",
+    "crash"
+  ],
+  "tiktok": "Wie hat der mich erwischt? 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Wie hat der mich erwischt? 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 33.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Verdammt!",
+          "RANBOO"
+        ],
+        [
+          6,
+          8,
+          "Was? Echt jetzt?",
+          "RANBOO"
+        ],
+        [
+          8,
+          12,
+          "Wie hat der mich so gut erwischt?",
+          "RANBOO"
+        ],
+        [
+          12,
+          16,
+          "Ich schwöre, ich bin ausgewichen.",
+          "RANBOO"
+        ],
+        [
+          26,
+          30,
+          "Oh mein Gott. Was zur Hölle?",
+          "RANBOO"
+        ],
+        [
+          30,
+          33.4,
+          "Verdammt! Nein!",
+          "RANBOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ranboo",
+  "credit": "Clip: Ranboo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

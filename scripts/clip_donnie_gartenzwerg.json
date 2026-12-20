@@ -1,0 +1,64 @@
+{
+  "id": "clip_donnie_gartenzwerg",
+  "source": "https://www.twitch.tv/donnie_oh/clip/SoftRealLettuceShadyLulu-ii1CYMvptqNWkuYI",
+  "layout": "fill",
+  "hook": "CAMEO BEI GTA?",
+  "hook_full": true,
+  "title": "Donnie_Oh findet in GTA 6 einen versteckten Gartenzwerg #shorts",
+  "description": "Warte mal, ich hör was. Original-Clip: Donnie_Oh – https://www.twitch.tv/donnie_oh/clip/SoftRealLettuceShadyLulu-ii1CYMvptqNWkuYI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #donnieoh #gartenzwerg #easteregg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "donnieoh",
+    "gartenzwerg",
+    "easteregg"
+  ],
+  "tiktok": "Cameo bei GTA? 🧙 #gta6 #gtavi #fyp",
+  "instagram": "Cameo bei GTA? 🧙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Warte mal, ich hör was.",
+          "DONNIE_OH"
+        ],
+        [
+          2,
+          7,
+          "Was ist das denn?",
+          "DONNIE_OH"
+        ],
+        [
+          19,
+          21,
+          "Nee, no way.",
+          "DONNIE_OH"
+        ],
+        [
+          29,
+          30,
+          "Krass. Respekt, Alter.",
+          "DONNIE_OH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Donnie_Oh",
+  "credit": "Clip: Donnie_Oh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

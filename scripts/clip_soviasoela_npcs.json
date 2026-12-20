@@ -1,0 +1,76 @@
+{
+  "id": "clip_soviasoela_npcs",
+  "source": "https://www.twitch.tv/soviasoela/clip/TenderHealthyManateeSoBayed-rRctaaGMcTPWIVG_",
+  "layout": "fill",
+  "hook": "DIE HAT ZUERST ANGEGRIFFEN",
+  "hook_full": true,
+  "title": "soviasoela ärgert in GTA 6 die NPCs in der Bank #shorts",
+  "description": "Die hat zuerst angegriffen! Original-Clip: soviasoela – https://www.twitch.tv/soviasoela/clip/TenderHealthyManateeSoBayed-rRctaaGMcTPWIVG_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #soviasoela #npc #bank",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "soviasoela",
+    "npc",
+    "bank"
+  ],
+  "tiktok": "NPCs verärgern 😤 #gta6 #gtavi #fyp",
+  "instagram": "NPCs verärgern 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Willst du aggressiv werden?",
+          "SOVIASOELA"
+        ],
+        [
+          5,
+          7,
+          "Hey, hey, hey!",
+          "SOVIASOELA"
+        ],
+        [
+          7,
+          11,
+          "Tut mir leid, die hat zuerst angegriffen.",
+          "SOVIASOELA"
+        ],
+        [
+          11,
+          14,
+          "Hallo, Nina!",
+          "SOVIASOELA"
+        ],
+        [
+          24,
+          26,
+          "Irgendwas stimmt mit der Bank nicht?",
+          "SOVIASOELA"
+        ],
+        [
+          26,
+          30,
+          "Die ist ein bisschen komisch.",
+          "SOVIASOELA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "soviasoela",
+  "credit": "Clip: soviasoela (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

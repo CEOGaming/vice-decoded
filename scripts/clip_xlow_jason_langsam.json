@@ -1,0 +1,70 @@
+{
+  "id": "clip_xlow_jason_langsam",
+  "source": "https://www.twitch.tv/xlow_iq/clip/HilariousTameNuggetsBIRB-mjP2giIDmBAEvsPP",
+  "layout": "fill",
+  "hook": "JASON IST EIN BISSCHEN LANGSAM",
+  "hook_full": true,
+  "title": "xlow_iq überfällt in GTA 6 einen Geldtransporter mit einem langsamen Jason #shorts",
+  "description": "Jason, rein da! Original-Clip: xlow_iq – https://www.twitch.tv/xlow_iq/clip/HilariousTameNuggetsBIRB-mjP2giIDmBAEvsPP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #xlowiq #jason #ueberfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "xlowiq",
+    "jason",
+    "ueberfall"
+  ],
+  "tiktok": "Jason ist etwas langsam 🐢 #gta6 #gtavi #fyp",
+  "instagram": "Jason ist etwas langsam 🐢\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Der hat eine Schutzweste.",
+          "XLOW_IQ"
+        ],
+        [
+          9,
+          12,
+          "Jason, rein da!",
+          "XLOW_IQ"
+        ],
+        [
+          12,
+          14,
+          "Jason!",
+          "XLOW_IQ"
+        ],
+        [
+          14,
+          19,
+          "Was machen wir hier?",
+          "XLOW_IQ"
+        ],
+        [
+          19,
+          25,
+          "Okay, wir sind erledigt. Keine Ahnung, was das war.",
+          "XLOW_IQ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xlow_iq",
+  "credit": "Clip: xlow_iq (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

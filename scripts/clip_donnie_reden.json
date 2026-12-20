@@ -1,0 +1,76 @@
+{
+  "id": "clip_donnie_reden",
+  "source": "https://www.twitch.tv/donnie_oh/clip/ShakingSmoggyShallotMrDestructoid-CtVKZygTqVtq5dbZ",
+  "layout": "fill",
+  "hook": "JASON, WIR KÖNNEN REDEN",
+  "hook_full": true,
+  "title": "Donnie_Oh spielt in GTA 6 Lucias Gedanken nach #shorts",
+  "description": "Wir können doch drüber reden. Original-Clip: Donnie_Oh – https://www.twitch.tv/donnie_oh/clip/ShakingSmoggyShallotMrDestructoid-CtVKZygTqVtq5dbZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #donnieoh #jason #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "donnieoh",
+    "jason",
+    "lucia"
+  ],
+  "tiktok": "Wir können drüber reden 🗣️ #gta6 #gtavi #fyp",
+  "instagram": "Wir können drüber reden 🗣️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 36.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "An ihrer Stelle wäre meine Frage:",
+          "DONNIE_OH"
+        ],
+        [
+          3,
+          6,
+          "Hey Jason, ganz ehrlich ...",
+          "DONNIE_OH"
+        ],
+        [
+          15,
+          22,
+          "Wir leben hier zusammen, das ist völlig okay.",
+          "DONNIE_OH"
+        ],
+        [
+          22,
+          26,
+          "Du musst nicht gleich ausrasten",
+          "DONNIE_OH"
+        ],
+        [
+          26,
+          32,
+          "und einen Laster nach Hause bringen.",
+          "DONNIE_OH"
+        ],
+        [
+          32,
+          36,
+          "Wir können darüber reden.",
+          "DONNIE_OH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Donnie_Oh",
+  "credit": "Clip: Donnie_Oh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

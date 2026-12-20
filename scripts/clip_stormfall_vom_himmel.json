@@ -1,0 +1,58 @@
+{
+  "id": "clip_stormfall_vom_himmel",
+  "source": "https://www.twitch.tv/stormfall33/clip/SourSoftZebraNinjaGrumpy-aHtDQxs3Iyz1002N",
+  "layout": "fill",
+  "hook": "JASON FÄLLT VOM HIMMEL",
+  "hook_full": true,
+  "title": "Stormfall33 fällt in GTA 6 aus dem Heli, ganz ohne Fallschirm #shorts",
+  "description": "Haben wir einen Fallschirm? Original-Clip: Stormfall33 – https://www.twitch.tv/stormfall33/clip/SourSoftZebraNinjaGrumpy-aHtDQxs3Iyz1002N\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stormfall33 #heli #fallschirm",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stormfall33",
+    "heli",
+    "fallschirm"
+  ],
+  "tiktok": "Jason fällt vom Himmel 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Jason fällt vom Himmel 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 34.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          10,
+          16,
+          "Jason, Jason! Haben wir einen Fallschirm?",
+          "STORMFALL33"
+        ],
+        [
+          16,
+          22,
+          "Jason, weg mit dem Handy! Oh mein Gott!",
+          "STORMFALL33"
+        ],
+        [
+          31,
+          34.6,
+          "Der Heli ist aber auf dem Dach.",
+          "STORMFALL33"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Stormfall33",
+  "credit": "Clip: Stormfall33 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

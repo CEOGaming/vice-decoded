@@ -1,0 +1,58 @@
+{
+  "id": "clip_stormfall_danke_rockstar",
+  "source": "https://www.twitch.tv/stormfall33/clip/PlainScaryQuailFailFish-HGX6kL7ZGKaTfV24",
+  "layout": "fill",
+  "hook": "DANKE, ROCKSTAR",
+  "hook_full": true,
+  "title": "Stormfall33 regt sich in GTA 6 über einen Heli-Plan auf, der nicht klappt #shorts",
+  "description": "Danke, Rockstar. Original-Clip: Stormfall33 – https://www.twitch.tv/stormfall33/clip/PlainScaryQuailFailFish-HGX6kL7ZGKaTfV24\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stormfall33 #heli #wut",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stormfall33",
+    "heli",
+    "wut"
+  ],
+  "tiktok": "Danke, Rockstar 🙃 #gta6 #gtavi #fyp",
+  "instagram": "Danke, Rockstar 🙃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Na gut, mein Plan klappt nicht. Mein Open-World-Spiel",
+          "STORMFALL33"
+        ],
+        [
+          6,
+          11,
+          "kann keinen Heli auf dem Dach landen lassen",
+          "STORMFALL33"
+        ],
+        [
+          11,
+          16,
+          "und mich durchs Gebäude runterlassen. Danke, Rockstar.",
+          "STORMFALL33"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Stormfall33",
+  "credit": "Clip: Stormfall33 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

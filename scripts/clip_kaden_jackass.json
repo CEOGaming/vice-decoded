@@ -1,0 +1,58 @@
+{
+  "id": "clip_kaden_jackass",
+  "source": "https://www.twitch.tv/kaden_dark/clip/AverageBlightedDillPeteZaroll-h6aPuF3ZCwkcivCj",
+  "layout": "fill",
+  "hook": "WILLKOMMEN BEI JACKASS",
+  "hook_full": true,
+  "title": "kaden_dark rollt in GTA 6 im Rollstuhl den Hang hinunter #shorts",
+  "description": "Willkommen bei Jackass. Original-Clip: kaden_dark – https://www.twitch.tv/kaden_dark/clip/AverageBlightedDillPeteZaroll-h6aPuF3ZCwkcivCj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kadendark #rollstuhl #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kadendark",
+    "rollstuhl",
+    "stunt"
+  ],
+  "tiktok": "Willkommen bei Jackass 🦽 #gta6 #gtavi #fyp",
+  "instagram": "Willkommen bei Jackass 🦽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 11.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Hallo, ich bin Caden, willkommen bei Jackass.",
+          "KADEN_DARK"
+        ],
+        [
+          4,
+          7,
+          "Oh!",
+          "KADEN_DARK"
+        ],
+        [
+          7,
+          11.2,
+          "Oh Mist!",
+          "KADEN_DARK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kaden_dark",
+  "credit": "Clip: kaden_dark (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

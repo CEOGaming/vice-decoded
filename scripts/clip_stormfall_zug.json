@@ -1,0 +1,64 @@
+{
+  "id": "clip_stormfall_zug",
+  "source": "https://www.twitch.tv/stormfall33/clip/AnimatedHyperSandstormPermaSmug-5A2N-DDTpwRiFNMW",
+  "layout": "fill",
+  "hook": "ZUG!",
+  "hook_full": true,
+  "title": "Stormfall33 erklärt in GTA 6 die Lenkung, dann kommt der Zug #shorts",
+  "description": "Kurve! Original-Clip: Stormfall33 – https://www.twitch.tv/stormfall33/clip/AnimatedHyperSandstormPermaSmug-5A2N-DDTpwRiFNMW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stormfall33 #zug #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stormfall33",
+    "zug",
+    "auto"
+  ],
+  "tiktok": "Zug! 🚆 #gta6 #gtavi #fyp",
+  "instagram": "Zug! 🚆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          15,
+          "Mit diesem Auto ist die Lenkung nicht so gut.",
+          "STORMFALL33"
+        ],
+        [
+          15,
+          18,
+          "Wenn ich abbiege, ist das so ...",
+          "STORMFALL33"
+        ],
+        [
+          18,
+          21,
+          "KURVE!",
+          "STORMFALL33"
+        ],
+        [
+          21,
+          26,
+          "Es dauert ewig, bis es lenkt, weißt du?",
+          "STORMFALL33"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Stormfall33",
+  "credit": "Clip: Stormfall33 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
