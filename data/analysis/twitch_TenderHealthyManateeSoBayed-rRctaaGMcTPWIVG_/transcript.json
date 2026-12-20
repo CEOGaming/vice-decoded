@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "Willst du ihn in du Akkursiv?"
+    },
+    {
+      "start": 5.3,
+      "end": 6.8,
+      "text": "Hey, hey, hey!"
+    },
+    {
+      "start": 6.8,
+      "end": 11.2,
+      "text": "Ja, es tut mir leid, die hat zuerst angegriffen."
+    },
+    {
+      "start": 11.2,
+      "end": 24.1,
+      "text": "Hallo, Nina!"
+    },
+    {
+      "start": 24.1,
+      "end": 25.6,
+      "text": "Irgendwas stimmt mit der Bank?"
+    },
+    {
+      "start": 25.6,
+      "end": 27.1,
+      "text": "Nein, die ist ein bisschen komisch."
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "Dankeschön fürs Team erst."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "eu vou dirigindo, tá?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "como que eu faço isso assim?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "nunca tiro, cara!"
+    },
+    {
+      "start": 8.0,
+      "end": 19.5,
+      "text": "NÃO!"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "não, não, tudo certo, vamo você, vamo"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "vamo você caminoso"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "vamo você caminoso"
+    }
+  ]
+}

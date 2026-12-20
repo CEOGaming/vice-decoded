@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Wait, are they doing cocaine?"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Do it bro, you know I'm down, you know I'm down."
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "I want a line."
+    },
+    {
+      "start": 14.2,
+      "end": 17.2,
+      "text": "Do I have any coke baggies on me?"
+    },
+    {
+      "start": 21.2,
+      "end": 24.2,
+      "text": "I don't even have a DM Manifestic."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "How you gonna get in this thing?"
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Okay, skin to you?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "I can do that."
+    },
+    {
+      "start": 10.3,
+      "end": 16.0,
+      "text": "It ain't over then."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "This thing is clean."
+    }
+  ]
+}

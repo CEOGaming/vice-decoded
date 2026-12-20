@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "So I do"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh you guys really found something here"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "You guys took one of the crows and then took their head and put it in your mouth"
+    },
+    {
+      "start": 13.5,
+      "end": 18.3,
+      "text": "I'm sorry, you were saying"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Just pick up!"
+    },
+    {
+      "start": 20.3,
+      "end": 24.3,
+      "text": "Ah, pick it!"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Shit!"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "I know you were not damaging"
+    }
+  ]
+}
