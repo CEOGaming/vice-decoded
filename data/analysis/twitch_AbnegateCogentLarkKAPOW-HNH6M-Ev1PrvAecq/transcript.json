@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 6.6,
+      "text": "¿Qué pasa? La caja va... La caja va loquísima, ¿eh?"
+    },
+    {
+      "start": 6.6,
+      "end": 8.1,
+      "text": "¡Cuidado!"
+    },
+    {
+      "start": 8.1,
+      "end": 16.2,
+      "text": "¿Qué, pero qué pasa? Que llevo un alma de instrucción... ¡El dinero!"
+    },
+    {
+      "start": 16.2,
+      "end": 20.3,
+      "text": "¡El dinero! Lucía, coge el dinero."
+    },
+    {
+      "start": 20.3,
+      "end": 22.8,
+      "text": "¿Eres retrasada mental? ¿Puedes coger el dinero?"
+    }
+  ]
+}
