@@ -1,0 +1,20 @@
+{
+  "language": "da",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Den er ontskyld, sorry"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Ontskyld, ej virkelig oprigtigt ontskyld"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Nej sorry, hop over, hop over her"
+    }
+  ]
+}

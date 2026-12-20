@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Warum springst du?"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "Oh mein Gott, jung, hab ich mich gerade erschrocken, Alter!"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Junge, Junge, Junge, Junge!"
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "Dieses Drecks fiel ich!"
+    },
+    {
+      "start": 19.0,
+      "end": 23.7,
+      "text": "Wo ist das?"
+    },
+    {
+      "start": 23.7,
+      "end": 26.7,
+      "text": "Junge, hab ich mich gerade erschrocken!"
+    },
+    {
+      "start": 27.7,
+      "end": 29.7,
+      "text": "Dieses Drecks fiel, Alter!"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "I'm really lost."
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "Spelix."
+    }
+  ]
+}

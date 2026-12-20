@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 12.2,
+      "text": "Oh j'ai fait le con"
+    },
+    {
+      "start": 12.2,
+      "end": 26.8,
+      "text": "Oh merde"
+    }
+  ]
+}

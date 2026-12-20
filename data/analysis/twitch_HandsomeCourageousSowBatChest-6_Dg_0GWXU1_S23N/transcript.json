@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "You're saying don't be the famous..."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Uh, can we help you?"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "What? You're not gonna talk to me!"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Bitch!"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Just slap both of them."
+    }
+  ]
+}

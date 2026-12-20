@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "All right, so that was an easy one."
+    },
+    {
+      "start": 5.4,
+      "end": 6.3,
+      "text": "Let's go."
+    },
+    {
+      "start": 13.3,
+      "end": 15.0,
+      "text": "You can't say that, Luchia."
+    },
+    {
+      "start": 15.0,
+      "end": 20.3,
+      "text": "And then fall off the bike."
+    },
+    {
+      "start": 20.3,
+      "end": 21.9,
+      "text": "It's not how that works."
+    }
+  ]
+}

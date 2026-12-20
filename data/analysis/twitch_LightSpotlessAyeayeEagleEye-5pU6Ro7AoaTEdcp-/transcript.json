@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Someone's in trouble"
+    },
+    {
+      "start": 19.8,
+      "end": 26.5,
+      "text": "Give me that"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "ro",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 2.5,
+      "text": "Ole."
+    },
+    {
+      "start": 4.5,
+      "end": 6.1,
+      "text": "Hai, Jason."
+    },
+    {
+      "start": 7.0,
+      "end": 10.3,
+      "text": "Buna, Jason! Că o vin cu scute rucoaie!"
+    },
+    {
+      "start": 10.5,
+      "end": 16.3,
+      "text": "Ce faci?"
+    }
+  ]
+}

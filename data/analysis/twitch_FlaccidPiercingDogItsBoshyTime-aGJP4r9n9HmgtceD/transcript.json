@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "should probably get a match or something"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "oh, I forgot about this"
+    },
+    {
+      "start": 6.9,
+      "end": 22.9,
+      "text": "I think I should do a dude"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "ah, stop exaggerating"
+    },
+    {
+      "start": 24.9,
+      "end": 29.6,
+      "text": "bye bye"
+    }
+  ]
+}

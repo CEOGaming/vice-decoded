@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 4.0,
+      "text": "Fuck you save me, buddy. I'm in your boat. What's up?"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Pulling on a fucking gun"
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "Yeah, I'm taking your boat buddy"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "And I'm throwing in the fucking water"
+    },
+    {
+      "start": 24.2,
+      "end": 28.3,
+      "text": "Goodbye"
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "Yep, I do actually"
+    }
+  ]
+}

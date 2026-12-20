@@ -1,0 +1,60 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Hallo, hallo, hallo!"
+    },
+    {
+      "start": 5.6,
+      "end": 11.6,
+      "text": "Was macht der?"
+    },
+    {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "Hä?"
+    },
+    {
+      "start": 12.6,
+      "end": 13.6,
+      "text": "Du Hurensohn."
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Was machst du?"
+    },
+    {
+      "start": 14.6,
+      "end": 20.9,
+      "text": "Das habe ich noch nie erlebt."
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Und da soll jemand noch bang genug fallen?"
+    },
+    {
+      "start": 22.9,
+      "end": 23.9,
+      "text": "Wichtig."
+    },
+    {
+      "start": 24.9,
+      "end": 25.9,
+      "text": "Der hängt die Kopf zu zum Schab."
+    },
+    {
+      "start": 25.9,
+      "end": 39.6,
+      "text": "Ich bin aber hier."
+    },
+    {
+      "start": 39.6,
+      "end": 40.6,
+      "text": "Egal."
+    }
+  ]
+}
