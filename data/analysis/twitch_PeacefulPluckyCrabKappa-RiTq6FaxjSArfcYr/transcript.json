@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 11.3,
+      "text": "Hey, hey!"
+    },
+    {
+      "start": 11.3,
+      "end": 17.6,
+      "text": "Hey, hey!"
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Give him a break, kid, he's the devil!"
+    },
+    {
+      "start": 20.6,
+      "end": 22.6,
+      "text": "It's me, Lucia."
+    },
+    {
+      "start": 22.6,
+      "end": 23.6,
+      "text": "I thought you were dead."
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "Don't do that to me."
+    },
+    {
+      "start": 24.6,
+      "end": 25.6,
+      "text": "What's happening?"
+    },
+    {
+      "start": 25.6,
+      "end": 26.6,
+      "text": "You're in a cage."
+    },
+    {
+      "start": 26.6,
+      "end": 27.6,
+      "text": "Yeah, I can see that, ma."
+    },
+    {
+      "start": 27.6,
+      "end": 28.6,
+      "text": "Why'd you go back to the fucking house?"
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "Because!"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.1,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 2.3,
+      "end": 3.6,
+      "text": "Fuck you, Paul!"
+    },
+    {
+      "start": 4.6,
+      "end": 5.9,
+      "text": "The black flags be better ready."
+    },
+    {
+      "start": 8.1,
+      "end": 10.3,
+      "text": "Fuck me, that was some good work."
+    },
+    {
+      "start": 11.3,
+      "end": 22.4,
+      "text": "Go on, you'll walk it off."
+    },
+    {
+      "start": 23.0,
+      "end": 25.2,
+      "text": "I don't know, man. I don't think he's getting up."
+    },
+    {
+      "start": 26.0,
+      "end": 27.4,
+      "text": "He sound like his wife."
+    }
+  ]
+}

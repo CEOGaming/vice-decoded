@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Non, non, non, non, non. Normal, ça règle."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Ah, c'est pas lui !"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "Jamais dans GTA, tu nous devons de votre choix, ça règle pas."
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "Bon, ça ne sera pas aujourd'hui, frère haut."
+    }
+  ]
+}

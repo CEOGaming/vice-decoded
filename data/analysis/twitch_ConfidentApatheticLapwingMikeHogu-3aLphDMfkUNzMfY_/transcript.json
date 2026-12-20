@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "No, no, no, no, no, no. Estoy yo lo he vivido, cariño."
+    },
+    {
+      "start": 2.2,
+      "end": 3.7,
+      "text": "¡Me, me, me...! ¡No, no, no, no!"
+    },
+    {
+      "start": 3.9,
+      "end": 5.7,
+      "text": "¡No, no, no, no, no, no, no, no!"
+    },
+    {
+      "start": 5.9,
+      "end": 7.0,
+      "text": "Si, hacerlo, ven. Vamos."
+    },
+    {
+      "start": 7.6,
+      "end": 8.7,
+      "text": "¡Venga, vamos, vamos!"
+    },
+    {
+      "start": 9.2,
+      "end": 10.9,
+      "text": "Vete, vete, vete. ¡Regañar, regañar!"
+    },
+    {
+      "start": 12.4,
+      "end": 14.8,
+      "text": "¿Cómo?! ¡Pero no le digas eso, idiota!"
+    },
+    {
+      "start": 17.0,
+      "end": 19.1,
+      "text": "Le ha dicho que eso es un perro feo de cojones."
+    },
+    {
+      "start": 19.1,
+      "end": 20.4,
+      "text": "No le digas eso."
+    }
+  ]
+}

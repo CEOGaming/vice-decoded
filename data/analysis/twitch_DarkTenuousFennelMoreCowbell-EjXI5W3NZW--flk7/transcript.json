@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Oh god, you know, it'd be real shit if a cop pulled up behind me right now."
+    },
+    {
+      "start": 24.6,
+      "end": 38.3,
+      "text": "Duck down, everyone duck down!"
+    },
+    {
+      "start": 38.3,
+      "end": 42.9,
+      "text": "Oh my-"
+    },
+    {
+      "start": 42.9,
+      "end": 44.1,
+      "text": "Hurry up, let's get-"
+    }
+  ]
+}

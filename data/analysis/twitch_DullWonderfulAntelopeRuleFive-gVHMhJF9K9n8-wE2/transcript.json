@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Putain le pire c'est que les flics ils m'attendent juste dehors quoi."
+    },
+    {
+      "start": 2.4,
+      "end": 7.1,
+      "text": "Oh les cons, par derrière je les ai pris."
+    },
+    {
+      "start": 7.1,
+      "end": 19.9,
+      "text": "Oh par derrière, putain les barres, ah c'est pour ça que le jeu est génial."
+    },
+    {
+      "start": 19.9,
+      "end": 24.0,
+      "text": "Les cons ils m'attendaient de l'autre côté et là les flics ils vont rentrer."
+    },
+    {
+      "start": 24.0,
+      "end": 28.9,
+      "text": "Oh putain de merde, les piles et tout."
+    },
+    {
+      "start": 28.9,
+      "end": 39.0,
+      "text": "Après là, explosive direct, tu peux le temps."
+    },
+    {
+      "start": 39.0,
+      "end": 42.7,
+      "text": "Ah zombics, merde génial."
+    }
+  ]
+}

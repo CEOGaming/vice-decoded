@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Regarde mec, je vais en sortir"
+    },
+    {
+      "start": 9.2,
+      "end": 12.2,
+      "text": "Regarde, regarde, regarde ça m'a dit"
+    },
+    {
+      "start": 12.2,
+      "end": 23.3,
+      "text": "Mec, il y en a deux zombies, je vais les gérer comme un pro"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "Fais-moi confiance"
+    },
+    {
+      "start": 25.3,
+      "end": 29.4,
+      "text": "Putain y'a des gova ici"
+    }
+  ]
+}

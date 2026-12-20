@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Regardez, le back-to-back, hein."
+    },
+    {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Elle est où ?"
+    },
+    {
+      "start": 18.9,
+      "end": 21.8,
+      "text": "Mon Dieu..."
+    },
+    {
+      "start": 21.8,
+      "end": 23.8,
+      "text": "Je... Je vous l'avais dit."
+    },
+    {
+      "start": 23.8,
+      "end": 24.8,
+      "text": "Je vous l'avais dit."
+    },
+    {
+      "start": 24.8,
+      "end": 25.8,
+      "text": "Non mais..."
+    }
+  ]
+}

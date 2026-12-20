@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "O que é esse manfo do mar?"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "De Leogrun e..."
+    },
+    {
+      "start": 8.9,
+      "end": 10.1,
+      "text": "Uuuuuhhhh!"
+    },
+    {
+      "start": 10.1,
+      "end": 13.9,
+      "text": "Ok! Ok! Ok!"
+    },
+    {
+      "start": 13.9,
+      "end": 14.9,
+      "text": "Namizu!"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "You okay, mom?"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Fucking bitch!"
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "Ma!"
+    },
+    {
+      "start": 6.5,
+      "end": 10.5,
+      "text": "Oh, Lord."
+    },
+    {
+      "start": 10.5,
+      "end": 11.5,
+      "text": "Mommy!"
+    },
+    {
+      "start": 11.5,
+      "end": 22.1,
+      "text": "I don't see ya. You let her disrespect me."
+    },
+    {
+      "start": 22.1,
+      "end": 24.1,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 24.1,
+      "end": 27.1,
+      "text": "Oh, you want us to put things back?"
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "We can put it back."
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Yeah, yeah. Let's put it back. Yeah, yeah."
+    }
+  ]
+}

@@ -3,18 +3,18 @@
   "segments": [
     {
       "start": 1.9,
-      "end": 3.9,
-      "text": "Den er ontskyld, sorry"
+      "end": 4.0,
+      "text": "Den er... undskyld, sorry."
     },
     {
-      "start": 3.9,
-      "end": 5.9,
-      "text": "Ontskyld, ej virkelig oprigtigt ontskyld"
+      "start": 4.0,
+      "end": 6.4,
+      "text": "Undskyld! Ej, virkelig oprigtigt undskyld."
     },
     {
-      "start": 6.9,
-      "end": 8.9,
-      "text": "Nej sorry, hop over, hop over her"
+      "start": 7.0,
+      "end": 8.8,
+      "text": "Nej, sorry, hop over, hop over her."
     }
   ]
 }

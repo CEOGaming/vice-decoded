@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "We should just walk from here"
+    },
+    {
+      "start": 6.9,
+      "end": 19.9,
+      "text": "I"
+    },
+    {
+      "start": 19.9,
+      "end": 27.2,
+      "text": "Wait, let me uh, I don't need to walk in with this gun probably let me store this shit"
+    },
+    {
+      "start": 27.2,
+      "end": 29.2,
+      "text": "I don't need this gun for right now"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "You think she's cute? Thank you"
+    },
+    {
+      "start": 4.0,
+      "end": 9.1,
+      "text": "Thank you. Hello. Showman. I agree. I think she's very cute as well. I wonder if you're so cute"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "You're so pretty girl"
+    },
+    {
+      "start": 13.0,
+      "end": 14.3,
+      "text": "Wow"
+    },
+    {
+      "start": 14.3,
+      "end": 15.8,
+      "text": "Hello"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "W echo true"
+    },
+    {
+      "start": 27.7,
+      "end": 35.8,
+      "text": "With the all-knowing and enigma what's your name and where you from? Yeah, the name is officer with with the VCPD badge number 357 calling"
+    },
+    {
+      "start": 40.7,
+      "end": 46.3,
+      "text": "You all saw that right"
+    }
+  ]
+}

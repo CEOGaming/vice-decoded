@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.8,
+      "text": "Fuck it, I don't know who I'm with, man."
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "Yeah."
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "text": "Huh?"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "This is a man."
+    },
+    {
+      "start": 5.8,
+      "end": 8.2,
+      "text": "I don't want to play that card, but didn't your lawyer tell you you got to be nice to"
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "me?"
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "You need security?"
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "Yes, I need security."
+    },
+    {
+      "start": 11.2,
+      "end": 12.2,
+      "text": "Well-dressed security."
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "Put on some nice clothes."
+    },
+    {
+      "start": 13.2,
+      "end": 17.2,
+      "text": "You can come with me at the house in Starfish Island."
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "All right?"
+    },
+    {
+      "start": 18.2,
+      "end": 19.2,
+      "text": "See you soon."
+    },
+    {
+      "start": 19.2,
+      "end": 20.2,
+      "text": "Later."
+    }
+  ]
+}

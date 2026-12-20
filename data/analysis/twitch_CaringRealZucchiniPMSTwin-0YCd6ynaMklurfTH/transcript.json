@@ -1,0 +1,65 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Da da da"
+    },
+    {
+      "start": 2.0,
+      "end": 4.5,
+      "text": "Da da da da da da da taa"
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Da ta ta ta ta taa"
+    },
+    {
+      "start": 6.5,
+      "end": 9.8,
+      "text": "Hahahahaha"
+    },
+    {
+      "start": 9.8,
+      "end": 11.8,
+      "text": "Hey, das ist jetzt sehr lustig"
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "text": "Hahahahaha"
+    },
+    {
+      "start": 13.8,
+      "end": 17.2,
+      "text": "Ich gete, ich werde die ganze Zeit halten wir uns"
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Ah, warum machen wir das?"
+    },
+    {
+      "start": 19.2,
+      "end": 22.2,
+      "text": "Das hat ich bisher noch nicht, dass ich jemand so lange halte"
+    },
+    {
+      "start": 22.2,
+      "end": 23.8,
+      "text": "Liegt das dann ein Bier?"
+    },
+    {
+      "start": 23.8,
+      "end": 27.6,
+      "text": "Hahahahaha"
+    },
+    {
+      "start": 27.6,
+      "end": 30.1,
+      "text": "Ich weiß nicht, dass ich warum machen"
+    }
+  ]
+}

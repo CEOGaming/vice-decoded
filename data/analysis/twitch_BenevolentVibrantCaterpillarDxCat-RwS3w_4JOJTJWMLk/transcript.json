@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "I-I know being free is a big change, but you can do whatever you want now."
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "Oh my eye!"
+    },
+    {
+      "start": 14.2,
+      "end": 15.7,
+      "text": "What the hell do we do now?"
+    },
+    {
+      "start": 15.7,
+      "end": 16.2,
+      "text": "Oh God!"
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "It's so stinky! What the fuck?"
+    },
+    {
+      "start": 18.7,
+      "end": 19.7,
+      "text": "What about the shrimp?"
+    },
+    {
+      "start": 19.7,
+      "end": 20.7,
+      "text": "Fuck that shrimp!"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "I've got mutant monkey clappin' my fuckin' eye!"
+    },
+    {
+      "start": 22.7,
+      "end": 23.7,
+      "text": "Don't worry, I'ma send you the money!"
+    }
+  ]
+}

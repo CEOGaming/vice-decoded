@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 10.5,
+      "text": "La poule elle est invincible les gars, elle va se relever"
+    },
+    {
+      "start": 10.5,
+      "end": 16.5,
+      "text": "Ah non elle se relève pas, ah merde ah merde elle se relève pas"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Ah merde je pensais plus que elle allait se relever"
+    },
+    {
+      "start": 18.5,
+      "end": 21.5,
+      "text": "Ah merde je pensais que elle était invincible"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.4,
+      "text": "O tubarão vendo o Jones de novo chegou em Fudir."
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "Não começa?"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "É nada de tubarão, pare que sei."
+    },
+    {
+      "start": 8.4,
+      "end": 13.4,
+      "text": "Se ele não tivesse inativo, nos conseguiria ver ele da terra a olho nu."
+    },
+    {
+      "start": 13.4,
+      "end": 22.9,
+      "text": "Caraca."
+    }
+  ]
+}

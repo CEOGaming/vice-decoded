@@ -1,0 +1,35 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.7,
+      "text": "To nie pyknie"
+    },
+    {
+      "start": 2.0,
+      "end": 6.5,
+      "text": "Kurwa, lucynka nie da rady ze wszystkimi"
+    },
+    {
+      "start": 16.9,
+      "end": 19.4,
+      "text": "To nie mogę wszystkich zastrzeić przecież, kurwa, nie?"
+    },
+    {
+      "start": 19.9,
+      "end": 22.2,
+      "text": "No mogę, ale nie da rady to już zrobić, tego"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "Bileli do mnie"
+    },
+    {
+      "start": 26.7,
+      "end": 28.2,
+      "text": "Bileli do mnie"
+    }
+  ]
+}

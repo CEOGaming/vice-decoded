@@ -1,0 +1,25 @@
+{
+  "language": "hu",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Mondom, itt annyi alényeg a lövésnél, a profil akarod csinálni, hogy minden egyes lövésved előtt kell egy figyámaszott lövés."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Hát, ha nincsen figyámaszott lövés, akkor nem volt korrekt."
+    },
+    {
+      "start": 10.0,
+      "end": 14.4,
+      "text": "Tehát, valamit képviselni kell."
+    },
+    {
+      "start": 15.4,
+      "end": 20.4,
+      "text": "Most, ha mindenkit egyből hetse, hát, easy, too easy."
+    }
+  ]
+}

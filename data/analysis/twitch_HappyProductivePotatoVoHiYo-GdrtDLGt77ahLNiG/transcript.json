@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 6.4,
+      "text": "One, three, we'll see you now!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.7,
+      "text": "Hey, we should start heading out."
+    },
+    {
+      "start": 7.7,
+      "end": 17.4,
+      "text": "Are we good?"
+    }
+  ]
+}

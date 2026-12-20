@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I got guns."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I got guns."
+    },
+    {
+      "start": 4.0,
+      "end": 8.8,
+      "text": "Let's go."
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "Hey, don't just..."
+    },
+    {
+      "start": 10.8,
+      "end": 14.8,
+      "text": "This dude just missed the door!"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "What did you just see?"
+    }
+  ]
+}

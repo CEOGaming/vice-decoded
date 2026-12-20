@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 12.3,
+      "text": "My god, what is this for music? Oh my god, please don't do this. What the fuck is going on?"
+    },
+    {
+      "start": 12.3,
+      "end": 18.6,
+      "text": "Oh my god, um, um, um, what is going on? I'm really scared. I'm really scared. Can I please go up?"
+    },
+    {
+      "start": 18.6,
+      "end": 22.7,
+      "text": "Please, I want to go up. I want to go up. How to go up?"
+    },
+    {
+      "start": 25.4,
+      "end": 27.9,
+      "text": "Where's my boat? Where's my boat? Why is this?"
+    },
+    {
+      "start": 29.6,
+      "end": 32.6,
+      "text": "Sounds like... Oh my god! Oh my god, Jack!"
+    }
+  ]
+}

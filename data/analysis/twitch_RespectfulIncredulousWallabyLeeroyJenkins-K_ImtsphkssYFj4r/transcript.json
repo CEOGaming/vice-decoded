@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "I'm really good, we're really okay on that, thanks though, we're really okay on that."
+    },
+    {
+      "start": 6.7,
+      "end": 10.4,
+      "text": "I like indoor plumbing, okay well that's also true besides I don't really like you know"
+    },
+    {
+      "start": 13.0,
+      "end": 17.2,
+      "text": "dumping poop out of the windows but I don't know part of me does feel like it would be"
+    },
+    {
+      "start": 17.2,
+      "end": 25.9,
+      "text": "freeing to shit out of the window so I know that you guys don't agree with that but I just"
+    },
+    {
+      "start": 25.9,
+      "end": 29.0,
+      "text": "figured that I would you know so"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Was war das denn?"
+    },
+    {
+      "start": 6.9,
+      "end": 21.0,
+      "text": "Ich hab nicht den Hauch einer Ahnung."
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Der einer die Tür eingetreten oder was?"
+    },
+    {
+      "start": 23.0,
+      "end": 27.3,
+      "text": "Und für sowas hat man eine Pistole zu Hause. Ich geh mal gucken."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Okay"
+    },
+    {
+      "start": 5.4,
+      "end": 17.5,
+      "text": "No, no, no get out run. Oh, thanks. Good idea. I need another car"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "Oh, no, that's gonna"
+    },
+    {
+      "start": 29.0,
+      "end": 34.8,
+      "text": "Run guys, I need to see how this pans out"
+    }
+  ]
+}

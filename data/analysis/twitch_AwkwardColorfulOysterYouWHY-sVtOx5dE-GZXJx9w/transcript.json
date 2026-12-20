@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 4.9,
+      "text": "How about a third signal asshole?"
+    },
+    {
+      "start": 4.9,
+      "end": 11.4,
+      "text": "Yo bro, is this guy an idiot?"
+    },
+    {
+      "start": 11.4,
+      "end": 12.9,
+      "text": "What is this guy doing?"
+    },
+    {
+      "start": 12.9,
+      "end": 35.2,
+      "text": "About some space, jackass!"
+    },
+    {
+      "start": 35.2,
+      "end": 38.2,
+      "text": "Can't remember, if you don't have parking space, just make it, alright?"
+    },
+    {
+      "start": 38.2,
+      "end": 42.5,
+      "text": "There we go."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "Bonjour."
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Je vais péter mon crâne."
+    },
+    {
+      "start": 5.8,
+      "end": 9.0,
+      "text": "Ça s'appelle le Cherry Popper et il n'y a absolument rien à la cerise."
+    },
+    {
+      "start": 10.5,
+      "end": 11.7,
+      "text": "Presse banane, chocolat ?"
+    },
+    {
+      "start": 17.7,
+      "end": 18.2,
+      "text": "Banane."
+    },
+    {
+      "start": 25.1,
+      "end": 26.4,
+      "text": "Vous faudrez changer votre nom, hein."
+    },
+    {
+      "start": 27.5,
+      "end": 28.5,
+      "text": "Cherry mensonge."
+    }
+  ]
+}

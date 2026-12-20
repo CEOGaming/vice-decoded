@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "j'ai pu payer"
+    },
+    {
+      "start": 2.0,
+      "end": 13.2,
+      "text": "oh"
+    },
+    {
+      "start": 13.2,
+      "end": 14.2,
+      "text": "ah c'était pas ça"
+    },
+    {
+      "start": 14.2,
+      "end": 15.2,
+      "text": "ok"
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "attention"
+    },
+    {
+      "start": 16.2,
+      "end": 28.6,
+      "text": "ils nous ont enlevé les sardes"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "ah j'ai tigé"
+    }
+  ]
+}

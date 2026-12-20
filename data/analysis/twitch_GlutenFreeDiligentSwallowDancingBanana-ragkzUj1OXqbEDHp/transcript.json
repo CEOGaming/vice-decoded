@@ -1,0 +1,55 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ela vai ter uma apresentação agora do Buck."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Olha que perfeito!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Cara, eu amo essa intro do Buck."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Olha isso!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Presta atenção!"
+    },
+    {
+      "start": 8.0,
+      "end": 35.3,
+      "text": "Caraca, que top!"
+    },
+    {
+      "start": 35.3,
+      "end": 44.9,
+      "text": "Que..."
+    },
+    {
+      "start": 44.9,
+      "end": 46.9,
+      "text": "Cara, isso aqui é muito legal, cara!"
+    },
+    {
+      "start": 46.9,
+      "end": 48.9,
+      "text": "Cara, os caras da Augustal se pensam em tudo, mano."
+    },
+    {
+      "start": 48.9,
+      "end": 50.9,
+      "text": "É impressionante!"
+    }
+  ]
+}

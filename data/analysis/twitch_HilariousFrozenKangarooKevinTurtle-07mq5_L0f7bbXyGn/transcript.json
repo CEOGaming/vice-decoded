@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Um disquete"
+    },
+    {
+      "start": 4.4,
+      "end": 5.9,
+      "text": "É o seguinte"
+    },
+    {
+      "start": 5.9,
+      "end": 7.4,
+      "text": "a verdade"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "é que desde o Pac-Man"
+    },
+    {
+      "start": 9.4,
+      "end": 12.4,
+      "text": "não se vê um story telling"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "tão potente né pessoal"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "essa é a verdade galera"
+    }
+  ]
+}

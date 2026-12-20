@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Maybe we should find a different ride."
+    },
+    {
+      "start": 2.1,
+      "end": 5.1,
+      "text": "All units of robbery suspect is still at large."
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "General, look out."
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Excuse me."
+    }
+  ]
+}

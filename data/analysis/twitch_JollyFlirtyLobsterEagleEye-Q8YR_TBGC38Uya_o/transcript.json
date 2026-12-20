@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 6.3,
+      "text": "You're my fucking god! Get out of my fucking way, asshole!"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Holy shit, watch out, bro."
+    },
+    {
+      "start": 8.3,
+      "end": 11.3,
+      "text": "Watch out, I'm about to crash out, bro. I'm about to crash out."
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "The fuck are you doing?"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Get out of my way."
+    },
+    {
+      "start": 15.3,
+      "end": 19.3,
+      "text": "Get out of my way, bro. I'm about to crash out."
+    },
+    {
+      "start": 19.3,
+      "end": 23.3,
+      "text": "The fuck are you doing, bro? Why are these people driving into me?"
+    },
+    {
+      "start": 23.3,
+      "end": 27.3,
+      "text": "Oh my god. Oh my fucking god."
+    }
+  ]
+}

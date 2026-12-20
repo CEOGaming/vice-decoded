@@ -3,16 +3,21 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 13.8,
-      "text": "We're just doing PA stuff. Come, play the stun jump."
+      "end": 4.0,
+      "text": "We're just doing PA stuff."
     },
     {
-      "start": 13.8,
-      "end": 15.8,
+      "start": 4.0,
+      "end": 10.9,
+      "text": "Come play the stunt jump."
+    },
+    {
+      "start": 10.9,
+      "end": 14.8,
       "text": "Heck yeah."
     },
     {
-      "start": 15.8,
+      "start": 14.8,
       "end": 16.8,
       "text": "Donut."
     }

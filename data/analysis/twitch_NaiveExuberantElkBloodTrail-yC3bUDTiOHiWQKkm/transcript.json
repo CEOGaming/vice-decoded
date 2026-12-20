@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Bist du Stress oder was?"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "F*** mit dir!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "Lucia?"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Lucia, hier..."
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Lucia!"
+    },
+    {
+      "start": 15.7,
+      "end": 16.7,
+      "text": "Ich hab ein Date."
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "Gleich wird noch ein Minus werden."
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "Mein Gott, ey."
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "F*** mich die auf."
+    }
+  ]
+}

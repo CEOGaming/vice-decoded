@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Cleared up this whole thing through the jump."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "You only decided to not kill us, huh?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.3,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "text": "Uh-oh."
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "Yeah, we're cooked."
+    },
+    {
+      "start": 13.3,
+      "end": 20.3,
+      "text": "At least he landed it in the bush."
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "At least he landed it in the bush."
+    }
+  ]
+}

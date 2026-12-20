@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 10.3,
+      "text": "No son días, ahora que se ve como temer la frisa"
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Pense a volverme a visitar"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Dios digo solo"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "Otra noche de miami"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Otra noche de miami"
+    },
+    {
+      "start": 21.7,
+      "end": 26.5,
+      "text": "Otra noche de miami"
+    }
+  ]
+}

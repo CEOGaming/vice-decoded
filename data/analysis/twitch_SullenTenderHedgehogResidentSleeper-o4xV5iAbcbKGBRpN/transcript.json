@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 7.4,
+      "text": "Mais c'est quoi ? C'est un chan..."
+    },
+    {
+      "start": 7.4,
+      "end": 15.6,
+      "text": "Putain, magnifique. C'est un déchouer."
+    },
+    {
+      "start": 15.6,
+      "end": 24.4,
+      "text": "Tentative ? C'est un déchouer."
+    }
+  ]
+}
