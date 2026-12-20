@@ -1,0 +1,70 @@
+{
+  "id": "clip_sonjayce_polizei",
+  "source": "https://www.twitch.tv/son_jayce/clip/SlipperyRacyBeeFloof-vuwnRG4x0sJFdGw1",
+  "layout": "fill",
+  "hook": "WAS MACHT DER?",
+  "hook_full": true,
+  "title": "son_jayce wird in GTA 6 von einem Polizisten überrascht #shorts",
+  "description": "Das hab ich noch nie erlebt. Original-Clip: son_jayce – https://www.twitch.tv/son_jayce/clip/SlipperyRacyBeeFloof-vuwnRG4x0sJFdGw1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sonjayce #polizei #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sonjayce",
+    "polizei",
+    "lustig"
+  ],
+  "tiktok": "Was macht der? 👮 #gta6 #gtavi #fyp",
+  "instagram": "Was macht der? 👮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 39.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Hallo, hallo, hallo!",
+          "SON_JAYCE"
+        ],
+        [
+          6,
+          12,
+          "Was macht der?",
+          "SON_JAYCE"
+        ],
+        [
+          12,
+          13,
+          "Hä?",
+          "SON_JAYCE"
+        ],
+        [
+          13,
+          15,
+          "Du Idiot. Was machst du?",
+          "SON_JAYCE"
+        ],
+        [
+          15,
+          21,
+          "Das hab ich noch nie erlebt.",
+          "SON_JAYCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "son_jayce",
+  "credit": "Clip: son_jayce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

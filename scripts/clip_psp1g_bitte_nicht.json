@@ -1,0 +1,52 @@
+{
+  "id": "clip_psp1g_bitte_nicht",
+  "source": "https://www.twitch.tv/psp1g/clip/TallBrightToothOSkomodo-bEB6kxj-4T0XWVMU",
+  "layout": "fill",
+  "hook": "BITTE TÖTET MICH NICHT",
+  "hook_full": true,
+  "title": "psp1g bittet den Chat in GTA 6, ihn nicht zu töten #shorts",
+  "description": "Bitte tötet mich nicht, Leute. Original-Clip: psp1g – https://www.twitch.tv/psp1g/clip/TallBrightToothOSkomodo-bEB6kxj-4T0XWVMU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #psp1g #chat #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "psp1g",
+    "chat",
+    "chaos"
+  ],
+  "tiktok": "Bitte tötet mich nicht 🙏 #gta6 #gtavi #fyp",
+  "instagram": "Bitte tötet mich nicht 🙏\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 12.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Bitte tötet mich nicht, Leute.",
+          "PSP1G"
+        ],
+        [
+          4,
+          8,
+          "Bitte tötet mich nicht. Hi Shirley. Ja.",
+          "PSP1G"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "psp1g",
+  "credit": "Clip: psp1g (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

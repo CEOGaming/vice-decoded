@@ -1,0 +1,52 @@
+{
+  "id": "clip_kenboi_oops",
+  "source": "https://www.twitch.tv/kenboitv/clip/AnimatedEasyAxePicoMause-Gco5H0Y7ckKu2AY1",
+  "layout": "fill",
+  "hook": "UPS, ZU HART",
+  "hook_full": true,
+  "title": "KenBoiTV rammt in GTA 6 jemanden auf der Brücke #shorts",
+  "description": "Wir wussten nicht, dass es so hart einschlägt. Original-Clip: KenBoiTV – https://www.twitch.tv/kenboitv/clip/AnimatedEasyAxePicoMause-Gco5H0Y7ckKu2AY1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kenboitv #bruecke #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kenboitv",
+    "bruecke",
+    "crash"
+  ],
+  "tiktok": "Ups, zu hart 😬 #gta6 #gtavi #fyp",
+  "instagram": "Ups, zu hart 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 26.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Sorry, sorry! Wir wussten nicht, dass es so hart einschlägt.",
+          "KENBOITV"
+        ],
+        [
+          16,
+          20,
+          "Jason ist schon pleite.",
+          "KENBOITV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KenBoiTV",
+  "credit": "Clip: KenBoiTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_anthony_fahrer",
+  "source": "https://www.twitch.tv/anthonydaytv/clip/AssiduousMotionlessBurritoBigBrother-j0ln9sVdZmWazfD2",
+  "layout": "fill",
+  "hook": "BESTER FAHRER DER STADT",
+  "hook_full": true,
+  "title": "AnthonyDayTV zeigt in GTA 6, warum er ein toller Fahrer wäre #shorts",
+  "description": "Mist, ich wusste nicht, dass da schon einer ist. Original-Clip: AnthonyDayTV – https://www.twitch.tv/anthonydaytv/clip/AssiduousMotionlessBurritoBigBrother-j0ln9sVdZmWazfD2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #anthonydaytv #fahren #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "anthonydaytv",
+    "fahren",
+    "crash"
+  ],
+  "tiktok": "Bester Fahrer der Stadt 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Bester Fahrer der Stadt 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 27.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Mist, ich wusste nicht, dass da schon einer ist.",
+          "ANTHONYDAYTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "AnthonyDayTV",
+  "credit": "Clip: AnthonyDayTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

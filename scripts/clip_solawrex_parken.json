@@ -1,0 +1,52 @@
+{
+  "id": "clip_solawrex_parken",
+  "source": "https://www.twitch.tv/solawrex/clip/IgnorantRelentlessTarsierVoteYea-8dHjapAZzxZBLOIH",
+  "layout": "fill",
+  "hook": "DA KANNST DU NICHT PARKEN",
+  "hook_full": true,
+  "title": "SolaWrex parkt in GTA 6 mit dem Motorrad an der falschen Stelle #shorts",
+  "description": "Da kannst du nicht parken, Kumpel. Original-Clip: SolaWrex – https://www.twitch.tv/solawrex/clip/IgnorantRelentlessTarsierVoteYea-8dHjapAZzxZBLOIH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #solawrex #motorrad #parken",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "solawrex",
+    "motorrad",
+    "parken"
+  ],
+  "tiktok": "Da kannst du nicht parken 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Da kannst du nicht parken 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Vergiss es.",
+          "SOLAWREX"
+        ],
+        [
+          16,
+          22,
+          "Gib mir eine Sekunde. Danke für die Blicke.",
+          "SOLAWREX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SolaWrex",
+  "credit": "Clip: SolaWrex (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "clip_valyrian_retter",
+  "source": "https://www.twitch.tv/valyrian_iv/clip/CarefulKindMetalMrDestructoid-Q_LN1ZfZk1qff6HJ",
+  "layout": "fill",
+  "hook": "SO RETTET MAN JEMANDEN",
+  "hook_full": true,
+  "title": "valyrian_iv rettet in GTA 6 jemanden auf ziemlich unsanfte Art #shorts",
+  "description": "Alles gut bei dir? Original-Clip: valyrian_iv – https://www.twitch.tv/valyrian_iv/clip/CarefulKindMetalMrDestructoid-Q_LN1ZfZk1qff6HJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #valyrian #rettung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "valyrian",
+    "rettung",
+    "lustig"
+  ],
+  "tiktok": "So rettet man jemanden 🦵 #gta6 #gtavi #fyp",
+  "instagram": "So rettet man jemanden 🦵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Nein, das ist es. Die Zeit drängt.",
+          "NPC"
+        ],
+        [
+          6,
+          10,
+          "Oh, oh. Wir müssen rein.",
+          "NPC"
+        ],
+        [
+          10,
+          12,
+          "Vorsicht, Kumpel.",
+          "VALYRIAN_IV"
+        ],
+        [
+          12,
+          15,
+          "Danke, aber ich muss es wissen.",
+          "NPC"
+        ],
+        [
+          15,
+          18,
+          "Oh Mist.",
+          "VALYRIAN_IV"
+        ],
+        [
+          22,
+          25,
+          "Oh Mist. Alles gut?",
+          "VALYRIAN_IV"
+        ],
+        [
+          27,
+          30,
+          "Was zur ... Oh mein ...",
+          "VALYRIAN_IV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "valyrian_iv",
+  "credit": "Clip: valyrian_iv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

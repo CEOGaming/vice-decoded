@@ -1,0 +1,82 @@
+{
+  "id": "clip_einfachmo_drehkick",
+  "source": "https://www.twitch.tv/einfachmo04/clip/AmorphousSassyPassionfruitSoonerLater-tcce54Hjr3oWB389",
+  "layout": "fill",
+  "hook": "EINMAL MIT DREHKICK",
+  "hook_full": true,
+  "title": "einfachmo04 versucht in GTA 6 einen Stunt mit Drehkick #shorts",
+  "description": "Ein Mann, ein Wort. Original-Clip: einfachmo04 – https://www.twitch.tv/einfachmo04/clip/AmorphousSassyPassionfruitSoonerLater-tcce54Hjr3oWB389\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #einfachmo #stunt #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "einfachmo",
+    "stunt",
+    "fail"
+  ],
+  "tiktok": "Einmal mit Drehkick 🦵 #gta6 #gtavi #fyp",
+  "instagram": "Einmal mit Drehkick 🦵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 46.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ein Mann, ein Wort. Auf jeden Fall.",
+          "EINFACHMO04"
+        ],
+        [
+          6,
+          10,
+          "Drehkick, Drehkick! Einmal mit Drehkick.",
+          "EINFACHMO04"
+        ],
+        [
+          10,
+          13,
+          "Bruder, ich schaff das nie, wallah.",
+          "EINFACHMO04"
+        ],
+        [
+          25,
+          28,
+          "Ich clippe das alles.",
+          "EINFACHMO04"
+        ],
+        [
+          28,
+          33,
+          "Warte, warte, warte.",
+          "EINFACHMO04"
+        ],
+        [
+          38,
+          42,
+          "Warte, ich bin gestorben.",
+          "EINFACHMO04"
+        ],
+        [
+          42,
+          46,
+          "Ich hab's probiert, ich hab's probiert.",
+          "EINFACHMO04"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "einfachmo04",
+  "credit": "Clip: einfachmo04 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

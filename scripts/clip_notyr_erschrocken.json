@@ -1,0 +1,76 @@
+{
+  "id": "clip_notyr_erschrocken",
+  "source": "https://www.twitch.tv/notyr04/clip/WonderfulNeighborlySharkBIRB-wwcW0IR5hf1Oo870",
+  "layout": "fill",
+  "hook": "HAB ICH MICH ERSCHROCKEN!",
+  "hook_full": true,
+  "title": "notyr04 erschrickt sich in GTA 6 im Wasser #shorts",
+  "description": "Hab ich mich gerade erschrocken! Original-Clip: notyr04 – https://www.twitch.tv/notyr04/clip/WonderfulNeighborlySharkBIRB-wwcW0IR5hf1Oo870\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #notyr04 #schreck #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "notyr04",
+    "schreck",
+    "wasser"
+  ],
+  "tiktok": "Hab ich mich erschrocken 😱 #gta6 #gtavi #fyp",
+  "instagram": "Hab ich mich erschrocken 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Warum springst du?",
+          "NOTYR04"
+        ],
+        [
+          6,
+          8,
+          "Oh mein Gott, hab ich mich erschrocken, Alter!",
+          "NOTYR04"
+        ],
+        [
+          8,
+          11,
+          "Junge, Junge, Junge!",
+          "NOTYR04"
+        ],
+        [
+          11,
+          15,
+          "Dieses blöde Ding!",
+          "NOTYR04"
+        ],
+        [
+          19,
+          22,
+          "Wo ist das?",
+          "NOTYR04"
+        ],
+        [
+          24,
+          28,
+          "Junge, hab ich mich erschrocken!",
+          "NOTYR04"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "notyr04",
+  "credit": "Clip: notyr04 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

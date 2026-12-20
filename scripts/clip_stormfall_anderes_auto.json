@@ -1,0 +1,64 @@
+{
+  "id": "clip_stormfall_anderes_auto",
+  "source": "https://www.twitch.tv/stormfall33/clip/FrigidCalmRabbitVoteYea-ftVxHG_L05utgzWi",
+  "layout": "fill",
+  "hook": "ANDERES AUTO, BITTE",
+  "hook_full": true,
+  "title": "Stormfall33 klaut in GTA 6 auf der Flucht ein neues Auto #shorts",
+  "description": "Vielleicht sollten wir ein anderes Auto nehmen. Original-Clip: Stormfall33 – https://www.twitch.tv/stormfall33/clip/FrigidCalmRabbitVoteYea-ftVxHG_L05utgzWi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stormfall33 #flucht #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stormfall33",
+    "flucht",
+    "auto"
+  ],
+  "tiktok": "Anderes Auto, bitte 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Anderes Auto, bitte 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 20.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Vielleicht nehmen wir ein anderes Auto.",
+          "LUCIA"
+        ],
+        [
+          2,
+          5,
+          "An alle Einheiten: Der Räuber ist noch flüchtig.",
+          "POLIZEIFUNK"
+        ],
+        [
+          5,
+          7,
+          "Vorsicht!",
+          "STORMFALL33"
+        ],
+        [
+          7,
+          10,
+          "Entschuldigung.",
+          "STORMFALL33"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Stormfall33",
+  "credit": "Clip: Stormfall33 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

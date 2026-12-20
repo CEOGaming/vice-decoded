@@ -1,0 +1,46 @@
+{
+  "id": "clip_psp1g_pearl_harbor",
+  "source": "https://www.twitch.tv/psp1g/clip/FamousColorfulBasenjiCurseLit-YURbxzzrac1dlAEK",
+  "layout": "fill",
+  "hook": "AUS DEM NICHTS",
+  "hook_full": true,
+  "title": "psp1g wird in GTA 6 von einem Flugzeug überrascht #shorts",
+  "description": "Hi Shirley! Original-Clip: psp1g – https://www.twitch.tv/psp1g/clip/FamousColorfulBasenjiCurseLit-YURbxzzrac1dlAEK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #psp1g #flugzeug #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "psp1g",
+    "flugzeug",
+    "chaos"
+  ],
+  "tiktok": "Aus dem Nichts ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Aus dem Nichts ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Hi Shirley, ja.",
+          "PSP1G"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "psp1g",
+  "credit": "Clip: psp1g (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

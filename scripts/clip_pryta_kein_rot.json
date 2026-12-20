@@ -1,0 +1,64 @@
+{
+  "id": "clip_pryta_kein_rot",
+  "source": "https://www.twitch.tv/pryta_/clip/GlutenFreeCovertGoblinYee-tEsZlhFBzZATkazF",
+  "layout": "fill",
+  "hook": "KEIN ROT MEHR!",
+  "hook_full": true,
+  "title": "pryta_ versteckt sich in GTA 6 im Wald vor der Polizei #shorts",
+  "description": "Schau, Chat, kein Rot mehr. Original-Clip: pryta_ – https://www.twitch.tv/pryta_/clip/GlutenFreeCovertGoblinYee-tEsZlhFBzZATkazF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pryta #polizei #verstecken",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pryta",
+    "polizei",
+    "verstecken"
+  ],
+  "tiktok": "Kein Rot mehr! 🌲 #gta6 #gtavi #fyp",
+  "instagram": "Kein Rot mehr! 🌲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Die suchen nicht mehr, aber ich bin noch nah dran.",
+          "PRYTA_"
+        ],
+        [
+          8,
+          16,
+          "Los, verstecken!",
+          "PRYTA_"
+        ],
+        [
+          16,
+          23,
+          "Halt, eine Sekunde, ab in den Wald.",
+          "PRYTA_"
+        ],
+        [
+          23,
+          30,
+          "Tief in den Wald. Schau, Chat, kein Rot mehr!",
+          "PRYTA_"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pryta_",
+  "credit": "Clip: pryta_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

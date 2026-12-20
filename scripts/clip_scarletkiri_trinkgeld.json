@@ -1,0 +1,76 @@
+{
+  "id": "clip_scarletkiri_trinkgeld",
+  "source": "https://www.twitch.tv/scarletkiri/clip/ElegantHappyPartridgeBudBlast-VTWgvr-5eP901Ctk",
+  "layout": "fill",
+  "hook": "WARUM GTA 6 UNREALISTISCH IST",
+  "hook_full": true,
+  "title": "scarletkiri erklärt in GTA 6, was am Café unrealistisch ist #shorts",
+  "description": "Man kann kein Trinkgeld geben. Original-Clip: scarletkiri – https://www.twitch.tv/scarletkiri/clip/ElegantHappyPartridgeBudBlast-VTWgvr-5eP901Ctk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scarletkiri #cafe #trinkgeld",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scarletkiri",
+    "cafe",
+    "trinkgeld"
+  ],
+  "tiktok": "Kein Trinkgeld möglich ☕ #gta6 #gtavi #fyp",
+  "instagram": "Kein Trinkgeld möglich ☕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Der Typ hier. Ich komm sicher wieder.",
+          "SCARLETKIRI"
+        ],
+        [
+          6,
+          9,
+          "Schade, dass man kein Trinkgeld geben kann.",
+          "SCARLETKIRI"
+        ],
+        [
+          9,
+          15,
+          "Unrealistisch, dass dich keiner zum Trinkgeld drängt.",
+          "SCARLETKIRI"
+        ],
+        [
+          15,
+          24,
+          "Das macht das ganze Spiel unrealistisch.",
+          "SCARLETKIRI"
+        ],
+        [
+          24,
+          29,
+          "Keiner dreht dir das iPad hin",
+          "SCARLETKIRI"
+        ],
+        [
+          29,
+          35,
+          "und sagt: Nur eine kleine Frage.",
+          "SCARLETKIRI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "scarletkiri",
+  "credit": "Clip: scarletkiri (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

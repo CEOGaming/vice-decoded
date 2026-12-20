@@ -1,0 +1,52 @@
+{
+  "id": "clip_develique_kapitel",
+  "source": "https://www.twitch.tv/develique/clip/NaiveLazySharkVoHiYo-Nn3J8ux6TQx_7f0u",
+  "layout": "fill",
+  "hook": "WAS MAN NICHT TUN SOLLTE",
+  "hook_full": true,
+  "title": "Develique baut in GTA 6 einen Unfall und will zurück zu Kapitel 4 #shorts",
+  "description": "Bring mich zurück zu Kapitel 4! Original-Clip: Develique – https://www.twitch.tv/develique/clip/NaiveLazySharkVoHiYo-Nn3J8ux6TQx_7f0u\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #develique #unfall #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "develique",
+    "unfall",
+    "fail"
+  ],
+  "tiktok": "Was man nicht tun sollte 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Was man nicht tun sollte 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Oh mein Gott, bring mich zurück zu Kapitel 4!",
+          "DEVELIQUE"
+        ],
+        [
+          6,
+          12,
+          "Nein, bring mich zurück. Warum?",
+          "DEVELIQUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Develique",
+  "credit": "Clip: Develique (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_patty_ohrfeige",
+  "source": "https://www.twitch.tv/patty/clip/GloriousTsundereWoodpeckerTheTarFu-HiL4Dl5JkYCiuzY8",
+  "layout": "fill",
+  "hook": "ICH BIN NICHT KOMISCH",
+  "hook_full": true,
+  "title": "Patty kassiert in GTA 6 eine Ohrfeige im Restaurant #shorts",
+  "description": "Damit hab ich nicht gerechnet. Original-Clip: Patty – https://www.twitch.tv/patty/clip/GloriousTsundereWoodpeckerTheTarFu-HiL4Dl5JkYCiuzY8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #patty #ohrfeige #restaurant",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "patty",
+    "ohrfeige",
+    "restaurant"
+  ],
+  "tiktok": "Ich bin nicht komisch 👋 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin nicht komisch 👋\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 40.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          33,
+          40.5,
+          "Damit hab ich nicht gerechnet. Ich muss hier weg.",
+          "PATTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Patty",
+  "credit": "Clip: Patty (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

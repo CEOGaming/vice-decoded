@@ -1,0 +1,76 @@
+{
+  "id": "clip_lizzard_lucia",
+  "source": "https://www.twitch.tv/lizzardx_/clip/NaiveExuberantElkBloodTrail-yC3bUDTiOHiWQKkm",
+  "layout": "fill",
+  "hook": "LUCIAAAA!",
+  "hook_full": true,
+  "title": "LizzardX_ ruft in GTA 6 verzweifelt nach Lucia #shorts",
+  "description": "Lucia! Ich hab ein Date! Original-Clip: LizzardX_ – https://www.twitch.tv/lizzardx_/clip/NaiveExuberantElkBloodTrail-yC3bUDTiOHiWQKkm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lizzardx #lucia #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lizzardx",
+    "lucia",
+    "chaos"
+  ],
+  "tiktok": "Luciaaaa! 😱 #gta6 #gtavi #fyp",
+  "instagram": "Luciaaaa! 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 22.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          9,
+          "Bist du gestresst oder was?",
+          "LIZZARDX_"
+        ],
+        [
+          11,
+          12,
+          "Lucia?",
+          "LIZZARDX_"
+        ],
+        [
+          12,
+          14,
+          "Lucia, hier ...",
+          "LIZZARDX_"
+        ],
+        [
+          14,
+          16,
+          "Lucia!",
+          "LIZZARDX_"
+        ],
+        [
+          16,
+          17,
+          "Ich hab ein Date!",
+          "LIZZARDX_"
+        ],
+        [
+          19,
+          21,
+          "Mein Gott, ey.",
+          "LIZZARDX_"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LizzardX_",
+  "credit": "Clip: LizzardX_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

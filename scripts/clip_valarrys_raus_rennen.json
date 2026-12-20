@@ -1,0 +1,70 @@
+{
+  "id": "clip_valarrys_raus_rennen",
+  "source": "https://www.twitch.tv/valarrys/clip/CrypticSpeedyDurianSpicyBoy-J-Dc5QRenVU7Y9Y4",
+  "layout": "fill",
+  "hook": "RAUS UND RENNEN!",
+  "hook_full": true,
+  "title": "valarrys flieht in GTA 6 zu Fuß und braucht ein neues Auto #shorts",
+  "description": "Raus und rennen! Original-Clip: valarrys – https://www.twitch.tv/valarrys/clip/CrypticSpeedyDurianSpicyBoy-J-Dc5QRenVU7Y9Y4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #valarrys #flucht #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "valarrys",
+    "flucht",
+    "auto"
+  ],
+  "tiktok": "Raus und rennen! 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Raus und rennen! 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 35.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Okay.",
+          "VALARRYS"
+        ],
+        [
+          5,
+          10,
+          "Nein, nein, raus, rennen! Gute Idee.",
+          "VALARRYS"
+        ],
+        [
+          10,
+          14,
+          "Ich brauch ein neues Auto.",
+          "VALARRYS"
+        ],
+        [
+          25,
+          29,
+          "Oh nein, das wird ...",
+          "VALARRYS"
+        ],
+        [
+          29,
+          35,
+          "Rennt, Leute! Mal sehen, wie das ausgeht.",
+          "VALARRYS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "valarrys",
+  "credit": "Clip: valarrys (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

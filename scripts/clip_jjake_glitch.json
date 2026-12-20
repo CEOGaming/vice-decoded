@@ -1,0 +1,64 @@
+{
+  "id": "clip_jjake_glitch",
+  "source": "https://www.twitch.tv/jjakedagr88/clip/CuteExuberantVanillaSuperVinlin-EGWF4mtoo1huuhyw",
+  "layout": "fill",
+  "hook": "SCHON WIEDER EIN GLITCH",
+  "hook_full": true,
+  "title": "jjakedagr88 erlebt in GTA 6 einen Glitch nach dem anderen #shorts",
+  "description": "Noch ein Glitch, wieder verzögert. Original-Clip: jjakedagr88 – https://www.twitch.tv/jjakedagr88/clip/CuteExuberantVanillaSuperVinlin-EGWF4mtoo1huuhyw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jjakedagr88 #glitch #bug",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jjakedagr88",
+    "glitch",
+    "bug"
+  ],
+  "tiktok": "Schon wieder ein Glitch 🐛 #gta6 #gtavi #fyp",
+  "instagram": "Schon wieder ein Glitch 🐛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 30.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Okay, alles gut.",
+          "JJAKEDAGR88"
+        ],
+        [
+          7,
+          14,
+          "Was ist das, Bro? Ein Glitch! Noch ein Glitch!",
+          "JJAKEDAGR88"
+        ],
+        [
+          14,
+          20,
+          "Wieder verzögert. Na ja.",
+          "JJAKEDAGR88"
+        ],
+        [
+          28,
+          30,
+          "Echt jetzt, Bro.",
+          "JJAKEDAGR88"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jjakedagr88",
+  "credit": "Clip: jjakedagr88 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

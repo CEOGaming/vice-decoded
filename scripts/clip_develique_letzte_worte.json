@@ -1,0 +1,64 @@
+{
+  "id": "clip_develique_letzte_worte",
+  "source": "https://www.twitch.tv/develique/clip/DarkTenuousFennelMoreCowbell-EjXI5W3NZW--flk7",
+  "layout": "fill",
+  "hook": "BERÜHMTE LETZTE WORTE",
+  "hook_full": true,
+  "title": "Develique sagt in GTA 6 genau das Falsche, und dann kommt die Polizei #shorts",
+  "description": "Wäre blöd, wenn jetzt ein Polizist kommt. Original-Clip: Develique – https://www.twitch.tv/develique/clip/DarkTenuousFennelMoreCowbell-EjXI5W3NZW--flk7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #develique #polizei #pech",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "develique",
+    "polizei",
+    "pech"
+  ],
+  "tiktok": "Berühmte letzte Worte 👮 #gta6 #gtavi #fyp",
+  "instagram": "Berühmte letzte Worte 👮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 44.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Wär echt blöd, wenn jetzt ein Polizist hinter mir auftaucht.",
+          "DEVELIQUE"
+        ],
+        [
+          25,
+          30,
+          "Kopf runter, alle Kopf runter!",
+          "DEVELIQUE"
+        ],
+        [
+          38,
+          40,
+          "Oh mein ...",
+          "DEVELIQUE"
+        ],
+        [
+          43,
+          44.2,
+          "Schnell, los!",
+          "DEVELIQUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Develique",
+  "credit": "Clip: Develique (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

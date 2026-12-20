@@ -1,0 +1,64 @@
+{
+  "id": "clip_kenboi_stuntsprung",
+  "source": "https://www.twitch.tv/kenboitv/clip/SeductiveCarefulAlbatrossCurseLit-84Kg5Q0bZUMt8n6K",
+  "layout": "fill",
+  "hook": "LIEF NICHT NACH PLAN",
+  "hook_full": true,
+  "title": "KenBoiTV versucht in GTA 6 einen Stuntsprung mit dem Motorrad #shorts",
+  "description": "Komm, Stuntsprung! Original-Clip: KenBoiTV – https://www.twitch.tv/kenboitv/clip/SeductiveCarefulAlbatrossCurseLit-84Kg5Q0bZUMt8n6K\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kenboitv #stunt #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kenboitv",
+    "stunt",
+    "fail"
+  ],
+  "tiktok": "Lief nicht nach Plan 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Lief nicht nach Plan 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 24.0,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Wir machen nur unser Ding.",
+          "KENBOITV"
+        ],
+        [
+          4,
+          11,
+          "Komm, Stuntsprung.",
+          "KENBOITV"
+        ],
+        [
+          11,
+          15,
+          "Na klar!",
+          "KENBOITV"
+        ],
+        [
+          15,
+          18,
+          "Donut.",
+          "KENBOITV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KenBoiTV",
+  "credit": "Clip: KenBoiTV (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

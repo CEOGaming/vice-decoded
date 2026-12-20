@@ -1,0 +1,46 @@
+{
+  "id": "clip_evaanessaa_garage",
+  "source": "https://www.twitch.tv/evaanessaa/clip/HelplessBlazingMarjoramWTRuck-8QeX_rc5Fh3tapMp",
+  "layout": "fill",
+  "hook": "AB IN DIE GARAGE",
+  "hook_full": true,
+  "title": "evaanessaa parkt in GTA 6 auf ihre ganz eigene Art #shorts",
+  "description": "Danke. Original-Clip: evaanessaa – https://www.twitch.tv/evaanessaa/clip/HelplessBlazingMarjoramWTRuck-8QeX_rc5Fh3tapMp\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #evaanessaa #garage #parken",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "evaanessaa",
+    "garage",
+    "parken"
+  ],
+  "tiktok": "Ab in die Garage 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Ab in die Garage 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0.0,
+      "end": 9.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Danke.",
+          "EVAANESSAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "evaanessaa",
+  "credit": "Clip: evaanessaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
