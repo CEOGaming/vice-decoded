@@ -1,0 +1,76 @@
+{
+  "id": "clip_timgioh_monte",
+  "source": "https://www.twitch.tv/timgioh/clip/FancyWiseCucumberAliens-8HT8XxooT-RxE6m9",
+  "layout": "fill",
+  "hook": "SO TRAF ER MONTE",
+  "hook_full": true,
+  "title": "So hat Tim Monte kennengelernt #shorts",
+  "description": "Tim erzählt beim GTA-Fahren, wie er Monte kennengelernt hat. Original-Clip: timgioh – https://www.twitch.tv/timgioh/clip/FancyWiseCucumberAliens-8HT8XxooT-RxE6m9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #monte #realtalk #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "monte",
+    "realtalk",
+    "deutsch"
+  ],
+  "tiktok": "So traf er Monte 🎮 #gta6 #gtavi #fyp",
+  "instagram": "So traf er Monte 🎮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 58.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Wie hast du Monte kennengelernt?",
+          "TIMGIOH"
+        ],
+        [
+          4,
+          10,
+          "Über Mario Kart. Das war Anfang des Jahres.",
+          "TIMGIOH"
+        ],
+        [
+          10,
+          15,
+          "Da war ich beim Mario Kart Cup dabei.",
+          "TIMGIOH"
+        ],
+        [
+          15,
+          24,
+          "Ich war mit Monte im Team, so haben wir uns kennengelernt.",
+          "TIMGIOH"
+        ],
+        [
+          28,
+          36,
+          "Er hat mich über Instagram gefragt, ob wir zusammen streamen.",
+          "TIMGIOH"
+        ],
+        [
+          36,
+          43,
+          "Dann haben wir Nummern getauscht und auf WhatsApp geschrieben.",
+          "TIMGIOH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "timgioh",
+  "credit": "Clip: timgioh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_salmmus_timing",
+  "source": "https://www.twitch.tv/salmmus/clip/VibrantBetterAlfalfaRuleFive-IymIbM3AMJ3wlTOT",
+  "layout": "fill",
+  "hook": "PERFEKTES TIMING",
+  "hook_full": true,
+  "title": "Perfektes Timing auf der Straße #shorts",
+  "description": "Bei dem Fahrstil kein Wunder. Original-Clip: salmmus – https://www.twitch.tv/salmmus/clip/VibrantBetterAlfalfaRuleFive-IymIbM3AMJ3wlTOT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #timing",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "timing"
+  ],
+  "tiktok": "Perfektes Timing ⏱️ #gta6 #gtavi #fyp",
+  "instagram": "Perfektes Timing ⏱️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          8,
+          "Der Flughafen sieht echt schön aus.",
+          "SALMMUS"
+        ],
+        [
+          28,
+          33,
+          "Bei dem Fahrstil kann man's ihm nicht verübeln.",
+          "SALMMUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "salmmus",
+  "credit": "Clip: salmmus (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

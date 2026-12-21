@@ -1,0 +1,52 @@
+{
+  "id": "clip_patty_karma",
+  "source": "https://www.twitch.tv/patty/clip/UninterestedConsiderateMosquitoNinjaGrumpy-LTXXpFsVjht_K0BL",
+  "layout": "fill",
+  "hook": "SOFORTIGES KARMA",
+  "hook_full": true,
+  "title": "Das Karma kommt sofort #shorts",
+  "description": "Rücksichtslos im Rennen. Original-Clip: patty – https://www.twitch.tv/patty/clip/UninterestedConsiderateMosquitoNinjaGrumpy-LTXXpFsVjht_K0BL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #karma #rennen #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "karma",
+    "rennen",
+    "fail"
+  ],
+  "tiktok": "Sofortiges Karma 😬 #gta6 #gtavi #fyp",
+  "instagram": "Sofortiges Karma 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          14,
+          "Ich hab jemanden umgefahren. Egal.",
+          "PATTY"
+        ],
+        [
+          14,
+          18,
+          "Lass uns das Rennen neu starten.",
+          "PATTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "patty",
+  "credit": "Clip: patty (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

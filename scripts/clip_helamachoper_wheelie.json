@@ -1,0 +1,52 @@
+{
+  "id": "clip_helamachoper_wheelie",
+  "source": "https://www.twitch.tv/thehelamachoper/clip/LivelyWrongChowderAMPEnergyCherry-Ezysx-ZTqTIVvgkd",
+  "layout": "fill",
+  "hook": "WHEELIE-FAIL",
+  "hook_full": true,
+  "title": "Wheelie-Fail mit Jason #shorts",
+  "description": "Jason und Motorräder, eine schwierige Beziehung. Original-Clip: thehelamachoper – https://www.twitch.tv/thehelamachoper/clip/LivelyWrongChowderAMPEnergyCherry-Ezysx-ZTqTIVvgkd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wheelie #bike #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wheelie",
+    "bike",
+    "fail"
+  ],
+  "tiktok": "Wheelie-Fail 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Wheelie-Fail 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Oh, Wheelie!",
+          "HELAMACHOPER"
+        ],
+        [
+          7,
+          12,
+          "Jason, das machst du mir immer wieder!",
+          "HELAMACHOPER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "thehelamachoper",
+  "credit": "Clip: thehelamachoper (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

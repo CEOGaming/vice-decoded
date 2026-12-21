@@ -1,0 +1,46 @@
+{
+  "id": "clip_elina_kleiner_unfall",
+  "source": "https://www.twitch.tv/elina/clip/SneakyGlutenFreePepperoniUnSane-V22Dh9i-7BsBolHD",
+  "layout": "fill",
+  "hook": "KLEINER UNFALL...",
+  "hook_full": true,
+  "title": "Nur ein kleiner Unfall auf der Brücke #shorts",
+  "description": "Sorry, sorry! Original-Clip: elina – https://www.twitch.tv/elina/clip/SneakyGlutenFreePepperoniUnSane-V22Dh9i-7BsBolHD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #unfall #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "unfall",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Kleiner Unfall 😅 #gta6 #gtavi #fyp",
+  "instagram": "Kleiner Unfall 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          12,
+          "Sorry, sorry! Wir schieben es einfach.",
+          "ELINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "elina",
+  "credit": "Clip: elina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

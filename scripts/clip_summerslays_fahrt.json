@@ -1,0 +1,46 @@
+{
+  "id": "clip_summerslays_fahrt",
+  "source": "https://www.twitch.tv/summerslays/clip/BusySnappyLemurItsBoshyTime-9oD0lOGOz346_Xb7",
+  "layout": "fill",
+  "hook": "WILDE FAHRT",
+  "hook_full": true,
+  "title": "Lucia und Jason auf wilder Fahrt #shorts",
+  "description": "Eine Fahrt mit Folgen. Original-Clip: summerslays – https://www.twitch.tv/summerslays/clip/BusySnappyLemurItsBoshyTime-9oD0lOGOz346_Xb7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bike #lucia #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bike",
+    "lucia",
+    "jason"
+  ],
+  "tiktok": "Wilde Fahrt 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Wilde Fahrt 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Mal sehen, worum es geht.",
+          "SUMMERSLAYS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "summerslays",
+  "credit": "Clip: summerslays (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_kedos_schild",
+  "source": "https://www.twitch.tv/kedos/clip/GlutenFreeKnottyKoupreyThisIsSparta-RwPMK8tKy8mmNsK2",
+  "layout": "fill",
+  "hook": "ACHTUNG, SCHILD!",
+  "hook_full": true,
+  "title": "Achtung, Schild! Der Stunt geht schief #shorts",
+  "description": "Ein Sprung, ein Schild, ein Abflug. Original-Clip: kedos – https://www.twitch.tv/kedos/clip/GlutenFreeKnottyKoupreyThisIsSparta-RwPMK8tKy8mmNsK2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #bike #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "bike",
+    "deutsch"
+  ],
+  "tiktok": "Achtung Schild! 🪧 #gta6 #gtavi #fyp",
+  "instagram": "Achtung Schild! 🪧\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          22,
+          24,
+          "Gebt die Tasche her!",
+          "KEDOS"
+        ],
+        [
+          24,
+          26,
+          "Los, weg hier!",
+          "KEDOS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kedos",
+  "credit": "Clip: kedos (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

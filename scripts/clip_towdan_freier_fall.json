@@ -1,0 +1,58 @@
+{
+  "id": "clip_towdan_freier_fall",
+  "source": "https://www.twitch.tv/towdan/clip/RockyCrowdedMacaroniCclamChamp-3rwMFBKSnxlKXi6h",
+  "layout": "fill",
+  "hook": "FREIER FALL",
+  "hook_full": true,
+  "title": "Freier Fall auf die Autobahn #shorts",
+  "description": "Juhu... oder doch nicht. Original-Clip: towdan – https://www.twitch.tv/towdan/clip/RockyCrowdedMacaroniCclamChamp-3rwMFBKSnxlKXi6h\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #crash #laster #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "crash",
+    "laster",
+    "wasted"
+  ],
+  "tiktok": "Freier Fall 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Freier Fall 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Juhu!",
+          "TOWDAN"
+        ],
+        [
+          2,
+          4,
+          "Kann ich atmen?",
+          "TOWDAN"
+        ],
+        [
+          4,
+          6,
+          "Oh Mist!",
+          "TOWDAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "towdan",
+  "credit": "Clip: towdan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

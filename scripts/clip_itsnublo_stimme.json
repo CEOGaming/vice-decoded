@@ -1,0 +1,46 @@
+{
+  "id": "clip_itsnublo_stimme",
+  "source": "https://www.twitch.tv/itsnublo/clip/BlueVibrantOctopusPhilosoraptor-x2vq009-_k2gq__8",
+  "layout": "fill",
+  "hook": "10/10 STIMMBRUCH",
+  "hook_full": true,
+  "title": "Stimmbruch 10 von 10 #shorts",
+  "description": "Die Stimme sagt nein. Original-Clip: itsnublo – https://www.twitch.tv/itsnublo/clip/BlueVibrantOctopusPhilosoraptor-x2vq009-_k2gq__8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fail #funny #kurz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fail",
+    "funny",
+    "kurz"
+  ],
+  "tiktok": "Stimmbruch 10/10 🎤 #gta6 #gtavi #fyp",
+  "instagram": "Stimmbruch 10/10 🎤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Meine Stimme ist gerade gekippt.",
+          "ITSNUBLO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "itsnublo",
+  "credit": "Clip: itsnublo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

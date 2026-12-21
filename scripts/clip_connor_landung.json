@@ -1,0 +1,52 @@
+{
+  "id": "clip_connor_landung",
+  "source": "https://www.twitch.tv/connormcfarlin06/clip/CuteCrypticPistachioGingerPower-u176Ddrf5qXkmPU0",
+  "layout": "fill",
+  "hook": "LANDUNG? EHER NICHT",
+  "hook_full": true,
+  "title": "Die Landung geht daneben #shorts",
+  "description": "Der zweite Crash des Tages. Original-Clip: connormcfarlin06 – https://www.twitch.tv/connormcfarlin06/clip/CuteCrypticPistachioGingerPower-u176Ddrf5qXkmPU0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Landung? Eher nicht ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Landung? Eher nicht ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          14,
+          "Okay, das ist schon besser.",
+          "CONNOR"
+        ],
+        [
+          15,
+          20,
+          "Das ist immer noch nicht gut!",
+          "CONNOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "connormcfarlin06",
+  "credit": "Clip: connormcfarlin06 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_roddmays_ueberfall",
+  "source": "https://www.twitch.tv/roddmays_/clip/TrappedShinyCiderNotLikeThis-p2GtV5cyu-FejlSt",
+  "layout": "fill",
+  "hook": "ÜBERFALL GESCHEITERT",
+  "hook_full": true,
+  "title": "Der Überfall geht komplett schief #shorts",
+  "description": "Plan A war gut, Plan B gab es nicht. Original-Clip: roddmays_ – https://www.twitch.tv/roddmays_/clip/TrappedShinyCiderNotLikeThis-p2GtV5cyu-FejlSt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ueberfall #flucht #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ueberfall",
+    "flucht",
+    "fail"
+  ],
+  "tiktok": "Überfall gescheitert 😂 #gta6 #gtavi #fyp",
+  "instagram": "Überfall gescheitert 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Fahr einfach.",
+          "RODDMAYS"
+        ],
+        [
+          13,
+          18,
+          "Fahr über eine rote Ampel. Egal welche.",
+          "RODDMAYS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "roddmays_",
+  "credit": "Clip: roddmays_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

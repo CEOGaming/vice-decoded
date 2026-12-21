@@ -1,0 +1,46 @@
+{
+  "id": "clip_jewlss_festgefahren",
+  "source": "https://www.twitch.tv/jewlss101/clip/OpenPatientRingChefFrank-D46FezsVp5ddRx2L",
+  "layout": "fill",
+  "hook": "UPS, FESTGEFAHREN",
+  "hook_full": true,
+  "title": "Wie ist das bitte passiert? #shorts",
+  "description": "Ein Quad, ein Holzgerüst, ein Problem. Original-Clip: jewlss101 – https://www.twitch.tv/jewlss101/clip/OpenPatientRingChefFrank-D46FezsVp5ddRx2L\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Ups 😂 #gta6 #gtavi #fyp",
+  "instagram": "Ups 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Ups.",
+          "JEWLSS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jewlss101",
+  "credit": "Clip: jewlss101 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

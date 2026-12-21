@@ -1,0 +1,46 @@
+{
+  "id": "clip_xmitchelx_boot_weg",
+  "source": "https://www.twitch.tv/xmitchelx_/clip/HumbleAggressiveOrangeCoolStoryBob-ZpBwpaRmlS4vpNRN",
+  "layout": "fill",
+  "hook": "BOOT VERSCHWUNDEN",
+  "hook_full": true,
+  "title": "Das Boot ist einfach verschwunden #shorts",
+  "description": "Zaubertrick auf dem Wasser. Original-Clip: xmitchelx_ – https://www.twitch.tv/xmitchelx_/clip/HumbleAggressiveOrangeCoolStoryBob-ZpBwpaRmlS4vpNRN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #glitch #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "glitch",
+    "funny"
+  ],
+  "tiktok": "Boot weg?! 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Boot weg?! 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Was ist da gerade passiert?",
+          "XMITCHELX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xmitchelx_",
+  "credit": "Clip: xmitchelx_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

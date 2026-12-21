@@ -1,0 +1,46 @@
+{
+  "id": "clip_aryssa_kratzer",
+  "source": "https://www.twitch.tv/aryssa614/clip/BoringPleasantCougarCclamChamp-Di5XotG8p2nuwG4R",
+  "layout": "fill",
+  "hook": "NUR EIN KRATZER",
+  "hook_full": true,
+  "title": "Nur ein kleiner Kratzer #shorts",
+  "description": "Die NPC übertreibt maßlos. Original-Clip: aryssa614 – https://www.twitch.tv/aryssa614/clip/BoringPleasantCougarCclamChamp-Di5XotG8p2nuwG4R\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #bike #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "bike",
+    "funny"
+  ],
+  "tiktok": "Nur ein Kratzer 🩹 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein Kratzer 🩹\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Sie übertreibt, ich hab sie nur gestreift.",
+          "ARYSSA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "aryssa614",
+  "credit": "Clip: aryssa614 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

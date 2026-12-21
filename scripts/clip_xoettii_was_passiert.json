@@ -1,0 +1,46 @@
+{
+  "id": "clip_xoettii_was_passiert",
+  "source": "https://www.twitch.tv/xoettii/clip/RefinedSteamyPotAMPEnergyCherry-j8bmr4lNZX4sqIOg",
+  "layout": "fill",
+  "hook": "WAS IST PASSIERT?",
+  "hook_full": true,
+  "title": "Was ist da gerade passiert? #shorts",
+  "description": "Das muss geclippt werden. Original-Clip: xoettii – https://www.twitch.tv/xoettii/clip/RefinedSteamyPotAMPEnergyCherry-j8bmr4lNZX4sqIOg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #crash #deutsch #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "crash",
+    "deutsch",
+    "fail"
+  ],
+  "tiktok": "Was ist passiert?! 💥 #gta6 #gtavi #fyp",
+  "instagram": "Was ist passiert?! 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28,
+      "focus": 0.5,
+      "subs": [
+        [
+          23,
+          28,
+          "Das muss geclippt werden! Was ist passiert?",
+          "XOETTII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "xoettii",
+  "credit": "Clip: xoettii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

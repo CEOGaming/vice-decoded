@@ -1,0 +1,52 @@
+{
+  "id": "clip_elite_taxifahrer",
+  "source": "https://www.twitch.tv/elite/clip/HyperSuperClamTriHard-ouSBDhCFQwCMhWz_",
+  "layout": "fill",
+  "hook": "TAXIFAHRER DES JAHRES",
+  "hook_full": true,
+  "title": "Der Taxifahrer des Jahres #shorts",
+  "description": "Fahrstunden dringend nötig. Original-Clip: elite – https://www.twitch.tv/elite/clip/HyperSuperClamTriHard-ouSBDhCFQwCMhWz_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #taxi #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "taxi",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Taxifahrer des Jahres 🚕 #gta6 #gtavi #fyp",
+  "instagram": "Taxifahrer des Jahres 🚕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Nochmal? Okay, egal, du bist schlecht.",
+          "ELITE"
+        ],
+        [
+          13,
+          20,
+          "Jetzt bist du ein paar Stunden in der Werkstatt.",
+          "ELITE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "elite",
+  "credit": "Clip: elite (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

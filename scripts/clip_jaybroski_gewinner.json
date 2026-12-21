@@ -1,0 +1,58 @@
+{
+  "id": "clip_jaybroski_gewinner",
+  "source": "https://www.twitch.tv/jaybroski/clip/HotBlushingChickenChefFrank-AEtDG7nF-kuKG9CE",
+  "layout": "fill",
+  "hook": "ICH BIN EIN GEWINNER",
+  "hook_full": true,
+  "title": "Er gewinnt das Quad-Rennen #shorts",
+  "description": "Wenn du nicht Erster bist... Original-Clip: jaybroski – https://www.twitch.tv/jaybroski/clip/HotBlushingChickenChefFrank-AEtDG7nF-kuKG9CE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #rennen #sieg",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "rennen",
+    "sieg"
+  ],
+  "tiktok": "Gewinner 🏆 #gta6 #gtavi #fyp",
+  "instagram": "Gewinner 🏆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          10,
+          "Ich bin ein Gewinner.",
+          "JAYBROSKI"
+        ],
+        [
+          14,
+          16,
+          "Wir haben gewonnen!",
+          "JAYBROSKI"
+        ],
+        [
+          21,
+          22,
+          "Ricky Bobby!",
+          "JAYBROSKI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jaybroski",
+  "credit": "Clip: jaybroski (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

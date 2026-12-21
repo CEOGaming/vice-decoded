@@ -1,0 +1,39 @@
+{
+  "id": "clip_breezychu_explodiert",
+  "source": "https://www.twitch.tv/breezychu/clip/PerfectFaithfulPandaCoolStoryBro-V1yQx7DefNquAFBC",
+  "layout": "fill",
+  "hook": "SOFORT EXPLODIERT",
+  "hook_full": true,
+  "title": "Sofort explodiert #shorts",
+  "description": "Das ging schneller als gedacht. Original-Clip: breezychu – https://www.twitch.tv/breezychu/clip/PerfectFaithfulPandaCoolStoryBro-V1yQx7DefNquAFBC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #explosion #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "explosion",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Sofort explodiert 💥 #gta6 #gtavi #fyp",
+  "instagram": "Sofort explodiert 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "breezychu",
+  "credit": "Clip: breezychu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

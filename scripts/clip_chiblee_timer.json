@@ -1,0 +1,64 @@
+{
+  "id": "clip_chiblee_timer",
+  "source": "https://www.twitch.tv/chiblee/clip/SmoggyOptimisticTriangleMVGame-hGFxFzsQIHFZh8vL",
+  "layout": "fill",
+  "hook": "DER TIMER!",
+  "hook_full": true,
+  "title": "Der Timer macht sie nervös #shorts",
+  "description": "Fünf Minuten können sehr kurz sein. Original-Clip: chiblee – https://www.twitch.tv/chiblee/clip/SmoggyOptimisticTriangleMVGame-hGFxFzsQIHFZh8vL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #mission #wasted #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "mission",
+    "wasted",
+    "funny"
+  ],
+  "tiktok": "Der Timer! ⏱️ #gta6 #gtavi #fyp",
+  "instagram": "Der Timer! ⏱️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Kann er Jason ersetzen?",
+          "CHIBLEE"
+        ],
+        [
+          9,
+          11,
+          "Er hat mich gerettet.",
+          "CHIBLEE"
+        ],
+        [
+          11,
+          14,
+          "Mist, nur noch fünf Minuten!",
+          "CHIBLEE"
+        ],
+        [
+          22,
+          26,
+          "Der Timer hat mich nervös gemacht.",
+          "CHIBLEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chiblee",
+  "credit": "Clip: chiblee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
