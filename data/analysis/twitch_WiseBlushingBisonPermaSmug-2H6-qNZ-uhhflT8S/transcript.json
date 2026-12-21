@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Morning. Yo, that knocked me the fuck out."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "You're safe."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "Did we do that all night?"
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "Whoa!"
+    },
+    {
+      "start": 21.0,
+      "end": 27.8,
+      "text": "Wait guys, remember how it's like, oh he hates me, he hates me."
+    },
+    {
+      "start": 27.8,
+      "end": 54.5,
+      "text": "He fucked me! He fucked me!"
+    },
+    {
+      "start": 54.5,
+      "end": 56.5,
+      "text": "I can't, oh my god."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.0,
+      "text": "Do you remember safe work from DMs?"
+    },
+    {
+      "start": 4.0,
+      "end": 5.5,
+      "text": "You'll hear when I say it."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Go for me, come on!"
+    },
+    {
+      "start": 7.0,
+      "end": 7.5,
+      "text": "Hey!"
+    },
+    {
+      "start": 7.5,
+      "end": 8.0,
+      "text": "Move!"
+    },
+    {
+      "start": 8.0,
+      "end": 8.5,
+      "text": "Move!"
+    },
+    {
+      "start": 8.5,
+      "end": 9.5,
+      "text": "Oh, hey!"
+    },
+    {
+      "start": 9.5,
+      "end": 13.0,
+      "text": "Don't go from messages, huh?"
+    },
+    {
+      "start": 13.0,
+      "end": 14.5,
+      "text": "Or you can't fish."
+    },
+    {
+      "start": 16.5,
+      "end": 19.9,
+      "text": "Hey, what's going on?"
+    },
+    {
+      "start": 19.9,
+      "end": 23.9,
+      "text": "Ach, du heilige Scheiße!"
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "Lucy has been so good!"
+    },
+    {
+      "start": 25.9,
+      "end": 27.4,
+      "text": "Lucy has been!"
+    }
+  ]
+}
