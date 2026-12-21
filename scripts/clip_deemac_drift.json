@@ -1,0 +1,52 @@
+{
+  "id": "clip_deemac_drift",
+  "source": "https://www.twitch.tv/deemac_ot/clip/HealthyFreezingOkapiChefFrank-TaJvLuvLcWMDRi8i",
+  "layout": "fill",
+  "hook": "DRIFT-KÖNIG",
+  "hook_full": true,
+  "title": "Ungewollt um die Ecke gedriftet #shorts",
+  "description": "Ein Drift wie ein Profi. Original-Clip: deemac_ot – https://www.twitch.tv/deemac_ot/clip/HealthyFreezingOkapiChefFrank-TaJvLuvLcWMDRi8i\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #drift #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "drift",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Drift-König 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Drift-König 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3,
+      "end": 14.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Oh nein!",
+          "DEEMAC"
+        ],
+        [
+          9,
+          14,
+          "Ich bin um die Ecke gedriftet wie ein Profi.",
+          "DEEMAC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "deemac_ot",
+  "credit": "Clip: deemac_ot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_dizzl_platz_da",
+  "source": "https://www.twitch.tv/dizzl/clip/SwissAwkwardPieDancingBaby-Zy__xIMlyj7sr1W0",
+  "layout": "fill",
+  "hook": "PLATZ DA, MANN!",
+  "hook_full": true,
+  "title": "Er räumt die Autobahn frei #shorts",
+  "description": "Mit dem Abschleppwagen durch den Verkehr. Original-Clip: dizzl – https://www.twitch.tv/dizzl/clip/SwissAwkwardPieDancingBaby-Zy__xIMlyj7sr1W0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #autobahn #deutsch #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "autobahn",
+    "deutsch",
+    "fail"
+  ],
+  "tiktok": "Platz da! 😂 #gta6 #gtavi #fyp",
+  "instagram": "Platz da! 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "So, Platz da, Mann!",
+          "DIZZL"
+        ],
+        [
+          2,
+          5,
+          "Hä, was?",
+          "DIZZL"
+        ],
+        [
+          18,
+          21,
+          "Ups! Na, wie gefällt euch das?",
+          "DIZZL"
+        ],
+        [
+          21,
+          22.5,
+          "Ja, das war...",
+          "DIZZL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dizzl",
+  "credit": "Clip: dizzl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

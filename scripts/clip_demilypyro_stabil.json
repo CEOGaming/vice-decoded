@@ -1,0 +1,64 @@
+{
+  "id": "clip_demilypyro_stabil",
+  "source": "https://www.twitch.tv/demilypyro/clip/PowerfulOriginalRedpandaCoolStoryBob-R7_JnGqU3TsPH5Fd",
+  "layout": "fill",
+  "hook": "ALLES STABIL...",
+  "hook_full": true,
+  "title": "Alles stabil, sagt sie #shorts",
+  "description": "Das Auto sieht das anders. Original-Clip: demilypyro – https://www.twitch.tv/demilypyro/clip/PowerfulOriginalRedpandaCoolStoryBob-R7_JnGqU3TsPH5Fd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Alles stabil 😅 #gta6 #gtavi #fyp",
+  "instagram": "Alles stabil 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 35.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Ich fahr mal etwas langsamer.",
+          "DEMILYPYRO"
+        ],
+        [
+          13,
+          15,
+          "Alles gut. Alles stabil.",
+          "DEMILYPYRO"
+        ],
+        [
+          20,
+          22,
+          "So wird das ein Geländewagen.",
+          "DEMILYPYRO"
+        ],
+        [
+          34,
+          35.2,
+          "Verdammt!",
+          "DEMILYPYRO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "demilypyro",
+  "credit": "Clip: demilypyro (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

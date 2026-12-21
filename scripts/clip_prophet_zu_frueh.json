@@ -1,0 +1,58 @@
+{
+  "id": "clip_prophet_zu_frueh",
+  "source": "https://www.twitch.tv/prophetofhope24/clip/RefinedFrailAsteriskGrammarKing-3K3QM2hZTGamQUa_",
+  "layout": "fill",
+  "hook": "ZU FRÜH GEFREUT",
+  "hook_full": true,
+  "title": "Zu früh gefreut beim Ausweichen #shorts",
+  "description": "Er zeigt, wie sauber er fährt. Original-Clip: prophetofhope24 – https://www.twitch.tv/prophetofhope24/clip/RefinedFrailAsteriskGrammarKing-3K3QM2hZTGamQUa_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Zu früh gefreut 😂 #gta6 #gtavi #fyp",
+  "instagram": "Zu früh gefreut 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          9,
+          "Ich fahr ganz sauber, Bro.",
+          "PROPHET"
+        ],
+        [
+          15,
+          19,
+          "Guck mal, wie ich ausweiche!",
+          "PROPHET"
+        ],
+        [
+          19,
+          22,
+          "Guck dir das an!",
+          "PROPHET"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "prophetofhope24",
+  "credit": "Clip: prophetofhope24 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

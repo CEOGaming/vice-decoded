@@ -1,0 +1,52 @@
+{
+  "id": "clip_vswed_ging_schief",
+  "source": "https://www.twitch.tv/vswed/clip/SteamyGeniusBubbleteaPeoplesChamp-eK9hjZISO8ChLvKY",
+  "layout": "fill",
+  "hook": "DAS GING SCHIEF",
+  "hook_full": true,
+  "title": "Das ging gründlich schief #shorts",
+  "description": "Er ist nicht begeistert. Original-Clip: vswed – https://www.twitch.tv/vswed/clip/SteamyGeniusBubbleteaPeoplesChamp-eK9hjZISO8ChLvKY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #crash #fail #rage",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "crash",
+    "fail",
+    "rage"
+  ],
+  "tiktok": "Das ging schief 💥 #gta6 #gtavi #fyp",
+  "instagram": "Das ging schief 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Junge...",
+          "VSWED"
+        ],
+        [
+          6,
+          10,
+          "Was für ein Mist!",
+          "VSWED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vswed",
+  "credit": "Clip: vswed (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

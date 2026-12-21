@@ -1,0 +1,46 @@
+{
+  "id": "clip_kirb4e_laster",
+  "source": "https://www.twitch.tv/kirb4e/clip/WildAbstruseCheesecakeMikeHogu-zBg3h0sdYb9uzltL",
+  "layout": "fill",
+  "hook": "VOM LASTER GEFALLEN",
+  "hook_full": true,
+  "title": "Sie fällt vom fahrenden Laster #shorts",
+  "description": "Festhalten war keine Option. Original-Clip: kirb4e – https://www.twitch.tv/kirb4e/clip/WildAbstruseCheesecakeMikeHogu-zBg3h0sdYb9uzltL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #laster #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "laster",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Vom Laster gefallen 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Vom Laster gefallen 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          9,
+          "Alter, steh auf!",
+          "KIRB4E"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kirb4e",
+  "credit": "Clip: kirb4e (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

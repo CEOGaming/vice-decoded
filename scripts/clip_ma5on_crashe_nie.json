@@ -1,0 +1,58 @@
+{
+  "id": "clip_ma5on_crashe_nie",
+  "source": "https://www.twitch.tv/ma5on/clip/HungryRespectfulInternPicoMause-sjM_4K6OkLCKY1I8",
+  "layout": "fill",
+  "hook": "ICH CRASHE NIE",
+  "hook_full": true,
+  "title": "Er crasht nie... sagt er #shorts",
+  "description": "E-Scooter-Profi in Aktion. Original-Clip: ma5on – https://www.twitch.tv/ma5on/clip/HungryRespectfulInternPicoMause-sjM_4K6OkLCKY1I8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #roller #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "roller",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Ich crashe nie 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Ich crashe nie 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          10,
+          "Ich bin selbst E-Scooter-Main.",
+          "MA5ON"
+        ],
+        [
+          14,
+          20,
+          "E-Scooter sind super. Ich crashe nie.",
+          "MA5ON"
+        ],
+        [
+          21,
+          26,
+          "Nur ein bisschen Gas...",
+          "MA5ON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ma5on",
+  "credit": "Clip: ma5on (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

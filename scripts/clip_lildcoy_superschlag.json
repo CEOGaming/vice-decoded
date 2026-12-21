@@ -1,0 +1,39 @@
+{
+  "id": "clip_lildcoy_superschlag",
+  "source": "https://www.twitch.tv/lildcoy/clip/ConcernedFuriousGuanacoRalpherZ-otftesNVyAgubQ8d",
+  "layout": "fill",
+  "hook": "SUPER-SCHLAG",
+  "hook_full": true,
+  "title": "Ein Schlag wie im Comic #shorts",
+  "description": "Ein Schlag mit Superkraft. Original-Clip: lildcoy – https://www.twitch.tv/lildcoy/clip/ConcernedFuriousGuanacoRalpherZ-otftesNVyAgubQ8d\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schlag #physik #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schlag",
+    "physik",
+    "funny"
+  ],
+  "tiktok": "Super-Schlag 👊 #gta6 #gtavi #fyp",
+  "instagram": "Super-Schlag 👊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 7.7,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lildcoy",
+  "credit": "Clip: lildcoy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

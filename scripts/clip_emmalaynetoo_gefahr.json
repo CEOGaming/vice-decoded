@@ -1,0 +1,46 @@
+{
+  "id": "clip_emmalaynetoo_gefahr",
+  "source": "https://www.twitch.tv/emmalaynetoo/clip/KitschyOilyHorseKeepo-viVKHBB2-S7UiWyb",
+  "layout": "fill",
+  "hook": "ICH BIN EINE GEFAHR",
+  "hook_full": true,
+  "title": "Sie ist eine Gefahr auf dem Roller #shorts",
+  "description": "Niemand ist sicher vor ihr. Original-Clip: emmalaynetoo – https://www.twitch.tv/emmalaynetoo/clip/KitschyOilyHorseKeepo-viVKHBB2-S7UiWyb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #roller #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "roller",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Ich bin eine Gefahr 😈 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin eine Gefahr 😈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich bin eine Gefahr.",
+          "EMMALAYNETOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "emmalaynetoo",
+  "credit": "Clip: emmalaynetoo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

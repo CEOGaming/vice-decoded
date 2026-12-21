@@ -1,0 +1,39 @@
+{
+  "id": "clip_biancasturn_parken",
+  "source": "https://www.twitch.tv/biancasturn/clip/RelatedSteamySalsifyNotLikeThis-DzH1gkVV0noGLCzW",
+  "layout": "fill",
+  "hook": "HIER NICHT PARKEN",
+  "hook_full": true,
+  "title": "Hier darfst du nicht parken #shorts",
+  "description": "Parken auf die harte Tour. Original-Clip: biancasturn – https://www.twitch.tv/biancasturn/clip/RelatedSteamySalsifyNotLikeThis-DzH1gkVV0noGLCzW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #parken #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "parken",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Hier nicht parken 🚫 #gta6 #gtavi #fyp",
+  "instagram": "Hier nicht parken 🚫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.9,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "biancasturn",
+  "credit": "Clip: biancasturn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

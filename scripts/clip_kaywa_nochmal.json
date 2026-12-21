@@ -1,0 +1,52 @@
+{
+  "id": "clip_kaywa_nochmal",
+  "source": "https://www.twitch.tv/kaywa/clip/LittleWonderfulKeyboardStoneLightning-D1t7em_xCY54sMji",
+  "layout": "fill",
+  "hook": "SAG DAS NOCHMAL!",
+  "hook_full": true,
+  "title": "Sag das nochmal, wenn du dich traust #shorts",
+  "description": "Ein Streit auf der Brücke eskaliert. Original-Clip: kaywa – https://www.twitch.tv/kaywa/clip/LittleWonderfulKeyboardStoneLightning-D1t7em_xCY54sMji\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #streit #bruecke #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "streit",
+    "bruecke",
+    "funny"
+  ],
+  "tiktok": "Sag das nochmal 😤 #gta6 #gtavi #fyp",
+  "instagram": "Sag das nochmal 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Was hast du gesagt?",
+          "KAYWA"
+        ],
+        [
+          6,
+          9,
+          "Sag das nochmal!",
+          "KAYWA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kaywa",
+  "credit": "Clip: kaywa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

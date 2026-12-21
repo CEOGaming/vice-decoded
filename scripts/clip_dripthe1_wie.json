@@ -1,0 +1,52 @@
+{
+  "id": "clip_dripthe1_wie",
+  "source": "https://www.twitch.tv/dripthe1/clip/ViscousMoldyTurnipCorgiDerp-PBnvecZSk7KC6vI_",
+  "layout": "fill",
+  "hook": "WIE?!",
+  "hook_full": true,
+  "title": "Wie ist das überhaupt möglich? #shorts",
+  "description": "Er dreht komplett durch. Original-Clip: dripthe1 – https://www.twitch.tv/dripthe1/clip/ViscousMoldyTurnipCorgiDerp-PBnvecZSk7KC6vI_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chaos #funny #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chaos",
+    "funny",
+    "fail"
+  ],
+  "tiktok": "Wie?! 🤯 #gta6 #gtavi #fyp",
+  "instagram": "Wie?! 🤯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 52.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          8,
+          "Was glaubst du, wer du bist?",
+          "DRIPTHE1"
+        ],
+        [
+          18,
+          22,
+          "Ich will einfach komplett durchdrehen.",
+          "DRIPTHE1"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dripthe1",
+  "credit": "Clip: dripthe1 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

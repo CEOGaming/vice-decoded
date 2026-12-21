@@ -1,0 +1,39 @@
+{
+  "id": "clip_dbzyz_wie_passiert",
+  "source": "https://www.twitch.tv/dbzyz/clip/ElatedKindWrenFUNgineer-sI-Tme9rPfA3zZxB",
+  "layout": "fill",
+  "hook": "WIE IST DAS PASSIERT?",
+  "hook_full": true,
+  "title": "Wie ist das bitte passiert? #shorts",
+  "description": "Plötzlich wasted. Original-Clip: dbzyz – https://www.twitch.tv/dbzyz/clip/ElatedKindWrenFUNgineer-sI-Tme9rPfA3zZxB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wasted #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wasted",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Wie?! 💀 #gta6 #gtavi #fyp",
+  "instagram": "Wie?! 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 12,
+      "end": 26.8,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dbzyz",
+  "credit": "Clip: dbzyz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_emmalaynetoo_guck_mal",
+  "source": "https://www.twitch.tv/emmalaynetoo/clip/ThirstyFrailEelTBTacoLeft-H9Hab3Pa3EgbYQPO",
+  "layout": "fill",
+  "hook": "GUCK MAL HIER!",
+  "hook_full": true,
+  "title": "Guck mal, guck mal, guck mal #shorts",
+  "description": "Sie kündigt es an, dann passiert das. Original-Clip: emmalaynetoo – https://www.twitch.tv/emmalaynetoo/clip/ThirstyFrailEelTBTacoLeft-H9Hab3Pa3EgbYQPO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fail #funny #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fail",
+    "funny",
+    "crash"
+  ],
+  "tiktok": "Guck mal! 👀 #gta6 #gtavi #fyp",
+  "instagram": "Guck mal! 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Guck mal, guck mal, guck mal!",
+          "EMMALAYNETOO"
+        ],
+        [
+          8,
+          11,
+          "Verdammt!",
+          "EMMALAYNETOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "emmalaynetoo",
+  "credit": "Clip: emmalaynetoo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_criken_mission",
+  "source": "https://www.twitch.tv/criken/clip/EnthusiasticHorribleQueleaPMSTwin-Pvzyhp8fHrwAdfHq",
+  "layout": "fill",
+  "hook": "AUF MISSION... FAST",
+  "hook_full": true,
+  "title": "Auf Mission, aber nicht lange #shorts",
+  "description": "Die Mission war kürzer als geplant. Original-Clip: criken – https://www.twitch.tv/criken/clip/EnthusiasticHorribleQueleaPMSTwin-Pvzyhp8fHrwAdfHq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wasted #mission #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wasted",
+    "mission",
+    "fail"
+  ],
+  "tiktok": "Auf Mission 🕵️ #gta6 #gtavi #fyp",
+  "instagram": "Auf Mission 🕵️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Sie sind da.",
+          "CRIKEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "criken",
+  "credit": "Clip: criken (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

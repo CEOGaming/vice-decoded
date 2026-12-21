@@ -1,0 +1,52 @@
+{
+  "id": "clip_vswed_gott_gamer",
+  "source": "https://www.twitch.tv/vswed/clip/WanderingSilkyBobaShadyLulu-0y3ZfZ7nECuKmBqd",
+  "layout": "fill",
+  "hook": "GOTT-GAMER AUF DEM BIKE",
+  "hook_full": true,
+  "title": "Gott-Gamer landet auf dem Podium #shorts",
+  "description": "Dirtbike-Rennen mit Stil. Original-Clip: vswed – https://www.twitch.tv/vswed/clip/WanderingSilkyBobaShadyLulu-0y3ZfZ7nECuKmBqd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dirtbike #rennen #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dirtbike",
+    "rennen",
+    "funny"
+  ],
+  "tiktok": "Gott-Gamer 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Gott-Gamer 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Ich bin ein Gott-Gamer!",
+          "VSWED"
+        ],
+        [
+          12,
+          16,
+          "Ich bin auf Platz eins!",
+          "VSWED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vswed",
+  "credit": "Clip: vswed (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

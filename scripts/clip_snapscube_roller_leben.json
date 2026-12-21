@@ -1,0 +1,70 @@
+{
+  "id": "clip_snapscube_roller_leben",
+  "source": "https://www.twitch.tv/snapscube/clip/DeafLovelyMosquitoWutFace-4_4Mge2vae6iG-o6",
+  "layout": "fill",
+  "hook": "GEHEIMES ROLLER-LEBEN",
+  "hook_full": true,
+  "title": "Sie darf nie von seinem Roller-Leben erfahren #shorts",
+  "description": "Was auf dem Roller passiert, bleibt auf dem Roller. Original-Clip: snapscube – https://www.twitch.tv/snapscube/clip/DeafLovelyMosquitoWutFace-4_4Mge2vae6iG-o6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #roller #funny #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "roller",
+    "funny",
+    "jason"
+  ],
+  "tiktok": "Mein geheimes Roller-Leben 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Mein geheimes Roller-Leben 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 59.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Lass uns die Roller nicht erwähnen.",
+          "SNAPSCUBE"
+        ],
+        [
+          23,
+          30,
+          "Sie wird nie von meinem Roller-Leben erfahren.",
+          "SNAPSCUBE"
+        ],
+        [
+          36,
+          44,
+          "Sag mir, das war nicht jede Sekunde wert!",
+          "SNAPSCUBE"
+        ],
+        [
+          45,
+          52,
+          "Ich glaub nicht, dass du das kannst.",
+          "SNAPSCUBE"
+        ],
+        [
+          55,
+          59,
+          "Jasons Vogel-Theorie bestätigt.",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "snapscube",
+  "credit": "Clip: snapscube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

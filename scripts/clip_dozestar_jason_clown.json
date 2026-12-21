@@ -1,0 +1,58 @@
+{
+  "id": "clip_dozestar_jason_clown",
+  "source": "https://www.twitch.tv/dozestar/clip/RealJollyKathyBCWarrior-WaH0BShP-USFBSXL",
+  "layout": "fill",
+  "hook": "JASON, DU CLOWN",
+  "hook_full": true,
+  "title": "Jason ist ein Clown #shorts",
+  "description": "Jason macht wieder Unsinn. Original-Clip: dozestar – https://www.twitch.tv/dozestar/clip/RealJollyKathyBCWarrior-WaH0BShP-USFBSXL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #funny #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "funny",
+    "chaos"
+  ],
+  "tiktok": "Jason, du Clown 🤡 #gta6 #gtavi #fyp",
+  "instagram": "Jason, du Clown 🤡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          15,
+          18,
+          "Was wolltest du machen?",
+          "DOZESTAR"
+        ],
+        [
+          21,
+          26,
+          "Dieser Jason ist ein Clown.",
+          "DOZESTAR"
+        ],
+        [
+          26,
+          29,
+          "Echt wild, Bro.",
+          "DOZESTAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dozestar",
+  "credit": "Clip: dozestar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

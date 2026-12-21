@@ -1,0 +1,39 @@
+{
+  "id": "clip_limessd_physik",
+  "source": "https://www.twitch.tv/limessd/clip/TsundereKitschyPonyDuDudu-dtgEFp-j4aKXl_fB",
+  "layout": "fill",
+  "hook": "DIESE PHYSIK!",
+  "hook_full": true,
+  "title": "Die Physik in GTA 6 ist verrückt #shorts",
+  "description": "Physik-Engine at its best. Original-Clip: limessd – https://www.twitch.tv/limessd/clip/TsundereKitschyPonyDuDudu-dtgEFp-j4aKXl_fB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #physik #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "physik",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Diese Physik 🤯 #gta6 #gtavi #fyp",
+  "instagram": "Diese Physik 🤯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 8.9,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "limessd",
+  "credit": "Clip: limessd (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
