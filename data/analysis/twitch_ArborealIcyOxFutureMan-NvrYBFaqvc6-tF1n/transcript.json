@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "You know what I'm like?"
+    },
+    {
+      "start": 1.0,
+      "end": 6.2,
+      "text": "Oh, I got locked in, nope."
+    },
+    {
+      "start": 6.2,
+      "end": 10.5,
+      "text": "Dude."
+    },
+    {
+      "start": 10.5,
+      "end": 13.9,
+      "text": "Like, I literally couldn't even try to clip on"
+    },
+    {
+      "start": 13.9,
+      "end": 14.8,
+      "text": "if I wanted to."
+    },
+    {
+      "start": 14.8,
+      "end": 17.0,
+      "text": "I really couldn't even try."
+    },
+    {
+      "start": 17.0,
+      "end": 22.0,
+      "text": "How, how does this happen every single time?"
+    },
+    {
+      "start": 24.0,
+      "end": 28.4,
+      "text": "Oh my God, I just wanna drive the fucking car, dude."
+    }
+  ]
+}

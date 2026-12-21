@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay, it's just different"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "What"
+    },
+    {
+      "start": 10.2,
+      "end": 14.6,
+      "text": "It's been a long time"
+    }
+  ]
+}

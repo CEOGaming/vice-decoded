@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "¿Los niños?"
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Se han llegado por eso."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Gracias, Karim."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "¿Los últimos minutos de mierda?"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "¡Vamos aquí!"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "¡Este debe ser!"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "¡Sí!"
+    },
+    {
+      "start": 30.0,
+      "end": 38.4,
+      "text": "¡Los últimos minutos de mierda!"
+    }
+  ]
+}

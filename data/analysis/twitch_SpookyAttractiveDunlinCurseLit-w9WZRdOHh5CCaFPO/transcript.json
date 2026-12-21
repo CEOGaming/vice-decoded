@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Get in here!"
+    },
+    {
+      "start": 1.0,
+      "end": 9.6,
+      "text": "So I'll be happy if I leave your old hat, but, I said, but!"
+    }
+  ]
+}

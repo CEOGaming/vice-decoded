@@ -3,8 +3,13 @@
   "segments": [
     {
       "start": 16.1,
+      "end": 19.6,
+      "text": "Great need."
+    },
+    {
+      "start": 19.6,
       "end": 20.4,
-      "text": "Oh"
+      "text": "Oh."
     }
   ]
 }

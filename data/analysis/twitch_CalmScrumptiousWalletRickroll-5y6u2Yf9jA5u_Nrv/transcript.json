@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Thanks for talking me off Sandy"
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Did I just hear?"
+    }
+  ]
+}

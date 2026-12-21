@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Unbred, thank you for the Twitch Prime. Unbred."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "It's not Zoyle, and it's not me."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Unless it is Zoyle."
+    },
+    {
+      "start": 32.7,
+      "end": 35.7,
+      "text": "Calm down. Calm down."
+    },
+    {
+      "start": 35.7,
+      "end": 37.7,
+      "text": "I just realized I have a tracker on me."
+    }
+  ]
+}

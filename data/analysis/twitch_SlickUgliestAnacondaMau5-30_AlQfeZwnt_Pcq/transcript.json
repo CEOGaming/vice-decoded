@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "I'm TRYING!"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Is that a bold R-Team, huh?"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Y'all just fuckin' press it and let it go!"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "Hold it!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "You're that bitch!"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "What's the last try?"
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "Oh, no, wait, not R-Team."
+    },
+    {
+      "start": 17.4,
+      "end": 18.4,
+      "text": "I almost had it."
+    }
+  ]
+}

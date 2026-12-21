@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.0,
+      "text": "Oh, for the love of God."
+    },
+    {
+      "start": 3.0,
+      "end": 35.8,
+      "text": "Oh, this is so crazy."
+    },
+    {
+      "start": 35.8,
+      "end": 37.3,
+      "text": "I miss Animal Crossing."
+    },
+    {
+      "start": 37.3,
+      "end": 38.3,
+      "text": "Ha ha ha ha."
+    }
+  ]
+}

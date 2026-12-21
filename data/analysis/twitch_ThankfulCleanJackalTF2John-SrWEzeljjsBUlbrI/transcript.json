@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "E gente, ele tá se fazendo?"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Não, não, não, não."
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Não, ele tá se fazendo."
+    },
+    {
+      "start": 15.1,
+      "end": 16.1,
+      "text": "Gente!"
+    },
+    {
+      "start": 16.1,
+      "end": 28.7,
+      "text": "Não, não sirva pra esse trabalho não, não quero mais trabalhar com isso não, tá?"
+    },
+    {
+      "start": 41.9,
+      "end": 43.9,
+      "text": "Impossível! Impossível!"
+    }
+  ]
+}

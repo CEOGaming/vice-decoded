@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "text": "I'm making it work oh my god that's chickens you know one time I saw two"
+    },
+    {
+      "start": 6.1,
+      "end": 18.0,
+      "text": "chickens fight to the death and we ate the loser it was at a farm it was really"
+    },
+    {
+      "start": 18.0,
+      "end": 22.6,
+      "text": "tasty"
+    }
+  ]
+}

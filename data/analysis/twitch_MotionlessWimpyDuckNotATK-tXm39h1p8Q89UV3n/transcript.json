@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Este C4P, gable hoy en día, lo voy a pegar aquí en la puertita"
+    },
+    {
+      "start": 5.0,
+      "end": 11.0,
+      "text": "Lo siento policía, pero tengo que hacerle el amor hoy en día"
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "A la puerta, como lo exploto"
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "Con permiso"
+    },
+    {
+      "start": 21.0,
+      "end": 27.4,
+      "text": "Me tratan mejor en un trabajo de gobierno"
+    }
+  ]
+}

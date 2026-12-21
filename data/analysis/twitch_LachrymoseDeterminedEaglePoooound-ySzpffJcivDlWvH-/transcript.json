@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "Let me look see uh, and we're gonna steal a car from the, look at that."
+    },
+    {
+      "start": 6.0,
+      "end": 10.6,
+      "text": "Alright, first of all, we're in the country, so I'm not gonna like any car that come through here."
+    },
+    {
+      "start": 11.7,
+      "end": 13.8,
+      "text": "So we're gonna have to stop one and then just dip out."
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "Hey!"
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "Hi!"
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "Oh!"
+    },
+    {
+      "start": 18.2,
+      "end": 19.2,
+      "text": "Shit!"
+    },
+    {
+      "start": 19.2,
+      "end": 22.3,
+      "text": "That's a fucking cops!"
+    },
+    {
+      "start": 22.3,
+      "end": 23.3,
+      "text": "No, that's not!"
+    }
+  ]
+}

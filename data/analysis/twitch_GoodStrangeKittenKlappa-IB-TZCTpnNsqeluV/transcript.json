@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.5,
+      "text": "Are we about to escape this in a cop car by the way?"
+    },
+    {
+      "start": 7.0,
+      "end": 14.4,
+      "text": "We might have to do the cop"
+    },
+    {
+      "start": 17.9,
+      "end": 19.1,
+      "text": "Oh"
+    },
+    {
+      "start": 19.1,
+      "end": 23.2,
+      "text": "Shit we're going for a swim. We're going for a swim. We're going for a swim"
+    }
+  ]
+}

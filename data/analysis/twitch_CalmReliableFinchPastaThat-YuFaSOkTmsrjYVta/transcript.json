@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Attends, ça me prend un reese, c'est ça, je m'en ai dit, tu m'en as envie, il faut que tu saches une chose à propos de moi,"
+    },
+    {
+      "start": 6.0,
+      "end": 11.0,
+      "text": "il faut que je m'arrange pour que ça soit visible dans le live à partir de maintenant."
+    },
+    {
+      "start": 11.0,
+      "end": 18.0,
+      "text": "Moi, j'ai envie que tu ne me vois pas avec un Red Bull et un reese, au moins un par jour."
+    },
+    {
+      "start": 18.0,
+      "end": 22.0,
+      "text": "C'est ça, pour partir ma journée en douceur ou pour la finir en beauté,"
+    },
+    {
+      "start": 22.0,
+      "end": 28.0,
+      "text": "c'est que tu ne me vois pas avec un reese et un Red Bull, mais ton masque."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Wow, j'ai dû cliquer cette merde, bro."
+    }
+  ]
+}

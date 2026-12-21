@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "I'm gonna slow down a little bit."
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "We're almost there anyways."
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "Yeah, whatever."
+    },
+    {
+      "start": 9.2,
+      "end": 13.1,
+      "text": "I don't mean muddy anyway."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "We're good. We're solid."
+    },
+    {
+      "start": 15.1,
+      "end": 16.1,
+      "text": "Let's see."
+    },
+    {
+      "start": 16.1,
+      "end": 19.7,
+      "text": "It's one for the road, huh?"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "There's a thing to an off-roader at this rate."
+    },
+    {
+      "start": 21.7,
+      "end": 31.5,
+      "text": "Hey man!"
+    },
+    {
+      "start": 31.5,
+      "end": 33.5,
+      "text": "Is he gonna comment on it?"
+    },
+    {
+      "start": 33.5,
+      "end": 35.5,
+      "text": "God damn!"
+    }
+  ]
+}

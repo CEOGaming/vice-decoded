@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "I'll just come back stronger."
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "text": "Get him!"
+    },
+    {
+      "start": 18.5,
+      "end": 19.5,
+      "text": "The gang!"
+    },
+    {
+      "start": 21.5,
+      "end": 22.5,
+      "text": "Listen."
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "text": "Listen."
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "Lucia ain't right in the head."
+    },
+    {
+      "start": 27.5,
+      "end": 28.5,
+      "text": "Okay?"
+    }
+  ]
+}

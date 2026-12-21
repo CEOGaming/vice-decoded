@@ -1,0 +1,80 @@
+{
+  "language": "tl",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 8.4,
+      "text": "No barking."
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "It is!"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "It's barking!"
+    },
+    {
+      "start": 10.4,
+      "end": 16.3,
+      "text": "Cool dog!"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "Question?"
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Okay, how much we going crazy?"
+    },
+    {
+      "start": 25.2,
+      "end": 26.2,
+      "text": "Is that a dog?"
+    },
+    {
+      "start": 27.2,
+      "end": 28.2,
+      "text": "Snack?"
+    },
+    {
+      "start": 28.2,
+      "end": 34.0,
+      "text": "Okay buddy."
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "text": "What next?"
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "text": "Let's go!"
+    },
+    {
+      "start": 40.0,
+      "end": 43.5,
+      "text": "Dog in a Jetski!"
+    },
+    {
+      "start": 43.5,
+      "end": 44.5,
+      "text": "Cool dog!"
+    },
+    {
+      "start": 44.5,
+      "end": 45.5,
+      "text": "Holy shit!"
+    },
+    {
+      "start": 45.5,
+      "end": 53.8,
+      "text": "OMG!"
+    }
+  ]
+}

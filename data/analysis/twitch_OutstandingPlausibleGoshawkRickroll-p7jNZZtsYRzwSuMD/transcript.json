@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Komm her Landen, ich renne auf dich zu!"
+    },
+    {
+      "start": 10.3,
+      "end": 11.3,
+      "text": "Anonyst!"
+    },
+    {
+      "start": 12.3,
+      "end": 13.3,
+      "text": "Anonyst!"
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Anonyst!"
+    },
+    {
+      "start": 14.3,
+      "end": 18.8,
+      "text": "Huda!"
+    }
+  ]
+}

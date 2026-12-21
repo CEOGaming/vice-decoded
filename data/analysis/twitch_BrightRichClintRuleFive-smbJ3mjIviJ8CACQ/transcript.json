@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Adiós, wey."
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "text": "Sígale. Sígale buscando tres pantas al gato."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Sígale."
+    }
+  ]
+}

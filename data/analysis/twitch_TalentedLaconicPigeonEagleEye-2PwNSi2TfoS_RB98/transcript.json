@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 25.4,
+      "text": "¡Erbano, esto vale!"
+    },
+    {
+      "start": 25.4,
+      "end": 27.7,
+      "text": "¡Explícame por qué la gente estaba frenada ahí!"
+    },
+    {
+      "start": 27.7,
+      "end": 30.0,
+      "text": "¡Explícame por qué la gente de... o sea, sí, por el..."
+    }
+  ]
+}

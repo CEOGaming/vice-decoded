@@ -1,0 +1,15 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "Il problema sia cercare di fare..."
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Ok, dai."
+    }
+  ]
+}

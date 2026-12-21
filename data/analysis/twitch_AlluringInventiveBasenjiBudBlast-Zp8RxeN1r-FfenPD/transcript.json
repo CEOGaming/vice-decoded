@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "Tricks. Na, Bro, wie gut ist das animiert, Bro, hat vorhaut, Bro."
+    },
+    {
+      "start": 5.6,
+      "end": 8.2,
+      "text": "Bro hat eine vorhaut, Bro."
+    },
+    {
+      "start": 8.2,
+      "end": 13.3,
+      "text": "Oh, Sass. Weiter machen. Wir machen weiter, das war Sass, Bro."
+    },
+    {
+      "start": 13.3,
+      "end": 15.0,
+      "text": "Yo, get your ass off."
+    }
+  ]
+}
