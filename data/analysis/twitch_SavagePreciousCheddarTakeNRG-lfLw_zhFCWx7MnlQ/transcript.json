@@ -1,0 +1,45 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 7.2,
+      "text": "Nää on fakin reilit näissä tapitukumillaan, jos sinun muistan kyllä oikeasti ymmärrettävää, että ihmiset aistuvat."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Okei! Okei!"
+    },
+    {
+      "start": 12.5,
+      "end": 15.5,
+      "text": "Ketkä seuraas siellä? Ketkä seuraas äsken, mitä tapahtuu?"
+    },
+    {
+      "start": 15.5,
+      "end": 19.5,
+      "text": "Mä kertoo sinä väittää, että nyt tuli ehkä kyllä pelin..."
+    },
+    {
+      "start": 19.5,
+      "end": 23.5,
+      "text": "Pelin... pelin puolesta."
+    },
+    {
+      "start": 25.5,
+      "end": 28.3,
+      "text": "Okei."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "All right!"
+    },
+    {
+      "start": 30.3,
+      "end": 33.6,
+      "text": "That's the first."
+    }
+  ]
+}

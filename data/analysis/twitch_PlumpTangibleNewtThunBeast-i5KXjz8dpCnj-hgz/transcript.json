@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 5.2,
+      "end": 7.3,
+      "text": "Shit, you need a fucking bag Yuki"
+    },
+    {
+      "start": 12.3,
+      "end": 15.8,
+      "text": "Yes, talk to me Yuki"
+    },
+    {
+      "start": 17.4,
+      "end": 19.6,
+      "text": "Talk to me nigga talk to me Yuki"
+    },
+    {
+      "start": 22.9,
+      "end": 26.3,
+      "text": "Yes, we ain't linked up in a minute. Yes"
+    },
+    {
+      "start": 27.6,
+      "end": 29.6,
+      "text": "Yes"
+    }
+  ]
+}

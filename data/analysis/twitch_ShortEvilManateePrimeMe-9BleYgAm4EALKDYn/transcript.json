@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Oh alors..."
+    },
+    {
+      "start": 3.1,
+      "end": 7.1,
+      "text": "Ok, parce que ma voiture Cloud est déjà vide..."
+    },
+    {
+      "start": 7.1,
+      "end": 10.1,
+      "text": "Bah ouais, t'as déjà tout fumé, t'es vraiment addict, c'est pas..."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "En fait c'est un truc pour te rendre addict, c'est ça ?"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Tu me juges, hein ? Bah oui, je te juge ma belle."
+    },
+    {
+      "start": 15.1,
+      "end": 18.7,
+      "text": "Ah, comment ça, un rah ?"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "Genre, elle n'est pas pensée à faire rah."
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "C'est l'aromatherapie, non non."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "C'est de la thérapie avec de la drône, ma belle."
+    },
+    {
+      "start": 24.7,
+      "end": 30.2,
+      "text": "C'est pas de l'aromatherapie, c'est de la thérapie, de la Gaudreau."
+    },
+    {
+      "start": 30.2,
+      "end": 32.2,
+      "text": "Ça n'a rien à faire."
+    }
+  ]
+}

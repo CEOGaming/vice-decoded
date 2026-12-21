@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Thank you very much for joining us today."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Thank you."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 12.7,
+      "text": "On se reverra putain et sûrement se reverra mais je suis pas sûr."
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "MAMOTO !"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "Ah tu roules sans roue."
+    },
+    {
+      "start": 40.4,
+      "end": 42.4,
+      "text": "J'suis quoi ce rayet d'or qu'on a ?"
+    },
+    {
+      "start": 45.4,
+      "end": 46.4,
+      "text": "On est morts."
+    },
+    {
+      "start": 46.4,
+      "end": 48.4,
+      "text": "Moi je crois que j'ai m'arrêté d'homme."
+    }
+  ]
+}

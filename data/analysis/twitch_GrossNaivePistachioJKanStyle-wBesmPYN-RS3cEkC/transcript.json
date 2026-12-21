@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "Okay, which way am I going around? I'm taking a right. Okay, great"
+    },
+    {
+      "start": 6.3,
+      "end": 10.4,
+      "text": "So sorry about that literally like my apologies"
+    },
+    {
+      "start": 13.4,
+      "end": 19.6,
+      "text": "No, and my apologies like seriously like my bad. Oh, and I'm not going the right way"
+    },
+    {
+      "start": 20.2,
+      "end": 28.3,
+      "text": "Because I haven't looked at the chat in a hot minute. I'm so sorry. I've been locked in"
+    }
+  ]
+}

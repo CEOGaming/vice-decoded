@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "por acá güey. Ay, ¿se encerrió?"
+    },
+    {
+      "start": 4.5,
+      "end": 10.4,
+      "text": "¡Lo pico, güey!"
+    },
+    {
+      "start": 10.4,
+      "end": 13.7,
+      "text": "¡Qué vergasote! ¡La acomodó mamón!"
+    }
+  ]
+}

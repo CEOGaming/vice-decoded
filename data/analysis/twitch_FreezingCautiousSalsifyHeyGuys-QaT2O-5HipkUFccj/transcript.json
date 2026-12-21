@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Two one one two oh"
+    },
+    {
+      "start": 8.7,
+      "end": 11.8,
+      "text": "Two two one fuck oh"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Two one two ah"
+    },
+    {
+      "start": 16.8,
+      "end": 18.4,
+      "text": "There we go"
+    },
+    {
+      "start": 18.4,
+      "end": 22.0,
+      "text": "There we go"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "crap holy shit"
+    },
+    {
+      "start": 25.2,
+      "end": 30.0,
+      "text": "Open this wait is the jet ski for us is this guy okay? He is"
+    }
+  ]
+}

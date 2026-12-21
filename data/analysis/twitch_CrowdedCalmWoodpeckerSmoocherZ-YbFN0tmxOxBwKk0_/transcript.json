@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "¡Wooow! ¡Claro que me he tocado nervioso!"
+    },
+    {
+      "start": 3.0,
+      "end": 7.8,
+      "text": "¡Hey! ¡Aquí está mi ojo!"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "¿Qué? ¿Qué pasa ahora?"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "¡No, no te va a gustar, amigo!"
+    },
+    {
+      "start": 25.4,
+      "end": 41.1,
+      "text": "No, no esperaba que esto acabase así, pero me ha parecido bellísimo."
+    },
+    {
+      "start": 43.1,
+      "end": 51.4,
+      "text": "¡No hay nadie adentro!"
+    },
+    {
+      "start": 54.4,
+      "end": 58.4,
+      "text": "Bueno... ¿Habrá salido volando por la luna o algo?"
+    },
+    {
+      "start": 58.4,
+      "end": 60.4,
+      "text": "¡Sí sí sí que está adentro!"
+    }
+  ]
+}
