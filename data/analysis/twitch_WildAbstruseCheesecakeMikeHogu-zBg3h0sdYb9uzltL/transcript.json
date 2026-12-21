@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 6.0,
+      "text": "I don't know."
+    },
+    {
+      "start": 6.0,
+      "end": 10.7,
+      "text": "Dude, get up."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "We're going to her, right?"
+    }
+  ]
+}

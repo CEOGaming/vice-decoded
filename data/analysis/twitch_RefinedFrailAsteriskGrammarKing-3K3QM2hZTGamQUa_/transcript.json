@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "It's the nicest clean dog."
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "What do you mean dog?"
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "I'm trying to clean dude."
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "I'm trying to clean dog."
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "What are you doing?"
+    },
+    {
+      "start": 11.3,
+      "end": 14.7,
+      "text": "I'm clean with it."
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Watch the wave."
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "See that?"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "Watch this."
+    }
+  ]
+}

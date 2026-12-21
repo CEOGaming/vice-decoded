@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Can we need a helicopter?"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "No, you're good, you're good."
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Oh no, alligators!"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Fight them!"
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Wasted!"
+    },
+    {
+      "start": 11.4,
+      "end": 17.2,
+      "text": "It's the first time I've heard a lot of things."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Yeah, that's so messed up."
+    },
+    {
+      "start": 19.2,
+      "end": 21.2,
+      "text": "They respawned you in an alligator's mouth."
+    }
+  ]
+}

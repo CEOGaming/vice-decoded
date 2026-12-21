@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ohne Spaß, es fühlt sich an die Traumdigger."
+    },
+    {
+      "start": 3.0,
+      "end": 9.0,
+      "text": "Ich renne einen Krankenwagen hinterher, ins Bild kommt ein Quad in den Backflip, der fliegt auf die Fresse, auf einmal kommt ein Tanklaster."
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": "Bruder, das ist ein Traum, bin ich nie mal Traum, bro, was?"
+    },
+    {
+      "start": 13.0,
+      "end": 18.8,
+      "text": "Sorry, ich konnte nicht, ich, ich, ich musste, ich musste..."
+    },
+    {
+      "start": 19.8,
+      "end": 22.2,
+      "text": "Du holst!"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "Du holst!"
+    }
+  ]
+}

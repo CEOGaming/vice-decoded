@@ -1,0 +1,30 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Ma l'hanno scoperto di recente, perché a me non mi sembra..."
+    },
+    {
+      "start": 10.2,
+      "end": 14.1,
+      "text": "Scusate... Scusate..."
+    },
+    {
+      "start": 18.1,
+      "end": 19.6,
+      "text": "Eccoci..."
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "Parcheggio perfetto..."
+    },
+    {
+      "start": 26.4,
+      "end": 27.9,
+      "text": "Jason, perché..."
+    }
+  ]
+}

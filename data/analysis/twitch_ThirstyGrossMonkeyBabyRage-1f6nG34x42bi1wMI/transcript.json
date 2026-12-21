@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hey, I'm talking right now."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "What?"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Shut your ass up, too!"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Yo, are you good?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Yo, looking at me and yo, just laughing."
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "I'll show you my deal."
+    }
+  ]
+}

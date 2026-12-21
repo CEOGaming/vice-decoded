@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 6.7,
+      "text": "Sí, sí, sí."
+    },
+    {
+      "start": 6.7,
+      "end": 10.4,
+      "text": "Ah, y nomás me hizo quitar un..."
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Ah, no."
+    },
+    {
+      "start": 12.4,
+      "end": 16.3,
+      "text": "Para que hablo antes de dar."
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "¿Qué no acabamos de hacer, algo acá bien padre?"
+    },
+    {
+      "start": 18.3,
+      "end": 24.3,
+      "text": "¿Y el carro?"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "¿Quién sabe? Pero..."
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "¿Quitaron qué?"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "¡Una tabla! Quería quitar las tablas."
+    }
+  ]
+}

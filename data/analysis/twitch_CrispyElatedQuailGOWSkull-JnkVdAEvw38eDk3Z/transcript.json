@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Daddy's home, Thomas!"
+    },
+    {
+      "start": 14.1,
+      "end": 33.7,
+      "text": "I'll get you some ice cream, Thomas."
+    },
+    {
+      "start": 33.7,
+      "end": 41.0,
+      "text": "Let's go!"
+    }
+  ]
+}
