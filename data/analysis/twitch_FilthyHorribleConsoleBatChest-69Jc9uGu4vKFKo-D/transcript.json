@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Les gars, la dernière fois qu'il y a eu ça, la voiture est allée à exploser."
+    },
+    {
+      "start": 3.0,
+      "end": 22.3,
+      "text": "C'est chaud par adjunct, quoi, là."
+    },
+    {
+      "start": 24.3,
+      "end": 28.2,
+      "text": "Là, moi, je revois tous mes souvenirs en mode..."
+    },
+    {
+      "start": 28.2,
+      "end": 29.2,
+      "text": "Ah, non, c'est bon."
+    },
+    {
+      "start": 29.2,
+      "end": 30.2,
+      "text": "J'ai l'expone."
+    },
+    {
+      "start": 30.2,
+      "end": 35.0,
+      "text": "Je veux juste foutre..."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.1,
+      "text": "E depois minha história vou contar"
+    },
+    {
+      "start": 5.1,
+      "end": 11.6,
+      "text": "Mas sei que acho que certo é ser onde é ir"
+    },
+    {
+      "start": 11.6,
+      "end": 15.6,
+      "text": "Não preciso de uma sencela para tomar o pescado da dor"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Mas e..."
+    }
+  ]
+}

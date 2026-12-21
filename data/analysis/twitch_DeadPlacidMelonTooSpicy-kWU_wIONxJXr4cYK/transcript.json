@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Go to hell!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Go to hell!"
+    },
+    {
+      "start": 4.0,
+      "end": 10.2,
+      "text": "Tu sais des bites!"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Vachez ça!"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Elle a dit vachez des bites!"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Attends!"
+    }
+  ]
+}

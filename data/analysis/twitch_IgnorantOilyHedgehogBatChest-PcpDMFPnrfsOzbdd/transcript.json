@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.7,
+      "text": "Open fire!"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Hey, don't point it at anything!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "You..."
+    },
+    {
+      "start": 11.7,
+      "end": 12.7,
+      "text": "Hell yeah!"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Focus on the targets!"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "ahhh"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "si sente male"
+    },
+    {
+      "start": 5.1,
+      "end": 8.1,
+      "text": "vediamo se riusciamo a diprendere la conversazione"
+    },
+    {
+      "start": 8.1,
+      "end": 13.6,
+      "text": "è felice se Alessio"
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "ahhh"
+    },
+    {
+      "start": 14.6,
+      "end": 19.5,
+      "text": "soddisfatto?"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "ha ribarsato"
+    },
+    {
+      "start": 21.5,
+      "end": 22.5,
+      "text": "ok"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "a me lo male se Alessio"
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "ahhh"
+    },
+    {
+      "start": 26.5,
+      "end": 30.1,
+      "text": "non è cosa se Alessio"
+    }
+  ]
+}

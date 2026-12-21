@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Oh le fail !"
+    },
+    {
+      "start": 8.2,
+      "end": 17.5,
+      "text": "Oh le fail !"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Oh secours !"
+    },
+    {
+      "start": 19.5,
+      "end": 40.6,
+      "text": "Vas-y !"
+    },
+    {
+      "start": 40.6,
+      "end": 45.1,
+      "text": "Mais putain !"
+    },
+    {
+      "start": 45.1,
+      "end": 47.1,
+      "text": "Vas-y un vieux crocodile quoi !"
+    },
+    {
+      "start": 47.1,
+      "end": 52.1,
+      "text": "Du coup j'ai perdu tous mes bonus et tout avant d'attaquer le truc, vas-y !"
+    }
+  ]
+}

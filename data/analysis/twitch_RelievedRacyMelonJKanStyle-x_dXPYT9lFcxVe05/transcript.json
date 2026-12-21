@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.2,
+      "text": "Where's my car?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Okay, watch this."
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "What?"
+    },
+    {
+      "start": 8.2,
+      "end": 16.6,
+      "text": "Good job."
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "Okay, let's change clothes and..."
+    }
+  ]
+}

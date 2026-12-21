@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 10.4,
+      "text": "Bah déjà les Nissan, déjà la Nissan Skyline c'est un modèle asiatique, mais ça fait vraiment les customes en mode japonais."
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Allez je conduis."
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "On va où là ? On a une course à verre ?"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "On va rejoigner l'équipe de la course."
+    },
+    {
+      "start": 25.3,
+      "end": 28.3,
+      "text": "Elle l'a bien custom les gars, elle la custom le moteur aussi je crois."
+    }
+  ]
+}

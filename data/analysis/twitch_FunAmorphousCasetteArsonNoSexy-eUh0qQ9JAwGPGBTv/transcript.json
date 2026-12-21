@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Tu veux quoi toi ?"
+    },
+    {
+      "start": 3.8,
+      "end": 6.8,
+      "text": "Mais t'as plat ! T'as plat ! Qu'est-ce que tu fais Lucien ?"
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "Et tu fous dans le coffre de ta bagnole ?"
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "Oh non attends..."
+    }
+  ]
+}

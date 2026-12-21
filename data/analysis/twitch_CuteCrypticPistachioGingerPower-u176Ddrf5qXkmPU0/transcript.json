@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.3,
+      "text": "Okay, I think I'm going to start"
+    },
+    {
+      "start": 11.0,
+      "end": 14.0,
+      "text": "Okay, yeah, this is this is a lot better right here"
+    },
+    {
+      "start": 15.1,
+      "end": 18.9,
+      "text": "This still isn't good. Oh my gosh. This ain't good still chat"
+    },
+    {
+      "start": 34.8,
+      "end": 37.2,
+      "text": "Gosh, now I'm just being stupid. Come on, bro"
+    },
+    {
+      "start": 39.8,
+      "end": 41.8,
+      "text": "Oh my gosh"
+    },
+    {
+      "start": 43.8,
+      "end": 45.8,
+      "text": "My fault"
+    }
+  ]
+}

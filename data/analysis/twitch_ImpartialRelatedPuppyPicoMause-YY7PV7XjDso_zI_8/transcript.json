@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Make it up like a country cowboy right now"
+    },
+    {
+      "start": 3.6,
+      "end": 10.5,
+      "text": "In there okay. No, look at that. There's nothing with fruits. I knew it. I"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Knew it would be nothing but bricks in it"
+    }
+  ]
+}

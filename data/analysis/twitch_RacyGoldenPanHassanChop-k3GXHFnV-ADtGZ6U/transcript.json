@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Which one's this? Is this the D-Boss?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Hello."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "How's it going? You hear me?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "This is my D-Boss."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "I'm a demon."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Rawr!"
+    }
+  ]
+}

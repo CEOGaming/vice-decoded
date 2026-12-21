@@ -1,0 +1,30 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "To jest GTA VI? Nie kurwa, Minecraft na modach!"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "Widzisz o czym mówię?"
+    },
+    {
+      "start": 16.8,
+      "end": 18.9,
+      "text": "Grofer jak ciebie zafalął, kapitam przed nielożącym."
+    },
+    {
+      "start": 25.1,
+      "end": 27.0,
+      "text": "Jestem ciekaw co ważna do tym, jeśli, ale o czym?"
+    },
+    {
+      "start": 29.2,
+      "end": 30.0,
+      "text": "Napisz jeszcze raz."
+    }
+  ]
+}

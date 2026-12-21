@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 6.7,
+      "text": "Hello. Hey now. What was that? How do we..."
+    },
+    {
+      "start": 6.7,
+      "end": 9.7,
+      "text": "Oh!"
+    },
+    {
+      "start": 9.7,
+      "end": 16.8,
+      "text": "Wait, how do I push anything in this game? Okay, we've... how do I..."
+    }
+  ]
+}

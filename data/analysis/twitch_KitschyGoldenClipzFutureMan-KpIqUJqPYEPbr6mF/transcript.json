@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.2,
+      "text": "That's cheering up my friend to do"
+    },
+    {
+      "start": 6.2,
+      "end": 22.4,
+      "text": "Cause I love to make fun"
+    },
+    {
+      "start": 22.4,
+      "end": 23.6,
+      "text": "You're not done yet"
+    },
+    {
+      "start": 23.6,
+      "end": 29.5,
+      "text": "Family, family, friend to you"
+    },
+    {
+      "start": 29.5,
+      "end": 30.1,
+      "text": "Alright, alright"
+    }
+  ]
+}

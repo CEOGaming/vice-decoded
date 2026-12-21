@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 22.2,
+      "end": 23.5,
+      "text": "Gebt die Tasche da auf!"
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "text": "Los hier!"
+    }
+  ]
+}

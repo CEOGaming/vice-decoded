@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "J'ai l'impression que vous me mentez là, sinon il n'y aurait pas de pan sur la map."
+    },
+    {
+      "start": 3.0,
+      "end": 8.9,
+      "text": "Mais qu'est-ce qu'il..."
+    },
+    {
+      "start": 9.9,
+      "end": 10.9,
+      "text": "Qu'est-ce qu'il se passe ?"
+    },
+    {
+      "start": 10.9,
+      "end": 14.2,
+      "text": "C'est une blague."
+    },
+    {
+      "start": 16.2,
+      "end": 17.2,
+      "text": "Elle ne veut pas reculer."
+    },
+    {
+      "start": 17.2,
+      "end": 23.0,
+      "text": "Elle est là..."
+    },
+    {
+      "start": 23.0,
+      "end": 25.5,
+      "text": "Pas possible."
+    },
+    {
+      "start": 25.5,
+      "end": 28.3,
+      "text": "Vas-y sort là !"
+    },
+    {
+      "start": 28.3,
+      "end": 32.3,
+      "text": "On voit même plus !"
+    }
+  ]
+}

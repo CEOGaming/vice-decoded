@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "Don't worry babe. Let's see if we can go to the Wico."
+    },
+    {
+      "start": 13.4,
+      "end": 16.4,
+      "text": "Oh my god. Can we call Joey?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.4,
+      "text": "I think we lost him."
+    },
+    {
+      "start": 17.4,
+      "end": 27.1,
+      "text": "I'm sweating right now."
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "This has me nervous."
+    },
+    {
+      "start": 29.1,
+      "end": 31.4,
+      "text": "Don't worry."
+    },
+    {
+      "start": 31.4,
+      "end": 33.4,
+      "text": "When I start over like..."
+    },
+    {
+      "start": 33.4,
+      "end": 35.4,
+      "text": "I'm actually sweating."
+    }
+  ]
+}

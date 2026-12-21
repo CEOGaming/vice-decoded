@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.0,
+      "text": "Can he, can he replace Jason?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "He just saved my ass."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Oh shit, I got five minutes."
+    },
+    {
+      "start": 17.0,
+      "end": 24.5,
+      "text": "Sorry, I was just sure I'm taking the red pot."
+    },
+    {
+      "start": 24.5,
+      "end": 29.3,
+      "text": "The timer freaked me out."
+    }
+  ]
+}

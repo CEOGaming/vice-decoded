@@ -1,0 +1,40 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.6,
+      "text": "Jesteśmy tutaj."
+    },
+    {
+      "start": 1.6,
+      "end": 4.9,
+      "text": "Mówiłem, że musiałam zniszczyć kawałek na kawałek z moją kawałką?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.6,
+      "text": "To jest self-defens..."
+    },
+    {
+      "start": 16.6,
+      "end": 20.4,
+      "text": "Znaczyłem je najpierw, ale potem zniszczył kawałek z moją kawałką i do moich kawałek."
+    },
+    {
+      "start": 20.4,
+      "end": 21.9,
+      "text": "Chciałem zniszczyć moich kawałek."
+    },
+    {
+      "start": 21.9,
+      "end": 22.9,
+      "text": "Jak..."
+    },
+    {
+      "start": 22.9,
+      "end": 24.4,
+      "text": "Czy chcielibyśmy jeździć?"
+    }
+  ]
+}

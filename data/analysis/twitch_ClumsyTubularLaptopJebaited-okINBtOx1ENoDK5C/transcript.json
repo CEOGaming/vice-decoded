@@ -4,7 +4,12 @@
     {
       "start": 0.2,
       "end": 6.6,
-      "text": "Thank you."
+      "text": "Just a little bit."
+    },
+    {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Thanks."
     }
   ]
 }

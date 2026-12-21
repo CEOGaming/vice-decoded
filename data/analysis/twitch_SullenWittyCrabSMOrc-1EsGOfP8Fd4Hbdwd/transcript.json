@@ -1,0 +1,90 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ah, il est juste."
+    },
+    {
+      "start": 2.0,
+      "end": 7.5,
+      "text": "Il faut que je continue. J'ai pas vu un truc ou quoi ?"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "C'est moi ?"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "Quoi ?"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Comment ça c'est toi ?"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Wesh !"
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "C'est quoi ce sanglier ?"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Attendez les gars, je peux pas l'examiner ?"
+    },
+    {
+      "start": 25.5,
+      "end": 29.4,
+      "text": "Ah mais c'est juste un sanglier ?"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "Mais je l'ai examiné, c'est un gris sanglier classique ?"
+    },
+    {
+      "start": 31.4,
+      "end": 36.1,
+      "text": "Merde, je me suis fait niquer."
+    },
+    {
+      "start": 37.1,
+      "end": 39.1,
+      "text": "Non, me dites pas que j'ai perdu."
+    },
+    {
+      "start": 41.1,
+      "end": 43.1,
+      "text": "Y'avait écrit sanglier ?"
+    },
+    {
+      "start": 46.3,
+      "end": 48.3,
+      "text": "Je voulais le scanner, les gars, parce qu'il y a des missions"
+    },
+    {
+      "start": 48.3,
+      "end": 50.3,
+      "text": "où il faut scanner des animaux légendaires."
+    },
+    {
+      "start": 50.3,
+      "end": 52.3,
+      "text": "Je me suis dit, je sais pas, ça doit être un animal légendaire."
+    },
+    {
+      "start": 55.3,
+      "end": 57.3,
+      "text": "C'était pas un sanglier classique, putain."
+    }
+  ]
+}

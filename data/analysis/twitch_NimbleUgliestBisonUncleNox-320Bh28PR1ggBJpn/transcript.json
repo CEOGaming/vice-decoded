@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.9,
+      "text": "It kind of sounds like me."
+    },
+    {
+      "start": 5.9,
+      "end": 9.9,
+      "text": "I gotta move the mood."
+    }
+  ]
+}
