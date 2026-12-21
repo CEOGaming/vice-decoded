@@ -1,0 +1,23 @@
+{
+  "id": "twitch_EmpathicPrettyApeWOOP-KUi8yY3nLraLpqKI",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/herrbergmann/clip/EmpathicPrettyApeWOOP-KUi8yY3nLraLpqKI",
+  "title": "Der Heli ist wirklich Gold Wert!",
+  "creator": "HerrBergmann",
+  "creator_login": "herrbergmann",
+  "creator_url": "https://twitch.tv/HerrBergmann",
+  "views": 188,
+  "duration": 16.1,
+  "language": "de",
+  "created_at": "2026-12-21T18:27:45Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ccf19bd9-f16b-417d-8c5d-7a6d7f0023ba/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": true,
+  "kind": "clip",
+  "score": 21.63,
+  "facecam": [
+    0.0,
+    0.2205,
+    0.1872,
+    0.2937
+  ]
+}
