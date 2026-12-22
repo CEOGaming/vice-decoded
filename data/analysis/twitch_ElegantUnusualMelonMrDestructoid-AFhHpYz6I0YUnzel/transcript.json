@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.0,
+      "text": "A little demo and no obstacle from the beach for the city"
+    },
+    {
+      "start": 4.4,
+      "end": 11.8,
+      "text": "We have all we just cracked the helicopter. There's your obstacle. All right, I'm landed"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "South-west go"
+    },
+    {
+      "start": 14.7,
+      "end": 17.9,
+      "text": "No, where are we going to work? Can I just land?"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "Will we be mad?"
+    },
+    {
+      "start": 21.3,
+      "end": 27.1,
+      "text": "They're mad. Can I just land immediately?"
+    }
+  ]
+}

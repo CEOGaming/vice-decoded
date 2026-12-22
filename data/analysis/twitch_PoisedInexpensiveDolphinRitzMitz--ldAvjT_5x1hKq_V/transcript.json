@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Non pas encore regarde"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Si elle fume"
+    },
+    {
+      "start": 10.7,
+      "end": 14.6,
+      "text": "Elle a explosé la voiture"
+    },
+    {
+      "start": 15.1,
+      "end": 18.4,
+      "text": "J'espère que je la perds pas pour toute la vie. Ah y'a la police"
+    },
+    {
+      "start": 24.1,
+      "end": 27.0,
+      "text": "Bah oui il rentre tu vas cramer"
+    }
+  ]
+}

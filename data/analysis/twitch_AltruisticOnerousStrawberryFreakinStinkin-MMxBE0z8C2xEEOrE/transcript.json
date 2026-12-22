@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Shit, now I'm finna go robbing."
+    },
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "Now finna hit us another time."
+    },
+    {
+      "start": 22.2,
+      "end": 29.0,
+      "text": "I barely hit your car, now you knocked out me for it."
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "Let's tell them."
+    }
+  ]
+}

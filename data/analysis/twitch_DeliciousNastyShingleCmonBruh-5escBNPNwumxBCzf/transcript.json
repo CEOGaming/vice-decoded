@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 15.1,
+      "text": "don't care about that. Where's the money? I'm not even smoking that. Crazy lady? I didn't"
+    },
+    {
+      "start": 15.1,
+      "end": 27.5,
+      "text": "say yes. She's crazy. She thinks I'm helping her. She better be paying me a million dollars."
+    },
+    {
+      "start": 27.5,
+      "end": 31.6,
+      "text": "This not that, don't talk to me."
+    }
+  ]
+}

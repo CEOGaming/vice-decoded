@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 8.2,
+      "text": "It's a good thing we have a rocket launcher with some non-lethal rounds"
+    },
+    {
+      "start": 9.5,
+      "end": 23.0,
+      "text": "Otherwise that would have been real unfortunate fucking about"
+    },
+    {
+      "start": 28.6,
+      "end": 29.8,
+      "text": "non-lethal"
+    },
+    {
+      "start": 29.8,
+      "end": 31.8,
+      "text": "non-lethal by the way"
+    }
+  ]
+}

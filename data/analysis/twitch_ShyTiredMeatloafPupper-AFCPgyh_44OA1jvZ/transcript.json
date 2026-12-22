@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.2,
+      "text": "No, you're still fucked."
+    },
+    {
+      "start": 5.2,
+      "end": 6.7,
+      "text": "Wait a minute."
+    }
+  ]
+}

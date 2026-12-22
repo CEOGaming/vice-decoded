@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Brother whoa, whoa, whoa, whoa"
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "I ain't grand to sell, huh?"
+    },
+    {
+      "start": 9.5,
+      "end": 20.2,
+      "text": "Wait, wait, wait, where's where's the where's the car guy? Oh, no, we go to any pain in spraying so this oh"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Yeah, where am I right there?"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "boom"
+    },
+    {
+      "start": 31.3,
+      "end": 33.3,
+      "text": "Oh"
+    },
+    {
+      "start": 52.7,
+      "end": 54.7,
+      "text": "Everybody fucking move I gotta go bro"
+    }
+  ]
+}

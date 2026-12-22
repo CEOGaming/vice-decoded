@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Hey, we got time."
+    },
+    {
+      "start": 2.2,
+      "end": 3.2,
+      "text": "What are you doing up there?"
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Check it out, check it out."
+    },
+    {
+      "start": 5.2,
+      "end": 8.2,
+      "text": "Using my fans, they're paid for the pleasure."
+    }
+  ]
+}

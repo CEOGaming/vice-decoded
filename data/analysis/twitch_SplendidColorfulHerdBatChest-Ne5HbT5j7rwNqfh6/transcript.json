@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "No idea!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "No idea!"
+    },
+    {
+      "start": 4.0,
+      "end": 14.8,
+      "text": "That was a good one!"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Shotgun!"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "Shotgun!"
+    },
+    {
+      "start": 18.8,
+      "end": 22.3,
+      "text": "Keep on killing, and y'all won't stop winning!"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "That one did a flip!"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Well, I guess that's where the fuck stopped!"
+    }
+  ]
+}

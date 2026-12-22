@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 4.8,
+      "text": "Je l'ai tué le mec parce que j'ai été trop rapide."
+    },
+    {
+      "start": 5.7,
+      "end": 22.9,
+      "text": "Je suis allé si loin que ça. Non mais les gars, le fourgon ne serait jamais allé là."
+    },
+    {
+      "start": 23.5,
+      "end": 29.3,
+      "text": "Le fourgon ne serait jamais allé là."
+    }
+  ]
+}

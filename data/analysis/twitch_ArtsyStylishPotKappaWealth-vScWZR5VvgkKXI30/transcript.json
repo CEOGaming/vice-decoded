@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 11.1,
+      "text": "Oh no. This is still a robbery."
+    },
+    {
+      "start": 11.1,
+      "end": 30.3,
+      "text": "What do you think was gonna happen? I don't know why she"
+    },
+    {
+      "start": 30.3,
+      "end": 33.1,
+      "text": "tried to eject the fucking place. I'm doing it for money."
+    }
+  ]
+}

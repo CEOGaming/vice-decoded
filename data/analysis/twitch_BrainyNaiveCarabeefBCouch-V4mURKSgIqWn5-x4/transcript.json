@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Yeah"
+    },
+    {
+      "start": 9.0,
+      "end": 14.0,
+      "text": "Jason"
+    },
+    {
+      "start": 14.3,
+      "end": 16.8,
+      "text": "So what were you saying good? Oh"
+    },
+    {
+      "start": 20.4,
+      "end": 26.4,
+      "text": "Dude, I swear to God. My Jason is always getting hit by a car"
+    },
+    {
+      "start": 27.1,
+      "end": 35.2,
+      "text": "And so what were you saying? I just want enough to you know like live comfortable because once we get Tommy we're not pulling"
+    }
+  ]
+}

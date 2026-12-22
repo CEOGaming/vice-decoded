@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh, was ist denn da?"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Und jetzt, Raul will uns noch ein paar Koke-Dehlers rippen?"
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Was wird er denn tun?"
+    },
+    {
+      "start": 22.5,
+      "end": 25.5,
+      "text": "So, wirst du mir erzählen, was mit dem Jago passiert?"
+    },
+    {
+      "start": 26.5,
+      "end": 27.5,
+      "text": "Du hast gesagt, er war ein Mann, oder?"
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "Ich weiß nicht, wo er klippeln kann, oder?"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 29.3,
+      "text": "I'm sorry, I didn't mean to say that."
+    },
+    {
+      "start": 29.3,
+      "end": 30.1,
+      "text": "Okay."
+    }
+  ]
+}

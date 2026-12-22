@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "But yeah, bees, you do not, I get them from Costco"
+    },
+    {
+      "start": 2.6,
+      "end": 5.7,
+      "text": "because I get them in a gigantic size of them"
+    },
+    {
+      "start": 5.7,
+      "end": 10.1,
+      "text": "and they last like a month, if that."
+    },
+    {
+      "start": 10.1,
+      "end": 11.2,
+      "text": "Because Drew and I are just like,"
+    },
+    {
+      "start": 11.2,
+      "end": 13.9,
+      "text": "oh yeah, we just want to cook up some nuggies real quickly,"
+    },
+    {
+      "start": 13.9,
+      "end": 17.3,
+      "text": "have a salad with it, yum yum, delicious."
+    }
+  ]
+}

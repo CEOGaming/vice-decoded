@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "Bora, mano. Saideira em chat. Saideira golpe do aeroporto, João?"
+    },
+    {
+      "start": 12.8,
+      "end": 18.3,
+      "text": "Aí eu sou pai de menina. Não, João. João, João, João."
+    },
+    {
+      "start": 19.2,
+      "end": 25.0,
+      "text": "João, deixa eu te falar, cara. Eu sou pai de menina, João."
+    },
+    {
+      "start": 25.0,
+      "end": 28.5,
+      "text": "Acabou o PIX pelo menos? Olha só que cara doente."
+    },
+    {
+      "start": 30.0,
+      "end": 36.0,
+      "text": "Não, João. João. João, não faz isso não, velho."
+    },
+    {
+      "start": 37.0,
+      "end": 45.0,
+      "text": "Eu sou pai de menina, João. Você tá maluco, cara? Acabou pelo menos? Acabou."
+    }
+  ]
+}

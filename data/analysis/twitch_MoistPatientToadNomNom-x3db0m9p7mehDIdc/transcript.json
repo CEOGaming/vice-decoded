@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.2,
+      "text": "No sabía que se podía, que se podía bailar, de que hacer otros pasos."
+    },
+    {
+      "start": 12.2,
+      "end": 17.6,
+      "text": "¡Pam, pam, pam, pam!"
+    },
+    {
+      "start": 17.6,
+      "end": 20.1,
+      "text": "¿No está mi cerveza?"
+    },
+    {
+      "start": 20.1,
+      "end": 21.1,
+      "text": "Toma."
+    },
+    {
+      "start": 21.1,
+      "end": 22.5,
+      "text": "Ah, no puedes."
+    },
+    {
+      "start": 22.5,
+      "end": 23.5,
+      "text": "Vale."
+    },
+    {
+      "start": 23.5,
+      "end": 24.5,
+      "text": "¡Salud!"
+    },
+    {
+      "start": 24.5,
+      "end": 25.5,
+      "text": "Mmmm."
+    }
+  ]
+}

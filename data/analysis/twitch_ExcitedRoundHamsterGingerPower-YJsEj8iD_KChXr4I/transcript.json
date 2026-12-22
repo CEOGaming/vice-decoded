@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.9,
+      "text": "All right, let's not do anything too stupid to start off the race, right?"
+    },
+    {
+      "start": 10.3,
+      "end": 13.1,
+      "text": "Damn it. Why did I even say that?"
+    },
+    {
+      "start": 19.5,
+      "end": 23.6,
+      "text": "Okay, okay, okay now let's not do anything too stupid"
+    }
+  ]
+}

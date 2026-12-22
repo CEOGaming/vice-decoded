@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 5.1,
+      "text": "¿Está aquí?"
+    },
+    {
+      "start": 5.1,
+      "end": 8.9,
+      "text": "¿Está aquí?"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "¡Vámonos!"
+    },
+    {
+      "start": 9.9,
+      "end": 14.9,
+      "text": "¡Perran alguna!"
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "¡Uy, abrón!"
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "¡No, no, no!"
+    },
+    {
+      "start": 18.9,
+      "end": 19.9,
+      "text": "¡Es mamón!"
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "¡No, espérate!"
+    },
+    {
+      "start": 20.9,
+      "end": 26.6,
+      "text": "¡Oh, no eres el chinculero!"
+    },
+    {
+      "start": 26.6,
+      "end": 27.6,
+      "text": "¡Hijo de perro!"
+    }
+  ]
+}

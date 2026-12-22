@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "text": "Yeah"
+    },
+    {
+      "start": 1.7,
+      "end": 3.2,
+      "text": "Steven"
+    },
+    {
+      "start": 3.2,
+      "end": 8.0,
+      "text": "No, there's no way you said that's perfect form. This guy's back is like this bro"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "What are we talking about?"
+    }
+  ]
+}

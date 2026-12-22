@@ -1,0 +1,25 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 10.4,
+      "end": 12.7,
+      "text": "Aho, säähyppässä."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "Hei!"
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Teväämme niit tuon sillan läpi."
+    },
+    {
+      "start": 25.9,
+      "end": 27.4,
+      "text": "Wattaa."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Boom! Goodbye!"
+    },
+    {
+      "start": 3.0,
+      "end": 10.1,
+      "text": "I'm gonna have dinner now."
+    },
+    {
+      "start": 10.1,
+      "end": 11.9,
+      "text": "It's pretty gonna be pea soup."
+    },
+    {
+      "start": 12.8,
+      "end": 14.0,
+      "text": "Pea soup."
+    },
+    {
+      "start": 14.0,
+      "end": 15.1,
+      "text": "Hey, man."
+    },
+    {
+      "start": 16.3,
+      "end": 17.7,
+      "text": "Alright, I see you."
+    },
+    {
+      "start": 17.7,
+      "end": 18.4,
+      "text": "Bye-bye!"
+    }
+  ]
+}

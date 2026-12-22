@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 11.1,
+      "text": "Oh my god, I hate that it auto locks onto the nearest thing. I wasn't even looking at it"
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "Are you kidding me?"
+    },
+    {
+      "start": 14.2,
+      "end": 22.9,
+      "text": "Are you kidding? I wasn't even looking at the stupid glass. Oh my god. Okay. Okay. Okay"
+    },
+    {
+      "start": 24.7,
+      "end": 27.6,
+      "text": "What are you doing? What are you talking about? What am I doing?"
+    }
+  ]
+}
