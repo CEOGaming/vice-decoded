@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Let me tell you"
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "Let me tell you"
+    },
+    {
+      "start": 16.9,
+      "end": 22.1,
+      "text": "All right, I'm gonna do a clip really quick for the people that can't make it"
+    },
+    {
+      "start": 24.2,
+      "end": 29.8,
+      "text": "This is a clip for the people who can't make it to this"
+    }
+  ]
+}
