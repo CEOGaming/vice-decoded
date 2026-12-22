@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "What's the half in the water?"
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Y'all got a pushing thing in the water by that?"
+    },
+    {
+      "start": 8.0,
+      "end": 12.8,
+      "text": "No! You fucking with that?"
+    },
+    {
+      "start": 12.8,
+      "end": 15.8,
+      "text": "You got a wallet?"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Do you know us or something?"
+    },
+    {
+      "start": 17.8,
+      "end": 20.8,
+      "text": "Fuck out of here."
+    }
+  ]
+}

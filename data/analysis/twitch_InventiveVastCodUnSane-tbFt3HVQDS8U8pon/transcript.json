@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.1,
+      "text": "I gotta go, baby, I gotta go, okay, I'll be home as soon as I say, okay, yes, as soon as you can, please."
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Das Kid ist so laut, ey."
+    },
+    {
+      "start": 8.1,
+      "end": 15.1,
+      "text": "Es gibt es hier noch so, damit du die fressst, jetzt."
+    },
+    {
+      "start": 15.1,
+      "end": 20.1,
+      "text": "Brauchst du eine Flasche? Mach mal den Kühlschrank auf."
+    },
+    {
+      "start": 20.1,
+      "end": 23.1,
+      "text": "Ja, guck mal, Flasche, ja. Ich bin so schlautschett, ja."
+    },
+    {
+      "start": 23.1,
+      "end": 25.1,
+      "text": "Wow, wow, Alter."
+    }
+  ]
+}

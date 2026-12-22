@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.7,
+      "end": 7.5,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 7.5,
+      "end": 9.2,
+      "text": "Holy shit."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Wow."
+    },
+    {
+      "start": 12.5,
+      "end": 14.9,
+      "text": "I got a jump scare from a fucking traffic race,"
+    },
+    {
+      "start": 14.9,
+      "end": 17.9,
+      "text": "but the fucking came up on me for nothing."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "I mean, I did bump him a little bit,"
+    },
+    {
+      "start": 19.9,
+      "end": 22.2,
+      "text": "but man, he came back and fucking smashed into me"
+    },
+    {
+      "start": 22.2,
+      "end": 23.9,
+      "text": "like fucking bumper cars."
+    },
+    {
+      "start": 24.9,
+      "end": 26.3,
+      "text": "Yeah, watch this shit."
+    }
+  ]
+}

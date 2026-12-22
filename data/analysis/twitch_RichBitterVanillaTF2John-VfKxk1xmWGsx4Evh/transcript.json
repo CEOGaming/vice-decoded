@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm fucking..."
+    },
+    {
+      "start": 2.0,
+      "end": 13.5,
+      "text": "I'm not helping it."
+    },
+    {
+      "start": 13.5,
+      "end": 17.1,
+      "text": "Hmm, we're at the brawl."
+    },
+    {
+      "start": 17.1,
+      "end": 41.5,
+      "text": "Oh, real life."
+    },
+    {
+      "start": 41.5,
+      "end": 43.5,
+      "text": "Give me those glasses, Rocky."
+    }
+  ]
+}

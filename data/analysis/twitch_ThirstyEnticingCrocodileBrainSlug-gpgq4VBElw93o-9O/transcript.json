@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "This is actually really cool."
+    },
+    {
+      "start": 2.6,
+      "end": 13.6,
+      "text": "I might play the whole game with this office on it."
+    },
+    {
+      "start": 13.9,
+      "end": 14.9,
+      "text": "30k."
+    },
+    {
+      "start": 18.5,
+      "end": 19.5,
+      "text": "That's all you got."
+    },
+    {
+      "start": 20.2,
+      "end": 21.7,
+      "text": "Damn, she didn't like that."
+    }
+  ]
+}

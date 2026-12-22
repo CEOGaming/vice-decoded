@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 6.2,
+      "text": "So, jetzt fahren wir zur Location vom NPC"
+    },
+    {
+      "start": 6.2,
+      "end": 9.2,
+      "text": "Invincible NPC"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Und wir versuchen das."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Ich sage es euch, heute ist der Tag."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Heute ist der Tag, nicht der Tag."
+    },
+    {
+      "start": 15.2,
+      "end": 20.1,
+      "text": "Heute ist der Tag."
+    },
+    {
+      "start": 22.1,
+      "end": 24.1,
+      "text": "Ist mein Reifen geplatzt?"
+    },
+    {
+      "start": 24.1,
+      "end": 25.1,
+      "text": "Nein!"
+    }
+  ]
+}
