@@ -1,0 +1,46 @@
+{
+  "id": "clip_vinesauce_roller_abflug",
+  "source": "https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c",
+  "layout": "fill",
+  "hook": "ROLLER-ABFLUG",
+  "hook_full": true,
+  "title": "Mit dem Roller in die Luft #shorts",
+  "description": "Ein Roller, eine Rampe, ein Abflug. Original-Clip: vinesauce – https://www.twitch.tv/vinesauce/clip/TubularHandsomeMeatloafWTRuck-gx7peEsxcGOwT31c\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #roller #stunt #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "roller",
+    "stunt",
+    "wasted"
+  ],
+  "tiktok": "Roller-Abflug 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Roller-Abflug 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "15 Prozent für die gefährlichsten Jobs?",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

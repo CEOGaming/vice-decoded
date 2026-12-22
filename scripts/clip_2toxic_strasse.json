@@ -1,0 +1,58 @@
+{
+  "id": "clip_2toxic_strasse",
+  "source": "https://www.twitch.tv/2toxicstreams/clip/DifficultColorfulJamChefFrank-rmQbSGUFwo8busTb",
+  "layout": "fill",
+  "hook": "WAS IST DAS FÜR 'NE STRASSE?",
+  "hook_full": true,
+  "title": "Was ist das für eine Straße? #shorts",
+  "description": "Ein Risiko, das fast schiefging. Original-Clip: 2toxicstreams – https://www.twitch.tv/2toxicstreams/clip/DifficultColorfulJamChefFrank-rmQbSGUFwo8busTb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #laster #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "laster",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Was für eine Straße 😭 #gta6 #gtavi #fyp",
+  "instagram": "Was für eine Straße 😭\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Was ist das für eine Straße?",
+          "2TOXIC"
+        ],
+        [
+          5,
+          12,
+          "Was soll man da machen? Einfach Risiko gehen?",
+          "2TOXIC"
+        ],
+        [
+          12,
+          16,
+          "Das Risiko hätte mich fast erwischt.",
+          "2TOXIC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "2toxicstreams",
+  "credit": "Clip: 2toxicstreams (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

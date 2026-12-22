@@ -1,0 +1,46 @@
+{
+  "id": "clip_twdkristina_explosion",
+  "source": "https://www.twitch.tv/twdkristina/clip/AttractiveAnnoyingCarabeefTheRinger-hbXX4s76316dUAo2",
+  "layout": "fill",
+  "hook": "EXPLOSION!",
+  "hook_full": true,
+  "title": "Explosion auf offener Straße #shorts",
+  "description": "Plötzlich knallt es. Original-Clip: twdkristina – https://www.twitch.tv/twdkristina/clip/AttractiveAnnoyingCarabeefTheRinger-hbXX4s76316dUAo2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #explosion #auto #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "explosion",
+    "auto",
+    "chaos"
+  ],
+  "tiktok": "Explosion! 💥 #gta6 #gtavi #fyp",
+  "instagram": "Explosion! 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Oh!",
+          "TWDKRISTINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "twdkristina",
+  "credit": "Clip: twdkristina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_khymiras_quad",
+  "source": "https://www.twitch.tv/khymiras/clip/AbstruseWrongGrasshopperBlargNaut-BgrUQHV58h_ga1Gh",
+  "layout": "fill",
+  "hook": "PERFEKT GEFAHREN",
+  "hook_full": true,
+  "title": "Perfekt gefahren mit dem Quad #shorts",
+  "description": "Sei frei! Original-Clip: khymiras – https://www.twitch.tv/khymiras/clip/AbstruseWrongGrasshopperBlargNaut-BgrUQHV58h_ga1Gh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Perfekt gefahren 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekt gefahren 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 8.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Sei frei!",
+          "KHYMIRAS"
+        ],
+        [
+          3,
+          8,
+          "Oh mein Gott, ist das dein Ernst?",
+          "KHYMIRAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "khymiras",
+  "credit": "Clip: khymiras (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

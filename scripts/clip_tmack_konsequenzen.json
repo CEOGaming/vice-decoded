@@ -1,0 +1,52 @@
+{
+  "id": "clip_tmack_konsequenzen",
+  "source": "https://www.twitch.tv/tmack6k/clip/AltruisticOnerousStrawberryFreakinStinkin-MMxBE0z8C2xEEOrE",
+  "layout": "fill",
+  "hook": "KONSEQUENZEN",
+  "hook_full": true,
+  "title": "Konsequenzen fürs Überreagieren #shorts",
+  "description": "Kleiner Rempler, große Reaktion. Original-Clip: tmack6k – https://www.twitch.tv/tmack6k/clip/AltruisticOnerousStrawberryFreakinStinkin-MMxBE0z8C2xEEOrE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #streit #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "streit",
+    "funny"
+  ],
+  "tiktok": "Konsequenzen 😤 #gta6 #gtavi #fyp",
+  "instagram": "Konsequenzen 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Jetzt geh ich auf Raubzug.",
+          "TMACK"
+        ],
+        [
+          22,
+          27,
+          "Ich hab dein Auto kaum berührt und du haust mich um?",
+          "TMACK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tmack6k",
+  "credit": "Clip: tmack6k (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

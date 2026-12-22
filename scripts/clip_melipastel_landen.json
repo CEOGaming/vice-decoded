@@ -1,0 +1,52 @@
+{
+  "id": "clip_melipastel_landen",
+  "source": "https://www.twitch.tv/melipastel/clip/ElegantUnusualMelonMrDestructoid-AFhHpYz6I0YUnzel",
+  "layout": "fill",
+  "hook": "KANN ICH EINFACH LANDEN?",
+  "hook_full": true,
+  "title": "Kann ich einfach landen? #shorts",
+  "description": "Der Heli sieht das anders. Original-Clip: melipastel – https://www.twitch.tv/melipastel/clip/ElegantUnusualMelonMrDestructoid-AFhHpYz6I0YUnzel\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heli #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heli",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Kann ich einfach landen? 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Kann ich einfach landen? 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          10,
+          "Wir haben den Heli. Da ist dein Hindernis.",
+          "MELIPASTEL"
+        ],
+        [
+          18,
+          22,
+          "Kann ich einfach landen?",
+          "MELIPASTEL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "melipastel",
+  "credit": "Clip: melipastel (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

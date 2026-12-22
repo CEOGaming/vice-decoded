@@ -1,0 +1,52 @@
+{
+  "id": "clip_badassmaximus_melone",
+  "source": "https://www.twitch.tv/badassmaximus/clip/ExpensiveHilariousQueleaJKanStyle-lVFgo3WsvmIaaved",
+  "layout": "fill",
+  "hook": "TOD DURCH WASSERMELONE",
+  "hook_full": true,
+  "title": "Tod durch Wassermelone #shorts",
+  "description": "Die gefährlichste Frucht in Vice City. Original-Clip: badassmaximus – https://www.twitch.tv/badassmaximus/clip/ExpensiveHilariousQueleaJKanStyle-lVFgo3WsvmIaaved\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #melone #chaos #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "melone",
+    "chaos",
+    "funny"
+  ],
+  "tiktok": "Tod durch Wassermelone 🍉 #gta6 #gtavi #fyp",
+  "instagram": "Tod durch Wassermelone 🍉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 35,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Schneller, schneller! Hier, nimm!",
+          "BADASSMAXIMUS"
+        ],
+        [
+          11,
+          14,
+          "Oh, das hassen wir. Okay, er ist hin.",
+          "BADASSMAXIMUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "badassmaximus",
+  "credit": "Clip: badassmaximus (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "clip_r0b2lit_flip",
+  "source": "https://www.twitch.tv/r0b2lit/clip/BusyCreativeCardShadyLulu-IBHawajYVSYXxoTm",
+  "layout": "fill",
+  "hook": "WAS FÜR EIN FLIP!",
+  "hook_full": true,
+  "title": "Was für ein Flip mit dem Jet #shorts",
+  "description": "Landung? Lieber ein Flip. Original-Clip: r0b2lit – https://www.twitch.tv/r0b2lit/clip/BusyCreativeCardShadyLulu-IBHawajYVSYXxoTm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #stunt #flip",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "stunt",
+    "flip"
+  ],
+  "tiktok": "Was für ein Flip! ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Was für ein Flip! ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "r0b2lit",
+  "credit": "Clip: r0b2lit (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

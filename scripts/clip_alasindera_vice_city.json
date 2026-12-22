@@ -1,0 +1,46 @@
+{
+  "id": "clip_alasindera_vice_city",
+  "source": "https://www.twitch.tv/alasindera/clip/FamousBigPheasantUWot-qBsme3SPgDwIoBwK",
+  "layout": "fill",
+  "hook": "SO FÄHRT MAN IN VICE CITY",
+  "hook_full": true,
+  "title": "So fährt man in Vice City #shorts",
+  "description": "Mit dem Käfer durch die Stadt. Original-Clip: alasindera – https://www.twitch.tv/alasindera/clip/FamousBigPheasantUWot-qBsme3SPgDwIoBwK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #vicecity #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "vicecity",
+    "funny"
+  ],
+  "tiktok": "So fährt man in Vice City 🚗 #gta6 #gtavi #fyp",
+  "instagram": "So fährt man in Vice City 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          16,
+          "Na gut. Das Ding ist so verrückt.",
+          "ALASINDERA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alasindera",
+  "credit": "Clip: alasindera (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

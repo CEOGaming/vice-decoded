@@ -1,0 +1,52 @@
+{
+  "id": "clip_frost_haltung",
+  "source": "https://www.twitch.tv/frost/clip/JollyIntelligentIcecreamVoteYea-HsrXQwU4yPYVoamr",
+  "layout": "fill",
+  "hook": "PERFEKTE HALTUNG",
+  "hook_full": true,
+  "title": "Perfekte Haltung... oder nicht #shorts",
+  "description": "Der Rücken sagt etwas anderes. Original-Clip: frost – https://www.twitch.tv/frost/clip/JollyIntelligentIcecreamVoteYea-HsrXQwU4yPYVoamr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #funny #kurz",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "funny",
+    "kurz"
+  ],
+  "tiktok": "Perfekte Haltung 😂 #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Haltung 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 11.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          8,
+          "Niemals ist das perfekte Haltung!",
+          "FROST"
+        ],
+        [
+          9,
+          11.6,
+          "Worüber reden wir hier?",
+          "FROST"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "frost",
+  "credit": "Clip: frost (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

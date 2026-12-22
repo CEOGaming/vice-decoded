@@ -1,0 +1,52 @@
+{
+  "id": "clip_chrismelberger_karma",
+  "source": "https://www.twitch.tv/chrismelberger/clip/SlipperySpotlessPizzaPastaThat-lQEpgHcnqZqcjNf3",
+  "layout": "fill",
+  "hook": "DAS IST KARMA",
+  "hook_full": true,
+  "title": "Backflip mit dem Fallschirm, dann Karma #shorts",
+  "description": "Er sagt es selbst: Karma. Original-Clip: chrismelberger – https://www.twitch.tv/chrismelberger/clip/SlipperySpotlessPizzaPastaThat-lQEpgHcnqZqcjNf3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #karma #fallschirm #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "karma",
+    "fallschirm",
+    "wasted"
+  ],
+  "tiktok": "Das ist Karma 💀 #gta6 #gtavi #fyp",
+  "instagram": "Das ist Karma 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 33,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Wir brauchen einen Backflip!",
+          "CHRIS"
+        ],
+        [
+          4,
+          8,
+          "Das war cool... ich hab's verdient. Karma.",
+          "CHRIS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chrismelberger",
+  "credit": "Clip: chrismelberger (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

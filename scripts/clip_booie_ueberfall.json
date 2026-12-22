@@ -1,0 +1,58 @@
+{
+  "id": "clip_booie_ueberfall",
+  "source": "https://www.twitch.tv/booie_legion211/clip/ArtsyStylishPotKappaWealth-vScWZR5VvgkKXI30",
+  "layout": "fill",
+  "hook": "IMMER NOCH EIN ÜBERFALL",
+  "hook_full": true,
+  "title": "Das ist immer noch ein Überfall #shorts",
+  "description": "Der Ladenbesitzer sieht das anders. Original-Clip: booie_legion211 – https://www.twitch.tv/booie_legion211/clip/ArtsyStylishPotKappaWealth-vScWZR5VvgkKXI30\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ueberfall #laden #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ueberfall",
+    "laden",
+    "funny"
+  ],
+  "tiktok": "Immer noch ein Überfall 😂 #gta6 #gtavi #fyp",
+  "instagram": "Immer noch ein Überfall 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 36.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Oh nein. Das ist immer noch ein Überfall.",
+          "BOOIE"
+        ],
+        [
+          11,
+          16,
+          "Was dachtest du, was passiert?",
+          "BOOIE"
+        ],
+        [
+          30,
+          36,
+          "Ich mach's fürs Geld.",
+          "BOOIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "booie_legion211",
+  "credit": "Clip: booie_legion211 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

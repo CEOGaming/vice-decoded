@@ -1,0 +1,52 @@
+{
+  "id": "clip_khymiras_gezielt",
+  "source": "https://www.twitch.tv/khymiras/clip/FrigidSavoryDelicataItsBoshyTime-Vl7tyglhfbDNl4Us",
+  "layout": "fill",
+  "hook": "PERFEKT GEZIELT",
+  "hook_full": true,
+  "title": "Perfekt gezielt vom Quad #shorts",
+  "description": "Treffer! Original-Clip: khymiras – https://www.twitch.tv/khymiras/clip/FrigidSavoryDelicataItsBoshyTime-Vl7tyglhfbDNl4Us\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #explosion #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "explosion",
+    "funny"
+  ],
+  "tiktok": "Perfekt gezielt 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Perfekt gezielt 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 11.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          9,
+          "Ist das dein Ernst?",
+          "KHYMIRAS"
+        ],
+        [
+          9,
+          11,
+          "Na also. Meine Güte.",
+          "KHYMIRAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "khymiras",
+  "credit": "Clip: khymiras (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_mrbubbly_pferd",
+  "source": "https://www.twitch.tv/mrbubblyttv/clip/EnergeticFaintRhinocerosAllenHuhu-rt7gASvEXPSQav6f",
+  "layout": "fill",
+  "hook": "GEGEN EIN PFERD VERLOREN",
+  "hook_full": true,
+  "title": "Gegen ein Pferd verloren #shorts",
+  "description": "Das Pferd gewinnt. Original-Clip: mrbubblyttv – https://www.twitch.tv/mrbubblyttv/clip/EnergeticFaintRhinocerosAllenHuhu-rt7gASvEXPSQav6f\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pferd #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pferd",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Gegen ein Pferd verloren 🐴 #gta6 #gtavi #fyp",
+  "instagram": "Gegen ein Pferd verloren 🐴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Yo!",
+          "MRBUBBLY"
+        ],
+        [
+          4,
+          5,
+          "Nee.",
+          "MRBUBBLY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mrbubblyttv",
+  "credit": "Clip: mrbubblyttv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_chiblee_bester_spieler",
+  "source": "https://www.twitch.tv/chiblee/clip/IronicPlayfulMuleArsonNoSexy-Aehq8jKAOBhbERdZ",
+  "layout": "fill",
+  "hook": "BESTER SPIELER ALLER ZEITEN",
+  "hook_full": true,
+  "title": "Fallschirm aufs Boot: perfekt #shorts",
+  "description": "Bester GTA-Spieler aller Zeiten. Original-Clip: chiblee – https://www.twitch.tv/chiblee/clip/IronicPlayfulMuleArsonNoSexy-Aehq8jKAOBhbERdZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #boot #win",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "boot",
+    "win"
+  ],
+  "tiktok": "Bester Spieler aller Zeiten 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Bester Spieler aller Zeiten 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          9,
+          "Perfekt! Ich bin ein Genie.",
+          "CHIBLEE"
+        ],
+        [
+          9,
+          12,
+          "Bester GTA-Spieler aller Zeiten!",
+          "CHIBLEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chiblee",
+  "credit": "Clip: chiblee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

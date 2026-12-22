@@ -1,0 +1,52 @@
+{
+  "id": "clip_vinesauce_bike_glitch",
+  "source": "https://www.twitch.tv/vinesauce/clip/PreciousFastDragonfruitLitFam-ztoyUhh0PTFoxEfh",
+  "layout": "fill",
+  "hook": "BIKE-GLITCH",
+  "hook_full": true,
+  "title": "Neuer Bike-Glitch entdeckt #shorts",
+  "description": "Bikes in GTA 6 sind wild. Original-Clip: vinesauce – https://www.twitch.tv/vinesauce/clip/PreciousFastDragonfruitLitFam-ztoyUhh0PTFoxEfh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #glitch #bike #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "glitch",
+    "bike",
+    "funny"
+  ],
+  "tiktok": "Bike-Glitch 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Bike-Glitch 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Wow! Bikes sind echt verbuggt.",
+          "VINESAUCE"
+        ],
+        [
+          6,
+          10,
+          "Ein neuer Glitch entdeckt.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

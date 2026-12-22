@@ -1,0 +1,52 @@
+{
+  "id": "clip_igobygraven_verschrien",
+  "source": "https://www.twitch.tv/igobygraven/clip/MotionlessNurturingDotterelNotLikeThis-ogZqJk3jSqvhLALB",
+  "layout": "fill",
+  "hook": "VERSCHRIEN!",
+  "hook_full": true,
+  "title": "Verschrien beim Rennstart #shorts",
+  "description": "Er hätte es nicht sagen sollen. Original-Clip: igobygraven – https://www.twitch.tv/igobygraven/clip/MotionlessNurturingDotterelNotLikeThis-ogZqJk3jSqvhLALB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Verschrien! 😂 #gta6 #gtavi #fyp",
+  "instagram": "Verschrien! 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Lass uns zum Start nichts Dummes machen.",
+          "IGOBYGRAVEN"
+        ],
+        [
+          12,
+          15,
+          "Mist. Warum hab ich das gesagt?",
+          "IGOBYGRAVEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "igobygraven",
+  "credit": "Clip: igobygraven (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
