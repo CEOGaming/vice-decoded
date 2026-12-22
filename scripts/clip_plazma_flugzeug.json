@@ -1,0 +1,70 @@
+{
+  "id": "clip_plazma_flugzeug",
+  "source": "https://www.twitch.tv/plazma_de/clip/IntelligentHorribleTermitePRChase-nD5Nht-p2SQ8KkEd",
+  "layout": "fill",
+  "hook": "SPIRALE VOM FLÜGEL",
+  "hook_full": true,
+  "title": "Vom Flugzeugflügel in die Spirale #shorts",
+  "description": "Er fliegt wie eine Spirale nach oben. Original-Clip: plazma_de – https://www.twitch.tv/plazma_de/clip/IntelligentHorribleTermitePRChase-nD5Nht-p2SQ8KkEd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #deutsch #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "deutsch",
+    "chaos"
+  ],
+  "tiktok": "Spirale vom Flügel ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Spirale vom Flügel ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 36,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Er ist richtig dumm.",
+          "PLAZMA"
+        ],
+        [
+          5,
+          11,
+          "Er fliegt erst mal nach oben wie eine Spirale!",
+          "PLAZMA"
+        ],
+        [
+          14,
+          18,
+          "Hast du einen Pilotenschein, ja?",
+          "PLAZMA"
+        ],
+        [
+          28,
+          34,
+          "Alter, wir stürzen ab! Was machst du?",
+          "PLAZMA"
+        ],
+        [
+          35,
+          36,
+          "Er stürzt auch ab!",
+          "PLAZMA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "plazma_de",
+  "credit": "Clip: plazma_de (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_cengo_schiessstand",
+  "source": "https://www.twitch.tv/cengo/clip/PoliteDeafGiraffeBabyRage-TBnv2kTcwMatSKsv",
+  "layout": "fill",
+  "hook": "VOLLTREFFER-SERIE",
+  "hook_full": true,
+  "title": "Cengo am Schießstand #shorts",
+  "description": "Treffer um Treffer am Schießstand. Original-Clip: cengo – https://www.twitch.tv/cengo/clip/PoliteDeafGiraffeBabyRage-TBnv2kTcwMatSKsv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schiessstand #deutsch #skill",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schiessstand",
+    "deutsch",
+    "skill"
+  ],
+  "tiktok": "Volltreffer 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Volltreffer 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          15,
+          "Na ja.",
+          "CENGO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cengo",
+  "credit": "Clip: cengo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

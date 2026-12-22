@@ -1,0 +1,64 @@
+{
+  "id": "clip_profound_wir_schaffen",
+  "source": "https://www.twitch.tv/profoundbadness/clip/DependableKitschyCheesecakeKlappa-ev7f67lkh--7olmt",
+  "layout": "fill",
+  "hook": "WIR SCHAFFEN DAS, JAY",
+  "hook_full": true,
+  "title": "Wir schaffen das, Jay... oder nicht #shorts",
+  "description": "Das Rennen nimmt eine Wendung. Original-Clip: profoundbadness – https://www.twitch.tv/profoundbadness/clip/DependableKitschyCheesecakeKlappa-ev7f67lkh--7olmt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Wir schaffen das 😅 #gta6 #gtavi #fyp",
+  "instagram": "Wir schaffen das 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Los, wir fahren gegen den X2!",
+          "PROFOUND"
+        ],
+        [
+          6,
+          8,
+          "Verdammt.",
+          "PROFOUND"
+        ],
+        [
+          17,
+          19,
+          "Wir schaffen das, Jay.",
+          "PROFOUND"
+        ],
+        [
+          21,
+          25,
+          "Okay, wir schaffen das nicht.",
+          "PROFOUND"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "profoundbadness",
+  "credit": "Clip: profoundbadness (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

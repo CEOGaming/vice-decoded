@@ -1,0 +1,46 @@
+{
+  "id": "clip_adzno_jumpscare",
+  "source": "https://www.twitch.tv/adznogame/clip/FantasticAstuteCroissantTF2John-6GYie-G0FfP3DZqL",
+  "layout": "fill",
+  "hook": "JUMPSCARE IM VERKEHR",
+  "hook_full": true,
+  "title": "Jumpscare mitten im Verkehr #shorts",
+  "description": "Er hat sich richtig erschreckt. Original-Clip: adznogame – https://www.twitch.tv/adznogame/clip/FantasticAstuteCroissantTF2John-6GYie-G0FfP3DZqL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jumpscare #npc #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jumpscare",
+    "npc",
+    "funny"
+  ],
+  "tiktok": "Jumpscare 😱 #gta6 #gtavi #fyp",
+  "instagram": "Jumpscare 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10,
+          "Oh Mist, sorry! Das war ein Jumpscare!",
+          "ADZNOGAME"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "adznogame",
+  "credit": "Clip: adznogame (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

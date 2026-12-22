@@ -1,0 +1,64 @@
+{
+  "id": "clip_nixstah_letzte_kurve",
+  "source": "https://www.twitch.tv/nixstah/clip/OriginalReliableSoymilkFailFish-2CNBJeMId6qp0eVy",
+  "layout": "fill",
+  "hook": "LETZTE KURVE!",
+  "hook_full": true,
+  "title": "Die letzte Kurve entscheidet alles #shorts",
+  "description": "Wenn der dich jetzt rammt... Original-Clip: nixstah – https://www.twitch.tv/nixstah/clip/OriginalReliableSoymilkFailFish-2CNBJeMId6qp0eVy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #sieg #spannung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "sieg",
+    "spannung"
+  ],
+  "tiktok": "Letzte Kurve! 🏁 #gta6 #gtavi #fyp",
+  "instagram": "Letzte Kurve! 🏁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 35.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Wenn der dich jetzt rammt, flipp ich aus.",
+          "NIXSTAH"
+        ],
+        [
+          6,
+          10,
+          "Das ist die letzte Kurve.",
+          "NIXSTAH"
+        ],
+        [
+          20,
+          26,
+          "Oh mein Gott, Bro!",
+          "NIXSTAH"
+        ],
+        [
+          28,
+          34,
+          "Das Rennen war so hart. Erster!",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

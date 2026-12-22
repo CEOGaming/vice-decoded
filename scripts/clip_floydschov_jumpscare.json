@@ -1,0 +1,39 @@
+{
+  "id": "clip_floydschov_jumpscare",
+  "source": "https://www.twitch.tv/floydschov/clip/RelatedDeafMelonDansGame-ZsdfADJnxX3FyjoS",
+  "layout": "fill",
+  "hook": "JUMPSCARE!",
+  "hook_full": true,
+  "title": "Jumpscare im dunklen Raum #shorts",
+  "description": "Er hat nicht damit gerechnet. Original-Clip: floydschov – https://www.twitch.tv/floydschov/clip/RelatedDeafMelonDansGame-ZsdfADJnxX3FyjoS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jumpscare #deutsch #horror",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jumpscare",
+    "deutsch",
+    "horror"
+  ],
+  "tiktok": "Jumpscare! 😱 #gta6 #gtavi #fyp",
+  "instagram": "Jumpscare! 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 11.6,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "floydschov",
+  "credit": "Clip: floydschov (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

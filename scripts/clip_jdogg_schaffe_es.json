@@ -1,0 +1,64 @@
+{
+  "id": "clip_jdogg_schaffe_es",
+  "source": "https://www.twitch.tv/jdoggf187/clip/ToughBombasticFiddleheadsNerfBlueBlaster-7R2yBJI7bOZqviMy",
+  "layout": "fill",
+  "hook": "ICH SCHAFFE DAS!",
+  "hook_full": true,
+  "title": "Durch die Hochhäuser fliegen #shorts",
+  "description": "Er schafft das... oder? Original-Clip: jdoggf187 – https://www.twitch.tv/jdoggf187/clip/ToughBombasticFiddleheadsNerfBlueBlaster-7R2yBJI7bOZqviMy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #crash #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "crash",
+    "wasted"
+  ],
+  "tiktok": "Ich schaffe das ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Ich schaffe das ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 50.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Ich flieg zwischen den Gebäuden durch.",
+          "JDOGG"
+        ],
+        [
+          9,
+          15,
+          "Das war knapp! Oh nein.",
+          "JDOGG"
+        ],
+        [
+          20,
+          30,
+          "Ich glaub nicht, dass ich das schaffe.",
+          "JDOGG"
+        ],
+        [
+          36,
+          42,
+          "Wir kriegen Ärger. Raus, raus!",
+          "JDOGG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jdoggf187",
+  "credit": "Clip: jdoggf187 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_valarrys_leeres_auto",
+  "source": "https://www.twitch.tv/valarrys/clip/CooperativeGiftedFerretDogFace-dleoYhMwt-kNGgIb",
+  "layout": "fill",
+  "hook": "DAS LEERE AUTO",
+  "hook_full": true,
+  "title": "Nur kurz in das leere Auto springen #shorts",
+  "description": "Niemand kommt zurück... oder? Original-Clip: valarrys – https://www.twitch.tv/valarrys/clip/CooperativeGiftedFerretDogFace-dleoYhMwt-kNGgIb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Das leere Auto 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Das leere Auto 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 45,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Keiner kommt zurück für das Auto.",
+          "VALARRYS"
+        ],
+        [
+          39,
+          40,
+          "Nein, ist es nicht.",
+          "VALARRYS"
+        ],
+        [
+          40,
+          41,
+          "Verdammt!",
+          "VALARRYS"
+        ],
+        [
+          41,
+          44,
+          "Doch, ist es.",
+          "VALARRYS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "valarrys",
+  "credit": "Clip: valarrys (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_muva_jason_fahren",
+  "source": "https://www.twitch.tv/muvaellaivy/clip/CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv",
+  "layout": "fill",
+  "hook": "JASON KANN NICHT FAHREN",
+  "hook_full": true,
+  "title": "Jason kann einfach nicht fahren #shorts",
+  "description": "Darum darf Jason nicht ans Steuer. Original-Clip: muvaellaivy – https://www.twitch.tv/muvaellaivy/clip/CorrectEmpathicDuckHassanChop-m1Ttk6dIJC9_j4Gv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #auto #rage",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "auto",
+    "rage"
+  ],
+  "tiktok": "Jason kann nicht fahren 😤 #gta6 #gtavi #fyp",
+  "instagram": "Jason kann nicht fahren 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Gib Gas! Oh mein Gott!",
+          "MUVAELLAIVY"
+        ],
+        [
+          12,
+          20,
+          "Jason, Jason, Jason!",
+          "MUVAELLAIVY"
+        ],
+        [
+          25,
+          30,
+          "Siehst du, warum ich dich nicht fahren lasse?",
+          "MUVAELLAIVY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "muvaellaivy",
+  "credit": "Clip: muvaellaivy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

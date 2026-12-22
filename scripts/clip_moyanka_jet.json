@@ -1,0 +1,58 @@
+{
+  "id": "clip_moyanka_jet",
+  "source": "https://www.twitch.tv/moyanka/clip/PlainRudeStarlingRalpherZ--eLjClvS0gjUKdIc",
+  "layout": "fill",
+  "hook": "MO KLAUT EINEN JET",
+  "hook_full": true,
+  "title": "Mo klaut einen Kampfjet #shorts",
+  "description": "Achtung, crazy! Original-Clip: moyanka – https://www.twitch.tv/moyanka/clip/PlainRudeStarlingRalpherZ--eLjClvS0gjUKdIc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jet #deutsch #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jet",
+    "deutsch",
+    "chaos"
+  ],
+  "tiktok": "Mo klaut einen Jet ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Mo klaut einen Jet ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Achtung! Crazy!",
+          "MOYANKA"
+        ],
+        [
+          45,
+          52,
+          "Sobald ein Gitter über 4 Meter hoch ist, wird's unkaputtbar.",
+          "MOYANKA"
+        ],
+        [
+          56,
+          60,
+          "Weil ich fast gestorben bin?",
+          "MOYANKA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "moyanka",
+  "credit": "Clip: moyanka (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_jordie_panzer",
+  "source": "https://www.twitch.tv/sociallyjordie/clip/BillowingTastyPigBIRB-GrSt90rLvBBX6J6L",
+  "layout": "fill",
+  "hook": "10-SEKUNDEN-CRASH-REGEL",
+  "hook_full": true,
+  "title": "Die 10-Sekunden-Crash-Regel #shorts",
+  "description": "Ein Crash, dann ein Gefühl wie im Panzer. Original-Clip: sociallyjordie – https://www.twitch.tv/sociallyjordie/clip/BillowingTastyPigBIRB-GrSt90rLvBBX6J6L\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #crash #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "crash",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "10-Sekunden-Regel 💥 #gta6 #gtavi #fyp",
+  "instagram": "10-Sekunden-Regel 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Oh, ich werd von einem Mädchen geschlagen.",
+          "SOCIALLYJORDIE"
+        ],
+        [
+          3,
+          5,
+          "Ist okay.",
+          "SOCIALLYJORDIE"
+        ],
+        [
+          25,
+          30,
+          "Wie geht's dir? Wie in einem Panzer.",
+          "SOCIALLYJORDIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sociallyjordie",
+  "credit": "Clip: sociallyjordie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

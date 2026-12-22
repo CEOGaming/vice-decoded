@@ -1,0 +1,52 @@
+{
+  "id": "clip_rachelkay_autopilot",
+  "source": "https://www.twitch.tv/rachelkay/clip/AverageAdventurousAlligatorPRChase-Qk6WPAQv9m9LijxD",
+  "layout": "fill",
+  "hook": "AUTOPILOT HAT VERSAGT",
+  "hook_full": true,
+  "title": "Der Autopilot war schuld #shorts",
+  "description": "Deshalb hat die Polizei sie erwischt. Original-Clip: rachelkay – https://www.twitch.tv/rachelkay/clip/AverageAdventurousAlligatorPRChase-Qk6WPAQv9m9LijxD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #autopilot #polizei #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "autopilot",
+    "polizei",
+    "funny"
+  ],
+  "tiktok": "Autopilot versagt 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Autopilot versagt 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          8,
+          "Der Autopilot hat nicht mal funktioniert.",
+          "RACHELKAY"
+        ],
+        [
+          12,
+          17,
+          "Darum hat mich die Polizei erwischt, er hat immer gebremst.",
+          "RACHELKAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rachelkay",
+  "credit": "Clip: rachelkay (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

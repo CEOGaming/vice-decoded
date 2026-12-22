@@ -1,0 +1,52 @@
+{
+  "id": "clip_peter_nebel",
+  "source": "https://www.twitch.tv/peter/clip/MuddyDirtyCourgettePermaSmug-FYji7KoTXPCbQf9z",
+  "layout": "fill",
+  "hook": "PETE NIMMT EINEN ANHALTER MIT",
+  "hook_full": true,
+  "title": "Pete nimmt einen Anhalter mit #shorts",
+  "description": "Eine Fahrt durch den Nebel. Original-Clip: peter – https://www.twitch.tv/peter/clip/MuddyDirtyCourgettePermaSmug-FYji7KoTXPCbQf9z\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #anhalter #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "anhalter",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Anhalter 👍 #gta6 #gtavi #fyp",
+  "instagram": "Anhalter 👍\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Beim Fahren könnten wir in Nebel geraten.",
+          "PETER"
+        ],
+        [
+          6,
+          10,
+          "Und auf Widerstand stoßen.",
+          "PETER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "peter",
+  "credit": "Clip: peter (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

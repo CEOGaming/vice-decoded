@@ -1,0 +1,58 @@
+{
+  "id": "clip_renn_chat",
+  "source": "https://www.twitch.tv/renn/clip/HomelyCooperativeCoyoteSquadGoals-mm0j7Gx_P6KNB_Fv",
+  "layout": "fill",
+  "hook": "NICHT DEN CHAT LESEN",
+  "hook_full": true,
+  "title": "Gut, dass er den Chat nicht gelesen hat #shorts",
+  "description": "Lesen und fahren geht nicht. Original-Clip: renn – https://www.twitch.tv/renn/clip/HomelyCooperativeCoyoteSquadGoals-mm0j7Gx_P6KNB_Fv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bike #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bike",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Nicht den Chat lesen 😅 #gta6 #gtavi #fyp",
+  "instagram": "Nicht den Chat lesen 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Ich kann den Chat nicht lesen, sonst crash ich wieder.",
+          "RENN"
+        ],
+        [
+          7,
+          11,
+          "Das wäre echt witzig.",
+          "RENN"
+        ],
+        [
+          12,
+          16,
+          "Das schaff ich gerade nicht.",
+          "RENN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "renn",
+  "credit": "Clip: renn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

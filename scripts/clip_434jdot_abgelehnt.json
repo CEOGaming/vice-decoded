@@ -1,0 +1,52 @@
+{
+  "id": "clip_434jdot_abgelehnt",
+  "source": "https://www.twitch.tv/434jdot/clip/TangentialDeterminedKleeTheRinger-2O9FQhcDgRGz-W1P",
+  "layout": "fill",
+  "hook": "ABGELEHNT!",
+  "hook_full": true,
+  "title": "Abgelehnt, Bro #shorts",
+  "description": "Der Deal platzt. Original-Clip: 434jdot – https://www.twitch.tv/434jdot/clip/TangentialDeterminedKleeTheRinger-2O9FQhcDgRGz-W1P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #funny #deal",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "funny",
+    "deal"
+  ],
+  "tiktok": "Abgelehnt! 😭 #gta6 #gtavi #fyp",
+  "instagram": "Abgelehnt! 😭\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          12,
+          18,
+          "Gib mir wenigstens eins.",
+          "434JDOT"
+        ],
+        [
+          26,
+          30,
+          "Komm schon, Bro.",
+          "434JDOT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "434jdot",
+  "credit": "Clip: 434jdot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_scyreuryx_gefallen",
+  "source": "https://www.twitch.tv/scyreuryx/clip/OriginalGlutenFreeLasagnaPeoplesChamp-hplQB9yuwZPkS0A1",
+  "layout": "fill",
+  "hook": "SIE IST EINFACH GEFALLEN",
+  "hook_full": true,
+  "title": "Sie ist einfach ins Wasser gefallen #shorts",
+  "description": "Waffe raus, Gleichgewicht weg. Original-Clip: scyreuryx – https://www.twitch.tv/scyreuryx/clip/OriginalGlutenFreeLasagnaPeoplesChamp-hplQB9yuwZPkS0A1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wasser #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wasser",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Einfach gefallen 😂 #gta6 #gtavi #fyp",
+  "instagram": "Einfach gefallen 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Oh nein, ich wollte die Waffe nicht ziehen.",
+          "SCYREURYX"
+        ],
+        [
+          27,
+          30,
+          "Na, was ist mit dir los?",
+          "SCYREURYX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "scyreuryx",
+  "credit": "Clip: scyreuryx (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

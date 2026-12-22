@@ -1,0 +1,70 @@
+{
+  "id": "clip_nixstah_feuer",
+  "source": "https://www.twitch.tv/nixstah/clip/DeadIntelligentKeyboardPrimeMe-b-zyFGFn-1pvzX0k",
+  "layout": "fill",
+  "hook": "STOP, DROP AND ROLL!",
+  "hook_full": true,
+  "title": "Brennendes Auto wie Ghost Rider #shorts",
+  "description": "Erst cool, dann heiß. Original-Clip: nixstah – https://www.twitch.tv/nixstah/clip/DeadIntelligentKeyboardPrimeMe-b-zyFGFn-1pvzX0k\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #feuer #auto #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "feuer",
+    "auto",
+    "chaos"
+  ],
+  "tiktok": "Stop, drop and roll 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Stop, drop and roll 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          8,
+          "Ich wusste nicht, dass das geht!",
+          "NIXSTAH"
+        ],
+        [
+          9,
+          11,
+          "Wie Ghost Rider, oder?",
+          "NIXSTAH"
+        ],
+        [
+          16,
+          19,
+          "Mein Auto verliert Öl.",
+          "NIXSTAH"
+        ],
+        [
+          30,
+          34,
+          "Oh mein Gott!",
+          "NIXSTAH"
+        ],
+        [
+          35,
+          40,
+          "Stop, drop and roll!",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

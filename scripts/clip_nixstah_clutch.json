@@ -1,0 +1,70 @@
+{
+  "id": "clip_nixstah_clutch",
+  "source": "https://www.twitch.tv/nixstah/clip/BlatantVictoriousBearOhMyDog-Q9j7QSJWkPsWTVe6",
+  "layout": "fill",
+  "hook": "WAS FÜR EIN CLUTCH",
+  "hook_full": true,
+  "title": "Was für ein Clutch im Rennen #shorts",
+  "description": "Kino pur. Original-Clip: nixstah – https://www.twitch.tv/nixstah/clip/BlatantVictoriousBearOhMyDog-Q9j7QSJWkPsWTVe6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #clutch #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "clutch",
+    "stunt"
+  ],
+  "tiktok": "Was für ein Clutch 🏆 #gta6 #gtavi #fyp",
+  "instagram": "Was für ein Clutch 🏆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Komm schon! Komm schon!",
+          "NIXSTAH"
+        ],
+        [
+          6,
+          9,
+          "Nein! Nein!",
+          "NIXSTAH"
+        ],
+        [
+          12,
+          18,
+          "Oh, Kino! Kino!",
+          "NIXSTAH"
+        ],
+        [
+          30,
+          34,
+          "Das war ein guter Clutch!",
+          "NIXSTAH"
+        ],
+        [
+          35,
+          40,
+          "Oh mein Gott, Bro!",
+          "NIXSTAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nixstah",
+  "credit": "Clip: nixstah (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

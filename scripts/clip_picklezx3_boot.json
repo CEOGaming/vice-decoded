@@ -1,0 +1,58 @@
+{
+  "id": "clip_picklezx3_boot",
+  "source": "https://www.twitch.tv/picklezx3/clip/IntelligentArtisticCrabsPRChase-koZKNiew5YdIuENh",
+  "layout": "fill",
+  "hook": "BOOT VERFEHLT?",
+  "hook_full": true,
+  "title": "Fallschirm aufs Boot: knapp daneben? #shorts",
+  "description": "Er hat nicht verfehlt... vielleicht. Original-Clip: picklezx3 – https://www.twitch.tv/picklezx3/clip/IntelligentArtisticCrabsPRChase-koZKNiew5YdIuENh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #boot #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "boot",
+    "fail"
+  ],
+  "tiktok": "Boot verfehlt? 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Boot verfehlt? 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Yo, ich hab vergessen, wie das geht.",
+          "PICKLEZX3"
+        ],
+        [
+          8,
+          20,
+          "Ich hab nicht verfehlt, Leute!",
+          "PICKLEZX3"
+        ],
+        [
+          25,
+          27,
+          "Vielleicht doch.",
+          "PICKLEZX3"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "picklezx3",
+  "credit": "Clip: picklezx3 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
