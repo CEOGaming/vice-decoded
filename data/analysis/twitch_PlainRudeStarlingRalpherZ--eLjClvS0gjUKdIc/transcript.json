@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 44.6,
+      "text": "Achtung! Crazy!"
+    },
+    {
+      "start": 44.6,
+      "end": 52.7,
+      "text": "Sobald ein Gitter über 4 Meter hoch ist, wird es unkabut wahr."
+    },
+    {
+      "start": 52.7,
+      "end": 56.4,
+      "text": "Das ist im Leben echt... im Echel."
+    },
+    {
+      "start": 56.4,
+      "end": 58.4,
+      "text": "Wieso lässt du den so vielleicht, weil ich fast gestorben bin?"
+    },
+    {
+      "start": 58.4,
+      "end": 60.4,
+      "text": "Ich meine, er hat sich nur..."
+    }
+  ]
+}

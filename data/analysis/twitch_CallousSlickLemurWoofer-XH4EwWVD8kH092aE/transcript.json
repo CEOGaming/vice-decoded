@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.8,
+      "text": "Okay back on the GPS"
+    },
+    {
+      "start": 9.3,
+      "end": 22.4,
+      "text": "Is there a job"
+    },
+    {
+      "start": 28.9,
+      "end": 33.5,
+      "text": "Mama he's gonna get what we need to get a rabies shot"
+    }
+  ]
+}

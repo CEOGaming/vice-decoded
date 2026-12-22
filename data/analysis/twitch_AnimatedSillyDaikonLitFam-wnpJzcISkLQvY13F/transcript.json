@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 1.7,
+      "text": "does"
+    },
+    {
+      "start": 1.7,
+      "end": 3.1,
+      "text": "Can I"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Can push what does?"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "trapped personal alarm"
+    },
+    {
+      "start": 9.4,
+      "end": 14.3,
+      "text": "Sometimes I feel trapped emotionally. Hello"
+    }
+  ]
+}

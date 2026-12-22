@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 18.5,
+      "end": 19.3,
+      "text": "On va entrer au-dessus."
+    },
+    {
+      "start": 21.9,
+      "end": 23.0,
+      "text": "Bon, montrez où t'as trouvé le code."
+    },
+    {
+      "start": 24.5,
+      "end": 25.6,
+      "text": "Euh, juste à côté, là."
+    },
+    {
+      "start": 25.9,
+      "end": 26.4,
+      "text": "Ici."
+    },
+    {
+      "start": 42.6,
+      "end": 44.2,
+      "text": "Le mec qui est qui l'entrée, c'est par devant, vraiment."
+    },
+    {
+      "start": 46.8,
+      "end": 47.5,
+      "text": "Mais c'est à merde, moi."
+    },
+    {
+      "start": 57.5,
+      "end": 58.2,
+      "text": "Je rentrerai par là."
+    },
+    {
+      "start": 58.2,
+      "end": 58.8,
+      "text": "Attends."
+    },
+    {
+      "start": 59.4,
+      "end": 60.1,
+      "text": "Quoi, tu vois ?"
+    }
+  ]
+}

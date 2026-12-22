@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 7.2,
+      "text": "Yo, you win."
+    },
+    {
+      "start": 7.2,
+      "end": 12.9,
+      "text": "Oh, come on."
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "There we go."
+    },
+    {
+      "start": 13.9,
+      "end": 15.6,
+      "text": "Oh, my."
+    }
+  ]
+}

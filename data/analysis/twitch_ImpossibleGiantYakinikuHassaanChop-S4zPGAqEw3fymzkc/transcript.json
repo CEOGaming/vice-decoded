@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.5,
+      "text": "Ready?"
+    },
+    {
+      "start": 12.5,
+      "end": 14.9,
+      "text": "Abort! Abort! Abort! I didn't mean to do that!"
+    },
+    {
+      "start": 14.9,
+      "end": 18.4,
+      "text": "I was reloading my gun!"
+    },
+    {
+      "start": 18.4,
+      "end": 21.9,
+      "text": "I was reloading... I was... the gun was..."
+    },
+    {
+      "start": 21.9,
+      "end": 24.7,
+      "text": "Sorry. Sorry."
+    },
+    {
+      "start": 24.7,
+      "end": 30.0,
+      "text": "I didn't even... I was... I had the gun out and I pressed reload, but then..."
+    },
+    {
+      "start": 30.0,
+      "end": 32.1,
+      "text": "That's my bad."
+    },
+    {
+      "start": 32.1,
+      "end": 35.3,
+      "text": "We'll just do a... ah, we'll do a different one."
+    },
+    {
+      "start": 35.3,
+      "end": 41.1,
+      "text": "No, have a lead on me."
+    },
+    {
+      "start": 41.1,
+      "end": 42.6,
+      "text": "No, they don't."
+    },
+    {
+      "start": 42.6,
+      "end": 46.5,
+      "text": "Hi."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Robię bakflipa."
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Nie zrobiłem bakflipa jednak."
+    }
+  ]
+}

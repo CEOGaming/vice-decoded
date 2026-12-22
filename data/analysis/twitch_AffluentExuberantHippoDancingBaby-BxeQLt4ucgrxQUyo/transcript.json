@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "and sees that hat."
+    },
+    {
+      "start": 1.0,
+      "end": 4.0,
+      "text": "I don't know exactly what's going on here."
+    },
+    {
+      "start": 4.0,
+      "end": 8.6,
+      "text": "Do you think I can help her chat?"
+    },
+    {
+      "start": 8.6,
+      "end": 13.1,
+      "text": "I'm trying to help."
+    },
+    {
+      "start": 13.1,
+      "end": 17.0,
+      "text": "You said you wanted to be shot."
+    },
+    {
+      "start": 17.0,
+      "end": 18.2,
+      "text": "I'm solving problems."
+    },
+    {
+      "start": 18.2,
+      "end": 19.1,
+      "text": "I'm a problem solver."
+    },
+    {
+      "start": 19.1,
+      "end": 22.0,
+      "text": "You guys heard that, right?"
+    },
+    {
+      "start": 22.0,
+      "end": 23.9,
+      "text": "She said I'd rather be shot in the face."
+    },
+    {
+      "start": 23.9,
+      "end": 28.1,
+      "text": "I'm helping her cleanse her addiction to Salerica."
+    },
+    {
+      "start": 28.1,
+      "end": 29.3,
+      "text": "I'm getting her out of the cult."
+    },
+    {
+      "start": 29.3,
+      "end": 31.5,
+      "text": "I'm delivering her, if you will."
+    },
+    {
+      "start": 31.5,
+      "end": 33.3,
+      "text": "That's the kind of delivery person I am."
+    }
+  ]
+}

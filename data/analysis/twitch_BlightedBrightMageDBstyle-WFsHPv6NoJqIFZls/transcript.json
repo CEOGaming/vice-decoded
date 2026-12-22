@@ -1,0 +1,25 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Elää. Apua."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Sikaa."
+    },
+    {
+      "start": 4.0,
+      "end": 20.5,
+      "text": "Sikaa elää tuu."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Ensivaikutella on tärkitty."
+    }
+  ]
+}

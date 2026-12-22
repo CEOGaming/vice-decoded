@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "Não, já essa barriga me pesa, entendeu?"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Eita! Agora o..."
+    },
+    {
+      "start": 5.3,
+      "end": 9.2,
+      "text": "Pai... Pai?"
+    },
+    {
+      "start": 9.2,
+      "end": 15.3,
+      "text": "Tá de vez em mais!"
+    },
+    {
+      "start": 15.3,
+      "end": 17.4,
+      "text": "Tá aí, ela só volta..."
+    }
+  ]
+}

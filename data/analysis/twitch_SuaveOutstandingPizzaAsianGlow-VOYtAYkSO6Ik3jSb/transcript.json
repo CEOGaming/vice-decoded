@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I don't invite anyone over after midnight."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I don't know. It works. It's fine."
+    },
+    {
+      "start": 5.0,
+      "end": 9.0,
+      "text": "I'm so good at being a law-abiding citizen."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Where's my horn?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.5,
+      "text": "No!"
+    },
+    {
+      "start": 12.5,
+      "end": 16.9,
+      "text": "God, she's driving."
+    },
+    {
+      "start": 16.9,
+      "end": 57.1,
+      "text": "I have insurance."
+    }
+  ]
+}

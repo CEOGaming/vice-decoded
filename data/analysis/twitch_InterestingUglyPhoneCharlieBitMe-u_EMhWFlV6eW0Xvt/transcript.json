@@ -1,0 +1,60 @@
+{
+  "language": "gl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Vale, pues tu mira, tu mira, mira, mira"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ahor, ahor, ahor, ahor"
+    },
+    {
+      "start": 4.0,
+      "end": 11.9,
+      "text": "A ver, a ver, a ver"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "Wow!"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Eh..."
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Ey..."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Viva, viva!"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "Tu xa, tu xa"
+    },
+    {
+      "start": 23.9,
+      "end": 25.9,
+      "text": "Jamaradón, que flipa, sabe?"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "De Somboku, eh?"
+    },
+    {
+      "start": 29.9,
+      "end": 31.9,
+      "text": "Casi me camorastejas, chavás"
+    }
+  ]
+}

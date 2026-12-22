@@ -1,0 +1,35 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ti dovete calmare?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Perché a me che l'ho fatto a posto?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Non ve l'hanno letto"
+    },
+    {
+      "start": 6.0,
+      "end": 14.7,
+      "text": "Non ve l'hanno... ho perso pacchetto"
+    },
+    {
+      "start": 14.7,
+      "end": 22.3,
+      "text": "Cosa va il pacchetto?"
+    },
+    {
+      "start": 22.3,
+      "end": 30.8,
+      "text": "Va ragazzi!"
+    }
+  ]
+}

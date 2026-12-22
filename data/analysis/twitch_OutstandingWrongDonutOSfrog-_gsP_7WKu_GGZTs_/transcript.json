@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Get off of me!"
+    },
+    {
+      "start": 1.0,
+      "end": 3.9,
+      "text": "Never!"
+    },
+    {
+      "start": 3.9,
+      "end": 4.9,
+      "text": "Jay, leave him alone, man."
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "It ain't worth it, bruh."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Jay, leave him alone, bruh."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "Yo, Jay!"
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "Yo, chill!"
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "It's enough."
+    },
+    {
+      "start": 13.9,
+      "end": 14.9,
+      "text": "It's enough."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Got it."
+    }
+  ]
+}

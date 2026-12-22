@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 7.2,
+      "text": "Come this shit. This is tough, bro. I didn't know you could do this"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Lots some ghostriders shit, right?"
+    },
+    {
+      "start": 11.2,
+      "end": 15.3,
+      "text": "This is badass"
+    },
+    {
+      "start": 15.5,
+      "end": 21.6,
+      "text": "My car's leaking oil"
+    },
+    {
+      "start": 30.2,
+      "end": 35.4,
+      "text": "Yo, yo, yo, yo, oh my god. Oh my god"
+    },
+    {
+      "start": 35.4,
+      "end": 40.7,
+      "text": "Yo, stop chop a roll stop chop a roll stop chop a roll"
+    }
+  ]
+}

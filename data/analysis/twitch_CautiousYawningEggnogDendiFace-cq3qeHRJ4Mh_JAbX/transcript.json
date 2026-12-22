@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.8,
+      "text": "dieses Haus in dieser Garage hier. Genau hier. Hier ist das. Schaut mal bei Starfish Island"
+    },
+    {
+      "start": 9.8,
+      "end": 16.5,
+      "text": "und jetzt langsam zu diesem Haus hier. Genau da. Da ist das schnellste Motorrad. Gib"
+    },
+    {
+      "start": 16.5,
+      "end": 23.4,
+      "text": "euch das mal. Warte ich mache was. Gib euch wie schnell. Das ist das schnellste Motorrad in"
+    },
+    {
+      "start": 23.4,
+      "end": 23.9,
+      "text": "jeden Fall."
+    }
+  ]
+}

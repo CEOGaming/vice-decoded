@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 1.8,
+      "text": "Put it right to the test, y'all."
+    },
+    {
+      "start": 1.8,
+      "end": 2.6,
+      "text": "Look, she locked it."
+    },
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "That's it."
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Look, check him out."
+    },
+    {
+      "start": 6.6,
+      "end": 10.1,
+      "text": "Check him out."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Dang, bulletproof."
+    },
+    {
+      "start": 12.1,
+      "end": 14.9,
+      "text": "We'll get that bulletproof going towards us, man."
+    },
+    {
+      "start": 14.9,
+      "end": 17.8,
+      "text": "Can't go wrong with it, man."
+    },
+    {
+      "start": 17.8,
+      "end": 25.8,
+      "text": "For real, it's going bulletproof."
+    },
+    {
+      "start": 25.8,
+      "end": 28.2,
+      "text": "All right, it's the location right here in Stockyard."
+    },
+    {
+      "start": 28.2,
+      "end": 30.9,
+      "text": "Go right here to this location."
+    },
+    {
+      "start": 30.9,
+      "end": 31.9,
+      "text": "Stockyard, man."
+    },
+    {
+      "start": 31.9,
+      "end": 37.2,
+      "text": "It's a convertible."
+    }
+  ]
+}

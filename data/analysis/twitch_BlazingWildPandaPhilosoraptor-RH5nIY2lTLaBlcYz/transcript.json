@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Chut chut chut chut chut chut chut chut chut chut chut chut chut chut chut."
+    },
+    {
+      "start": 2.9,
+      "end": 13.0,
+      "text": "Vous allez pas de quoi les gars ?"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Ah mais y a une voiture en feu derrière mais qu'est ce qui s'est passé ?"
+    },
+    {
+      "start": 15.0,
+      "end": 19.4,
+      "text": "Mais qu'est ce qui se passe ?"
+    },
+    {
+      "start": 19.4,
+      "end": 23.4,
+      "text": "Mais qu'est ce qui..."
+    },
+    {
+      "start": 23.4,
+      "end": 39.7,
+      "text": "Mais je n'ai rien fait !"
+    },
+    {
+      "start": 39.7,
+      "end": 41.7,
+      "text": "Mais ! Mais qu'est ce qu'il fait ?"
+    },
+    {
+      "start": 41.7,
+      "end": 43.7,
+      "text": "Oh fuck."
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "Yeah,"
+    },
+    {
+      "start": 45.7,
+      "end": 47.7,
+      "text": "This thing is not..."
+    }
+  ]
+}

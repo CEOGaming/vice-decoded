@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 3.5,
+      "text": "It's okay."
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Oh, I forgot to change the clothes."
+    },
+    {
+      "start": 5.5,
+      "end": 11.4,
+      "text": "I forgot to change the clothes."
+    },
+    {
+      "start": 11.4,
+      "end": 16.4,
+      "text": "Wait, when was I supposed to change the clothes?"
+    },
+    {
+      "start": 16.4,
+      "end": 19.4,
+      "text": "I honestly might not even need to at this point."
+    },
+    {
+      "start": 19.4,
+      "end": 20.4,
+      "text": "Fuck."
+    }
+  ]
+}

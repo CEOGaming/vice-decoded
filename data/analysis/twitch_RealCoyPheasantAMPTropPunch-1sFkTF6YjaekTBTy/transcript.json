@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Oh, the kiddies!"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Oh, I'm sorry. Sorry for my call."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Wait a minute!"
+    },
+    {
+      "start": 24.0,
+      "end": 27.3,
+      "text": "I'm sorry, what?"
+    },
+    {
+      "start": 27.3,
+      "end": 31.4,
+      "text": "It's the one!"
+    }
+  ]
+}

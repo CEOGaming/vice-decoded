@@ -1,0 +1,35 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Dobra, pojedziemy tamtędu."
+    },
+    {
+      "start": 3.9,
+      "end": 6.9,
+      "text": "Proszę, żebyś dojechał, zobaczymy."
+    },
+    {
+      "start": 6.9,
+      "end": 14.6,
+      "text": "Jadę."
+    },
+    {
+      "start": 14.6,
+      "end": 20.6,
+      "text": "Jeszcze raz dziękuję Christianu za 20 biców, za wsparcie kanału."
+    },
+    {
+      "start": 20.6,
+      "end": 23.9,
+      "text": "Może dojadę."
+    },
+    {
+      "start": 23.9,
+      "end": 26.9,
+      "text": "Zawoźnijmy te rzeczy i robimy akcję ogień z dupy."
+    }
+  ]
+}

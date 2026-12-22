@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 6.2,
+      "text": "Uncrouch, why do I keep shaking my hand like that?"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 8.2,
+      "end": 12.2,
+      "text": "Oh my god, I hate when I do this."
+    },
+    {
+      "start": 12.2,
+      "end": 16.1,
+      "text": "Oh no, how do I uncrouch?"
+    },
+    {
+      "start": 16.1,
+      "end": 19.1,
+      "text": "I hate this fucking game, man."
+    },
+    {
+      "start": 19.1,
+      "end": 26.5,
+      "text": "No, no, don't shoot the gun."
+    },
+    {
+      "start": 26.5,
+      "end": 27.5,
+      "text": "Oh, that one."
+    },
+    {
+      "start": 27.5,
+      "end": 30.5,
+      "text": "Please shut up."
+    },
+    {
+      "start": 30.5,
+      "end": 32.5,
+      "text": "The store's open!"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Why is nobody here to serve me?"
+    }
+  ]
+}

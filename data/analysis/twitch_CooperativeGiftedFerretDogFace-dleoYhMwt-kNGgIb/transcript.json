@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Yeah, we need to. No one's come back for this car."
+    },
+    {
+      "start": 5.2,
+      "end": 6.4,
+      "text": "Oh, YouTube!"
+    },
+    {
+      "start": 6.4,
+      "end": 8.0,
+      "text": "We are..."
+    },
+    {
+      "start": 8.0,
+      "end": 31.9,
+      "text": "Mayas will have robbed the place."
+    },
+    {
+      "start": 39.3,
+      "end": 40.3,
+      "text": "No, it's not."
+    },
+    {
+      "start": 40.3,
+      "end": 41.3,
+      "text": "Damn it!"
+    },
+    {
+      "start": 41.3,
+      "end": 42.3,
+      "text": "Yes, it is."
+    }
+  ]
+}

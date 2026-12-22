@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.7,
+      "text": "Ça, ça m'emmerde, c'est trop long."
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "5, c'était bien, ouais."
+    },
+    {
+      "start": 7.7,
+      "end": 11.8,
+      "text": "Ça, c'est bien."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Interface ou titre activé, quoi ?"
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "Attends."
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Avec mes réglages, j'arrive à bouméviser"
+    },
+    {
+      "start": 17.8,
+      "end": 37.1,
+      "text": "Interface ou titre activé."
+    },
+    {
+      "start": 37.1,
+      "end": 39.1,
+      "text": "Il devra des chiens, ouais."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "A ver, artículos."
+    },
+    {
+      "start": 3.4,
+      "end": 8.4,
+      "text": "Cántate una de David Visbal."
+    },
+    {
+      "start": 8.4,
+      "end": 13.4,
+      "text": "Bulería, bulería, más te quiero cada día."
+    },
+    {
+      "start": 13.4,
+      "end": 17.4,
+      "text": "Esta tarde no me te hacía."
+    },
+    {
+      "start": 17.4,
+      "end": 22.4,
+      "text": "Bulería, bulería, más te quiero cada día."
+    },
+    {
+      "start": 22.4,
+      "end": 26.4,
+      "text": "A ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver, a ver..."
+    }
+  ]
+}

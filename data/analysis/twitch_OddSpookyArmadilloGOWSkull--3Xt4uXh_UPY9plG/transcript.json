@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.5,
+      "end": 11.5,
+      "text": "A hyper car? A hype car."
+    },
+    {
+      "start": 11.5,
+      "end": 18.3,
+      "text": "What's a hype car?"
+    },
+    {
+      "start": 18.3,
+      "end": 28.1,
+      "text": "Break check. Break check."
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "They don't know that I'm crazier than they are."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Yo aún no quiero crecer."
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "¡Ay! ¡No! ¡No! ¡No!"
+    }
+  ]
+}

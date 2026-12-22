@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 5.6,
+      "text": "Oh Mann, ich habe dir gesagt, er ist ein Geniess!"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Was macht er?"
+    },
+    {
+      "start": 7.6,
+      "end": 12.6,
+      "text": "Oh, er ist wahrscheinlich ein wenig..."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "...eine Identifizierung."
+    },
+    {
+      "start": 14.6,
+      "end": 22.8,
+      "text": "Ich weiß, dass es ein großer Veränderung ist, aber er kann jetzt alles machen."
+    },
+    {
+      "start": 22.8,
+      "end": 26.8,
+      "text": "Oh mein Gott!"
+    },
+    {
+      "start": 26.8,
+      "end": 35.3,
+      "text": "Das ist so stinkig! Was ist das?"
+    },
+    {
+      "start": 35.3,
+      "end": 37.3,
+      "text": "Kann das bitte einer klippen?"
+    },
+    {
+      "start": 37.3,
+      "end": 38.3,
+      "text": "Aber..."
+    }
+  ]
+}

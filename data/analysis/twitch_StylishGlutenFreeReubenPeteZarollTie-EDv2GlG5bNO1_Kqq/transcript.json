@@ -1,0 +1,45 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Allora, vi dico la verità."
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Cioè, forse non sono capaci di fastelova, perché io sono più..."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "...cicchino."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Io sono più un cicchino, più che robe così."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Ok, hai preso. Basta!"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Oh! No, no!"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "E ora?"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Buongiorno."
+    }
+  ]
+}

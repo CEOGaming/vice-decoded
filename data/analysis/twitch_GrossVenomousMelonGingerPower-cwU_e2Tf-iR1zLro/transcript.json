@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.9,
+      "text": "I"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "See don't get on my way"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "All right"
+    }
+  ]
+}
