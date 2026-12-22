@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "All same these, Moana."
+    },
+    {
+      "start": 3.2,
+      "end": 7.2,
+      "text": "I'm still in the middle of a school meeting, you better stop me."
+    },
+    {
+      "start": 7.2,
+      "end": 10.9,
+      "text": "I'm still in the middle of a school meeting."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "I'm still in the middle of a school meeting."
+    },
+    {
+      "start": 22.0,
+      "end": 25.0,
+      "text": "Jacqueline, hi, my bad, give me a second."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.1,
+      "text": "Jason?"
+    },
+    {
+      "start": 1.6,
+      "end": 3.4,
+      "text": "Il est en train de descendre pour vrai."
+    },
+    {
+      "start": 42.5,
+      "end": 44.5,
+      "text": "Chaison?"
+    },
+    {
+      "start": 44.5,
+      "end": 46.5,
+      "text": "Chaison?"
+    },
+    {
+      "start": 46.5,
+      "end": 53.0,
+      "text": "Je ne pense pas que tu l'aimes"
+    },
+    {
+      "start": 53.0,
+      "end": 55.0,
+      "text": "Ah, c'est bon"
+    },
+    {
+      "start": 55.0,
+      "end": 57.0,
+      "text": "Chaison?"
+    },
+    {
+      "start": 57.0,
+      "end": 59.0,
+      "text": "Bro"
+    }
+  ]
+}

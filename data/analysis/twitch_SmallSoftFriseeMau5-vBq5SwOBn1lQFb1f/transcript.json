@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Oh, I got a good idea. I got a good idea"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Well, I'm gonna try to get"
+    },
+    {
+      "start": 6.1,
+      "end": 8.7,
+      "text": "one one"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "No, no, no, no, no, no"
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "How am I fine?"
+    },
+    {
+      "start": 16.9,
+      "end": 25.6,
+      "text": "Yo, yo, how the hell am I fine? Yo, yo, help me. Help yo, yo"
+    }
+  ]
+}

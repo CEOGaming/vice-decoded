@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "¡Beeeerre, guy!"
+    },
+    {
+      "start": 6.0,
+      "end": 28.5,
+      "text": "¡Me pase!"
+    },
+    {
+      "start": 28.5,
+      "end": 29.5,
+      "text": "¡Aurilla, aurilla!"
+    }
+  ]
+}

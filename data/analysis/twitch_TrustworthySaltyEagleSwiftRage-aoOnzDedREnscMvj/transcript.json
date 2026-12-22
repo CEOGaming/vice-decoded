@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 9.8,
+      "text": "¡S**t!"
+    },
+    {
+      "start": 9.8,
+      "end": 10.8,
+      "text": "¡Nosotros no necesitamos ir!"
+    },
+    {
+      "start": 10.8,
+      "end": 11.8,
+      "text": "¡Eso es cool!"
+    },
+    {
+      "start": 11.8,
+      "end": 12.8,
+      "text": "¡Lay off!"
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "¡Eso es un kilo ojo!"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "¡Tienes que morir de alguna parte, ¿ok?"
+    },
+    {
+      "start": 15.8,
+      "end": 17.9,
+      "text": "¡Va a c**tarte!"
+    },
+    {
+      "start": 18.9,
+      "end": 23.4,
+      "text": "¡S**t!"
+    },
+    {
+      "start": 23.4,
+      "end": 24.4,
+      "text": "¡S**tate!"
+    }
+  ]
+}

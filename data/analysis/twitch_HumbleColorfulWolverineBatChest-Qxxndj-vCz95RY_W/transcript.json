@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 6.8,
+      "text": "All right, just look away for a minute. I'll let you guys know. No, Zuri. I'll let you know when you can look"
+    },
+    {
+      "start": 7.3,
+      "end": 10.2,
+      "text": "I'll tell you when don't look starting now"
+    },
+    {
+      "start": 11.0,
+      "end": 13.1,
+      "text": "And I'll let you know when it's safe to look"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Can I kick people?"
+    },
+    {
+      "start": 19.1,
+      "end": 24.2,
+      "text": "Oh"
+    }
+  ]
+}

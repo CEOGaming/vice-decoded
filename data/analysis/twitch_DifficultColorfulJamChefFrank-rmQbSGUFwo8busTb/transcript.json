@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "It's weird"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "What is this road, bro?"
+    },
+    {
+      "start": 5.4,
+      "end": 12.3,
+      "text": "What are you supposed to do? Just take a chance"
+    },
+    {
+      "start": 12.3,
+      "end": 19.6,
+      "text": "Chance almost took me out"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "Bro, what is this road?"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "That was one sex peasy."
+    },
+    {
+      "start": 2.2,
+      "end": 5.2,
+      "text": "They thought they was so slick back there."
+    },
+    {
+      "start": 5.2,
+      "end": 15.1,
+      "text": "See that thing on the right, though?"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "The fucking perimeter!"
+    },
+    {
+      "start": 17.1,
+      "end": 27.1,
+      "text": "What the greatest gate?"
+    }
+  ]
+}

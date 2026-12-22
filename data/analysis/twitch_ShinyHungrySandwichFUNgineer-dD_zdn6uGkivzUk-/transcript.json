@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 2.7,
+      "text": "Don't work too hard."
+    },
+    {
+      "start": 2.7,
+      "end": 4.2,
+      "text": "What's wrong?"
+    },
+    {
+      "start": 4.2,
+      "end": 19.9,
+      "text": "I'll give you a snack."
+    },
+    {
+      "start": 19.9,
+      "end": 20.8,
+      "text": "Fox right there."
+    },
+    {
+      "start": 20.8,
+      "end": 22.3,
+      "text": "Oh, thank god."
+    },
+    {
+      "start": 22.3,
+      "end": 23.3,
+      "text": "Oh my god."
+    }
+  ]
+}
