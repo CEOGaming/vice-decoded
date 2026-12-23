@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 4.0,
+      "text": "Y'all know this ain't how shit ever go to hell."
+    },
+    {
+      "start": 4.0,
+      "end": 9.9,
+      "text": "Ramon, Coudon, don't be like this."
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Come on."
+    },
+    {
+      "start": 11.9,
+      "end": 15.9,
+      "text": "I've always been there for you."
+    },
+    {
+      "start": 15.9,
+      "end": 16.9,
+      "text": "Is this what I've got?"
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "Please, don't fucking move!"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Mother fucking cops?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Get down on the ground!"
+    },
+    {
+      "start": 22.9,
+      "end": 23.9,
+      "text": "Man, fuck cops."
+    }
+  ]
+}

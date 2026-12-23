@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Das war das Kompetenz."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Nehmt den da lieber fest!"
+    },
+    {
+      "start": 16.8,
+      "end": 22.1,
+      "text": "Ja, die Polizei hat..."
+    },
+    {
+      "start": 23.1,
+      "end": 27.3,
+      "text": "Strömisch heute."
+    }
+  ]
+}

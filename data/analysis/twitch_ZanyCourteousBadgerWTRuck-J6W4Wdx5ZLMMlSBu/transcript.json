@@ -1,0 +1,50 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.2,
+      "text": "Si yo le meto un tiro a la garrafa, mira, el agua está a tope, ¿vale?"
+    },
+    {
+      "start": 4.2,
+      "end": 9.7,
+      "text": "Si yo le meto un tiro... Esto es como en el Red Dead 2, con los bebederos, estos de los caballos."
+    },
+    {
+      "start": 9.7,
+      "end": 13.7,
+      "text": "Si le meto un tiro hasta aquí, se empieza a vaciarse, vacía hasta el agujero."
+    },
+    {
+      "start": 13.7,
+      "end": 25.9,
+      "text": "Sería locura, ¿eh?"
+    },
+    {
+      "start": 26.9,
+      "end": 28.9,
+      "text": "Es que en el Red Dead 2 ya pasaba esto, ¿eh?"
+    },
+    {
+      "start": 28.9,
+      "end": 35.4,
+      "text": "En el agujero debería parar de vaciarse."
+    },
+    {
+      "start": 36.0,
+      "end": 38.0,
+      "text": "O un poquito debajo del agujero, claro."
+    },
+    {
+      "start": 38.0,
+      "end": 48.6,
+      "text": "Principal asa."
+    },
+    {
+      "start": 48.6,
+      "end": 51.2,
+      "text": "Se me ve la punta de la pistola reflejada y..."
+    }
+  ]
+}

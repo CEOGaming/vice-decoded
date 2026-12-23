@@ -1,0 +1,20 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Ya bir dakika"
+    },
+    {
+      "start": 7.3,
+      "end": 13.5,
+      "text": "Öldük"
+    },
+    {
+      "start": 13.5,
+      "end": 15.0,
+      "text": "Dur dur dur dur"
+    }
+  ]
+}

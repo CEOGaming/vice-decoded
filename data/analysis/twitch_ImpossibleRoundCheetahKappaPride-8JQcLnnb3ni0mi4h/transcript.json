@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 25.3,
+      "end": 31.3,
+      "text": "No, I should have known, I should have known, I should have known, I should have known, I should have known."
+    },
+    {
+      "start": 31.3,
+      "end": 37.8,
+      "text": "How bad are we? Oh, this is it. Oh, we should have done this, we should have been easy to go."
+    },
+    {
+      "start": 37.8,
+      "end": 40.8,
+      "text": "That's our crew. These guys just couldn't let it go, huh?"
+    },
+    {
+      "start": 40.8,
+      "end": 50.6,
+      "text": "Ah, we're fucked."
+    }
+  ]
+}

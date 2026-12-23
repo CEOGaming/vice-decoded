@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 11.3,
+      "text": "I was apricot, pretty, this, this, it's giving me a headache, but I'm cold without it."
+    },
+    {
+      "start": 11.3,
+      "end": 15.8,
+      "text": "Oh, you want to see the pink one? It's a baby pink."
+    },
+    {
+      "start": 15.8,
+      "end": 25.1,
+      "text": "No, I'm just gonna go and give my money to Yassami, it's a baby pink."
+    },
+    {
+      "start": 25.1,
+      "end": 30.6,
+      "text": "Looks nice though, baby pink would be nice."
+    },
+    {
+      "start": 30.6,
+      "end": 34.7,
+      "text": "Yeah, I like this color."
+    },
+    {
+      "start": 34.7,
+      "end": 36.7,
+      "text": "Yeah, thanks."
+    }
+  ]
+}

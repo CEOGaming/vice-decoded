@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "You're a big mush, aren't you?"
+    },
+    {
+      "start": 2.1,
+      "end": 3.1,
+      "text": "Wait, I must get a-"
+    },
+    {
+      "start": 3.1,
+      "end": 6.1,
+      "text": "It's a little poodle!"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Wait, oh my god, what are you doing, Lucia?"
+    },
+    {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Why are you sprinting away?"
+    },
+    {
+      "start": 10.1,
+      "end": 13.6,
+      "text": "Wait, where are you-"
+    },
+    {
+      "start": 13.6,
+      "end": 25.9,
+      "text": "You've nearly got run over!"
+    }
+  ]
+}

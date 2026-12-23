@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 5.8,
+      "text": "If the variant that you picked up is the same pistol, it will replace it."
+    },
+    {
+      "start": 5.8,
+      "end": 9.2,
+      "text": "Ah, that's why it was the exact same as a Glock."
+    },
+    {
+      "start": 9.2,
+      "end": 10.9,
+      "text": "So I'll swap to Glock for a Glock."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "Ah, I get it."
+    },
+    {
+      "start": 11.9,
+      "end": 17.9,
+      "text": "I thought, I mean, usually it would just respawn, but that's because it's the same exact weapon."
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "Makes sense."
+    },
+    {
+      "start": 18.9,
+      "end": 21.4,
+      "text": "Yeah, yeah, yeah."
+    },
+    {
+      "start": 21.4,
+      "end": 23.9,
+      "text": "It does respawn in the carburetor, if you just drop it."
+    },
+    {
+      "start": 23.9,
+      "end": 29.4,
+      "text": "If it's a different weapon, say you swap an AK for a SCAR, your AK that you had"
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "will just respawn."
+    }
+  ]
+}

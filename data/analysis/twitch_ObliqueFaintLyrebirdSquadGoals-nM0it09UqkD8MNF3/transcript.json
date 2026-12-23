@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "¿Donde vamos?"
+    },
+    {
+      "start": 2.5,
+      "end": 3.9,
+      "text": "¿Y ahora puedo coger este champán?"
+    },
+    {
+      "start": 5.0,
+      "end": 6.3,
+      "text": "Ole, ole, ole, ole, ole."
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Ole, ole, ole."
+    }
+  ]
+}

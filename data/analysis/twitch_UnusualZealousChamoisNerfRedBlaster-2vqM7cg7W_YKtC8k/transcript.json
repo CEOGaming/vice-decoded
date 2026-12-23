@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "text": "Which is, do you think the police will hear the shot?"
+    },
+    {
+      "start": 4.7,
+      "end": 5.8,
+      "text": "And then we're still gone."
+    },
+    {
+      "start": 5.8,
+      "end": 28.3,
+      "text": "Well, we can just try, you know."
+    },
+    {
+      "start": 28.3,
+      "end": 29.3,
+      "text": "I was gonna go off."
+    },
+    {
+      "start": 29.3,
+      "end": 30.1,
+      "text": "No."
+    },
+    {
+      "start": 32.9,
+      "end": 38.4,
+      "text": "Guys, you can't talk to me like I was gonna go off."
+    },
+    {
+      "start": 38.4,
+      "end": 39.2,
+      "text": "I blame you."
+    }
+  ]
+}

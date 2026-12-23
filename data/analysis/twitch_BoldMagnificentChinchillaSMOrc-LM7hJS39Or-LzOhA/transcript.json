@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.2,
+      "text": "Oh, Jason, you're not even home. Tell me you're home."
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Jason, where the fuck are you?"
+    },
+    {
+      "start": 6.2,
+      "end": 24.6,
+      "text": "Jason, your car is a bee stick from blowing up."
+    },
+    {
+      "start": 24.6,
+      "end": 26.1,
+      "text": "What are you doing?"
+    }
+  ]
+}

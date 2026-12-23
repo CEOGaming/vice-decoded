@@ -1,0 +1,65 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 6.0,
+      "text": "Find the cable, follow it to where it's tied off."
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "J'ai vu tout à l'heure."
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Ah, il est là !"
+    },
+    {
+      "start": 10.6,
+      "end": 24.0,
+      "text": "Go on, close it on it."
+    },
+    {
+      "start": 24.0,
+      "end": 33.0,
+      "text": "Ok, now, hook that cable."
+    },
+    {
+      "start": 33.0,
+      "end": 34.0,
+      "text": "Ah, machine !"
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": "Oh, véritable cambrioleur !"
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "text": "Nice !"
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "Now, grip that cable real tight."
+    },
+    {
+      "start": 40.0,
+      "end": 41.0,
+      "text": "Hold that top."
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "text": "Ok, what next ?"
+    },
+    {
+      "start": 43.0,
+      "end": 45.0,
+      "text": "Now, I break the glass."
+    }
+  ]
+}

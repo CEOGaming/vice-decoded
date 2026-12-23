@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "Alright, it's alright. You know, it doesn't matter."
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "Yes!"
+    },
+    {
+      "start": 5.4,
+      "end": 11.7,
+      "text": "Yes!"
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "Yes!"
+    },
+    {
+      "start": 14.7,
+      "end": 19.1,
+      "text": "How did he survive?"
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "How the fuck did he survive, man?"
+    },
+    {
+      "start": 21.1,
+      "end": 28.8,
+      "text": "He didn't die."
+    }
+  ]
+}

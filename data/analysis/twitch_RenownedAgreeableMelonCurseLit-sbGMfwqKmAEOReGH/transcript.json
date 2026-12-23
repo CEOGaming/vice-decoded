@@ -1,0 +1,75 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Qu'est-ce qu'il y a ?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Dépêche, aujourd'hui."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "T'es radio la vanille, le... le mec."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Ah, c'est toi, Joe ! Dépêche-toi !"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Tu feras de là-bas !"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Dépêche !"
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "Dépêche-toi !"
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "Qu'est-ce que tu fais ?"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Pourquoi faire une gueule ?"
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Ça n'a qu'à moi !"
+    },
+    {
+      "start": 36.7,
+      "end": 38.7,
+      "text": "Ça va, c'est un idole mec !"
+    },
+    {
+      "start": 39.7,
+      "end": 43.4,
+      "text": "Tiens, gueule !"
+    },
+    {
+      "start": 44.4,
+      "end": 49.8,
+      "text": "T'en suis toi, gueule !"
+    },
+    {
+      "start": 50.8,
+      "end": 51.8,
+      "text": "Le crétin, là."
+    }
+  ]
+}

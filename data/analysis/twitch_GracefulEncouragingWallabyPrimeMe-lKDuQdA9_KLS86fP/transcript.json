@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "La porte"
+    },
+    {
+      "start": 3.7,
+      "end": 5.2,
+      "text": "Ici"
+    },
+    {
+      "start": 5.2,
+      "end": 6.4,
+      "text": "C'est ça ?"
+    },
+    {
+      "start": 6.4,
+      "end": 10.4,
+      "text": "Déposé. Je sais pas vu..."
+    },
+    {
+      "start": 10.9,
+      "end": 16.5,
+      "text": "Oh non, oh non, j'ai pas vu où t'as récupération la route."
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Oh la vache."
+    },
+    {
+      "start": 19.8,
+      "end": 21.8,
+      "text": "Oh mais putain j'ai apprendu une photo."
+    },
+    {
+      "start": 22.1,
+      "end": 27.3,
+      "text": "Qu'est ce que c'est que ce délire ? Elle avait balancé les colliers que c'est de la meuf."
+    },
+    {
+      "start": 28.4,
+      "end": 31.4,
+      "text": "J'espère que ça va être... Oh vache ! Oh putain !"
+    },
+    {
+      "start": 31.8,
+      "end": 34.9,
+      "text": "Attends mais du paquet mais le paquet, c'est quoi la photo ?"
+    },
+    {
+      "start": 34.9,
+      "end": 37.6,
+      "text": "Oh putain ! Prends une photo R2."
+    }
+  ]
+}

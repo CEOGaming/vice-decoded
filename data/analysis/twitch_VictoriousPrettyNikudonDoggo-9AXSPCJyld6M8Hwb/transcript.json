@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.4,
+      "text": "This is bullshit, man"
+    },
+    {
+      "start": 4.6,
+      "end": 8.0,
+      "text": "Why are we standing still? Oh, there's a"
+    },
+    {
+      "start": 10.6,
+      "end": 20.7,
+      "text": "There is a let me get out of this. Oh my god"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "Not"
+    }
+  ]
+}

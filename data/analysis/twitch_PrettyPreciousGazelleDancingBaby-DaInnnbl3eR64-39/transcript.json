@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 2.1,
+      "text": "This way."
+    },
+    {
+      "start": 2.1,
+      "end": 8.3,
+      "text": "Watch my back."
+    },
+    {
+      "start": 8.3,
+      "end": 11.2,
+      "text": "On it."
+    },
+    {
+      "start": 11.2,
+      "end": 12.2,
+      "text": "We should get out of here."
+    },
+    {
+      "start": 12.2,
+      "end": 18.1,
+      "text": "Down here."
+    },
+    {
+      "start": 18.1,
+      "end": 21.0,
+      "text": "Come on."
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "Come on."
+    },
+    {
+      "start": 22.0,
+      "end": 23.0,
+      "text": "There's got to be some stairs down the hallway."
+    },
+    {
+      "start": 23.0,
+      "end": 30.2,
+      "text": "You don't want to be around, Mortem."
+    }
+  ]
+}

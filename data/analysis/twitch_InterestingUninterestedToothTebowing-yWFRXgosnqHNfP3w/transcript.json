@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Oh, stick it up, you're ghost-holed."
+    },
+    {
+      "start": 7.5,
+      "end": 8.6,
+      "text": "No!"
+    },
+    {
+      "start": 8.6,
+      "end": 9.6,
+      "text": "Come on!"
+    },
+    {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Get out of my way!"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Get your drug addict's hands off me!"
+    }
+  ]
+}

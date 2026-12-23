@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 8.7,
+      "text": "It's a Christmas miracle, guys."
+    },
+    {
+      "start": 8.7,
+      "end": 10.2,
+      "text": "This is it, huh?"
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "Yeah."
+    },
+    {
+      "start": 11.2,
+      "end": 14.1,
+      "text": "Had 10 sometime, and now it's up to 8."
+    }
+  ]
+}

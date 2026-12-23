@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 5.2,
+      "text": "Uh, oh, go back to the snake."
+    },
+    {
+      "start": 5.2,
+      "end": 6.6,
+      "text": "Ooh, a collar."
+    },
+    {
+      "start": 9.6,
+      "end": 13.1,
+      "text": "OK, yeah."
+    },
+    {
+      "start": 13.1,
+      "end": 30.1,
+      "text": "And so now when we wear a little crop top,"
+    },
+    {
+      "start": 30.1,
+      "end": 32.1,
+      "text": "I'm going to store your car."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Suero gente, ojo, que igual lo hemos arreglado, ¿eh?"
+    },
+    {
+      "start": 12.4,
+      "end": 12.9,
+      "text": "¡Mierda!"
+    },
+    {
+      "start": 31.2,
+      "end": 32.7,
+      "text": "¡Culpa del setup, chicos!"
+    },
+    {
+      "start": 34.2,
+      "end": 35.7,
+      "text": "¡No, mi barrita de luz!"
+    },
+    {
+      "start": 36.6,
+      "end": 37.7,
+      "text": "¡Quítate de ahí, por favor!"
+    },
+    {
+      "start": 37.7,
+      "end": 39.6,
+      "text": "¿De a mano a la grúa? Eso nunca, tío."
+    },
+    {
+      "start": 48.0,
+      "end": 48.8,
+      "text": "Venga, anda a monta."
+    },
+    {
+      "start": 56.9,
+      "end": 58.9,
+      "text": "¡Vamos la puta, barrita!"
+    }
+  ]
+}

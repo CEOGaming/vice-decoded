@@ -1,0 +1,85 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "La visue est incroyable !"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "La visue est incroyable !"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Qu'est-ce qu'il faut pas y tuer ?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Elle est pas finie ?"
+    },
+    {
+      "start": 20.0,
+      "end": 23.4,
+      "text": "Merde !"
+    },
+    {
+      "start": 31.4,
+      "end": 33.4,
+      "text": "C'est Gill. Bonne chance d'en trouver."
+    },
+    {
+      "start": 33.4,
+      "end": 39.0,
+      "text": "Je vais l'aider, non ?"
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "C'est comme si tu avais fait un défi."
+    },
+    {
+      "start": 41.0,
+      "end": 43.0,
+      "text": "Ce n'était pas un défi."
+    },
+    {
+      "start": 43.0,
+      "end": 45.0,
+      "text": "Je vais te donner ça."
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": "Ok. Tu es prêt à travailler sur cette chose ou quoi ?"
+    },
+    {
+      "start": 50.0,
+      "end": 52.0,
+      "text": "Allez-y !"
+    },
+    {
+      "start": 52.0,
+      "end": 53.0,
+      "text": "Allons-y."
+    },
+    {
+      "start": 53.0,
+      "end": 54.0,
+      "text": "Ok, donne-moi un second."
+    },
+    {
+      "start": 54.0,
+      "end": 56.0,
+      "text": "Il faut le faire avant."
+    },
+    {
+      "start": 56.0,
+      "end": 58.0,
+      "text": "Ok, vous avez le plaisir."
+    }
+  ]
+}

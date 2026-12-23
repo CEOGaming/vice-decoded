@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "T'avais de l'argent encore, t'as pas qu'un petit texte."
+    },
+    {
+      "start": 3.1,
+      "end": 5.6,
+      "text": "C'est, y'avait de l'argent, j'ai tiré dessus, ouais."
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Mais j'ai pas tiré, parce qu'il me reste que 10 balles."
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "L'autre chargeur, t'as pas remarqué ?"
+    },
+    {
+      "start": 11.4,
+      "end": 17.2,
+      "text": "T'as pas remarqué qu'il me reste que 10 balles dans mon chargeur ?"
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "Ah bah voilà !"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Un établissement sérieux !"
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Qui respecte ses clients !"
+    },
+    {
+      "start": 35.0,
+      "end": 36.0,
+      "text": "Tiens."
+    },
+    {
+      "start": 48.7,
+      "end": 49.7,
+      "text": "Thanks."
+    },
+    {
+      "start": 49.7,
+      "end": 50.7,
+      "text": "To help with the..."
+    },
+    {
+      "start": 50.7,
+      "end": 59.0,
+      "text": "I'm not using the bus !"
+    },
+    {
+      "start": 59.0,
+      "end": 60.0,
+      "text": "I'm..."
+    }
+  ]
+}

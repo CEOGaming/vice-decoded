@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Komm ab, ihr habt mir einfach Kekse geschenkt, ich freu mich."
+    },
+    {
+      "start": 3.0,
+      "end": 26.5,
+      "text": "Kekse, ja, sie hat mir Kekse geschenkt."
+    },
+    {
+      "start": 26.5,
+      "end": 30.5,
+      "text": "Und die hat die Loki richtig schön, ich finde die viel zu schön, um die kaputzen zu machen."
+    }
+  ]
+}

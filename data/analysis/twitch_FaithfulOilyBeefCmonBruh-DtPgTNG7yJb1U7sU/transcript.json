@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.6,
+      "text": "That sandwich actually looks awesome. What's in that, you think? It looks like two- what?"
+    },
+    {
+      "start": 11.6,
+      "end": 19.7,
+      "text": "Hey! I was gonna eat that!"
+    },
+    {
+      "start": 30.6,
+      "end": 34.5,
+      "text": "Oh shit! I forgot I'm in the country. Everybody's got guns."
+    },
+    {
+      "start": 34.5,
+      "end": 43.2,
+      "text": "Okay, gotta go. Yeah, no shit. I think I'm not the problem."
+    }
+  ]
+}

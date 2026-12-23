@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "text": "I don't think I've ever become that."
+    },
+    {
+      "start": 3.5,
+      "end": 4.5,
+      "text": "Tomorrow."
+    },
+    {
+      "start": 5.5,
+      "end": 9.0,
+      "text": "We're not today, we're not today and not tomorrow."
+    },
+    {
+      "start": 10.0,
+      "end": 13.5,
+      "text": "But one thing is true, I will be champion one day."
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "One day."
+    }
+  ]
+}

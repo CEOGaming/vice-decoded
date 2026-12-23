@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Go go go !"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Allez !"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Putain ça roule doucement ce truc"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Putain ça roule doucement ce truc"
+    },
+    {
+      "start": 8.0,
+      "end": 13.5,
+      "text": "Oh la la la la"
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Oh la la la"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Oh la la"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Oh la la"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Ils sont en train de me buter"
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "Allez !"
+    }
+  ]
+}

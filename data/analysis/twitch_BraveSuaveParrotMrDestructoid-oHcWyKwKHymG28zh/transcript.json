@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.9,
+      "text": "Ah en plus le timing de la musique, nickel."
+    },
+    {
+      "start": 16.9,
+      "end": 21.9,
+      "text": "Ah putain, pour une fois que je... enfin, pas que je réussis à un truc, mais..."
+    },
+    {
+      "start": 21.9,
+      "end": 24.9,
+      "text": "Ah, gérer la projection, je vais dire, oh oui."
+    },
+    {
+      "start": 24.9,
+      "end": 29.9,
+      "text": "Ah, ok, et maintenant donc on va au réacteur 2, ok."
+    }
+  ]
+}

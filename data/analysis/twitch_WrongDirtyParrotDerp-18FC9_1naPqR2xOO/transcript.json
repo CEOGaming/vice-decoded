@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.8,
+      "text": "Fio. Tem passarinho no fio. Sim, o jogo de 500 reais tem passarinho no fio."
+    },
+    {
+      "start": 11.8,
+      "end": 14.3,
+      "text": "Se tu sair na tua rua e agora tem passarinho no fio."
+    },
+    {
+      "start": 14.3,
+      "end": 16.8,
+      "text": "E no jogo de 500 reais o que tu pagou também tem passarinho no fio."
+    },
+    {
+      "start": 16.8,
+      "end": 20.8,
+      "text": "E tem passarinho... Chega, chega, chega."
+    }
+  ]
+}
