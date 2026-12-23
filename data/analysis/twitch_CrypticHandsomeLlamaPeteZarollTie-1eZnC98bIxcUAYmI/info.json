@@ -1,0 +1,23 @@
+{
+  "id": "twitch_CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
+  "source": "twitch",
+  "url": "https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
+  "title": "FIN 1",
+  "creator": "Michou",
+  "creator_login": "michou",
+  "creator_url": "https://twitch.tv/Michou",
+  "views": 1523,
+  "duration": 60,
+  "language": "fr",
+  "created_at": "2026-12-23T07:55:10Z",
+  "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7037f10b-0461-4a64-84c5-9e5d4b6a4d58/landscape/thumb/thumb-0000000000-480x272.jpg",
+  "german": false,
+  "kind": "clip",
+  "score": 25.2,
+  "facecam": [
+    0.015,
+    0.3697,
+    0.1902,
+    0.2984
+  ]
+}

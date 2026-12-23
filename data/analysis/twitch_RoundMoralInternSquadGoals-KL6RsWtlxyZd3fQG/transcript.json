@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 8.5,
+      "end": 13.3,
+      "text": "Kann ich da hoch springen?"
+    },
+    {
+      "start": 13.3,
+      "end": 16.3,
+      "text": "Okay, ich sehe nix, es ist dunkel, man..."
+    },
+    {
+      "start": 16.3,
+      "end": 23.6,
+      "text": "Passiert den Bestblatt, also passiert den Bestblatt, was ich mein?"
+    },
+    {
+      "start": 23.6,
+      "end": 24.6,
+      "text": "Es ist halt..."
+    },
+    {
+      "start": 24.6,
+      "end": 25.6,
+      "text": "So, das ist..."
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "text": "Once again, guys."
+    }
+  ]
+}

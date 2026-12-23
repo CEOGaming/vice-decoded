@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 1.9,
+      "text": "Get back!"
+    },
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Shoe is the best for us!"
+    },
+    {
+      "start": 3.9,
+      "end": 4.8,
+      "text": "TOOSH!"
+    },
+    {
+      "start": 4.8,
+      "end": 27.7,
+      "text": "Watch your cars, Puna!"
+    }
+  ]
+}
