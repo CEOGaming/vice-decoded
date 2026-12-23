@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Nehmt den da lieber fest!"
+    },
+    {
+      "start": 4.2,
+      "end": 16.0,
+      "text": "Ja, die Polizei hat sie..."
+    },
+    {
+      "start": 16.0,
+      "end": 21.9,
+      "text": "Stimm mich heute!"
+    }
+  ]
+}

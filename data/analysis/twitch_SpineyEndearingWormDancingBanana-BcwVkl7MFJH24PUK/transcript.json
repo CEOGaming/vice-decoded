@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Sorry, just meant to turn the phone redone."
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "You need to report the transmission."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "I need you to stop."
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Suspect is responding."
+    },
+    {
+      "start": 9.3,
+      "end": 12.9,
+      "text": "You will be able to look out."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "On the boat again."
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "Can't wait to get up on that boat again."
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "Just get out!"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "Oh my God!"
+    }
+  ]
+}

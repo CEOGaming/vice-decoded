@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.8,
+      "text": "Just my gift. Oh my go my darling. It is too much"
+    },
+    {
+      "start": 6.8,
+      "end": 10.5,
+      "text": "Are you admiring it? Isn't that dirty chef?"
+    },
+    {
+      "start": 10.9,
+      "end": 15.2,
+      "text": "Holy moly now. Who are you exactly?"
+    },
+    {
+      "start": 16.4,
+      "end": 18.8,
+      "text": "Do we ever say yes, I'll er"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "One moment my dear"
+    },
+    {
+      "start": 23.0,
+      "end": 30.5,
+      "text": "He's not a bullet. You haven't been answering your phone. I think that's pretty fucking highly inappropriate"
+    },
+    {
+      "start": 30.5,
+      "end": 32.8,
+      "text": "Apaches"
+    }
+  ]
+}

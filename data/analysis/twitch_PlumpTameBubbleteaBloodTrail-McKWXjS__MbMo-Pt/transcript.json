@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 7.3,
+      "text": "Hä? Hä? Was war das denn jetzt gerade? Was... Hallo? Was war das?"
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Äh..."
+    },
+    {
+      "start": 11.3,
+      "end": 19.8,
+      "text": "What the fuck?"
+    }
+  ]
+}

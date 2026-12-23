@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "You can work your way around the front now, but things aren't done."
+    },
+    {
+      "start": 5.0,
+      "end": 9.0,
+      "text": "Oh baby, don't you fucking do it."
+    },
+    {
+      "start": 9.0,
+      "end": 15.7,
+      "text": "Okay, that's the knife, let's get out of there."
+    },
+    {
+      "start": 15.7,
+      "end": 19.7,
+      "text": "Jake, Jake, Jake, Jake said motherfucking do fuck."
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "I know you hear me."
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "Cue Samantha."
+    },
+    {
+      "start": 23.7,
+      "end": 29.8,
+      "text": "Stop, Mr. Hands."
+    }
+  ]
+}

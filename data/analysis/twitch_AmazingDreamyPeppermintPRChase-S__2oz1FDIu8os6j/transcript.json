@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "I can't do it right now."
+    },
+    {
+      "start": 6.7,
+      "end": 16.3,
+      "text": "Don't! Come on!"
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "Just go! Pull it off!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Okay! Okay!"
+    },
+    {
+      "start": 20.3,
+      "end": 21.3,
+      "text": "Hey!"
+    },
+    {
+      "start": 23.3,
+      "end": 38.0,
+      "text": "Show me those hands!"
+    }
+  ]
+}
