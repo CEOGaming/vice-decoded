@@ -1,0 +1,52 @@
+{
+  "id": "clip_lanaluvly_bug",
+  "source": "https://www.twitch.tv/lanaluvly/clip/PlumpTameBubbleteaBloodTrail-McKWXjS__MbMo-Pt",
+  "layout": "fill",
+  "hook": "WAS WAR DAS DENN?",
+  "hook_full": true,
+  "title": "Was war das denn gerade? #shorts",
+  "description": "Bugs machen sie fertig. Original-Clip: lanaluvly – https://www.twitch.tv/lanaluvly/clip/PlumpTameBubbleteaBloodTrail-McKWXjS__MbMo-Pt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bug #deutsch #glitch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bug",
+    "deutsch",
+    "glitch"
+  ],
+  "tiktok": "Was war das denn? 🐛 #gta6 #gtavi #fyp",
+  "instagram": "Was war das denn? 🐛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          8,
+          "Hä? Was war das denn jetzt gerade? Hallo?",
+          "LANALUVLY"
+        ],
+        [
+          9,
+          11,
+          "Äh...",
+          "LANALUVLY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lanaluvly",
+  "credit": "Clip: lanaluvly (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

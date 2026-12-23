@@ -1,0 +1,58 @@
+{
+  "id": "clip_pleepooo_problem",
+  "source": "https://www.twitch.tv/pleepooo/clip/WonderfulEphemeralOxTBTacoLeft-Z7BxUgadceLso7rJ",
+  "layout": "fill",
+  "hook": "PROBLEM GELÖST",
+  "hook_full": true,
+  "title": "Problem gelöst, ohne Schlüssel #shorts",
+  "description": "Manchmal löst sich alles von selbst. Original-Clip: pleepooo – https://www.twitch.tv/pleepooo/clip/WonderfulEphemeralOxTBTacoLeft-Z7BxUgadceLso7rJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #klauen #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "klauen",
+    "funny"
+  ],
+  "tiktok": "Problem gelöst ✅ #gta6 #gtavi #fyp",
+  "instagram": "Problem gelöst ✅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 50,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Ich hab den Civic gefunden.",
+          "PLEEPOOO"
+        ],
+        [
+          17,
+          23,
+          "Was passiert, wenn man ohne Schlüssel klaut?",
+          "PLEEPOOO"
+        ],
+        [
+          41,
+          46,
+          "Problem gelöst. Danke!",
+          "PLEEPOOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pleepooo",
+  "credit": "Clip: pleepooo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

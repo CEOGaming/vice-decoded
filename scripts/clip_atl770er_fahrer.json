@@ -1,0 +1,39 @@
+{
+  "id": "clip_atl770er_fahrer",
+  "source": "https://www.twitch.tv/atl770er/clip/BrainyLitigiousKoupreyTTours-cfJrr7tyRYdHZKGd",
+  "layout": "fill",
+  "hook": "WILDER FAHRER",
+  "hook_full": true,
+  "title": "Ein ziemlich wilder Fahrer #shorts",
+  "description": "Gelände statt Straße. Original-Clip: atl770er – https://www.twitch.tv/atl770er/clip/BrainyLitigiousKoupreyTTours-cfJrr7tyRYdHZKGd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Wilder Fahrer 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Wilder Fahrer 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "atl770er",
+  "credit": "Clip: atl770er (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

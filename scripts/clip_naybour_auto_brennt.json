@@ -1,0 +1,58 @@
+{
+  "id": "clip_naybour_auto_brennt",
+  "source": "https://www.twitch.tv/naybour/clip/DepressedVenomousBulgogiKappa-IigRdHGVkk-ICh_q",
+  "layout": "fill",
+  "hook": "AUTO BRENNT!",
+  "hook_full": true,
+  "title": "Das Auto brennt, raus hier! #shorts",
+  "description": "Die Scooter Bros sollen es richten. Original-Clip: naybour – https://www.twitch.tv/naybour/clip/DepressedVenomousBulgogiKappa-IigRdHGVkk-ICh_q\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #feuer #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "feuer",
+    "funny"
+  ],
+  "tiktok": "Auto brennt! 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Auto brennt! 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 35,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Unser Auto brennt! Raus! Lauf!",
+          "NAYBOUR"
+        ],
+        [
+          12,
+          18,
+          "Scooter Bros, repariert mein Auto gratis, bitte.",
+          "NAYBOUR"
+        ],
+        [
+          22,
+          28,
+          "Genau da wollte ich es hin. Danke!",
+          "NAYBOUR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "naybour",
+  "credit": "Clip: naybour (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

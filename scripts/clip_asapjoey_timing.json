@@ -1,0 +1,52 @@
+{
+  "id": "clip_asapjoey_timing",
+  "source": "https://www.twitch.tv/asapjoey/clip/PerfectCreativeFloofFloof-Riiscc_9LTGBdvr6",
+  "layout": "fill",
+  "hook": "GLEICHZEITIG IM ZIEL",
+  "hook_full": true,
+  "title": "Gleichzeitig im Ziel #shorts",
+  "description": "Was für ein Timing beim Dirtbike-Rennen. Original-Clip: asapjoey – https://www.twitch.tv/asapjoey/clip/PerfectCreativeFloofFloof-Riiscc_9LTGBdvr6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dirtbike #rennen #timing",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dirtbike",
+    "rennen",
+    "timing"
+  ],
+  "tiktok": "Gleichzeitig im Ziel 🏁 #gta6 #gtavi #fyp",
+  "instagram": "Gleichzeitig im Ziel 🏁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 35.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          23,
+          28,
+          "Was für ein Timing, Bro?",
+          "ASAPJOEY"
+        ],
+        [
+          34,
+          35.3,
+          "Dreckig!",
+          "ASAPJOEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "asapjoey",
+  "credit": "Clip: asapjoey (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

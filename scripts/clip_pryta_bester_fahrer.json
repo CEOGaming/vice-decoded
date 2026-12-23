@@ -1,0 +1,64 @@
+{
+  "id": "clip_pryta_bester_fahrer",
+  "source": "https://www.twitch.tv/pryta_/clip/MistyPlausibleRabbitPermaSmug-ta2jrn8BbAmdRO3T",
+  "layout": "fill",
+  "hook": "DER BESTE FAHRER",
+  "hook_full": true,
+  "title": "Der beste Fahrer von Leonida #shorts",
+  "description": "Durch jede Lücke. Original-Clip: pryta_ – https://www.twitch.tv/pryta_/clip/MistyPlausibleRabbitPermaSmug-ta2jrn8BbAmdRO3T\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #drift #skill",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "drift",
+    "skill"
+  ],
+  "tiktok": "Der beste Fahrer 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Der beste Fahrer 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Dein Fahren wird so viel besser.",
+          "PRYTA"
+        ],
+        [
+          4,
+          8,
+          "Wir quetschen uns durch jede Lücke.",
+          "PRYTA"
+        ],
+        [
+          15,
+          20,
+          "Der beste Fahrer!",
+          "PRYTA"
+        ],
+        [
+          21,
+          23,
+          "Lücke, nice!",
+          "PRYTA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pryta_",
+  "credit": "Clip: pryta_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

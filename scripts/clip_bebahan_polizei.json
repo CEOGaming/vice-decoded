@@ -1,0 +1,58 @@
+{
+  "id": "clip_bebahan_polizei",
+  "source": "https://www.twitch.tv/bebahan/clip/UnusualZealousChamoisNerfRedBlaster-2vqM7cg7W_YKtC8k",
+  "layout": "fill",
+  "hook": "POLIZEI AUFHALTEN",
+  "hook_full": true,
+  "title": "Sie versucht, die Polizei aufzuhalten #shorts",
+  "description": "Hört die Polizei den Schuss? Original-Clip: bebahan – https://www.twitch.tv/bebahan/clip/UnusualZealousChamoisNerfRedBlaster-2vqM7cg7W_YKtC8k\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #flucht #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "flucht",
+    "funny"
+  ],
+  "tiktok": "Polizei aufhalten 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Polizei aufhalten 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 33,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Hört die Polizei den Schuss?",
+          "BEBAHAN"
+        ],
+        [
+          5,
+          8,
+          "Dann sind wir längst weg.",
+          "BEBAHAN"
+        ],
+        [
+          28,
+          33,
+          "Leute, ich wollte gerade losfahren.",
+          "BEBAHAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bebahan",
+  "credit": "Clip: bebahan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

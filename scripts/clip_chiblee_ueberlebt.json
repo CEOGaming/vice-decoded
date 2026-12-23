@@ -1,0 +1,58 @@
+{
+  "id": "clip_chiblee_ueberlebt",
+  "source": "https://www.twitch.tv/chiblee/clip/BigFunTapirKappaRoss-FfAYNMc9yotDOo0H",
+  "layout": "fill",
+  "hook": "WIE HAT ER ÜBERLEBT?",
+  "hook_full": true,
+  "title": "Wie hat er das überlebt? #shorts",
+  "description": "Ein Sturz, den keiner überleben sollte. Original-Clip: chiblee – https://www.twitch.tv/chiblee/clip/BigFunTapirKappaRoss-FfAYNMc9yotDOo0H\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sturz #glueck #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sturz",
+    "glueck",
+    "funny"
+  ],
+  "tiktok": "Wie überlebt?! 😳 #gta6 #gtavi #fyp",
+  "instagram": "Wie überlebt?! 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Egal, ist schon okay.",
+          "CHIBLEE"
+        ],
+        [
+          4,
+          6,
+          "Ja!",
+          "CHIBLEE"
+        ],
+        [
+          15,
+          21,
+          "Wie hat er das überlebt?",
+          "CHIBLEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chiblee",
+  "credit": "Clip: chiblee (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

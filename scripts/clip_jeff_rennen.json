@@ -1,0 +1,64 @@
+{
+  "id": "clip_jeff_rennen",
+  "source": "https://www.twitch.tv/notyourregularjeff1/clip/AmazingDreamyPeppermintPRChase-S__2oz1FDIu8os6j",
+  "layout": "fill",
+  "hook": "J RENNT UM SEIN LEBEN",
+  "hook_full": true,
+  "title": "J rennt um sein Leben #shorts",
+  "description": "Raus aus dem Laden, so schnell es geht. Original-Clip: notyourregularjeff1 – https://www.twitch.tv/notyourregularjeff1/clip/AmazingDreamyPeppermintPRChase-S__2oz1FDIu8os6j\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #laden #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "laden",
+    "chaos"
+  ],
+  "tiktok": "Renn! 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Renn! 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Ich kann gerade nicht!",
+          "JEFF"
+        ],
+        [
+          7,
+          10,
+          "Nicht! Komm schon!",
+          "JEFF"
+        ],
+        [
+          16,
+          20,
+          "Los, hau ab!",
+          "JEFF"
+        ],
+        [
+          23,
+          26,
+          "Hände hoch!",
+          "POLIZEI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "notyourregularjeff1",
+  "credit": "Clip: notyourregularjeff1 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "clip_howlrunner_wal",
+  "source": "https://www.twitch.tv/howlrunner/clip/PopularLazyFungusKappaClaus-KbY44JYLxKlvNbag",
+  "layout": "fill",
+  "hook": "DA BLÄST ER!",
+  "hook_full": true,
+  "title": "Der Wal bläst #shorts",
+  "description": "Ein Wal mitten in der Stadt. Original-Clip: howlrunner – https://www.twitch.tv/howlrunner/clip/PopularLazyFungusKappaClaus-KbY44JYLxKlvNbag\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wal #deutsch #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wal",
+    "deutsch",
+    "funny"
+  ],
+  "tiktok": "Da bläst er! 🐳 #gta6 #gtavi #fyp",
+  "instagram": "Da bläst er! 🐳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "howlrunner",
+  "credit": "Clip: howlrunner (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

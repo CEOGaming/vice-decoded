@@ -1,0 +1,52 @@
+{
+  "id": "clip_meinemama_dreieck",
+  "source": "https://www.twitch.tv/meinemama098/clip/InnocentRealPenguinDerp-xUV3Ikygzjsn0btO",
+  "layout": "fill",
+  "hook": "DOPPELT DREIECK GEDRÜCKT",
+  "hook_full": true,
+  "title": "Einmal zu oft Dreieck gedrückt #shorts",
+  "description": "Die Polizei war schneller. Original-Clip: meinemama098 – https://www.twitch.tv/meinemama098/clip/InnocentRealPenguinDerp-xUV3Ikygzjsn0btO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #deutsch #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "deutsch",
+    "fail"
+  ],
+  "tiktok": "Doppelt Dreieck 🔺 #gta6 #gtavi #fyp",
+  "instagram": "Doppelt Dreieck 🔺\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Was hat die Polizei da gemacht?",
+          "MEINEMAMA098"
+        ],
+        [
+          18,
+          21,
+          "Ich schwör auf alles!",
+          "MEINEMAMA098"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "meinemama098",
+  "credit": "Clip: meinemama098 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

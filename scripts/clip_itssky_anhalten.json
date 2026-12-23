@@ -1,0 +1,52 @@
+{
+  "id": "clip_itssky_anhalten",
+  "source": "https://www.twitch.tv/itssky/clip/VictoriousPrettyNikudonDoggo-9AXSPCJyld6M8Hwb",
+  "layout": "fill",
+  "hook": "WARUM HALTEN DIE AN?",
+  "hook_full": true,
+  "title": "Warum halten die alle an? #shorts",
+  "description": "Stau mit Überraschung. Original-Clip: itssky – https://www.twitch.tv/itssky/clip/VictoriousPrettyNikudonDoggo-9AXSPCJyld6M8Hwb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Warum halten die an? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Warum halten die an? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          9,
+          "Warum stehen wir still?",
+          "ITSSKY"
+        ],
+        [
+          11,
+          15,
+          "Lass mich raus. Oh mein Gott!",
+          "ITSSKY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "itssky",
+  "credit": "Clip: itssky (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

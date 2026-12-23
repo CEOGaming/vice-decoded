@@ -1,0 +1,52 @@
+{
+  "id": "clip_caseoh_backflip_commit",
+  "source": "https://www.twitch.tv/caseoh_/clip/VastSavageWheelDendiFace-NWGbMms1Fp63AxS9",
+  "layout": "fill",
+  "hook": "CASEOH MACHT EINEN BACKFLIP",
+  "hook_full": true,
+  "title": "Caseoh wagt den Backflip #shorts",
+  "description": "Commit oder nicht? Original-Clip: caseoh_ – https://www.twitch.tv/caseoh_/clip/VastSavageWheelDendiFace-NWGbMms1Fp63AxS9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #backflip #bike #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "backflip",
+    "bike",
+    "stunt"
+  ],
+  "tiktok": "Backflip 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Backflip 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Pass auf. Mach ich einen Backflip?",
+          "CASEOH"
+        ],
+        [
+          6,
+          12,
+          "Jason, wie hast du nicht mehr Höhe bekommen?",
+          "CASEOH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "caseoh_",
+  "credit": "Clip: caseoh_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

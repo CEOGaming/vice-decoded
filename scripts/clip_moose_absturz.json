@@ -1,0 +1,52 @@
+{
+  "id": "clip_moose_absturz",
+  "source": "https://www.twitch.tv/moosebrother/clip/DependablePeppyJuiceEleGiggle-hwm9nKx_FPSalEhk",
+  "layout": "fill",
+  "hook": "NEUE ABSTURZ-TECHNIK",
+  "hook_full": true,
+  "title": "GTA 6 hat neue Absturz-Technik #shorts",
+  "description": "Er dachte, es sieht cool aus. Original-Clip: moosebrother – https://www.twitch.tv/moosebrother/clip/DependablePeppyJuiceEleGiggle-hwm9nKx_FPSalEhk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Absturz-Technik ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Absturz-Technik ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          14,
+          "Ich dachte, ich kann rutschen. Sah cool aus.",
+          "MOOSEBROTHER"
+        ],
+        [
+          21,
+          25,
+          "Ohne Kyle kann ich nicht leben.",
+          "MOOSEBROTHER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "moosebrother",
+  "credit": "Clip: moosebrother (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

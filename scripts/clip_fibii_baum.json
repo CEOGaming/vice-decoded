@@ -1,0 +1,52 @@
+{
+  "id": "clip_fibii_baum",
+  "source": "https://www.twitch.tv/fibii/clip/BetterRockyRadishGingerPower-1okEwQ5QvgS0oIOx",
+  "layout": "fill",
+  "hook": "BAUM GEFÄLLT",
+  "hook_full": true,
+  "title": "Baum gefällt in GTA 6 #shorts",
+  "description": "Ein Baum weniger in Leonida. Original-Clip: fibii – https://www.twitch.tv/fibii/clip/BetterRockyRadishGingerPower-1okEwQ5QvgS0oIOx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baum #deutsch #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baum",
+    "deutsch",
+    "funny"
+  ],
+  "tiktok": "Baum gefällt 🌴 #gta6 #gtavi #fyp",
+  "instagram": "Baum gefällt 🌴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Warum wird die PS5 so heiß?",
+          "FIBII"
+        ],
+        [
+          15,
+          19,
+          "Wegen Wärme. Ja, klar.",
+          "FIBII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fibii",
+  "credit": "Clip: fibii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

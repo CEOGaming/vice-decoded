@@ -1,0 +1,52 @@
+{
+  "id": "clip_gamersoul_danke",
+  "source": "https://www.twitch.tv/gamersoulking/clip/VenomousNeighborlyCocoaGivePLZ-rmjJZxS54_kfhW_f",
+  "layout": "fill",
+  "hook": "HÄTTE DANKE SAGEN SOLLEN",
+  "hook_full": true,
+  "title": "Er hätte danke sagen sollen #shorts",
+  "description": "Hilfsbereitschaft wird bestraft. Original-Clip: gamersoulking – https://www.twitch.tv/gamersoulking/clip/VenomousNeighborlyCocoaGivePLZ-rmjJZxS54_kfhW_f\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #undank #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "undank",
+    "funny"
+  ],
+  "tiktok": "Danke sagen 😅 #gta6 #gtavi #fyp",
+  "instagram": "Danke sagen 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Ich wollte ihn mitnehmen.",
+          "GAMERSOULKING"
+        ],
+        [
+          22,
+          29,
+          "Kurz nicht hingeschaut und er rennt auf mich zu.",
+          "GAMERSOULKING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gamersoulking",
+  "credit": "Clip: gamersoulking (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_stokes_gleitflug",
+  "source": "https://www.twitch.tv/stokes/clip/CuriousDarkAnisePRChase-BeQu7QP9pMewdjcP",
+  "layout": "fill",
+  "hook": "GLEITFLUG",
+  "hook_full": true,
+  "title": "Gleitflug vom Highway #shorts",
+  "description": "Eine simple Rampe. Original-Clip: stokes – https://www.twitch.tv/stokes/clip/CuriousDarkAnisePRChase-BeQu7QP9pMewdjcP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #wasted #bike",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "wasted",
+    "bike"
+  ],
+  "tiktok": "Gleitflug 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Gleitflug 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          27,
+          30,
+          "Simple Rampe.",
+          "STOKES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "stokes",
+  "credit": "Clip: stokes (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_codepika_cops",
+  "source": "https://www.twitch.tv/codepikavolt/clip/StrangeDreamySoybeanChefFrank-zZeuPUXQ8WtTzqU1",
+  "layout": "fill",
+  "hook": "DIE COPS KOMMEN",
+  "hook_full": true,
+  "title": "Hier kommen die Cops #shorts",
+  "description": "Sein Lieblingsteil der Mission. Original-Clip: codepikavolt – https://www.twitch.tv/codepikavolt/clip/StrangeDreamySoybeanChefFrank-zZeuPUXQ8WtTzqU1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #bike #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "bike",
+    "crash"
+  ],
+  "tiktok": "Die Cops kommen 🚔 #gta6 #gtavi #fyp",
+  "instagram": "Die Cops kommen 🚔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Vorsicht!",
+          "CODEPIKAVOLT"
+        ],
+        [
+          4,
+          11,
+          "Jetzt kommen die Cops, mein Lieblingsteil.",
+          "CODEPIKAVOLT"
+        ],
+        [
+          11,
+          16,
+          "Du crashst eh gegen einen Mast.",
+          "FREUND"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "codepikavolt",
+  "credit": "Clip: codepikavolt (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
