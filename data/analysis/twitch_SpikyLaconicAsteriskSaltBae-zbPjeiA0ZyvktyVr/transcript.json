@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.7,
+      "text": "En fait, c'est simple."
+    },
+    {
+      "start": 1.3,
+      "end": 3.6,
+      "text": "Tu... tu... tu... tu... tu... tu... tu... tu touches ça, il est réel ?"
+    },
+    {
+      "start": 4.3,
+      "end": 5.8,
+      "text": "Tu... tu te transformes en sub-t3."
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "C'est... c'est insomptané."
+    },
+    {
+      "start": 8.3,
+      "end": 9.2,
+      "text": "Tu deviens hyper fort."
+    },
+    {
+      "start": 9.2,
+      "end": 10.6,
+      "text": "Non, je réalise, il n'y a pas de passage, il n'y a pas de sablec."
+    },
+    {
+      "start": 20.2,
+      "end": 23.6,
+      "text": "C'est trop... c'est trop si..."
+    },
+    {
+      "start": 24.6,
+      "end": 26.4,
+      "text": "Merci, en vrai... en réalité, tu devrais mourir, mais bon."
+    },
+    {
+      "start": 27.4,
+      "end": 28.2,
+      "text": "Mais bon."
+    }
+  ]
+}

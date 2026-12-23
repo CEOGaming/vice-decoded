@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 7.8,
+      "text": "I did that on purpose, by the way. I just want to see what happens."
+    },
+    {
+      "start": 8.8,
+      "end": 10.8,
+      "text": "Alright, are you gonna get out and fight me?"
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "Bro, I think your truck is stolen."
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "I think I totaled your truck, sir."
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "I think I totaled your truck, sir."
+    }
+  ]
+}

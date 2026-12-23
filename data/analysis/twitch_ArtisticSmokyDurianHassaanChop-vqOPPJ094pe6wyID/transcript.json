@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "If we're gonna go to the van..."
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "What the fuck?!"
+    },
+    {
+      "start": 10.6,
+      "end": 11.1,
+      "text": "Shit."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "That took like two weeks to happen."
+    },
+    {
+      "start": 22.8,
+      "end": 25.8,
+      "text": "I completely forgot about the haunting."
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "I've been using, like, every other car."
+    }
+  ]
+}

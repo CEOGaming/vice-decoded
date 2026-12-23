@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 8.3,
+      "text": "Um, I just murdered an entire bird family. I am so sorry. There was road rage happening"
+    },
+    {
+      "start": 8.3,
+      "end": 11.2,
+      "text": "and I didn't see any of you."
+    },
+    {
+      "start": 11.2,
+      "end": 32.5,
+      "text": "Oh, I saw a pee. I thought it was pee-wee. I still need those pee-wee billboards. Look."
+    },
+    {
+      "start": 32.5,
+      "end": 35.0,
+      "text": "Sometimes the birds just die without me even knowing."
+    }
+  ]
+}

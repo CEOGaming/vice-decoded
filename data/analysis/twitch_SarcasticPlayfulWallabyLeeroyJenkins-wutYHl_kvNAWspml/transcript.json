@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Merci"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Stunt"
+    },
+    {
+      "start": 4.4,
+      "end": 11.1,
+      "text": "Ouais ça n'est pas le moment où vous venez au BNB"
+    },
+    {
+      "start": 11.1,
+      "end": 25.5,
+      "text": "Toujours embêtant parce que même quand je regarde l'écran je vois le chat qui..."
+    }
+  ]
+}

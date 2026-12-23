@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 8.2,
+      "end": 9.8,
+      "text": "Ho ho ho ho ho ho ho !"
+    },
+    {
+      "start": 9.8,
+      "end": 11.0,
+      "text": "Digo dans la tronche !"
+    },
+    {
+      "start": 11.0,
+      "end": 12.1,
+      "text": "Digo dans les maraigues !"
+    },
+    {
+      "start": 12.1,
+      "end": 13.3,
+      "text": "Wouaaah !"
+    },
+    {
+      "start": 13.9,
+      "end": 15.7,
+      "text": "Absolute cinéma !"
+    },
+    {
+      "start": 16.1,
+      "end": 17.2,
+      "text": "Holy shit !"
+    },
+    {
+      "start": 18.5,
+      "end": 19.9,
+      "text": "Regarde, pourquoi pas son arme ?"
+    }
+  ]
+}

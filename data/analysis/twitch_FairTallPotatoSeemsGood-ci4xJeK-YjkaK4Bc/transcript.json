@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "I want to go fuck around here, too."
+    },
+    {
+      "start": 1.4,
+      "end": 4.0,
+      "text": "Uh, yeah, south of Belleville."
+    },
+    {
+      "start": 4.0,
+      "end": 5.4,
+      "text": "It's in Belleville."
+    },
+    {
+      "start": 5.4,
+      "end": 6.8,
+      "text": "It's kind of near that, like, cul-de-sac."
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "The green space here."
+    },
+    {
+      "start": 7.8,
+      "end": 11.2,
+      "text": "The house is in front of maybe, like, a track or something?"
+    },
+    {
+      "start": 11.2,
+      "end": 11.4,
+      "text": "Yeah."
+    }
+  ]
+}

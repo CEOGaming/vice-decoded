@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 6.3,
+      "end": 8.1,
+      "text": "Bon, c'est compliqué là, les gars."
+    },
+    {
+      "start": 8.1,
+      "end": 27.2,
+      "text": "Je remets la passée."
+    },
+    {
+      "start": 27.2,
+      "end": 32.9,
+      "text": "Fouf !"
+    },
+    {
+      "start": 32.9,
+      "end": 37.7,
+      "text": "À qui il dit pas ça ?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.5,
+      "text": "I can't, I can't, I cannot see an actual thing, but here we go."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Oh, no."
+    },
+    {
+      "start": 11.5,
+      "end": 19.0,
+      "text": "CURSE YOU!"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "AAAAAAAAH"
+    },
+    {
+      "start": 3.1,
+      "end": 7.4,
+      "text": "ah ah ha"
+    },
+    {
+      "start": 7.4,
+      "end": 11.1,
+      "text": "aaaah"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Aaaaaah"
+    },
+    {
+      "start": 13.1,
+      "end": 16.5,
+      "text": "faut la tuer"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "je voulais pas la tuer mon Sigmund"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "oh elle me greffe"
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "je m'emmerde"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "ouuuh"
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "c'est un zombies"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "c'est pas annumé"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "ah ha"
+    },
+    {
+      "start": 30.5,
+      "end": 32.5,
+      "text": "la haine"
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "la haine"
+    }
+  ]
+}

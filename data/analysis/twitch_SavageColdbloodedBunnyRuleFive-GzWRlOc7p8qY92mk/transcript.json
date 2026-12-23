@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.4,
+      "text": "Et là, le partage d'un feu est un moment?"
+    },
+    {
+      "start": 4.4,
+      "end": 6.3,
+      "text": "Retournons à la seconde fois après!"
+    },
+    {
+      "start": 6.9,
+      "end": 9.7,
+      "text": "Yes! Yes! Yes! Yes! Yes! Yes!"
+    },
+    {
+      "start": 9.7,
+      "end": 10.9,
+      "text": "Tourne la douche!"
+    }
+  ]
+}

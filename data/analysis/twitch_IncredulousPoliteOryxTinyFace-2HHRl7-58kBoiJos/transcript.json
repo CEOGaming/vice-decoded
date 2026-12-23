@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Oh il est mort !"
+    },
+    {
+      "start": 4.3,
+      "end": 8.3,
+      "text": "Il a pris la roue avant dans le dos !"
+    },
+    {
+      "start": 8.3,
+      "end": 12.0,
+      "text": "Les gars, c'est sur il est mort !"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Les gars, c'est sur il est mort !"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Wouah !"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Héros, je te le dis, c'est sur il est mort."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Converté bral, pli en deux, c'est sur il est mort."
+    }
+  ]
+}

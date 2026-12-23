@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Hey, leave me alone."
+    },
+    {
+      "start": 6.0,
+      "end": 9.9,
+      "text": "Leave, fuck it, get the piece of shit."
+    },
+    {
+      "start": 9.9,
+      "end": 10.4,
+      "text": "Get."
+    }
+  ]
+}

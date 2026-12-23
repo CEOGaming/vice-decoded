@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "We're not crazy in love"
+    },
+    {
+      "start": 6.1,
+      "end": 9.3,
+      "text": "Anyways, she's trying to get pregnant again"
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "Wait"
+    },
+    {
+      "start": 14.7,
+      "end": 20.3,
+      "text": "Wait, this isn't hold on wait. This isn't realistic. He said no"
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "What"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "He was like"
+    },
+    {
+      "start": 25.9,
+      "end": 29.4,
+      "text": "No, I don't even know where she went"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Happy Holidays!"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Merry Christmas!"
+    },
+    {
+      "start": 5.3,
+      "end": 9.6,
+      "text": "I'm riding."
+    },
+    {
+      "start": 9.6,
+      "end": 16.3,
+      "text": "I almost sneezed."
+    }
+  ]
+}

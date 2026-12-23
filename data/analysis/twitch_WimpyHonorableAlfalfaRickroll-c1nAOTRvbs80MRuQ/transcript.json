@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 23.6,
+      "text": "Hey! Hey buddy. You okay? Yeah. Kyle, you have to leave. They're gonna be looking for you."
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "Suspect at large. No descriptions available."
+    },
+    {
+      "start": 25.6,
+      "end": 26.6,
+      "text": "Birdie?"
+    },
+    {
+      "start": 26.6,
+      "end": 43.8,
+      "text": "There's no time, man."
+    },
+    {
+      "start": 43.8,
+      "end": 45.8,
+      "text": "Okay, okay, okay."
+    },
+    {
+      "start": 45.8,
+      "end": 54.0,
+      "text": "Look for you. Got it."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "You want a clip?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'll give you a clip."
+    },
+    {
+      "start": 4.0,
+      "end": 9.2,
+      "text": "My dough!"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Where'd it go? Where did the dough go?"
+    },
+    {
+      "start": 11.2,
+      "end": 23.0,
+      "text": "Oh, it's right here."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "Buckets!"
+    }
+  ]
+}

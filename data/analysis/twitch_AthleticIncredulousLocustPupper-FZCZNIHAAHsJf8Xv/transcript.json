@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 22.5,
+      "text": "What happened?"
+    },
+    {
+      "start": 22.5,
+      "end": 32.6,
+      "text": "Who is shitting up?"
+    },
+    {
+      "start": 40.4,
+      "end": 42.4,
+      "text": "I didn't know that happened."
+    }
+  ]
+}

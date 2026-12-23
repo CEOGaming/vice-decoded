@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 4.9,
+      "text": "The only rule of engagement is that there aren't no rules, apparently."
+    },
+    {
+      "start": 6.5,
+      "end": 9.7,
+      "text": "These guys are gonna last a second on the force."
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "I think I killed Raymond."
+    }
+  ]
+}

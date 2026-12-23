@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "com as duas mãos"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "não dá né"
+    },
+    {
+      "start": 4.0,
+      "end": 7.9,
+      "text": "foi sem querer"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "meu deus desculpa"
+    }
+  ]
+}

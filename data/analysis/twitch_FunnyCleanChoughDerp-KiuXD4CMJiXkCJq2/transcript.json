@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.0,
+      "text": "My car got a little bit messed up on the way"
+    },
+    {
+      "start": 7.3,
+      "end": 35.8,
+      "text": "Guys, I've been chillin. I've just been chillin the whole time"
+    }
+  ]
+}

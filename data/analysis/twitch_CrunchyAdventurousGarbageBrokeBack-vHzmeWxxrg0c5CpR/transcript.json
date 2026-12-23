@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 5.7,
+      "text": "Non, je pourrais pas. Je... je... je... je... je vais manger le... le petit..."
+    },
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "Ça c'est maintenant !"
+    },
+    {
+      "start": 7.7,
+      "end": 25.8,
+      "text": "Tu te jettes d'en haut ?"
+    },
+    {
+      "start": 26.8,
+      "end": 29.8,
+      "text": "Genre, il se met en position... euh..."
+    }
+  ]
+}

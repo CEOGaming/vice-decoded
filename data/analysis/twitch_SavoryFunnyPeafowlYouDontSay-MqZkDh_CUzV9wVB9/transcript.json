@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 24.9,
+      "text": "Ouiiii"
+    },
+    {
+      "start": 24.9,
+      "end": 50.5,
+      "text": "Lucie elle est sur le bateau on est d'accord"
+    },
+    {
+      "start": 50.5,
+      "end": 52.5,
+      "text": "Même si je vous l'avais dit vous ne m'aurez pas cru"
+    },
+    {
+      "start": 52.5,
+      "end": 54.5,
+      "text": "Vous voyez ou pas ?"
+    },
+    {
+      "start": 54.5,
+      "end": 56.5,
+      "text": "Même si je vous l'avais dit"
+    },
+    {
+      "start": 56.5,
+      "end": 58.5,
+      "text": "Le lendemain des gars en fait si j'ai parlé elle m'a répondu"
+    },
+    {
+      "start": 58.5,
+      "end": 60.5,
+      "text": "Vous ne m'aurez pas cru"
+    }
+  ]
+}

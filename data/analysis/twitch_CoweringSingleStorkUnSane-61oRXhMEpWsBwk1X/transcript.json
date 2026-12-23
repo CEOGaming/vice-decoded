@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "I can't need a drift though, watch this."
+    },
+    {
+      "start": 5.0,
+      "end": 29.1,
+      "text": "Car is fine."
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "The car is fine."
+    }
+  ]
+}

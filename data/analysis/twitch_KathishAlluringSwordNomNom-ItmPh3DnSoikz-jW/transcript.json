@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Merci."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Accélération."
+    },
+    {
+      "start": 5.2,
+      "end": 9.6,
+      "text": "T'as ça ou pas ?"
+    },
+    {
+      "start": 9.6,
+      "end": 13.1,
+      "text": "Merci."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "T'as l'info ou t'as pas l'info ?"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "T'as l'info, merci."
+    },
+    {
+      "start": 17.1,
+      "end": 19.1,
+      "text": "Voiture du copterre, merci."
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "Transformers."
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "Shit, t'es un Transformers."
+    }
+  ]
+}

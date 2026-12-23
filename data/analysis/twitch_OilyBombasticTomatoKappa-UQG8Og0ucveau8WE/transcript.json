@@ -23,43 +23,43 @@
     },
     {
       "start": 10.7,
-      "end": 12.7,
-      "text": "I don't know how this guy gets any work done."
-    },
-    {
-      "start": 12.7,
       "end": 14.7,
-      "text": "Dude, the remote."
+      "text": "I don't know how this guy gets any work done."
     },
     {
       "start": 14.7,
       "end": 16.7,
-      "text": "I'm gone."
+      "text": "Dude, the remote."
     },
     {
       "start": 16.7,
       "end": 21.0,
-      "text": "It's a really official award."
+      "text": "I'm gone."
     },
     {
       "start": 21.0,
       "end": 23.0,
-      "text": "Shaked like a dick."
+      "text": "It's a really official award."
     },
     {
       "start": 23.0,
       "end": 25.0,
-      "text": "Maybe it's a secret lever."
+      "text": "Shaked like a dick."
     },
     {
       "start": 25.0,
       "end": 27.0,
-      "text": "You should try pulling it."
+      "text": "Maybe it's a secret lever. You should try pulling it."
     },
     {
       "start": 27.0,
       "end": 29.0,
       "text": "I'm good."
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "Come on, wuss."
     }
   ]
 }

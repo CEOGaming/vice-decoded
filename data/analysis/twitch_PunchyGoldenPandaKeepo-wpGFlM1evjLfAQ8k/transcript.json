@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.4,
+      "text": "It's so dark. I can't use the flashlight like this"
+    },
+    {
+      "start": 13.3,
+      "end": 15.7,
+      "text": "I mean I took several photos"
+    },
+    {
+      "start": 17.7,
+      "end": 53.9,
+      "text": "Whoa, that's way bigger than the last one. Oh, you have pupils. That's interesting. Okay. All right"
+    },
+    {
+      "start": 54.8,
+      "end": 58.7,
+      "text": "We did it"
+    }
+  ]
+}

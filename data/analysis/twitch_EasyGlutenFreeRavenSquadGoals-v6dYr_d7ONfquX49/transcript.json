@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Let it go, let it go, can't hold it back anymore"
+    },
+    {
+      "start": 7.0,
+      "end": 14.0,
+      "text": "Let it go, let it go, that ain't show ho no mo"
+    },
+    {
+      "start": 14.0,
+      "end": 22.0,
+      "text": "Here I am, with the trade we stand"
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "text": "Let them all come inside"
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "You hoes never bothered me anyways"
+    }
+  ]
+}

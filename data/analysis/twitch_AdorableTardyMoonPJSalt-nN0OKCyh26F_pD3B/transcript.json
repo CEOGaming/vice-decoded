@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Wait, is there a civilian in this car?"
+    },
+    {
+      "start": 5.2,
+      "end": 8.8,
+      "text": "Who the hell are you?"
+    },
+    {
+      "start": 8.8,
+      "end": 21.9,
+      "text": "I do see a scooter."
+    },
+    {
+      "start": 21.9,
+      "end": 24.2,
+      "text": "What are..."
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "No, that scooter is too slow."
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "It's not gonna work."
+    }
+  ]
+}

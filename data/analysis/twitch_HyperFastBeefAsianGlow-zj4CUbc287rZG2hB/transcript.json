@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 34.1,
+      "text": "Um, what's going on? How do I call the taxi? Sorry. I just have to go to my taxi. Taxi!"
+    },
+    {
+      "start": 34.1,
+      "end": 44.0,
+      "text": "Me, me, me, me! You're my taxi! You're my taxi! Yeah, me. Where's Lucia? Oops, sorry."
+    },
+    {
+      "start": 44.0,
+      "end": 55.6,
+      "text": "No! It's my taxi! I'll just drive there."
+    }
+  ]
+}

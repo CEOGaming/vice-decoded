@@ -1,0 +1,85 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.9,
+      "text": "Merci."
+    },
+    {
+      "start": 4.9,
+      "end": 8.2,
+      "text": "Accélération."
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "T'as ça ou pas?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Merci."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "T'as l'info ou t'as pas l'info?"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "T'as l'info, merci."
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Voiture du copterre, merci."
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Transformers."
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "C'était un Transformers."
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "T'as jamais vu ça de ta vie."
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "La salle, choc."
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "La salle."
+    },
+    {
+      "start": 28.2,
+      "end": 32.2,
+      "text": "Choc et devant, choc et devant le clip."
+    },
+    {
+      "start": 32.2,
+      "end": 34.2,
+      "text": "Oh!"
+    },
+    {
+      "start": 34.2,
+      "end": 36.2,
+      "text": "Oh!"
+    },
+    {
+      "start": 36.2,
+      "end": 38.2,
+      "text": "T'as tout à l'appel."
+    }
+  ]
+}

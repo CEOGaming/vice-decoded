@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Les gars vous savez"
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "Les gars vous savez"
+    },
+    {
+      "start": 9.3,
+      "end": 25.2,
+      "text": "Est-ce qu'un jour je vais réussir à faire un plongeon stylé dans ma vie"
+    },
+    {
+      "start": 25.6,
+      "end": 29.9,
+      "text": "Est-ce qu'un jour je vais réussir à faire un plongeon stylé et ne pas me péter la"
+    }
+  ]
+}
