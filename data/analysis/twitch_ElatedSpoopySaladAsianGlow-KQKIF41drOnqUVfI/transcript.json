@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "On a transmis ta attente pour les habillés. Non, non, non, non, regarde, j'ai fini. C'était rapide."
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "Là, là, je vais se calmer. J'ai calmer mes plusons intérieurs. Oh, il reste des bijoux."
+    },
+    {
+      "start": 14.0,
+      "end": 19.1,
+      "text": "Non, si je pourrais, je ferais un dup complet, intense."
+    },
+    {
+      "start": 19.1,
+      "end": 23.1,
+      "text": "Je me suis excité à Lucie, mais arrête! J'ai chapitre deux."
+    },
+    {
+      "start": 23.1,
+      "end": 26.1,
+      "text": "Ils m'ont obligé à venir ici. C'est de la merde, je le sais."
+    }
+  ]
+}

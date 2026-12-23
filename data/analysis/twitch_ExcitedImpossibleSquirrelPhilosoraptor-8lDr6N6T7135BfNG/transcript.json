@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.9,
+      "end": 19.2,
+      "text": "Um, this is not looking good, this is not looking good, this is not looking good."
+    },
+    {
+      "start": 19.2,
+      "end": 21.2,
+      "text": "Share a round, bro!"
+    }
+  ]
+}

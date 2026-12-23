@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "He's a good Jay"
+    },
+    {
+      "start": 10.7,
+      "end": 18.6,
+      "text": "They don't look suspicious at all"
+    },
+    {
+      "start": 20.4,
+      "end": 26.7,
+      "text": "God damn it. Did somebody just call them in?"
+    }
+  ]
+}

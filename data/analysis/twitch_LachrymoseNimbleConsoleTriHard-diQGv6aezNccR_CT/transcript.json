@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.4,
+      "text": "That would have been a worse, I guess."
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "You need to stop now!"
+    },
+    {
+      "start": 8.4,
+      "end": 15.1,
+      "text": "Try!"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 17.1,
+      "end": 20.6,
+      "text": "Oh, shit!"
+    }
+  ]
+}

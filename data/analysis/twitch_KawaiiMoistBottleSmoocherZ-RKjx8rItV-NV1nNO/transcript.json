@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 5.3,
+      "text": "They're fuckin' gone."
+    },
+    {
+      "start": 5.3,
+      "end": 9.5,
+      "text": "See you rockin', I'll get Aldris."
+    },
+    {
+      "start": 9.5,
+      "end": 51.7,
+      "text": "Oh shit, no train!"
+    }
+  ]
+}

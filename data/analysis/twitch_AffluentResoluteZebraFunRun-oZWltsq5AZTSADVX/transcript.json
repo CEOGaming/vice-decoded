@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "And you only met him when he was in prison."
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Car's a correctional."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Lucie won't fit in."
+    },
+    {
+      "start": 6.0,
+      "end": 15.0,
+      "text": "Oh, shit!"
+    }
+  ]
+}

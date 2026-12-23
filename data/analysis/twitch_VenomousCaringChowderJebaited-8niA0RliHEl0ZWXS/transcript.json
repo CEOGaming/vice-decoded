@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Tem uma coisa que a garota era um perião!"
+    },
+    {
+      "start": 7.5,
+      "end": 11.5,
+      "text": "Gente, como que esse capô quebrou? Eu não bati em nada!"
+    },
+    {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Mandei, mandei."
+    },
+    {
+      "start": 17.6,
+      "end": 56.3,
+      "text": "Temos a play, temos a play."
+    },
+    {
+      "start": 57.3,
+      "end": 59.3,
+      "text": "Calma, Zéu, para de chorar."
+    }
+  ]
+}

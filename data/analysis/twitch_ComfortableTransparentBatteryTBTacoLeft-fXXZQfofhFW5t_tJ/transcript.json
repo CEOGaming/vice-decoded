@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Ya le demostraremos como se anda el moto"
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "text": "Verlo en chita"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "MOTO EN CHORRA"
+    },
+    {
+      "start": 8.1,
+      "end": 9.1,
+      "text": "Mira mira"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Dale que somos nosotros"
+    },
+    {
+      "start": 17.1,
+      "end": 19.1,
+      "text": "Y nada, tan rápido así, nadie"
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "Dale que somos vos, rechita"
+    },
+    {
+      "start": 23.1,
+      "end": 29.2,
+      "text": "De alto, mira"
+    }
+  ]
+}

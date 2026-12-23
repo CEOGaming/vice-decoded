@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Oh my god, what's the best store for Lucy?"
+    },
+    {
+      "start": 4.0,
+      "end": 11.2,
+      "text": "I don't know."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "What is around your neck?"
+    },
+    {
+      "start": 13.2,
+      "end": 20.5,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 20.5,
+      "end": 25.4,
+      "text": "That genuinely scared me."
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "It what?"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "All I'm saying is if you watched Joe Joe's it would let you-"
+    }
+  ]
+}
