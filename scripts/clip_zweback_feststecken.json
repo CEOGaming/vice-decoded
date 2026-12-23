@@ -1,0 +1,46 @@
+{
+  "id": "clip_zweback_feststecken",
+  "source": "https://www.twitch.tv/zwebackhd/clip/SeductiveAdorableClipsmomTinyFace-HgT5tLJWzbFk56sN",
+  "layout": "fill",
+  "hook": "AUTO STECKT FEST",
+  "hook_full": true,
+  "title": "Das Auto steckt unter der Straße fest #shorts",
+  "description": "Wie ist das überhaupt möglich? Original-Clip: zwebackhd – https://www.twitch.tv/zwebackhd/clip/SeductiveAdorableClipsmomTinyFace-HgT5tLJWzbFk56sN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #glitch #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "glitch",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Auto steckt fest 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Auto steckt fest 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Das Auto steckt unter der Straße fest!",
+          "ZWEBACKHD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zwebackhd",
+  "credit": "Clip: zwebackhd (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

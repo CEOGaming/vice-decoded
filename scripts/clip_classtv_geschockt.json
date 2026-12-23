@@ -1,0 +1,52 @@
+{
+  "id": "clip_classtv_geschockt",
+  "source": "https://www.twitch.tv/class_tv/clip/LachrymoseNimbleConsoleTriHard-diQGv6aezNccR_CT",
+  "layout": "fill",
+  "hook": "SELBST GESCHOCKT",
+  "hook_full": true,
+  "title": "Er hat sich selbst geschockt #shorts",
+  "description": "Taser-Unfall in Vice City. Original-Clip: class_tv – https://www.twitch.tv/class_tv/clip/LachrymoseNimbleConsoleTriHard-diQGv6aezNccR_CT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #taser #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "taser",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Selbst geschockt ⚡ #gta6 #gtavi #fyp",
+  "instagram": "Selbst geschockt ⚡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          8,
+          "Hör jetzt auf!",
+          "CLASS_TV"
+        ],
+        [
+          15,
+          18,
+          "Oh Mist!",
+          "CLASS_TV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "class_tv",
+  "credit": "Clip: class_tv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

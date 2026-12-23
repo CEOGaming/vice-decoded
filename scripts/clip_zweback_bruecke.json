@@ -1,0 +1,52 @@
+{
+  "id": "clip_zweback_bruecke",
+  "source": "https://www.twitch.tv/zwebackhd/clip/AffluentResoluteZebraFunRun-oZWltsq5AZTSADVX",
+  "layout": "fill",
+  "hook": "BRÜCKEN-CRASH",
+  "hook_full": true,
+  "title": "Crash auf der Brücke #shorts",
+  "description": "Ein Bike, eine Brücke, ein Abflug. Original-Clip: zwebackhd – https://www.twitch.tv/zwebackhd/clip/AffluentResoluteZebraFunRun-oZWltsq5AZTSADVX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bike #bruecke #crash",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bike",
+    "bruecke",
+    "crash"
+  ],
+  "tiktok": "Brücken-Crash 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Brücken-Crash 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Du hast ihn erst im Gefängnis kennengelernt.",
+          "NPC"
+        ],
+        [
+          6,
+          8,
+          "Oh Mist!",
+          "ZWEBACKHD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zwebackhd",
+  "credit": "Clip: zwebackhd (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

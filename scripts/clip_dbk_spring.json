@@ -1,0 +1,46 @@
+{
+  "id": "clip_dbk_spring",
+  "source": "https://www.twitch.tv/the_dbk/clip/CreativeDepressedWaterBibleThump-PYtStLr7pCZ8W7cp",
+  "layout": "fill",
+  "hook": "SPRING!",
+  "hook_full": true,
+  "title": "Wir springen einfach! #shorts",
+  "description": "Der Sprung endet anders als geplant. Original-Clip: the_dbk – https://www.twitch.tv/the_dbk/clip/CreativeDepressedWaterBibleThump-PYtStLr7pCZ8W7cp\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sprung #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sprung",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Spring! 💀 #gta6 #gtavi #fyp",
+  "instagram": "Spring! 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          8,
+          "Wir springen einfach!",
+          "THE_DBK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "the_dbk",
+  "credit": "Clip: the_dbk (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

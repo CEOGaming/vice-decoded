@@ -1,0 +1,52 @@
+{
+  "id": "clip_dizzykitten_idee",
+  "source": "https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf",
+  "layout": "fill",
+  "hook": "ICH HAB EINE SCHLECHTE IDEE",
+  "hook_full": true,
+  "title": "Eine richtig schlechte Idee #shorts",
+  "description": "Jason soll die Polizei ablenken. Original-Clip: dizzykitten – https://www.twitch.tv/dizzykitten/clip/AlluringDarkSalamanderBudStar-2L3f8AgVP9iNqEvf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #jason #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "jason",
+    "funny"
+  ],
+  "tiktok": "Schlechte Idee 😈 #gta6 #gtavi #fyp",
+  "instagram": "Schlechte Idee 😈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          8,
+          "Jason, ich hab eine richtig schlechte Idee.",
+          "DIZZYKITTEN"
+        ],
+        [
+          8,
+          11,
+          "Kannst du die Polizei ablenken?",
+          "DIZZYKITTEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dizzykitten",
+  "credit": "Clip: dizzykitten (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

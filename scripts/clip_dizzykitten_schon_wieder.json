@@ -1,0 +1,64 @@
+{
+  "id": "clip_dizzykitten_schon_wieder",
+  "source": "https://www.twitch.tv/dizzykitten/clip/AdorableTardyMoonPJSalt-nN0OKCyh26F_pD3B",
+  "layout": "fill",
+  "hook": "NICHT SCHON WIEDER",
+  "hook_full": true,
+  "title": "Nicht schon wieder ein Unfall #shorts",
+  "description": "Wer sitzt denn da im Auto? Original-Clip: dizzykitten – https://www.twitch.tv/dizzykitten/clip/AdorableTardyMoonPJSalt-nN0OKCyh26F_pD3B\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #unfall #roller #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "unfall",
+    "roller",
+    "funny"
+  ],
+  "tiktok": "Nicht schon wieder 😩 #gta6 #gtavi #fyp",
+  "instagram": "Nicht schon wieder 😩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          5,
+          "Moment, sitzt da jemand im Auto?",
+          "DIZZYKITTEN"
+        ],
+        [
+          5,
+          8,
+          "Wer bist du denn?",
+          "DIZZYKITTEN"
+        ],
+        [
+          9,
+          12,
+          "Ich seh einen Roller.",
+          "DIZZYKITTEN"
+        ],
+        [
+          24,
+          29,
+          "Der Roller ist zu langsam. Das klappt nicht.",
+          "DIZZYKITTEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dizzykitten",
+  "credit": "Clip: dizzykitten (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

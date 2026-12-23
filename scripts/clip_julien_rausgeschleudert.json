@@ -1,0 +1,39 @@
+{
+  "id": "clip_julien_rausgeschleudert",
+  "source": "https://www.twitch.tv/julien/clip/ConcernedSingleManateeBibleThump-0cfyO8QkTD8rcn2g",
+  "layout": "fill",
+  "hook": "RAUSGESCHLEUDERT",
+  "hook_full": true,
+  "title": "Nach ein paar Donuts rausgeschleudert #shorts",
+  "description": "Donuts drehen hat Folgen. Original-Clip: julien – https://www.twitch.tv/julien/clip/ConcernedSingleManateeBibleThump-0cfyO8QkTD8rcn2g\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #donuts #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "donuts",
+    "fail"
+  ],
+  "tiktok": "Rausgeschleudert 😂 #gta6 #gtavi #fyp",
+  "instagram": "Rausgeschleudert 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.5,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "julien",
+  "credit": "Clip: julien (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

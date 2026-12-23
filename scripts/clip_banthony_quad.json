@@ -1,0 +1,52 @@
+{
+  "id": "clip_banthony_quad",
+  "source": "https://www.twitch.tv/banthony/clip/JazzyProductiveBaconThunBeast-GlOvU2KCDkL85oAX",
+  "layout": "fill",
+  "hook": "FALSCHES QUAD GEKLAUT",
+  "hook_full": true,
+  "title": "Das Quad hätte er nicht klauen sollen #shorts",
+  "description": "Nichts Persönliches. Original-Clip: banthony – https://www.twitch.tv/banthony/clip/JazzyProductiveBaconThunBeast-GlOvU2KCDkL85oAX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Falsches Quad 😬 #gta6 #gtavi #fyp",
+  "instagram": "Falsches Quad 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Nichts Persönliches.",
+          "BANTHONY"
+        ],
+        [
+          36,
+          40,
+          "Das Fahrzeug klau ich wohl nie wieder.",
+          "BANTHONY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "banthony",
+  "credit": "Clip: banthony (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

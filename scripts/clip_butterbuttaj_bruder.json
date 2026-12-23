@@ -1,0 +1,39 @@
+{
+  "id": "clip_butterbuttaj_bruder",
+  "source": "https://www.twitch.tv/butterbuttaj/clip/OnerousPeacefulCurryFeelsBadMan-NvN4w3NdnKJNAFQN",
+  "layout": "fill",
+  "hook": "BRUDER...",
+  "hook_full": true,
+  "title": "Bruder, was machst du? #shorts",
+  "description": "Ein Plan, der nicht aufgeht. Original-Clip: butterbuttaj – https://www.twitch.tv/butterbuttaj/clip/OnerousPeacefulCurryFeelsBadMan-NvN4w3NdnKJNAFQN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chaos #funny #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chaos",
+    "funny",
+    "fail"
+  ],
+  "tiktok": "Bruder... 💀 #gta6 #gtavi #fyp",
+  "instagram": "Bruder... 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 16.7,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "butterbuttaj",
+  "credit": "Clip: butterbuttaj (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

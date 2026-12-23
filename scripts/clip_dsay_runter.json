@@ -1,0 +1,46 @@
+{
+  "id": "clip_dsay_runter",
+  "source": "https://www.twitch.tv/call_me_dsay/clip/AliveFuriousDootKAPOW-XqS7Lj2BSn6zxICi",
+  "layout": "fill",
+  "hook": "RUNTER!",
+  "hook_full": true,
+  "title": "Runter in die Gasse #shorts",
+  "description": "Ab durch die kleine Gasse. Original-Clip: call_me_dsay – https://www.twitch.tv/call_me_dsay/clip/AliveFuriousDootKAPOW-XqS7Lj2BSn6zxICi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #gasse #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "gasse",
+    "funny"
+  ],
+  "tiktok": "Runter! 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Runter! 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Da ist eine Gasse, runter mit euch!",
+          "CALL_ME_DSAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "call_me_dsay",
+  "credit": "Clip: call_me_dsay (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

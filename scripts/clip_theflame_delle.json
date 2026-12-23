@@ -1,0 +1,64 @@
+{
+  "id": "clip_theflame_delle",
+  "source": "https://www.twitch.tv/theflame467/clip/RichSpicyWaffleSwiftRage-L1Aqov0FalWjjwNN",
+  "layout": "fill",
+  "hook": "NUR EINE KLEINE DELLE",
+  "hook_full": true,
+  "title": "Nur eine kleine Delle am Truck #shorts",
+  "description": "Absicht, natürlich. Original-Clip: theflame467 – https://www.twitch.tv/theflame467/clip/RichSpicyWaffleSwiftRage-L1Aqov0FalWjjwNN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #truck #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "truck",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Kleine Delle 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Kleine Delle 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 32.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          9,
+          "Das war übrigens Absicht.",
+          "THEFLAME"
+        ],
+        [
+          9,
+          13,
+          "Steigst du aus und kämpfst?",
+          "THEFLAME"
+        ],
+        [
+          17,
+          21,
+          "Bro, ich glaub dein Truck ist geklaut.",
+          "THEFLAME"
+        ],
+        [
+          21,
+          26,
+          "Ich glaub, ich hab Ihren Truck geschrottet.",
+          "THEFLAME"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "theflame467",
+  "credit": "Clip: theflame467 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

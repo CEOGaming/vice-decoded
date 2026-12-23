@@ -1,0 +1,52 @@
+{
+  "id": "clip_gooffkings_druck_x",
+  "source": "https://www.twitch.tv/gooffkings/clip/GloriousPiliableCormorantDoubleRainbow-3vBh9NCDb9npxIBv",
+  "layout": "fill",
+  "hook": "DRÜCK X!",
+  "hook_full": true,
+  "title": "Drück X für den Fallschirm! #shorts",
+  "description": "Er hat den Knopf nicht gedrückt. Original-Clip: gooffkings – https://www.twitch.tv/gooffkings/clip/GloriousPiliableCormorantDoubleRainbow-3vBh9NCDb9npxIBv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Drück X! 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Drück X! 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Keine Munition? Spring mit dem Fallschirm!",
+          "FREUND"
+        ],
+        [
+          4,
+          8,
+          "Drück X! Hast du X gedrückt?",
+          "FREUND"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gooffkings",
+  "credit": "Clip: gooffkings (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

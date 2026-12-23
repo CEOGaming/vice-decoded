@@ -1,0 +1,46 @@
+{
+  "id": "clip_banthony_nie_wieder",
+  "source": "https://www.twitch.tv/banthony/clip/DrabDelightfulSwordOSkomodo-WcVr9fQEvOeNFC2M",
+  "layout": "fill",
+  "hook": "NIE WIEDER KLAUEN",
+  "hook_full": true,
+  "title": "Das Fahrzeug klaut er nie wieder #shorts",
+  "description": "Lektion gelernt. Original-Clip: banthony – https://www.twitch.tv/banthony/clip/DrabDelightfulSwordOSkomodo-WcVr9fQEvOeNFC2M\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Nie wieder klauen 💀 #gta6 #gtavi #fyp",
+  "instagram": "Nie wieder klauen 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3,
+      "end": 38,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          12,
+          "Okay, das Fahrzeug klau ich nie wieder.",
+          "BANTHONY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "banthony",
+  "credit": "Clip: banthony (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

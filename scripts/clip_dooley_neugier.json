@@ -1,0 +1,46 @@
+{
+  "id": "clip_dooley_neugier",
+  "source": "https://www.twitch.tv/dooleynoted/clip/FurryTallBaconOhMyDog-B7d-jXHSV_WHTAEu",
+  "layout": "fill",
+  "hook": "NEUGIER TUT WEH",
+  "hook_full": true,
+  "title": "Neugier tut weh #shorts",
+  "description": "Man sollte nicht alles anfassen. Original-Clip: dooleynoted – https://www.twitch.tv/dooleynoted/clip/FurryTallBaconOhMyDog-B7d-jXHSV_WHTAEu\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #strom #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "strom",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Neugier tut weh ⚡ #gta6 #gtavi #fyp",
+  "instagram": "Neugier tut weh ⚡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 38,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Ich will das irgendwie anfassen.",
+          "DOOLEYNOTED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dooleynoted",
+  "credit": "Clip: dooleynoted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

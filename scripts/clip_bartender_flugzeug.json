@@ -1,0 +1,52 @@
+{
+  "id": "clip_bartender_flugzeug",
+  "source": "https://www.twitch.tv/pissedoffbartender/clip/CarefulTolerantWhaleWow-51yv_lQxwW4yvQlf",
+  "layout": "fill",
+  "hook": "DAS FLUGZEUG SAGT NEIN",
+  "hook_full": true,
+  "title": "Das Flugzeug sagt einfach nein #shorts",
+  "description": "Eine Rolle war nicht drin. Original-Clip: pissedoffbartender – https://www.twitch.tv/pissedoffbartender/clip/CarefulTolerantWhaleWow-51yv_lQxwW4yvQlf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Das Flugzeug sagt nein ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Das Flugzeug sagt nein ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Ehrlich, das hat nicht geklappt.",
+          "BARTENDER"
+        ],
+        [
+          5,
+          12,
+          "Ich wollte eine Rolle fliegen. Das Flugzeug sagte nein.",
+          "BARTENDER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pissedoffbartender",
+  "credit": "Clip: pissedoffbartender (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
