@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Hey, I think I found another victim"
+    },
+    {
+      "start": 3.6,
+      "end": 4.9,
+      "text": "Hello"
+    },
+    {
+      "start": 4.9,
+      "end": 9.9,
+      "text": "Hey, you're the one who's been finding the bodies of the missing tourists. Yeah, sorry"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Well, I guess I wanted to talk to you"
+    },
+    {
+      "start": 13.6,
+      "end": 18.6,
+      "text": "No one's made any progress on this case in 20 years. Oh, okay"
+    },
+    {
+      "start": 19.6,
+      "end": 24.2,
+      "text": "Yeah, I think I found another one under the floor in a trailer in the abandoned trailer"
+    },
+    {
+      "start": 24.2,
+      "end": 30.3,
+      "text": "Extraordinary how you find it well, well, here's this room"
+    },
+    {
+      "start": 36.4,
+      "end": 43.2,
+      "text": "We'll have to investigate that and again, thank you so much for all you've done. Yeah, no problem"
+    },
+    {
+      "start": 44.3,
+      "end": 49.1,
+      "text": "Huh someone picked up. Yeah. Yes. There's some on the other end of the road"
+    },
+    {
+      "start": 49.1,
+      "end": 56.5,
+      "text": "So it's the second location for the second body"
+    }
+  ]
+}

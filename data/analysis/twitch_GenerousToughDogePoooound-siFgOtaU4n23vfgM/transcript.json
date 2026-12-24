@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.8,
+      "text": "Did I say you could-"
+    },
+    {
+      "start": 9.8,
+      "end": 12.8,
+      "text": "Wrong! How do you-"
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "You think you're overreacting?"
+    },
+    {
+      "start": 14.8,
+      "end": 19.8,
+      "text": "Hey! Can I go now? I can go now, right?"
+    },
+    {
+      "start": 19.8,
+      "end": 25.3,
+      "text": "Please! I just need a bandage."
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "Maybe a little tweak."
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Some gin? A foot rub?"
+    },
+    {
+      "start": 29.3,
+      "end": 39.1,
+      "text": "That's a bad one."
+    },
+    {
+      "start": 39.1,
+      "end": 46.2,
+      "text": "Please be advised. Buckskin swamp."
+    }
+  ]
+}

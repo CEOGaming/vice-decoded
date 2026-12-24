@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 7.3,
+      "text": "It was awesome, we just still more-"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "AHHHHH HELLICOPTERS!"
+    },
+    {
+      "start": 9.3,
+      "end": 15.0,
+      "text": "Let's switch it out."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Oh, we got a good thing going."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Fuck!"
+    }
+  ]
+}

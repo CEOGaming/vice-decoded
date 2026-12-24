@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Fuck."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "I was distracted."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "I was distracted. I was distracted."
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "So funny because in my head I was just thinking like,"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "this is the nicest like car that I drive."
+    },
+    {
+      "start": 17.3,
+      "end": 19.3,
+      "text": "I really like driving it."
+    },
+    {
+      "start": 22.4,
+      "end": 26.4,
+      "text": "Usually I can drive it the best out of every other car I drive."
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "There's, I don't know, this one, it agrees with me."
+    }
+  ]
+}

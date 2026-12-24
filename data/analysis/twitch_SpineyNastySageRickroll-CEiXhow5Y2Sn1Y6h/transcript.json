@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 6.1,
+      "text": "j'ai pas vu cet anglais là"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "j'ai pas vu cet anglais là"
+    },
+    {
+      "start": 17.1,
+      "end": 19.1,
+      "text": "j'ai pas vu cet anglais là, attendez"
+    },
+    {
+      "start": 19.1,
+      "end": 21.1,
+      "text": "mais on va bien le doucher"
+    }
+  ]
+}

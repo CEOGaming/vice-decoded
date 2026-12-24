@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "I can't sell the raid"
+    },
+    {
+      "start": 5.2,
+      "end": 9.3,
+      "text": "I don't think I have the facilities for that"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Okay, how do I do this?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "I'm gonna roll in"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Just don't show"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Just show your face only"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "You"
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "I mean you gotta be a little bit careful"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "Uh oh, I pealed"
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "Have you seen that video?"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "This is my sister"
+    }
+  ]
+}

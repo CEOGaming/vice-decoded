@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "C'est peut-être qu'il tombe"
+    },
+    {
+      "start": 2.0,
+      "end": 8.6,
+      "text": "Euh..."
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Comment faire ?"
+    },
+    {
+      "start": 10.6,
+      "end": 16.8,
+      "text": "Regardez des arbres, des poteaux de partout"
+    },
+    {
+      "start": 16.8,
+      "end": 19.8,
+      "text": "Et à gauche, à droite, je peux pas y aller"
+    },
+    {
+      "start": 19.8,
+      "end": 21.8,
+      "text": "Ah mais c'est pourtant à droite"
+    },
+    {
+      "start": 21.8,
+      "end": 23.8,
+      "text": "Oh je cherche que je vais faire les gars tout le monde"
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "Non je peux pas en fait, je peux pas, mais je peux pas y aller, poteaux"
+    },
+    {
+      "start": 25.8,
+      "end": 28.8,
+      "text": "Je peux pas à gauche, je suis à droite aussi en fait"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Pas possible"
+    },
+    {
+      "start": 30.8,
+      "end": 32.8,
+      "text": "Je peux pas"
+    }
+  ]
+}

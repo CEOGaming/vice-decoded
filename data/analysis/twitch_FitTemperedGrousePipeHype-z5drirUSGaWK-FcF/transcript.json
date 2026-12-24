@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.7,
+      "text": "WE HAVE LOST OUR FIVE GUYS, BRO!"
+    },
+    {
+      "start": 3.7,
+      "end": 5.2,
+      "text": "FUCK THIS GAME, BRO!"
+    },
+    {
+      "start": 5.2,
+      "end": 7.7,
+      "text": "Oh shit, man! Fuck this game!"
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Are we for real?"
+    }
+  ]
+}

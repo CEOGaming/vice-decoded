@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Please leave it in here."
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Should I put him out of his misery?"
+    },
+    {
+      "start": 21.7,
+      "end": 23.7,
+      "text": "Nah, the fight will do that."
+    }
+  ]
+}

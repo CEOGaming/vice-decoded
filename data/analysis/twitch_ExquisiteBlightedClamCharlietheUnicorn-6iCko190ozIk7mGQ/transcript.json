@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Oh"
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "No"
+    },
+    {
+      "start": 12.7,
+      "end": 15.1,
+      "text": "You've ruined Christmas Susan"
+    },
+    {
+      "start": 15.8,
+      "end": 19.9,
+      "text": "You ruined it. Do you realize what you've done? Do you have any fun an idea?"
+    },
+    {
+      "start": 20.5,
+      "end": 24.6,
+      "text": "You've ruined Christmas and now there's a cop and you put frosty's dead Santa's"
+    },
+    {
+      "start": 24.6,
+      "end": 28.2,
+      "text": "Oh God, none of the kids are gonna get their presents because of you"
+    },
+    {
+      "start": 28.3,
+      "end": 33.5,
+      "text": "Oh"
+    },
+    {
+      "start": 37.8,
+      "end": 41.7,
+      "text": "Shit I'm gonna be on the naughty list now Santa's on the naughty list this year"
+    },
+    {
+      "start": 44.7,
+      "end": 46.7,
+      "text": "Fuck man"
+    }
+  ]
+}

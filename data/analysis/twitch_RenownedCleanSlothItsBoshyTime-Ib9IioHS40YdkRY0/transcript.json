@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.9,
+      "text": "Il m'a dit"
+    },
+    {
+      "start": 4.5,
+      "end": 8.1,
+      "text": "Que tu t'occupes du best-of du marathon avant Noël l'autre jour, oh punaise"
+    },
+    {
+      "start": 9.7,
+      "end": 11.2,
+      "text": "Punaise"
+    },
+    {
+      "start": 11.2,
+      "end": 13.7,
+      "text": "Oui j'ai dit ça mais mon cerveau il est"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "merde"
+    },
+    {
+      "start": 17.2,
+      "end": 18.9,
+      "text": "C'est vrai que j'ai dit ça"
+    },
+    {
+      "start": 18.9,
+      "end": 23.3,
+      "text": "C'est vrai que j'ai dit ça et tu sais quoi je te dis plus rien il arrivera quand il arrivera"
+    },
+    {
+      "start": 24.8,
+      "end": 30.0,
+      "text": "Alors ton excuse j'attends je sais même plus comment je m'appelle ces dansies jeostar est-ce que c'est une bonne excuse"
+    },
+    {
+      "start": 31.0,
+      "end": 33.0,
+      "text": "Je ne sais même plus qui je suis"
+    },
+    {
+      "start": 33.6,
+      "end": 38.0,
+      "text": "Je m'occupe de trop de trucs en fait j'ai trop de trucs à faire c'est terrible"
+    },
+    {
+      "start": 38.8,
+      "end": 40.8,
+      "text": "ça passe pas l'excuse ok"
+    }
+  ]
+}

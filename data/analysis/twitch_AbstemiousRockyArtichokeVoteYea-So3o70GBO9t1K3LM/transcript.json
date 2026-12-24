@@ -1,0 +1,20 @@
+{
+  "language": "da",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 15.1,
+      "text": "Hej søndergård! Hej søndergård! Jeg vil meget gerne være nattevagt på sønderfond 3,0. Det vil jeg meget gerne."
+    },
+    {
+      "start": 15.1,
+      "end": 26.0,
+      "text": "Det siger jeg er til. Jeg vil meget gerne være med og jeg vil meget gerne lave en stream. I A.L. stream med dig. I 27. Du siger bare til. Så finder vi ud af det."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Og rækker dig lige her meget gerne."
+    }
+  ]
+}

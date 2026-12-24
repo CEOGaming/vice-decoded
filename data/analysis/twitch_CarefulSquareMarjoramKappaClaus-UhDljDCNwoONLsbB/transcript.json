@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "aunque tú vengas y sepas a ver que te dejen"
+    },
+    {
+      "start": 4.0,
+      "end": 17.6,
+      "text": "A ver, no me vas a las personas"
+    },
+    {
+      "start": 17.6,
+      "end": 24.4,
+      "text": "No me vas a las personas"
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "¿Cómo?"
+    },
+    {
+      "start": 25.4,
+      "end": 27.4,
+      "text": "Las personas"
+    },
+    {
+      "start": 27.4,
+      "end": 30.4,
+      "text": "Claro, no tengo yo eso"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Yeah"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Oh, he's wallet"
+    },
+    {
+      "start": 9.0,
+      "end": 19.3,
+      "text": "Chat he's ballin chat. Oh chat. I knew he was bugging out"
+    },
+    {
+      "start": 20.4,
+      "end": 23.6,
+      "text": "Yo, I knew he was wallin"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Yo"
+    },
+    {
+      "start": 31.6,
+      "end": 33.6,
+      "text": "Yo chat I"
+    },
+    {
+      "start": 34.4,
+      "end": 36.8,
+      "text": "Knew something bad was gonna happen to him"
+    },
+    {
+      "start": 38.7,
+      "end": 43.6,
+      "text": "Messed up"
+    }
+  ]
+}

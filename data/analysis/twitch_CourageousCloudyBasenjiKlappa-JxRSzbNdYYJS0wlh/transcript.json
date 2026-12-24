@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 6.5,
+      "text": "Sereme el blog de Taguilla y me lo que digo es blog de Taguilla, eh?"
+    },
+    {
+      "start": 6.5,
+      "end": 9.4,
+      "text": "Logo bichete, logo bichete"
+    },
+    {
+      "start": 9.4,
+      "end": 12.4,
+      "text": "Ay, al peche puede, al peche puede"
+    }
+  ]
+}

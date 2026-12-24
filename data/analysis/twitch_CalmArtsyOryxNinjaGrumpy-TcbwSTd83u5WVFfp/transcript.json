@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 8.3,
+      "end": 21.7,
+      "text": "Oh oh oh, Lucia !"
+    },
+    {
+      "start": 21.7,
+      "end": 22.7,
+      "text": "C'est pas possible."
+    },
+    {
+      "start": 22.7,
+      "end": 28.4,
+      "text": "Arrête pas à Clip."
+    },
+    {
+      "start": 29.4,
+      "end": 30.4,
+      "text": "Merde !"
+    }
+  ]
+}

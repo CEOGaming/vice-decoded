@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.4,
+      "text": "Lalalalalala"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "hallo"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "ha ha ha"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "kurzer Drifel"
+    }
+  ]
+}

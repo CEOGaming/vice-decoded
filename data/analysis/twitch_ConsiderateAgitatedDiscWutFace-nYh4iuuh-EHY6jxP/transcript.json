@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "C'est le direct d'analyse maison du jour, bonjour !"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Grâce à toi, je sens que je suis bon je vidéo."
+    },
+    {
+      "start": 5.5,
+      "end": 9.0,
+      "text": "Et voilà !"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "C'est ton tour."
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "Atterri, apport gare on monne et je t'enverrète ton argent."
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "text": "Ok."
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "Pour la rapporter l'avion en gare."
+    },
+    {
+      "start": 34.0,
+      "end": 35.0,
+      "text": "Ok."
+    }
+  ]
+}

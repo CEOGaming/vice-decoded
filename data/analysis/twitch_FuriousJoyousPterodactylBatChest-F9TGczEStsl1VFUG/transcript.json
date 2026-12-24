@@ -1,0 +1,70 @@
+{
+  "language": "ht",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "I'm taking care of the things."
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "No, why not Gael?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "You don't need to push the things in."
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Why not?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "We're here and we're just going back up."
+    },
+    {
+      "start": 12.2,
+      "end": 15.7,
+      "text": "Why not?"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "It's possible."
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "I'm going to be quiet, I can't see anything."
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "You don't need to push the things in."
+    },
+    {
+      "start": 21.7,
+      "end": 25.3,
+      "text": "I don't see anything, I'm just going back up."
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "They're all going to get it."
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Let's get Adam and Abidjan back."
+    },
+    {
+      "start": 29.3,
+      "end": 31.3,
+      "text": "Let's get Adam and Abidjan back."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "On va à de la viande crue !"
+    },
+    {
+      "start": 18.5,
+      "end": 29.4,
+      "text": "De la viande crue ?"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "De l'histoire de l'ancienne viande crue quoi !"
+    }
+  ]
+}

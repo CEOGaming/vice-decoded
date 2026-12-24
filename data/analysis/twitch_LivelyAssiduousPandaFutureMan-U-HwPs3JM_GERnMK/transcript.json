@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 12.3,
+      "text": "Oh le châtais !"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Oh le châtais qu'elle a pris !"
+    }
+  ]
+}

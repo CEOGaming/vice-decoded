@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 15.3,
+      "text": "Da war ein Heli. Da war ein Kampfjet."
+    },
+    {
+      "start": 15.3,
+      "end": 19.2,
+      "text": "Du bist so blöd. Du bist so blöd. Du bist so blöd."
+    },
+    {
+      "start": 19.2,
+      "end": 21.1,
+      "text": "Du bist so blöd."
+    },
+    {
+      "start": 21.1,
+      "end": 23.0,
+      "text": "Wie kann ich mir so blöd sein?"
+    },
+    {
+      "start": 23.0,
+      "end": 25.9,
+      "text": "Wie kann ich mir so blöd sein?"
+    },
+    {
+      "start": 25.9,
+      "end": 29.5,
+      "text": "Wie kann ein Mensch so blöd sein?"
+    },
+    {
+      "start": 29.5,
+      "end": 30.0,
+      "text": "Bro."
+    }
+  ]
+}

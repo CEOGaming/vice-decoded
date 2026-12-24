@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "I'm your mommy"
+    },
+    {
+      "start": 14.3,
+      "end": 28.4,
+      "text": "Silent night what part of silent night do you not understand? I'm sorry. This is your food for the night. It's gonna be okay"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "It's gonna be okay"
+    }
+  ]
+}

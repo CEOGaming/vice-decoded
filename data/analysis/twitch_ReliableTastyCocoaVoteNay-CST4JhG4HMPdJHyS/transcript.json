@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yeah, you want to take a crack at this crime?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'll get you all with this shit."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Uh, excuse me."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Oops."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "You did not just do-"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Sick of this shit."
+    },
+    {
+      "start": 10.0,
+      "end": 22.6,
+      "text": "I'm done."
+    },
+    {
+      "start": 22.6,
+      "end": 24.6,
+      "text": "Your assistance is needed to you."
+    },
+    {
+      "start": 25.6,
+      "end": 28.6,
+      "text": "The goliath are acting out again."
+    }
+  ]
+}

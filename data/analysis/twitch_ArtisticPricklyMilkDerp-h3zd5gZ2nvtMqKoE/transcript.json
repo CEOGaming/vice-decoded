@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 16.7,
+      "end": 18.2,
+      "text": "Hey, direct tell me mate."
+    },
+    {
+      "start": 18.5,
+      "end": 24.1,
+      "text": "How to use cover, Sputnik."
+    },
+    {
+      "start": 24.1,
+      "end": 25.6,
+      "text": "There's just no need for it."
+    },
+    {
+      "start": 26.4,
+      "end": 27.6,
+      "text": "The game is not..."
+    },
+    {
+      "start": 27.9,
+      "end": 28.9,
+      "text": "...not that hard."
+    },
+    {
+      "start": 47.5,
+      "end": 49.4,
+      "text": "Oh, okay mate, the game's hard."
+    },
+    {
+      "start": 51.2,
+      "end": 52.3,
+      "text": "I couldn't do anything!"
+    },
+    {
+      "start": 52.7,
+      "end": 53.8,
+      "text": "I couldn't do anything!"
+    },
+    {
+      "start": 53.8,
+      "end": 58.6,
+      "text": "I could not hit anything."
+    }
+  ]
+}

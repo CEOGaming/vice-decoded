@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.7,
+      "text": "How you doing when you get back to the terminal tell them you need to use the bathroom and slip away. Yeah, okay"
+    },
+    {
+      "start": 8.0,
+      "end": 13.6,
+      "text": "Hey, oh, you want to get the blood flowing squat city. Come on. I'm good. I"
+    },
+    {
+      "start": 16.2,
+      "end": 36.0,
+      "text": "Didn't know it was like that. Let me look in hang on for God's sake. We're so sensitive"
+    },
+    {
+      "start": 36.0,
+      "end": 39.3,
+      "text": "You are got any pre-existing medical conditions. I should know about"
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "text": "No"
+    },
+    {
+      "start": 42.3,
+      "end": 44.3,
+      "text": "Right, right, okay"
+    }
+  ]
+}

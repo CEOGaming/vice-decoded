@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Je peux l'emmener quelque part ou pas ?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Clique dans ma voiture !"
+    },
+    {
+      "start": 27.0,
+      "end": 39.1,
+      "text": "Morte !"
+    },
+    {
+      "start": 47.8,
+      "end": 48.8,
+      "text": "Morte !"
+    }
+  ]
+}

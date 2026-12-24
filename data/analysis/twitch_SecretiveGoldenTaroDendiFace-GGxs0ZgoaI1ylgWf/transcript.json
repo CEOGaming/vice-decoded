@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 11.1,
+      "text": "Yes, you can fix the car, but preferably you don't want to fuck the car up so much"
+    },
+    {
+      "start": 11.1,
+      "end": 12.8,
+      "text": "or you end up paying two grand."
+    }
+  ]
+}

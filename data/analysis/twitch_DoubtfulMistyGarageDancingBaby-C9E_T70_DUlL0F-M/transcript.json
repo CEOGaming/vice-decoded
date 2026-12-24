@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "¿Qué tan difícil sería robar en un helicóptero?"
+    },
+    {
+      "start": 7.0,
+      "end": 11.0,
+      "text": "Preguntas sería mucho, ¿verdad?"
+    },
+    {
+      "start": 11.0,
+      "end": 17.1,
+      "text": "Sí sería muy difícil, sí está muy pendejo, ¿no?"
+    },
+    {
+      "start": 17.1,
+      "end": 26.1,
+      "text": "En general, lo para ti."
+    },
+    {
+      "start": 26.1,
+      "end": 31.7,
+      "text": "Para mí."
+    },
+    {
+      "start": 31.7,
+      "end": 33.7,
+      "text": "A ver, aterrizaje."
+    },
+    {
+      "start": 33.7,
+      "end": 42.1,
+      "text": "¿Quién llama?"
+    }
+  ]
+}

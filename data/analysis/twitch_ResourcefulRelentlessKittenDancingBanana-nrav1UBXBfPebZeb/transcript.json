@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Voyez-moi, c'est pareil ! La montre inverse même l'a apparaît !"
+    },
+    {
+      "start": 3.5,
+      "end": 4.0,
+      "text": "Merci."
+    },
+    {
+      "start": 4.0,
+      "end": 5.4,
+      "text": "J'ai lu que je dis « Hey ! Hey ! »"
+    },
+    {
+      "start": 6.8,
+      "end": 7.4,
+      "text": "Comment on arrête ?"
+    },
+    {
+      "start": 14.2,
+      "end": 15.2,
+      "text": "Eh, il a fort fait, c'est un coup."
+    },
+    {
+      "start": 18.5,
+      "end": 20.6,
+      "text": "Tu sais, ça connaît, c'est un coup les construqués, nous, c'est pas..."
+    },
+    {
+      "start": 21.2,
+      "end": 23.4,
+      "text": "Nous, on n'est pas dans leur bail de construquer ou je sais pas quoi."
+    },
+    {
+      "start": 25.2,
+      "end": 25.7,
+      "text": "T'as eu."
+    }
+  ]
+}

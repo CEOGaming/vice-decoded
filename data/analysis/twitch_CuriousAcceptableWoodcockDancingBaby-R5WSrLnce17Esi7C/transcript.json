@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.6,
+      "text": "Carte cadeau de 25€, je pensais que ça allait chercher un peu plus quand même, ça fera 25€ quand même pour le 7."
+    },
+    {
+      "start": 8.6,
+      "end": 15.0,
+      "text": "Est-ce que 7, tu as la possibilité ou est-ce que tu es déjà sur mon discord ?"
+    },
+    {
+      "start": 15.0,
+      "end": 22.1,
+      "text": "Ou est-ce que tu as la possibilité d'y aller ?"
+    },
+    {
+      "start": 22.1,
+      "end": 30.1,
+      "text": "Ou c'est pas possible et dans ce cas-là c'est un modo qui t'envoie le code par message privé sur Twitch."
+    }
+  ]
+}

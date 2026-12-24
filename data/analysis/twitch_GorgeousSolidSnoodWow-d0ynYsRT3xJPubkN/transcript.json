@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "To be dead with a destination"
+    },
+    {
+      "start": 5.5,
+      "end": 9.6,
+      "text": "Only if the NPCs keep driving a rhapsody. They're the problem, you know what I mean?"
+    },
+    {
+      "start": 10.8,
+      "end": 24.3,
+      "text": "But I'm very tired"
+    },
+    {
+      "start": 24.3,
+      "end": 28.8,
+      "text": "Guys, don't screw me in the mud shop, alright? You screw me on the other car"
+    }
+  ]
+}

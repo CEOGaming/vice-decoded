@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.0,
+      "text": "Das geht. Hey Jason, rennt die Dächer! Guck mal Jason an, guck mal Jason an!"
+    },
+    {
+      "start": 4.7,
+      "end": 11.8,
+      "text": "Jason, nicht abtick. Wir haben sechs Sterne."
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Jason, lauf schneller."
+    },
+    {
+      "start": 18.9,
+      "end": 25.7,
+      "text": "Jason..."
+    },
+    {
+      "start": 29.1,
+      "end": 38.1,
+      "text": "Was passiert hier? Guck mal, der kriegt alles ab. Scheiße, mein Panzer geht gleich auch kaputt."
+    },
+    {
+      "start": 38.9,
+      "end": 40.9,
+      "text": "Jason, was passiert da bei dir?"
+    }
+  ]
+}

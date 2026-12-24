@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "It's family-friendly time."
+    },
+    {
+      "start": 4.0,
+      "end": 10.3,
+      "text": "Oh yes."
+    },
+    {
+      "start": 10.3,
+      "end": 15.0,
+      "text": "Oh yes."
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Ah, dang it."
+    },
+    {
+      "start": 30.2,
+      "end": 33.7,
+      "text": "Oh my god, bro."
+    },
+    {
+      "start": 33.7,
+      "end": 35.7,
+      "text": "Help? Alright, here, let me just"
+    },
+    {
+      "start": 35.7,
+      "end": 37.7,
+      "text": "put you out of your misery."
+    }
+  ]
+}

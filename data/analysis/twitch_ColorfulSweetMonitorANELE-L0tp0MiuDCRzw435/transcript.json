@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "J'ai dit ça à moi Jason, il faut qu'il puisse se remettre un peu en communauté."
+    },
+    {
+      "start": 5.0,
+      "end": 32.4,
+      "text": "Personne ne partira."
+    },
+    {
+      "start": 33.4,
+      "end": 34.4,
+      "text": "Personne ne partira."
+    },
+    {
+      "start": 38.2,
+      "end": 39.2,
+      "text": "Je vais rester avec moi."
+    },
+    {
+      "start": 39.2,
+      "end": 55.9,
+      "text": "Je sais pas comment dire le profondeur."
+    },
+    {
+      "start": 55.9,
+      "end": 56.9,
+      "text": "Profondeur."
+    }
+  ]
+}

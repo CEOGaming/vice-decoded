@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.5,
+      "text": "On est comme en termes de muscles. Vous avez vu ça s'est re-rempli, pourquoi ? Parce qu'on a baisé."
+    },
+    {
+      "start": 6.9,
+      "end": 11.1,
+      "text": "Baisé cinq fois par semaine les enfants pour être en bonne santé."
+    },
+    {
+      "start": 11.8,
+      "end": 54.6,
+      "text": "C'est très important. T'es en bonne santé toi du coup ? Ah bon mais c'est pas possible !"
+    },
+    {
+      "start": 56.3,
+      "end": 59.9,
+      "text": "Merde ! Oh putain là !"
+    }
+  ]
+}

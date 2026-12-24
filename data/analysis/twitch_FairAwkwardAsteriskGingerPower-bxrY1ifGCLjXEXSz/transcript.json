@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "¿Cómo corre esto, gente? Que coche es una locura, ¿eh?"
+    },
+    {
+      "start": 6.1,
+      "end": 16.4,
+      "text": "Tengo que dejar de decir estas cosas, porque yo no sé lo que genero en el universo, pero algo ocurre siempre."
+    },
+    {
+      "start": 17.2,
+      "end": 23.0,
+      "text": "Siempre que digo algo, el coche sale disparado de una forma que a veces no puedo ni explicar."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "No, no, os deis cuenta de que esto no es..."
+    }
+  ]
+}

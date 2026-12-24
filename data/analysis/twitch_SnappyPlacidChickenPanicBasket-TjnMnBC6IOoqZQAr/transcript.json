@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 9.8,
+      "text": "Up there, I want to drive there. I know it's far and I'm probably gonna crash a billion times and die"
+    },
+    {
+      "start": 14.0,
+      "end": 19.8,
+      "text": "Oh my god, listen to it watch me not crash the whole way"
+    },
+    {
+      "start": 20.7,
+      "end": 35.8,
+      "text": "I have to stop and get groceries"
+    },
+    {
+      "start": 40.3,
+      "end": 42.3,
+      "text": "You talk quickly. Oh"
+    },
+    {
+      "start": 43.1,
+      "end": 49.3,
+      "text": "So a little weird, but I'm just calling to let you know that Andy is no longer with Celerica. Oh wait, what?"
+    },
+    {
+      "start": 49.9,
+      "end": 51.9,
+      "text": "Why?"
+    },
+    {
+      "start": 52.3,
+      "end": 56.1,
+      "text": "But the good news is I'm gonna be your pillar now. Is that great?"
+    }
+  ]
+}

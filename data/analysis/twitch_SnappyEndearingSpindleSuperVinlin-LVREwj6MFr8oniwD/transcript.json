@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 7.3,
+      "text": "We're good."
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "text": "Van Wendy."
+    }
+  ]
+}

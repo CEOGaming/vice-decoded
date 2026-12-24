@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Who really gets my job?"
+    },
+    {
+      "start": 1.0,
+      "end": 4.0,
+      "text": "Who is the fruit that laughs the most?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "The orange!"
+    },
+    {
+      "start": 6.0,
+      "end": 11.0,
+      "text": "Yeah baby, oh jeez, in the house, what's up, Rollo?"
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "What's up champ?"
+    }
+  ]
+}
