@@ -1,0 +1,40 @@
+{
+  "language": "ja",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.1,
+      "text": "え?"
+    },
+    {
+      "start": 12.1,
+      "end": 16.1,
+      "text": "Where am I?"
+    },
+    {
+      "start": 16.1,
+      "end": 17.1,
+      "text": "え?"
+    },
+    {
+      "start": 17.1,
+      "end": 18.9,
+      "text": "バッグのホテル?"
+    },
+    {
+      "start": 18.9,
+      "end": 26.3,
+      "text": "いや、コンフューズなんだけど"
+    },
+    {
+      "start": 26.3,
+      "end": 28.0,
+      "text": "え?"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "NASIGイベント"
+    }
+  ]
+}

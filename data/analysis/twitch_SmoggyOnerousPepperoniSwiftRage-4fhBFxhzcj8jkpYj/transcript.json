@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 4.3,
+      "text": "What's up, buddy, hey, you want to see something cool?"
+    },
+    {
+      "start": 5.1,
+      "end": 9.1,
+      "text": "Okay, all I need from you is a cigarette. You got one"
+    },
+    {
+      "start": 10.2,
+      "end": 15.5,
+      "text": "Sorry, nothing on me. Come on. If you don't give me a smoke, you're gonna wonder what it would have done with it"
+    },
+    {
+      "start": 16.0,
+      "end": 19.8,
+      "text": "Okay, sure"
+    },
+    {
+      "start": 19.8,
+      "end": 31.5,
+      "text": "Yeah, brother"
+    },
+    {
+      "start": 32.8,
+      "end": 39.4,
+      "text": "Didn't see that one coming. Did you come on? I've seen better"
+    },
+    {
+      "start": 40.1,
+      "end": 43.5,
+      "text": "What brutal guess, I'll just have to give myself some love"
+    },
+    {
+      "start": 50.4,
+      "end": 53.5,
+      "text": "Well, I'm gonna make like three and head out"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 13.2,
+      "text": "Can pass through this wall over here."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Go, move up with me."
+    }
+  ]
+}

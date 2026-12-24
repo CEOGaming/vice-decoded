@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "What the fuck did I even hit?"
+    },
+    {
+      "start": 2.4,
+      "end": 10.4,
+      "text": "I don't even care about my car no more."
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "I gotta get away."
+    }
+  ]
+}

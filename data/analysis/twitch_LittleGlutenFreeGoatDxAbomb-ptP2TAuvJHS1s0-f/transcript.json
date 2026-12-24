@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.3,
+      "end": 10.3,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 10.3,
+      "end": 13.1,
+      "text": "Yes!"
+    },
+    {
+      "start": 13.1,
+      "end": 14.5,
+      "text": "We have it."
+    },
+    {
+      "start": 14.5,
+      "end": 15.6,
+      "text": "Let me go."
+    },
+    {
+      "start": 15.6,
+      "end": 25.6,
+      "text": "Let's see if he's alive."
+    },
+    {
+      "start": 25.6,
+      "end": 26.6,
+      "text": "Okay."
+    }
+  ]
+}

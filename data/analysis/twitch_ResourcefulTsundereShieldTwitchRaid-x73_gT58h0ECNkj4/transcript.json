@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 5.8,
+      "text": "Bunch of cops incoming!"
+    },
+    {
+      "start": 5.8,
+      "end": 6.3,
+      "text": "Oh!"
+    },
+    {
+      "start": 12.4,
+      "end": 17.2,
+      "text": "Why the fuck are they back here?"
+    },
+    {
+      "start": 17.2,
+      "end": 18.7,
+      "text": "Oh, yeah, it's time to switch."
+    },
+    {
+      "start": 18.7,
+      "end": 23.8,
+      "text": "Oh, it's time to switch."
+    },
+    {
+      "start": 23.8,
+      "end": 27.1,
+      "text": "Oh!"
+    },
+    {
+      "start": 27.1,
+      "end": 33.2,
+      "text": "They in the dirt!"
+    },
+    {
+      "start": 33.2,
+      "end": 35.2,
+      "text": "And we might as well go back in the car!"
+    },
+    {
+      "start": 35.2,
+      "end": 44.6,
+      "text": "We'll see ya, get on!"
+    },
+    {
+      "start": 44.6,
+      "end": 46.6,
+      "text": "We gotta go!"
+    }
+  ]
+}

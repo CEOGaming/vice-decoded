@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.5,
+      "text": "Just keep talking. Okay. Hey yo, what's up if I like to YOLO?"
+    },
+    {
+      "start": 5.2,
+      "end": 9.8,
+      "text": "Man's gotten you headphones right now, but I can't really hear myself with my other headset"
+    },
+    {
+      "start": 9.8,
+      "end": 13.4,
+      "text": "I can hear myself with these ones. I can't so I don't know if I'm yelling or not or if I'm talking too quietly"
+    },
+    {
+      "start": 14.3,
+      "end": 17.7,
+      "text": "And Jason has a fat ass"
+    }
+  ]
+}
