@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Officer! You need to just help me!"
+    },
+    {
+      "start": 5.2,
+      "end": 10.4,
+      "text": "You're so bad, you will get shot!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Can I see you? I will shoot!"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "Oh! Officer! Do not move!"
+    },
+    {
+      "start": 14.4,
+      "end": 22.8,
+      "text": "Do not move!"
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "I'm still right fucking there!"
+    },
+    {
+      "start": 24.8,
+      "end": 26.8,
+      "text": "Stop or get shot!"
+    },
+    {
+      "start": 26.8,
+      "end": 39.4,
+      "text": "I need one more!"
+    },
+    {
+      "start": 39.4,
+      "end": 41.4,
+      "text": "Yo yo yo yo yo! Officer!"
+    },
+    {
+      "start": 41.4,
+      "end": 43.4,
+      "text": "Officer! None of that! None of that! None of that!"
+    },
+    {
+      "start": 43.4,
+      "end": 52.8,
+      "text": "Why are they shooting me?"
+    },
+    {
+      "start": 52.8,
+      "end": 54.8,
+      "text": "I just wanted to chase the woman!"
+    },
+    {
+      "start": 54.8,
+      "end": 56.8,
+      "text": "What's wrong with chasing women?"
+    },
+    {
+      "start": 56.8,
+      "end": 58.8,
+      "text": "It's not like I chased her at night."
+    }
+  ]
+}

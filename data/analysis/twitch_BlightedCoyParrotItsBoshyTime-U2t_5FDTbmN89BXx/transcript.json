@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Where's she at then?"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Oh fuck!"
+    },
+    {
+      "start": 8.0,
+      "end": 15.2,
+      "text": "12 years for this shit bro!"
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Fuck off!"
+    },
+    {
+      "start": 16.2,
+      "end": 29.5,
+      "text": "Twitch clip that!"
+    }
+  ]
+}

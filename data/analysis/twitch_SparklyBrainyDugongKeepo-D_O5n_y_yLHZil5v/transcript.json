@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 7.6,
+      "text": "Achei que ia bater! E já destruiu o avião!"
+    },
+    {
+      "start": 7.6,
+      "end": 10.4,
+      "text": "Mas já!"
+    },
+    {
+      "start": 10.4,
+      "end": 14.2,
+      "text": "Oh meu pido! Bateram a bandeira!"
+    },
+    {
+      "start": 14.2,
+      "end": 16.5,
+      "text": "Foi metade da asa para o espaço."
+    },
+    {
+      "start": 16.5,
+      "end": 19.4,
+      "text": "Chama o bombeiro!"
+    },
+    {
+      "start": 19.4,
+      "end": 24.6,
+      "text": "Chama o bombeiro!"
+    },
+    {
+      "start": 24.6,
+      "end": 26.8,
+      "text": "Chama o bombeiro!"
+    }
+  ]
+}

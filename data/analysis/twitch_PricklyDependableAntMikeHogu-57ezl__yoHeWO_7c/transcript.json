@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Oh mein Helikopter ist in den Luft gegangen."
+    },
+    {
+      "start": 4.7,
+      "end": 9.5,
+      "text": "Bruder, was ist das denn?"
+    },
+    {
+      "start": 9.5,
+      "end": 18.1,
+      "text": "Anandesikim!"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "Ein Plüschdeldo!"
+    },
+    {
+      "start": 20.1,
+      "end": 30.0,
+      "text": "Guck mal, wie..."
+    }
+  ]
+}

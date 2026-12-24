@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 5.6,
+      "text": "¡La farmacia de Manuel!"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "¡La farmacia de Manuel!"
+    }
+  ]
+}

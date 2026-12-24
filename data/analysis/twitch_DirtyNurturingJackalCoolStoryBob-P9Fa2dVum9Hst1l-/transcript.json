@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Bevor die Polizei ruft oder so"
+    },
+    {
+      "start": 9.3,
+      "end": 13.3,
+      "text": "Nein! Nein! Wollt ihr mich verarschen?"
+    },
+    {
+      "start": 13.3,
+      "end": 18.1,
+      "text": "Ey, nein! Ich schwöre das mal!"
+    },
+    {
+      "start": 18.1,
+      "end": 19.1,
+      "text": "Ey!"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.0,
+      "text": "Come on, Jason! Jason! Jason!"
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "Oh, hurry up! Jason, Jason, Jason, Jason."
+    },
+    {
+      "start": 9.0,
+      "end": 14.3,
+      "text": "Stupid cop crashing into somebody else."
+    },
+    {
+      "start": 14.3,
+      "end": 21.1,
+      "text": "Oh, my gosh. Oh, my gosh, oh, my gosh, oh, my gosh."
+    },
+    {
+      "start": 21.1,
+      "end": 24.6,
+      "text": "We got this."
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "All right, get me out of here."
+    },
+    {
+      "start": 26.6,
+      "end": 29.6,
+      "text": "Let's go! Fuck!"
+    },
+    {
+      "start": 29.6,
+      "end": 37.0,
+      "text": "Oh, my goodness. Let's go here to, let's, let's go here to, um..."
+    },
+    {
+      "start": 37.0,
+      "end": 44.9,
+      "text": "Oh, fuck."
+    },
+    {
+      "start": 44.9,
+      "end": 47.9,
+      "text": "This ugly-ass cop, are you kidding me?"
+    }
+  ]
+}

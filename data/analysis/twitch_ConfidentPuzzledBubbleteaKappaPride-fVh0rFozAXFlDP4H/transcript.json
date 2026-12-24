@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "¡Ush!"
+    },
+    {
+      "start": 4.9,
+      "end": 9.2,
+      "text": "¡Muy papi!"
+    },
+    {
+      "start": 9.2,
+      "end": 11.7,
+      "text": "¡Ay, se largó!"
+    },
+    {
+      "start": 11.7,
+      "end": 14.2,
+      "text": "¿A dónde se fue tan rápido, wey?"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "¡Haha, wey!"
+    },
+    {
+      "start": 16.2,
+      "end": 23.0,
+      "text": "¿Namás cambié tantito y se largó?"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "A ver."
+    }
+  ]
+}

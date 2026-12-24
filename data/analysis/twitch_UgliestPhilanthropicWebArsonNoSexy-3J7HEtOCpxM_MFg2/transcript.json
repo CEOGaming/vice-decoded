@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yeah, Maddie, give us a quick gnaw."
+    },
+    {
+      "start": 2.0,
+      "end": 4.8,
+      "text": "Like a cat?"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "Like a..."
+    },
+    {
+      "start": 5.8,
+      "end": 9.2,
+      "text": "Oh, you're talking about, like,"
+    },
+    {
+      "start": 9.2,
+      "end": 12.2,
+      "text": "Stefan gnaw for vein!"
+    },
+    {
+      "start": 12.2,
+      "end": 13.7,
+      "text": "Gnaw!"
+    },
+    {
+      "start": 13.7,
+      "end": 15.7,
+      "text": "Stefan gnaw!"
+    },
+    {
+      "start": 15.7,
+      "end": 23.0,
+      "text": "Gnaw!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.3,
+      "text": "la policía ya está avisada"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "vamos a recoger"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "un poquito de oregano"
+    }
+  ]
+}

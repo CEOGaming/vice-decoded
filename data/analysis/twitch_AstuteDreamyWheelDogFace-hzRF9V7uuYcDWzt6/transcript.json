@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "That's what I'm saying."
+    },
+    {
+      "start": 2.3,
+      "end": 3.3,
+      "text": "From the Buddha."
+    }
+  ]
+}

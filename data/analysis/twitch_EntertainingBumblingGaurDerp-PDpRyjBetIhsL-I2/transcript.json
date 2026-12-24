@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Thank you for the follow. Oh, I'm doing it."
+    },
+    {
+      "start": 2.0,
+      "end": 11.7,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 11.7,
+      "end": 16.4,
+      "text": "Oh, fuck!"
+    },
+    {
+      "start": 17.4,
+      "end": 19.8,
+      "text": "Clip that!"
+    },
+    {
+      "start": 19.8,
+      "end": 20.8,
+      "text": "Clip that!"
+    }
+  ]
+}

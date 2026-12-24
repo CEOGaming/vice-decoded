@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.3,
+      "text": "Amigo, vi mi vida pasar por mis ojos y se que..."
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "¡Ay, caro!"
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "text": "Saca el clip, sal, sal, saca el clip."
+    },
+    {
+      "start": 19.3,
+      "end": 20.3,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 20.3,
+      "end": 23.3,
+      "text": "You take me how I wanna write it."
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "Ready, ready, ready."
+    }
+  ]
+}

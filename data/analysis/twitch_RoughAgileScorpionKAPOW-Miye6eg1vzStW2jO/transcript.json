@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 5.3,
+      "text": "Hey, where you at?"
+    },
+    {
+      "start": 5.3,
+      "end": 7.0,
+      "text": "What's going on in there?"
+    },
+    {
+      "start": 7.0,
+      "end": 18.6,
+      "text": "Everything."
+    },
+    {
+      "start": 18.6,
+      "end": 19.8,
+      "text": "Not again."
+    },
+    {
+      "start": 19.8,
+      "end": 21.9,
+      "text": "God, no fucking way."
+    },
+    {
+      "start": 21.9,
+      "end": 22.8,
+      "text": "Excuse me?"
+    }
+  ]
+}

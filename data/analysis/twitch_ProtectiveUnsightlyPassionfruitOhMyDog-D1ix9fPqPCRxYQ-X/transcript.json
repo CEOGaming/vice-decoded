@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.3,
+      "text": "Would you like six seven absolutely please why it will never happen again"
+    },
+    {
+      "start": 9.2,
+      "end": 14.6,
+      "text": "Not until like three thousand six seven wait no it will happen again two thousand"
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "twenty no two thousand"
+    },
+    {
+      "start": 17.8,
+      "end": 20.5,
+      "text": "No, wait, it's gonna happen in ten years"
+    },
+    {
+      "start": 21.6,
+      "end": 23.6,
+      "text": "two thousand and thirty wait thirty six"
+    }
+  ]
+}

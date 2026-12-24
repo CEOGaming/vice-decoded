@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Finding my friend Andy"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Do you think this is gonna work?"
+    },
+    {
+      "start": 4.9,
+      "end": 22.1,
+      "text": "You're gonna get out of your car. It's like an armor. Okay wrong way"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Okay, you know what?"
+    },
+    {
+      "start": 27.7,
+      "end": 29.9,
+      "text": "Kind of like respectfully"
+    }
+  ]
+}

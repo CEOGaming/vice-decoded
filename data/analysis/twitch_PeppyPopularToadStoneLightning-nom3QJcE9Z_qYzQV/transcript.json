@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "That's gnarly delusional."
+    },
+    {
+      "start": 8.5,
+      "end": 11.5,
+      "text": "D-Wang really takes the getaway out of getaway driver."
+    },
+    {
+      "start": 14.0,
+      "end": 16.5,
+      "text": "That's totally fair, I deserve that."
+    },
+    {
+      "start": 19.0,
+      "end": 22.0,
+      "text": "Watch me hit this drift, it's about to be the sickest drift I think you've ever seen."
+    },
+    {
+      "start": 24.9,
+      "end": 25.9,
+      "text": "I could feel it!"
+    },
+    {
+      "start": 25.9,
+      "end": 28.9,
+      "text": "I know y'all are gonna believe me, but I could feel it that time."
+    },
+    {
+      "start": 30.4,
+      "end": 31.9,
+      "text": "What are these days, bro?"
+    },
+    {
+      "start": 31.9,
+      "end": 36.0,
+      "text": "Make a slight right turn."
+    }
+  ]
+}

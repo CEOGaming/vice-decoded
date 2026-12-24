@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 8.1,
+      "text": "I don't know, I promise you it'll be fine, we'll see you in the next video."
+    },
+    {
+      "start": 8.1,
+      "end": 27.0,
+      "text": "That's all I'm gonna call you."
+    },
+    {
+      "start": 27.0,
+      "end": 31.1,
+      "text": "It's crazy, it's crazy."
+    },
+    {
+      "start": 31.1,
+      "end": 33.1,
+      "text": "Yo, that's all I'm gonna say."
+    },
+    {
+      "start": 33.1,
+      "end": 35.1,
+      "text": "That's all I'm gonna say."
+    },
+    {
+      "start": 35.1,
+      "end": 44.7,
+      "text": "Triple H, take care."
+    }
+  ]
+}

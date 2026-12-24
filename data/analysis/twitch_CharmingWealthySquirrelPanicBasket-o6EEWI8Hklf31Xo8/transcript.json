@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "What?"
+    },
+    {
+      "start": 2.3,
+      "end": 10.3,
+      "text": "Three friends, two turtle dogs, and a partridge in a burgery."
+    }
+  ]
+}

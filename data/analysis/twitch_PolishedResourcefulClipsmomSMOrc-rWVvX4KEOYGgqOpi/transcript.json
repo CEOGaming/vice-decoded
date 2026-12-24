@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "A ver, me no me han visto que raro, ¿no?"
+    },
+    {
+      "start": 9.8,
+      "end": 10.3,
+      "text": "¿Sí?"
+    },
+    {
+      "start": 22.4,
+      "end": 23.1,
+      "text": "Sí, sí."
+    },
+    {
+      "start": 25.6,
+      "end": 26.6,
+      "text": "Oh, good. Vale."
+    },
+    {
+      "start": 29.4,
+      "end": 30.1,
+      "text": "Hombre, no, claro..."
+    }
+  ]
+}

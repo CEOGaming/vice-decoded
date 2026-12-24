@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.9,
+      "text": "Yeah, maybe I should try to stay on the road a little bit more"
+    },
+    {
+      "start": 3.5,
+      "end": 9.8,
+      "text": "I'll speed in I gotta go off the road, but I'm speeding yes, sir. Oh my gosh. Oh my gosh with it"
+    },
+    {
+      "start": 9.8,
+      "end": 11.8,
+      "text": "Oh my god"
+    },
+    {
+      "start": 13.5,
+      "end": 18.7,
+      "text": "Yo, this game's actually cursing me"
+    }
+  ]
+}

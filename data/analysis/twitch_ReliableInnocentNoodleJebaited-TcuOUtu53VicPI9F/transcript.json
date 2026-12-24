@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "No, they're gone."
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Oh my god."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "My worst nightmare was to just arc out here."
+    },
+    {
+      "start": 9.5,
+      "end": 14.9,
+      "text": "So I died and look, I'm so scared."
+    },
+    {
+      "start": 14.9,
+      "end": 18.9,
+      "text": "That's awesome!"
+    },
+    {
+      "start": 18.9,
+      "end": 22.2,
+      "text": "Not too scary."
+    },
+    {
+      "start": 22.2,
+      "end": 25.5,
+      "text": "Holy shit, my worst fucking nightmare!"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "No!"
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "Well, come on, fish, we're gonna fuck out of here."
+    }
+  ]
+}

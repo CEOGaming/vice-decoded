@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 8.6,
+      "text": "Y'all hear the little bell? Lucy, you've got to cut him off!"
+    },
+    {
+      "start": 8.6,
+      "end": 11.4,
+      "text": "Best is on a golf course. Think he's headed into town."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "Ah, shit. On my way."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "Let's check!"
+    },
+    {
+      "start": 14.4,
+      "end": 18.2,
+      "text": "Quit your calls and I rock this!"
+    },
+    {
+      "start": 18.2,
+      "end": 21.2,
+      "text": "This is wet concrete! Oh my god!"
+    },
+    {
+      "start": 21.2,
+      "end": 23.2,
+      "text": "No way!"
+    },
+    {
+      "start": 23.2,
+      "end": 24.7,
+      "text": "You're ki-"
+    }
+  ]
+}

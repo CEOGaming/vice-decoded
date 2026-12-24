@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.0,
+      "end": 15.3,
+      "text": "Can I dock it?"
+    },
+    {
+      "start": 16.4,
+      "end": 30.6,
+      "text": "I'm scared. Yeah. Oh, oh, I saw it dock. Oh shit"
+    },
+    {
+      "start": 31.6,
+      "end": 34.1,
+      "text": "How the hell are we moving this boat like that?"
+    },
+    {
+      "start": 36.2,
+      "end": 43.5,
+      "text": "Okay, I"
+    },
+    {
+      "start": 44.6,
+      "end": 50.2,
+      "text": "Don't know how to get"
+    },
+    {
+      "start": 50.2,
+      "end": 55.8,
+      "text": "Okay, that's one way to do it. I guess no no go up. What if an alligator comes over? Oh my god. I'll cry"
+    }
+  ]
+}

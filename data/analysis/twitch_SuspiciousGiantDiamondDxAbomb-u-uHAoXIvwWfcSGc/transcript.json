@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 6.5,
+      "text": "I'm gone!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "I'm gone!"
+    },
+    {
+      "start": 8.5,
+      "end": 12.3,
+      "text": "I'm gone!"
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "Ugh!"
+    }
+  ]
+}

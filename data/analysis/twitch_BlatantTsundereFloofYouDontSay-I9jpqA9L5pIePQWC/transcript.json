@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Let's go."
+    },
+    {
+      "start": 2.9,
+      "end": 6.0,
+      "text": "Edgebot09 says, fellas, don't throw your phones on the stage,"
+    },
+    {
+      "start": 6.0,
+      "end": 7.8,
+      "text": "but ladies, feel free to take your bras off"
+    },
+    {
+      "start": 7.8,
+      "end": 26.1,
+      "text": "and show your teeth."
+    },
+    {
+      "start": 26.1,
+      "end": 27.2,
+      "text": "What the fuck?"
+    }
+  ]
+}

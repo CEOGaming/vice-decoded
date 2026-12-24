@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "All right, I'm gonna take a screenshot."
+    },
+    {
+      "start": 2.3,
+      "end": 4.0,
+      "text": "Actually, I don't need to take a screenshot."
+    },
+    {
+      "start": 4.0,
+      "end": 5.6,
+      "text": "I'm recording this, so."
+    },
+    {
+      "start": 5.6,
+      "end": 6.5,
+      "text": "All right, I'm recording this."
+    },
+    {
+      "start": 6.5,
+      "end": 10.4,
+      "text": "So we're looking at these different menu items."
+    },
+    {
+      "start": 10.4,
+      "end": 13.5,
+      "text": "We're gonna cook everything on this menu right here."
+    },
+    {
+      "start": 13.5,
+      "end": 16.4,
+      "text": "So we're gonna do empanadas, Cuban sandwich,"
+    },
+    {
+      "start": 16.4,
+      "end": 17.9,
+      "text": "red snapper sandwich."
+    },
+    {
+      "start": 17.9,
+      "end": 20.0,
+      "text": "If we can find red snapper in my area,"
+    },
+    {
+      "start": 20.0,
+      "end": 20.9,
+      "text": "that might be a hard one."
+    },
+    {
+      "start": 20.9,
+      "end": 23.9,
+      "text": "Or we can do something similar to red snapper."
+    },
+    {
+      "start": 26.3,
+      "end": 27.1,
+      "text": "Cafe,"
+    }
+  ]
+}

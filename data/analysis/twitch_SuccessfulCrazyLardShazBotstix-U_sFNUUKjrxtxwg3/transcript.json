@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 7.9,
+      "end": 11.2,
+      "text": "Ja oder aber"
+    },
+    {
+      "start": 11.4,
+      "end": 17.0,
+      "text": "Wir verkaufen das Auto"
+    },
+    {
+      "start": 17.2,
+      "end": 20.5,
+      "text": "Maximal aber ist nicht schlimm"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Der schlaue Albana"
+    },
+    {
+      "start": 27.6,
+      "end": 35.5,
+      "text": "So was nehmen wir uns jetzt hier eine Waffe in die Hand auf gar kein Fall"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "How about whatever you got going on?"
+    },
+    {
+      "start": 6.2,
+      "end": 8.1,
+      "text": "Uh, I don't..."
+    },
+    {
+      "start": 8.1,
+      "end": 9.1,
+      "text": "Yeah!"
+    },
+    {
+      "start": 9.1,
+      "end": 10.3,
+      "text": "Damn!"
+    },
+    {
+      "start": 10.3,
+      "end": 11.6,
+      "text": "I don't think so."
+    },
+    {
+      "start": 11.6,
+      "end": 12.8,
+      "text": "I don't think your hair grows."
+    }
+  ]
+}

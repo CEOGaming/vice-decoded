@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "sí"
+    },
+    {
+      "start": 9.8,
+      "end": 12.1,
+      "text": "el lucechiquita"
+    },
+    {
+      "start": 12.1,
+      "end": 14.9,
+      "text": "huevo"
+    },
+    {
+      "start": 14.9,
+      "end": 15.4,
+      "text": "noo"
+    },
+    {
+      "start": 15.4,
+      "end": 18.0,
+      "text": "perra ahora"
+    },
+    {
+      "start": 18.0,
+      "end": 20.6,
+      "text": "perdón, me dio risa, los vatos bien"
+    },
+    {
+      "start": 20.6,
+      "end": 22.8,
+      "text": "bien grandotes y lucechiquita"
+    },
+    {
+      "start": 22.8,
+      "end": 24.6,
+      "text": "me encantó"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Tiro, já é a facção tá lá na praça? Vem lá, vem do quê?"
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Pô, falei quatro vezes, irmão. Se não escutou onde é, vai te manter oculta mesmo, cara."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Vê que o da praça ainda e desceu."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Quem que falou essa merda aí?"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Quem que falou essa merda aí?"
+    },
+    {
+      "start": 17.0,
+      "end": 20.0,
+      "text": "Se você é um burro pra fazer nada, a gente vai pro favela agora, ó, seu merda."
+    }
+  ]
+}

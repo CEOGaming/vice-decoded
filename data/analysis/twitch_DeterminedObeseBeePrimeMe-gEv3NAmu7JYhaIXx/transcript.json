@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Oh mein Gott, das Foto!"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Das würde Krokolieben, guckt mal, wie lustig."
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Ist hier noch irgendwas zu looten eigentlich?"
+    },
+    {
+      "start": 10.4,
+      "end": 14.3,
+      "text": "War nix?"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Hey, schon wieder ein Krokofoto?"
+    },
+    {
+      "start": 17.3,
+      "end": 18.3,
+      "text": "War nie."
+    }
+  ]
+}

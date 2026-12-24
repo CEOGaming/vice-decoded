@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "text": "This is a side note to look at my neck."
+    },
+    {
+      "start": 4.7,
+      "end": 12.4,
+      "text": "It was at the side."
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "All right, continuing on."
+    }
+  ]
+}

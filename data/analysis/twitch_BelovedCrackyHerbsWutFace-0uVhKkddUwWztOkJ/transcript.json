@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Get out! Don't be stupid!"
+    },
+    {
+      "start": 9.4,
+      "end": 10.4,
+      "text": "Get out now!"
+    },
+    {
+      "start": 13.4,
+      "end": 16.9,
+      "text": "I'm so sorry!"
+    },
+    {
+      "start": 17.9,
+      "end": 37.6,
+      "text": "Oh, I'm going to leave!"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "El coche está en el lugar, y lo hemos aumentado el otro día."
+    },
+    {
+      "start": 2.7,
+      "end": 5.9,
+      "text": "Supongo que esta cosa tiene un tránsito muy serio en la casa."
+    },
+    {
+      "start": 5.9,
+      "end": 7.0,
+      "text": "No, es genial."
+    },
+    {
+      "start": 7.0,
+      "end": 8.3,
+      "text": "¡Vamos a marchar!"
+    },
+    {
+      "start": 25.9,
+      "end": 26.9,
+      "text": "Es un video."
+    },
+    {
+      "start": 26.9,
+      "end": 28.1,
+      "text": "Ok."
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Entonces, ¿es esto...?"
+    },
+    {
+      "start": 30.1,
+      "end": 35.1,
+      "text": "Siempre ha sido mi hija de hip-hop."
+    },
+    {
+      "start": 35.1,
+      "end": 40.1,
+      "text": "¡No, no, no, no, no, no, no, no, no, no, no, no!"
+    },
+    {
+      "start": 43.1,
+      "end": 46.1,
+      "text": "¿Sabes que yo ni hice nada?"
+    }
+  ]
+}
