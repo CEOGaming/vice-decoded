@@ -1,0 +1,58 @@
+{
+  "id": "clip_nolz_endlich_glueck",
+  "source": "https://www.twitch.tv/nolzwanted/clip/AssiduousSassyConsoleHumbleLife-i5bv67_2-RiiYc6G",
+  "layout": "fill",
+  "hook": "ENDLICH GLÜCK?",
+  "hook_full": true,
+  "title": "Endlich hat er Glück... oder? #shorts",
+  "description": "Er hält sich für unsterblich. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/AssiduousSassyConsoleHumbleLife-i5bv67_2-RiiYc6G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Endlich Glück? 🍀 #gta6 #gtavi #fyp",
+  "instagram": "Endlich Glück? 🍀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10,
+          "Ich bin echt schlecht in dem Spiel.",
+          "NOLZ"
+        ],
+        [
+          12,
+          15,
+          "Mein Glück hat sich endlich gewendet!",
+          "NOLZ"
+        ],
+        [
+          21,
+          25,
+          "Ich sterbe nicht. Ich bin unbesiegbar!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: nolzwanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

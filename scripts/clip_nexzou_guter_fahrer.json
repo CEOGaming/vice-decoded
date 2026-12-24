@@ -1,0 +1,52 @@
+{
+  "id": "clip_nexzou_guter_fahrer",
+  "source": "https://www.twitch.tv/nexzou/clip/SpicyCogentOryxHotPokket-7kc4BeTbBle5YQ83",
+  "layout": "fill",
+  "hook": "BIN ICH BESSER?",
+  "hook_full": true,
+  "title": "Bin ich ein guter Fahrer? #shorts",
+  "description": "Chat soll ehrlich sein. Original-Clip: nexzou – https://www.twitch.tv/nexzou/clip/SpicyCogentOryxHotPokket-7kc4BeTbBle5YQ83\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fahren #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fahren",
+    "fail"
+  ],
+  "tiktok": "Guter Fahrer? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Guter Fahrer? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          9,
+          "Chat, ja oder nein: Bin ich heute ein besserer Fahrer?",
+          "NEXZOU"
+        ],
+        [
+          9,
+          14,
+          "Seid ehrlich, Chat. Ja oder nein?",
+          "NEXZOU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nexzou",
+  "credit": "Clip: nexzou (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

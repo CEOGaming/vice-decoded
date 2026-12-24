@@ -1,0 +1,52 @@
+{
+  "id": "clip_thio_landung",
+  "source": "https://www.twitch.tv/thio/clip/PowerfulCourageousGrassHeyGirl-8U3HrWEYienewIC1",
+  "layout": "fill",
+  "hook": "PERFEKTE LANDUNG",
+  "hook_full": true,
+  "title": "Jason landet wie ein Profi #shorts",
+  "description": "Akrobatische Landung vom Motorrad. Original-Clip: thio – https://www.twitch.tv/thio/clip/PowerfulCourageousGrassHeyGirl-8U3HrWEYienewIC1\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #landung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "landung"
+  ],
+  "tiktok": "Perfekte Landung 🤸 #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Landung 🤸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          12,
+          "Oh Jason, gute Landung. Okay?",
+          "THIO"
+        ],
+        [
+          15,
+          20,
+          "Das ist der coolste Typ, der je gelebt hat.",
+          "THIO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "thio",
+  "credit": "Clip: thio (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

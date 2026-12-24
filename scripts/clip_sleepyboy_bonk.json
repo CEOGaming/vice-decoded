@@ -1,0 +1,39 @@
+{
+  "id": "clip_sleepyboy_bonk",
+  "source": "https://www.twitch.tv/sleepyboyyzzz/clip/HungryCleanPotArgieB8-e4dOFuCR1X3KkPMX",
+  "layout": "fill",
+  "hook": "BONK!",
+  "hook_full": true,
+  "title": "Bonk! #shorts",
+  "description": "Ein kurzer Ausflug ins Grüne endet abrupt. Original-Clip: sleepyboyyzzz – https://www.twitch.tv/sleepyboyyzzz/clip/HungryCleanPotArgieB8-e4dOFuCR1X3KkPMX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Bonk! 💥 #gta6 #gtavi #fyp",
+  "instagram": "Bonk! 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 10.7,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sleepyboyyzzz",
+  "credit": "Clip: sleepyboyyzzz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

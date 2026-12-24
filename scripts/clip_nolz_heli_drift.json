@@ -1,0 +1,58 @@
+{
+  "id": "clip_nolz_heli_drift",
+  "source": "https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK",
+  "layout": "fill",
+  "hook": "HELI-DRIFT",
+  "hook_full": true,
+  "title": "Er driftet mit dem Helikopter #shorts",
+  "description": "Schon mal jemanden einen Heli driften sehen? Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/ExcitedLuckyMushroomUnSane-ON-_aiFo1CRfQOqK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heli #drift #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heli",
+    "drift",
+    "fail"
+  ],
+  "tiktok": "Heli-Drift 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Heli-Drift 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Ich bin weg! Ich drifte dieses Ding!",
+          "NOLZ"
+        ],
+        [
+          9,
+          14,
+          "Schon mal jemanden einen Heli driften sehen?",
+          "NOLZ"
+        ],
+        [
+          14,
+          20,
+          "Oh nein, nein! Mein Helikopter!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: nolzwanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

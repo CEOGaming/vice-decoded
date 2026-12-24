@@ -1,0 +1,64 @@
+{
+  "id": "clip_elquaria_krokofotos",
+  "source": "https://www.twitch.tv/elquaria/clip/DeterminedObeseBeePrimeMe-gEv3NAmu7JYhaIXx",
+  "layout": "fill",
+  "hook": "SCHON WIEDER KROKO!",
+  "hook_full": true,
+  "title": "Überall hängen Kroko-Fotos #shorts",
+  "description": "Elquaria findet ein Kroko-Foto nach dem anderen. Original-Clip: elquaria – https://www.twitch.tv/elquaria/clip/DeterminedObeseBeePrimeMe-gEv3NAmu7JYhaIXx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #krokodil #foto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "krokodil",
+    "foto",
+    "deutsch"
+  ],
+  "tiktok": "Schon wieder Kroko 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Schon wieder Kroko 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Oh mein Gott, das Foto!",
+          "ELQUARIA"
+        ],
+        [
+          3,
+          8,
+          "Das würde Kroko lieben, guckt mal, wie lustig.",
+          "ELQUARIA"
+        ],
+        [
+          8,
+          12,
+          "Ist hier noch irgendwas zu looten? War nix?",
+          "ELQUARIA"
+        ],
+        [
+          15,
+          19,
+          "Hey, schon wieder ein Kroko-Foto?",
+          "ELQUARIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "elquaria",
+  "credit": "Clip: elquaria (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

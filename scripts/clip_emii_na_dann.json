@@ -1,0 +1,39 @@
+{
+  "id": "clip_emii_na_dann",
+  "source": "https://www.twitch.tv/emii/clip/FastBetterRaccoonRuleFive-ZuDeL3ipnA6W510M",
+  "layout": "fill",
+  "hook": "NA DANN...",
+  "hook_full": true,
+  "title": "Na dann eben nicht #shorts",
+  "description": "Ein kurzer Ausflug unter die Brücke. Original-Clip: emii – https://www.twitch.tv/emii/clip/FastBetterRaccoonRuleFive-ZuDeL3ipnA6W510M\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Na dann 💀 #gta6 #gtavi #fyp",
+  "instagram": "Na dann 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "emii",
+  "credit": "Clip: emii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

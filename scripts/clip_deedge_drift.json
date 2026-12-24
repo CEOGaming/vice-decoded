@@ -1,0 +1,58 @@
+{
+  "id": "clip_deedge_drift",
+  "source": "https://www.twitch.tv/deedge_live/clip/PeppyPopularToadStoneLightning-nom3QJcE9Z_qYzQV",
+  "layout": "fill",
+  "hook": "DER KRASSESTE DRIFT",
+  "hook_full": true,
+  "title": "Der krasseste Drift aller Zeiten #shorts",
+  "description": "Er hat es gefühlt, ganz sicher. Original-Clip: deedge_live – https://www.twitch.tv/deedge_live/clip/PeppyPopularToadStoneLightning-nom3QJcE9Z_qYzQV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #drift #auto #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "drift",
+    "auto",
+    "fail"
+  ],
+  "tiktok": "Krassester Drift 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Krassester Drift 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 17,
+      "end": 36,
+      "focus": 0.5,
+      "subs": [
+        [
+          19,
+          22,
+          "Schaut mal, der krasseste Drift, den ihr je gesehen habt.",
+          "DEEDGE"
+        ],
+        [
+          24.9,
+          26,
+          "Ich hab's gefühlt!",
+          "DEEDGE"
+        ],
+        [
+          26,
+          29,
+          "Ihr glaubt mir nicht, aber diesmal hab ich's gefühlt.",
+          "DEEDGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "deedge_live",
+  "credit": "Clip: deedge_live (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

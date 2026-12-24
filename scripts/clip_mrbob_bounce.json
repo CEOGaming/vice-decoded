@@ -1,0 +1,39 @@
+{
+  "id": "clip_mrbob_bounce",
+  "source": "https://www.twitch.tv/mrbob67884/clip/ExpensiveEnjoyableSushiCoolStoryBob-_4bACO-7ckuO_4EL",
+  "layout": "fill",
+  "hook": "WAS FÜR EIN SPRUNG",
+  "hook_full": true,
+  "title": "Jason springt wie ein Gummiball #shorts",
+  "description": "Die Physik in GTA 6 ist einfach anders. Original-Clip: mrbob67884 – https://www.twitch.tv/mrbob67884/clip/ExpensiveEnjoyableSushiCoolStoryBob-_4bACO-7ckuO_4EL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #physik #ragdoll #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "physik",
+    "ragdoll",
+    "funny"
+  ],
+  "tiktok": "Gummiball Jason 😂 #gta6 #gtavi #fyp",
+  "instagram": "Gummiball Jason 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mrbob67884",
+  "credit": "Clip: mrbob67884 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_paige_er_brennt",
+  "source": "https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha",
+  "layout": "fill",
+  "hook": "ER BRENNT!",
+  "hook_full": true,
+  "title": "Stop, drop and roll #shorts",
+  "description": "An der Tankstelle geht alles in Flammen auf. Original-Clip: paigethewitch – https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #feuer #tankstelle #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "feuer",
+    "tankstelle",
+    "funny"
+  ],
+  "tiktok": "Er brennt! 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Er brennt! 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5,
+      "end": 38,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.4,
+          15,
+          "Oh, er brennt! Er brennt! Er brennt!",
+          "PAIGE"
+        ],
+        [
+          31.5,
+          36,
+          "Was passiert hier? Was ist hier los?",
+          "PAIGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "paigethewitch",
+  "credit": "Clip: paigethewitch (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

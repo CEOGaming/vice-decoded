@@ -1,0 +1,52 @@
+{
+  "id": "clip_time2pay_umwelt",
+  "source": "https://www.twitch.tv/time2paythebill/clip/CalmPlayfulCasetteBigBrother-_t7aTiozOC8ep1z_",
+  "layout": "fill",
+  "hook": "ICH RETTE DIE UMWELT",
+  "hook_full": true,
+  "title": "Mit dem E-Scooter die Umwelt retten #shorts",
+  "description": "Aus dem Weg, hier kommt der E-Scooter. Original-Clip: time2paythebill – https://www.twitch.tv/time2paythebill/clip/CalmPlayfulCasetteBigBrother-_t7aTiozOC8ep1z_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #umwelt #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "umwelt",
+    "funny"
+  ],
+  "tiktok": "Ich rette die Umwelt 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Ich rette die Umwelt 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Oh mein Gott! Ich will einen E-Scooter.",
+          "TIME2PAY"
+        ],
+        [
+          6,
+          12,
+          "Ich rette die Umwelt!",
+          "TIME2PAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "time2paythebill",
+  "credit": "Clip: time2paythebill (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_lordman_radfahrer",
+  "source": "https://www.twitch.tv/lordman_lance/clip/WildHomelyFriseeKippa-qM5i4P7sb0IoRMMC",
+  "layout": "fill",
+  "hook": "WARUM RADFAHRER?",
+  "hook_full": true,
+  "title": "Warum alle Radfahrer hassen #shorts",
+  "description": "Auf dieser Straße ist alles möglich. Original-Clip: lordman_lance – https://www.twitch.tv/lordman_lance/clip/WildHomelyFriseeKippa-qM5i4P7sb0IoRMMC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #npc #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "npc",
+    "chaos"
+  ],
+  "tiktok": "Warum Radfahrer? 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Warum Radfahrer? 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Oh!",
+          "LORDMAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lordman_lance",
+  "credit": "Clip: lordman_lance (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

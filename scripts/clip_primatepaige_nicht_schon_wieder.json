@@ -1,0 +1,58 @@
+{
+  "id": "clip_primatepaige_nicht_schon_wieder",
+  "source": "https://www.twitch.tv/primatepaige/clip/RoughAgileScorpionKAPOW-Miye6eg1vzStW2jO",
+  "layout": "fill",
+  "hook": "NICHT SCHON WIEDER",
+  "hook_full": true,
+  "title": "Oh nein, nicht schon wieder #shorts",
+  "description": "Lucia ist wieder in Schwierigkeiten. Original-Clip: primatepaige – https://www.twitch.tv/primatepaige/clip/RoughAgileScorpionKAPOW-Miye6eg1vzStW2jO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Nicht schon wieder 😩 #gta6 #gtavi #fyp",
+  "instagram": "Nicht schon wieder 😩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.7,
+          7,
+          "Hey, wo bist du? Was ist da drin los?",
+          "PAIGE"
+        ],
+        [
+          7,
+          10,
+          "Alles.",
+          "PAIGE"
+        ],
+        [
+          18.6,
+          22.8,
+          "Nicht schon wieder. Das gibt's doch nicht!",
+          "PAIGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "primatepaige",
+  "credit": "Clip: primatepaige (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

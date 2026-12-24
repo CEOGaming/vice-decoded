@@ -1,0 +1,46 @@
+{
+  "id": "clip_gambit_bmx",
+  "source": "https://www.twitch.tv/gambit509x/clip/SuspiciousGiantDiamondDxAbomb-u-uHAoXIvwWfcSGc",
+  "layout": "fill",
+  "hook": "ICH BIN WEG!",
+  "hook_full": true,
+  "title": "Mit dem BMX vom Berg #shorts",
+  "description": "Der Sprung war etwas zu hoch. Original-Clip: gambit509x – https://www.twitch.tv/gambit509x/clip/SuspiciousGiantDiamondDxAbomb-u-uHAoXIvwWfcSGc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bmx #sprung #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bmx",
+    "sprung",
+    "wasted"
+  ],
+  "tiktok": "Ich bin weg! 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin weg! 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          9,
+          "Ich bin weg! Ich bin weg!",
+          "GAMBIT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gambit509x",
+  "credit": "Clip: gambit509x (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

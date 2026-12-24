@@ -1,0 +1,58 @@
+{
+  "id": "clip_arii_clyde_fliegt",
+  "source": "https://www.twitch.tv/arii_yoo/clip/AthleticWrongMartenKreygasm-U1_XdHhVgqxUUulg",
+  "layout": "fill",
+  "hook": "CLYDE FLIEGT",
+  "hook_full": true,
+  "title": "Bonnie und Clyde, aber Clyde fliegt #shorts",
+  "description": "Der Plan geht ganz anders aus. Original-Clip: arii_yoo – https://www.twitch.tv/arii_yoo/clip/AthleticWrongMartenKreygasm-U1_XdHhVgqxUUulg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #jason #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "jason",
+    "funny"
+  ],
+  "tiktok": "Clyde fliegt 😂 #gta6 #gtavi #fyp",
+  "instagram": "Clyde fliegt 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          9,
+          "Okay, gleich heißt es bestimmt, wir hätten den harten Weg genommen.",
+          "ARII"
+        ],
+        [
+          15.6,
+          21,
+          "Er fliegt jetzt durch die Nachbarschaft. Ist halt so.",
+          "ARII"
+        ],
+        [
+          21,
+          27,
+          "Tschüss!",
+          "ARII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "arii_yoo",
+  "credit": "Clip: arii_yoo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

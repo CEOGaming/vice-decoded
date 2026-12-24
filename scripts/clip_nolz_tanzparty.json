@@ -1,0 +1,58 @@
+{
+  "id": "clip_nolz_tanzparty",
+  "source": "https://www.twitch.tv/nolzwanted/clip/FrailConfidentSnakePastaThat-iQ9cY05xiyf80_PJ",
+  "layout": "fill",
+  "hook": "KEIN SPASS ERLAUBT",
+  "hook_full": true,
+  "title": "Kein Spaß erlaubt in GTA #shorts",
+  "description": "Alle Fahrzeuge tanzen heute. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/FrailConfidentSnakePastaThat-iQ9cY05xiyf80_PJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Kein Spaß erlaubt 😂 #gta6 #gtavi #fyp",
+  "instagram": "Kein Spaß erlaubt 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Heute tanzen alle meine Fahrzeuge.",
+          "NOLZ"
+        ],
+        [
+          6,
+          12,
+          "Ich rase hier jetzt runter.",
+          "NOLZ"
+        ],
+        [
+          12,
+          17,
+          "Keine Ahnung, wo das hinführt!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: nolzwanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

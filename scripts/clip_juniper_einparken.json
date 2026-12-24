@@ -1,0 +1,58 @@
+{
+  "id": "clip_juniper_einparken",
+  "source": "https://www.twitch.tv/juniperzanity/clip/BrainyDaintyButterflyWOOP-rCDxov1JuEDbD6BX",
+  "layout": "fill",
+  "hook": "PERFEKT GEPARKT",
+  "hook_full": true,
+  "title": "Perfekt eingeparkt... im Laden #shorts",
+  "description": "Die Motorhaube ging durch die Tür. Original-Clip: juniperzanity – https://www.twitch.tv/juniperzanity/clip/BrainyDaintyButterflyWOOP-rCDxov1JuEDbD6BX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #parken #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "parken",
+    "fail"
+  ],
+  "tiktok": "Perfekt geparkt 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Perfekt geparkt 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Okay, sehr gut. Oh nein!",
+          "JUNIPER"
+        ],
+        [
+          5,
+          12,
+          "Meine Motorhaube! Sie ging durch die Eingangstür!",
+          "JUNIPER"
+        ],
+        [
+          13,
+          20,
+          "Oh mein Gott, ich hab das Glas kaputt gemacht!",
+          "JUNIPER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "juniperzanity",
+  "credit": "Clip: juniperzanity (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

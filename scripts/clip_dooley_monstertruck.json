@@ -1,0 +1,46 @@
+{
+  "id": "clip_dooley_monstertruck",
+  "source": "https://www.twitch.tv/dooleynoted/clip/OilyRacyAsteriskSuperVinlin-J4i8uABCWEkvbCNC",
+  "layout": "fill",
+  "hook": "NUR EIN KLEINER STUPS",
+  "hook_full": true,
+  "title": "Hip Check mit dem Monstertruck #shorts",
+  "description": "Es war doch nur ein kleiner Stups. Original-Clip: dooleynoted – https://www.twitch.tv/dooleynoted/clip/OilyRacyAsteriskSuperVinlin-J4i8uABCWEkvbCNC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #monstertruck #auto #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "monstertruck",
+    "auto",
+    "fail"
+  ],
+  "tiktok": "Nur ein Stups 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein Stups 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          10,
+          "Das war doch nur ein Stups! Oh mein Gott, weg da!",
+          "DOOLEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dooleynoted",
+  "credit": "Clip: dooleynoted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

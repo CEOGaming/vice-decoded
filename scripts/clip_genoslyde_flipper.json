@@ -1,0 +1,39 @@
+{
+  "id": "clip_genoslyde_flipper",
+  "source": "https://www.twitch.tv/genoslyde/clip/ImpossibleRepleteKoupreyWholeWheat-prTjsozVSEdnlASG",
+  "layout": "fill",
+  "hook": "WIE IM FLIPPER",
+  "hook_full": true,
+  "title": "Jason wird zur Flipperkugel #shorts",
+  "description": "Ein LKW-Fahrer baut einen Unfall, dann fliegt Jason. Original-Clip: genoslyde – https://www.twitch.tv/genoslyde/clip/ImpossibleRepleteKoupreyWholeWheat-prTjsozVSEdnlASG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #unfall #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "unfall",
+    "wasted"
+  ],
+  "tiktok": "Wie im Flipper 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Wie im Flipper 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 7,
+      "end": 28,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "genoslyde",
+  "credit": "Clip: genoslyde (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

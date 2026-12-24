@@ -1,0 +1,64 @@
+{
+  "id": "clip_ladysycorax_ruestung",
+  "source": "https://www.twitch.tv/ladysycorax/clip/YawningSpoopyMartenYouDontSay-OGRQOU_10gjjPTfi",
+  "layout": "fill",
+  "hook": "AUTO ALS RÜSTUNG",
+  "hook_full": true,
+  "title": "Das Auto ist wie eine Rüstung #shorts",
+  "description": "Ob dieser Plan aufgeht? Original-Clip: ladysycorax – https://www.twitch.tv/ladysycorax/clip/YawningSpoopyMartenYouDontSay-OGRQOU_10gjjPTfi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #plan #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "plan",
+    "fail"
+  ],
+  "tiktok": "Auto als Rüstung 🛡️ #gta6 #gtavi #fyp",
+  "instagram": "Auto als Rüstung 🛡️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.5,
+          "Ich suche meinen Freund Andy.",
+          "LADYSYCORAX"
+        ],
+        [
+          2.9,
+          5,
+          "Glaubst du, das funktioniert?",
+          "LADYSYCORAX"
+        ],
+        [
+          5,
+          12,
+          "Du steigst nicht aus deinem Auto. Das ist wie eine Rüstung.",
+          "LADYSYCORAX"
+        ],
+        [
+          25.5,
+          30,
+          "Okay, weißt du was? Respekt.",
+          "LADYSYCORAX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ladysycorax",
+  "credit": "Clip: ladysycorax (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
