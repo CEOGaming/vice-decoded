@@ -1,0 +1,46 @@
+{
+  "id": "clip_skooty_ab_ins_wasser",
+  "source": "https://www.twitch.tv/skooty_puff_jr/clip/SnappyEndearingSpindleSuperVinlin-LVREwj6MFr8oniwD",
+  "layout": "fill",
+  "hook": "AB INS WASSER",
+  "hook_full": true,
+  "title": "Mit dem Motorrad ins Meer #shorts",
+  "description": "Die Brücke endet, die Fahrt nicht. Original-Clip: skooty_puff_jr – https://www.twitch.tv/skooty_puff_jr/clip/SnappyEndearingSpindleSuperVinlin-LVREwj6MFr8oniwD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #wasser #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "wasser",
+    "fail"
+  ],
+  "tiktok": "Ab ins Wasser 🏍️🌊 #gta6 #gtavi #fyp",
+  "instagram": "Ab ins Wasser 🏍️🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          8,
+          "Alles gut.",
+          "SKOOTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "skooty_puff_jr",
+  "credit": "Clip: skooty_puff_jr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

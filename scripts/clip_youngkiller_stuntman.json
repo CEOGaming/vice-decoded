@@ -1,0 +1,58 @@
+{
+  "id": "clip_youngkiller_stuntman",
+  "source": "https://www.twitch.tv/youngkiller617/clip/PatientSlickTroutPupper-7YVG8K82XtRj9tAQ",
+  "layout": "fill",
+  "hook": "STUNTMAN DREHT DURCH",
+  "hook_full": true,
+  "title": "Der Stuntman dreht komplett durch #shorts",
+  "description": "Chat, ich wusste, dass was Schlimmes passiert. Original-Clip: youngkiller617 – https://www.twitch.tv/youngkiller617/clip/PatientSlickTroutPupper-7YVG8K82XtRj9tAQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #npc #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "npc",
+    "funny"
+  ],
+  "tiktok": "Stuntman dreht durch 😂 #gta6 #gtavi #fyp",
+  "instagram": "Stuntman dreht durch 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 44,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          19,
+          "Chat, der dreht völlig durch. Ich wusste es!",
+          "YOUNGKILLER"
+        ],
+        [
+          32,
+          37,
+          "Ich wusste, dass ihm was Schlimmes passiert.",
+          "YOUNGKILLER"
+        ],
+        [
+          39,
+          44,
+          "Das ist übel.",
+          "YOUNGKILLER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "youngkiller617",
+  "credit": "Clip: youngkiller617 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

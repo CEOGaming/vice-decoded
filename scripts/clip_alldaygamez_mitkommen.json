@@ -1,0 +1,46 @@
+{
+  "id": "clip_alldaygamez_mitkommen",
+  "source": "https://www.twitch.tv/alldaygamez90/clip/SparklingToughRaccoonArsonNoSexy-bdTXs1DNGl-c7tU0",
+  "layout": "fill",
+  "hook": "ZEIT ZU GEHEN!",
+  "hook_full": true,
+  "title": "Zeit zu gehen, du kommst mit #shorts",
+  "description": "Die Polizei hat andere Pläne. Original-Clip: alldaygamez90 – https://www.twitch.tv/alldaygamez90/clip/SparklingToughRaccoonArsonNoSexy-bdTXs1DNGl-c7tU0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #flucht #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "flucht",
+    "funny"
+  ],
+  "tiktok": "Zeit zu gehen 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Zeit zu gehen 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Zeit zu gehen! Du kommst mit!",
+          "POLIZIST"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alldaygamez90",
+  "credit": "Clip: alldaygamez90 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

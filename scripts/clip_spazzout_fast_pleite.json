@@ -1,0 +1,39 @@
+{
+  "id": "clip_spazzout_fast_pleite",
+  "source": "https://www.twitch.tv/spazzout_ej/clip/ConfidentChillyHamArgieB8-cmgo3K8lmyvnFtsC",
+  "layout": "fill",
+  "hook": "FAST ALLES VERLOREN",
+  "hook_full": true,
+  "title": "Fast das ganze Geld verloren #shorts",
+  "description": "Eine Flucht mit dem Geldsack. Original-Clip: spazzout_ej – https://www.twitch.tv/spazzout_ej/clip/ConfidentChillyHamArgieB8-cmgo3K8lmyvnFtsC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #geld #flucht #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "geld",
+    "flucht",
+    "auto"
+  ],
+  "tiktok": "Fast alles verloren 💰 #gta6 #gtavi #fyp",
+  "instagram": "Fast alles verloren 💰\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "spazzout_ej",
+  "credit": "Clip: spazzout_ej (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

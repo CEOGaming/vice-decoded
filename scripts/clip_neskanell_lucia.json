@@ -1,0 +1,52 @@
+{
+  "id": "clip_neskanell_lucia",
+  "source": "https://www.twitch.tv/neskanell/clip/HorribleComfortableFoxRitzMitz-tXaL29q2LdPLDxuP",
+  "layout": "fill",
+  "hook": "LUCIA STEHT NICHTS IM WEG",
+  "hook_full": true,
+  "title": "Lucia steht nichts im Wege #shorts",
+  "description": "Neskanell schaut zu, wie Lucia einfach durchzieht. Original-Clip: neskanell – https://www.twitch.tv/neskanell/clip/HorribleComfortableFoxRitzMitz-tXaL29q2LdPLDxuP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #funny #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "funny",
+    "deutsch"
+  ],
+  "tiktok": "Lucia steht nichts im Weg 💪 #gta6 #gtavi #fyp",
+  "instagram": "Lucia steht nichts im Weg 💪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 33.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          12,
+          "Sie schreibt: Warte, ich bin gleich da.",
+          "NESKANELL"
+        ],
+        [
+          18,
+          30,
+          "Jetzt ist es super. Klasse, klasse, Bro.",
+          "NESKANELL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "neskanell",
+  "credit": "Clip: neskanell (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

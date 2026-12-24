@@ -1,0 +1,52 @@
+{
+  "id": "clip_eldunko_pizza",
+  "source": "https://www.twitch.tv/el_dunko/clip/MushyNaiveBunnyCeilingCat-CNjjQhxR6_hAaATI",
+  "layout": "fill",
+  "hook": "PIZZA PER FALLSCHIRM",
+  "hook_full": true,
+  "title": "Der Pizzabote macht seine Stunts selbst #shorts",
+  "description": "Unterwegs als Pizzalieferant. Original-Clip: el_dunko – https://www.twitch.tv/el_dunko/clip/MushyNaiveBunnyCeilingCat-CNjjQhxR6_hAaATI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pizza #stunt #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pizza",
+    "stunt",
+    "funny"
+  ],
+  "tiktok": "Pizza per Fallschirm 🍕 #gta6 #gtavi #fyp",
+  "instagram": "Pizza per Fallschirm 🍕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Bin unterwegs, Pizzalieferant.",
+          "EL DUNKO"
+        ],
+        [
+          8,
+          20,
+          "Oh Gott! Wow! Oh je.",
+          "EL DUNKO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "el_dunko",
+  "credit": "Clip: el_dunko (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

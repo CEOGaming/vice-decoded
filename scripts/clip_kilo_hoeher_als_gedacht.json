@@ -1,0 +1,58 @@
+{
+  "id": "clip_kilo_hoeher_als_gedacht",
+  "source": "https://www.twitch.tv/the_kilo41/clip/ChillySlickFrogItsBoshyTime-OdbmnJoaEIlyuXpr",
+  "layout": "fill",
+  "hook": "HÖHER ALS GEDACHT",
+  "hook_full": true,
+  "title": "Es war höher, als es aussah #shorts",
+  "description": "Ein Sprung vom Dach mit Folgen. Original-Clip: the_kilo41 – https://www.twitch.tv/the_kilo41/clip/ChillySlickFrogItsBoshyTime-OdbmnJoaEIlyuXpr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sprung #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sprung",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Höher als gedacht 😵 #gta6 #gtavi #fyp",
+  "instagram": "Höher als gedacht 😵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 32,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          17,
+          "Was geht? Heilige... das hat mich erschreckt.",
+          "KILO"
+        ],
+        [
+          19,
+          26,
+          "Nein, nein, nein! Oh Gott.",
+          "KILO"
+        ],
+        [
+          26,
+          32,
+          "Es war höher, als es aussah.",
+          "KILO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "the_kilo41",
+  "credit": "Clip: the_kilo41 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

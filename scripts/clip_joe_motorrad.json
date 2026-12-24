@@ -1,0 +1,52 @@
+{
+  "id": "clip_joe_motorrad",
+  "source": "https://www.twitch.tv/joe_bartolozzi/clip/SnappyPlacidChickenPanicBasket-TjnMnBC6IOoqZQAr",
+  "layout": "fill",
+  "hook": "NICHT CRASHEN!",
+  "hook_full": true,
+  "title": "Schau, wie ich nicht crashe #shorts",
+  "description": "Das neue Motorrad und ein großer Vorsatz. Original-Clip: joe_bartolozzi – https://www.twitch.tv/joe_bartolozzi/clip/SnappyPlacidChickenPanicBasket-TjnMnBC6IOoqZQAr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Nicht crashen! 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Nicht crashen! 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          10,
+          "Ich will da hoch. Ich crashe bestimmt tausendmal.",
+          "JOE"
+        ],
+        [
+          14,
+          20,
+          "Oh mein Gott, hör dir das an. Ich crashe kein einziges Mal!",
+          "JOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "joe_bartolozzi",
+  "credit": "Clip: joe_bartolozzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

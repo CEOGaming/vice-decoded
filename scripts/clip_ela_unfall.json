@@ -1,0 +1,46 @@
+{
+  "id": "clip_ela_unfall",
+  "source": "https://www.twitch.tv/ela_venture/clip/TolerantHonorableSnoodKappa-jMtOCMUUHkpZLElI",
+  "layout": "fill",
+  "hook": "SIE MERKT NICHTS",
+  "hook_full": true,
+  "title": "Den Unfall bekommt sie nicht mal mit #shorts",
+  "description": "Lucia läuft einfach weiter. Original-Clip: ela_venture – https://www.twitch.tv/ela_venture/clip/TolerantHonorableSnoodKappa-jMtOCMUUHkpZLElI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #unfall #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "unfall",
+    "deutsch"
+  ],
+  "tiktok": "Sie merkt nichts 😂 #gta6 #gtavi #fyp",
+  "instagram": "Sie merkt nichts 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Hey, zumindest haben wir was.",
+          "ELA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ela_venture",
+  "credit": "Clip: ela_venture (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

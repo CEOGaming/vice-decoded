@@ -1,0 +1,58 @@
+{
+  "id": "clip_ultramochii_drive_by",
+  "source": "https://www.twitch.tv/ultramochii/clip/MildSmoggyAardvarkRaccAttack-ijSbMdKFpNbN75mX",
+  "layout": "fill",
+  "hook": "DRIVE-BY INS WASSER",
+  "hook_full": true,
+  "title": "Drive-By ins Wasser #shorts",
+  "description": "Kurzer Drift, langer Weg nach unten. Original-Clip: ultramochii – https://www.twitch.tv/ultramochii/clip/MildSmoggyAardvarkRaccAttack-ijSbMdKFpNbN75mX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wasser #drift #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wasser",
+    "drift",
+    "deutsch"
+  ],
+  "tiktok": "Drive-By ins Wasser 🌊 #gta6 #gtavi #fyp",
+  "instagram": "Drive-By ins Wasser 🌊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 10.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Lalalalala",
+          "ULTRAMOCHII"
+        ],
+        [
+          4,
+          8,
+          "Hallo! Hahaha",
+          "ULTRAMOCHII"
+        ],
+        [
+          8,
+          10.4,
+          "Kurzer Drift...",
+          "ULTRAMOCHII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ultramochii",
+  "credit": "Clip: ultramochii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

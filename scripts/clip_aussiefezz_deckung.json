@@ -1,0 +1,64 @@
+{
+  "id": "clip_aussiefezz_deckung",
+  "source": "https://www.twitch.tv/aussiefezz/clip/ArtisticPricklyMilkDerp-h3zd5gZ2nvtMqKoE",
+  "layout": "fill",
+  "hook": "WER BRAUCHT DECKUNG?",
+  "hook_full": true,
+  "title": "Deckung ist überbewertet #shorts",
+  "description": "Das Spiel ist doch nicht so schwer... oder? Original-Clip: aussiefezz – https://www.twitch.tv/aussiefezz/clip/ArtisticPricklyMilkDerp-h3zd5gZ2nvtMqKoE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schiesserei #fail #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schiesserei",
+    "fail",
+    "funny"
+  ],
+  "tiktok": "Wer braucht Deckung? 😂 #gta6 #gtavi #fyp",
+  "instagram": "Wer braucht Deckung? 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 15,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          18,
+          24,
+          "Wie man Deckung benutzt? Gar nicht.",
+          "AUSSIEFEZZ"
+        ],
+        [
+          24,
+          29,
+          "Braucht man nicht. Das Spiel ist nicht so schwer.",
+          "AUSSIEFEZZ"
+        ],
+        [
+          48,
+          49,
+          "Oh, okay, das Spiel ist schwer.",
+          "AUSSIEFEZZ"
+        ],
+        [
+          51,
+          59,
+          "Ich konnte nichts machen! Ich habe nichts getroffen!",
+          "AUSSIEFEZZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "aussiefezz",
+  "credit": "Clip: aussiefezz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

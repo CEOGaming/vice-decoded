@@ -1,0 +1,70 @@
+{
+  "id": "clip_ellu_panzer",
+  "source": "https://www.twitch.tv/ellu/clip/ZanySilkyPuddingOSkomodo-vHEKMkKx9_Ay7dRF",
+  "layout": "fill",
+  "hook": "SECHS STERNE, EIN PANZER",
+  "hook_full": true,
+  "title": "Jason und der Panzer bei sechs Sternen #shorts",
+  "description": "Ellu im Panzer, Jason kriegt alles ab. Original-Clip: ellu – https://www.twitch.tv/ellu/clip/ZanySilkyPuddingOSkomodo-vHEKMkKx9_Ay7dRF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #panzer #sterne #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "panzer",
+    "sterne",
+    "deutsch"
+  ],
+  "tiktok": "Sechs Sterne, ein Panzer 💥 #gta6 #gtavi #fyp",
+  "instagram": "Sechs Sterne, ein Panzer 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 42,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Hey Jason, renn über die Dächer! Guck mal Jason an!",
+          "ELLU"
+        ],
+        [
+          5,
+          12,
+          "Jason, nicht abtauchen. Wir haben sechs Sterne.",
+          "ELLU"
+        ],
+        [
+          16,
+          18,
+          "Jason, lauf schneller!",
+          "ELLU"
+        ],
+        [
+          29,
+          38,
+          "Was passiert hier? Der kriegt alles ab. Mein Panzer geht gleich kaputt!",
+          "ELLU"
+        ],
+        [
+          39,
+          41,
+          "Jason, was passiert da bei dir?",
+          "ELLU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ellu",
+  "credit": "Clip: ellu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_livingdead_weihnachten",
+  "source": "https://www.twitch.tv/livingdeaddudez/clip/ExquisiteBlightedClamCharlietheUnicorn-6iCko190ozIk7mGQ",
+  "layout": "fill",
+  "hook": "WEIHNACHTEN RUINIERT",
+  "hook_full": true,
+  "title": "Du hast Weihnachten ruiniert, Susan #shorts",
+  "description": "Jetzt kriegt kein Kind seine Geschenke. Original-Clip: livingdeaddudez – https://www.twitch.tv/livingdeaddudez/clip/ExquisiteBlightedClamCharlietheUnicorn-6iCko190ozIk7mGQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #weihnachten #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "weihnachten",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Weihnachten ruiniert 🎄 #gta6 #gtavi #fyp",
+  "instagram": "Weihnachten ruiniert 🎄\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 44,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          15,
+          "Du hast Weihnachten ruiniert, Susan!",
+          "LIVINGDEAD"
+        ],
+        [
+          16,
+          20,
+          "Du hast es ruiniert. Weißt du, was du getan hast?",
+          "LIVINGDEAD"
+        ],
+        [
+          25,
+          28,
+          "Kein Kind bekommt jetzt seine Geschenke wegen dir!",
+          "LIVINGDEAD"
+        ],
+        [
+          38,
+          42,
+          "Ich lande dieses Jahr auf der Liste der Unartigen.",
+          "LIVINGDEAD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "livingdeaddudez",
+  "credit": "Clip: livingdeaddudez (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_hayree_tiger",
+  "source": "https://www.twitch.tv/hay_ree/clip/KathishLittleHamburgerAMPTropPunch-lvGnN14CoCWE2jnf",
+  "layout": "fill",
+  "hook": "DER ZAUN HÄLT NICHTS",
+  "hook_full": true,
+  "title": "Der Zaun würde keinen Tiger aufhalten #shorts",
+  "description": "Ein Tiger, ein Zaun und ein Boot. Original-Clip: hay_ree – https://www.twitch.tv/hay_ree/clip/KathishLittleHamburgerAMPTropPunch-lvGnN14CoCWE2jnf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tiger #boot #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tiger",
+    "boot",
+    "funny"
+  ],
+  "tiktok": "Der Zaun hält nichts 🐯 #gta6 #gtavi #fyp",
+  "instagram": "Der Zaun hält nichts 🐯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 32.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Der Zaun würde keinen echten Tiger aufhalten.",
+          "HAY_REE"
+        ],
+        [
+          4,
+          8,
+          "Nein, verdammt...",
+          "HAY_REE"
+        ],
+        [
+          22,
+          30,
+          "Gute Nachricht: Das Boot ist wieder okay.",
+          "HAY_REE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hay_ree",
+  "credit": "Clip: hay_ree (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

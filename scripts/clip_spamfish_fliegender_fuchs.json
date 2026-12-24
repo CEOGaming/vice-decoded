@@ -1,0 +1,58 @@
+{
+  "id": "clip_spamfish_fliegender_fuchs",
+  "source": "https://www.twitch.tv/spamfish/clip/LightSmellyWheelLitty-Rc7zmpJmS8WjKmg0",
+  "layout": "fill",
+  "hook": "DER FUCHS FLIEGT",
+  "hook_full": true,
+  "title": "Der fliegende Fuchs #shorts",
+  "description": "Bitte nicht die Mission vermasseln. Original-Clip: spamfish – https://www.twitch.tv/spamfish/clip/LightSmellyWheelLitty-Rc7zmpJmS8WjKmg0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #mission #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "mission",
+    "fail"
+  ],
+  "tiktok": "Der Fuchs fliegt 🦊 #gta6 #gtavi #fyp",
+  "instagram": "Der Fuchs fliegt 🦊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          9,
+          "Konzentrier dich! Bitte, bitte, vermassel die Mission nicht!",
+          "SPAMFISH"
+        ],
+        [
+          17,
+          19,
+          "Nein!",
+          "SPAMFISH"
+        ],
+        [
+          19,
+          27,
+          "Der Fuchs ist geflogen! Nein, bitte, steig wieder auf!",
+          "SPAMFISH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "spamfish",
+  "credit": "Clip: spamfish (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

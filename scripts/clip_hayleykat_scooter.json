@@ -1,0 +1,58 @@
+{
+  "id": "clip_hayleykat_scooter",
+  "source": "https://www.twitch.tv/hayleykat/clip/MoralElegantStinkbugLitty-LozYfdu2RRtxMuRx",
+  "layout": "fill",
+  "hook": "MEIN SCOOTER!",
+  "hook_full": true,
+  "title": "Oh nein, mein Scooter! #shorts",
+  "description": "Ein Unfall, eine höfliche Entschuldigung. Original-Clip: hayleykat – https://www.twitch.tv/hayleykat/clip/MoralElegantStinkbugLitty-LozYfdu2RRtxMuRx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #unfall #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "unfall",
+    "funny"
+  ],
+  "tiktok": "Mein Scooter! 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Mein Scooter! 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          10,
+          "Oh nein, oh nein! Alles gut bei dir?",
+          "HAYLEYKAT"
+        ],
+        [
+          10,
+          21,
+          "Entschuldigung, sorry!",
+          "HAYLEYKAT"
+        ],
+        [
+          24,
+          26,
+          "Entschuldigung.",
+          "HAYLEYKAT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hayleykat",
+  "credit": "Clip: hayleykat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

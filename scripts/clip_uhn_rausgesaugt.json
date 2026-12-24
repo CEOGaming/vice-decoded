@@ -1,0 +1,46 @@
+{
+  "id": "clip_uhn_rausgesaugt",
+  "source": "https://www.twitch.tv/uhn/clip/DirtySplendidGoshawkTTours-HCHFb6cxxXirbZzQ",
+  "layout": "fill",
+  "hook": "EINFACH RAUSGESAUGT",
+  "hook_full": true,
+  "title": "Einfach aus dem Zug gesaugt #shorts",
+  "description": "Er kann nicht mehr aufhören zu lachen. Original-Clip: uhn – https://www.twitch.tv/uhn/clip/DirtySplendidGoshawkTTours-HCHFb6cxxXirbZzQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zug #physik #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zug",
+    "physik",
+    "funny"
+  ],
+  "tiktok": "Rausgesaugt 😂 #gta6 #gtavi #fyp",
+  "instagram": "Rausgesaugt 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          24,
+          "HAHAHAHAHA",
+          "UHN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "uhn",
+  "credit": "Clip: uhn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

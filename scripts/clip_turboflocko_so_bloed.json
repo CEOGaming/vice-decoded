@@ -1,0 +1,64 @@
+{
+  "id": "clip_turboflocko_so_bloed",
+  "source": "https://www.twitch.tv/turboflocko/clip/SuaveImportantGoblinDxAbomb-stTwqVjS9UQ5VvAI",
+  "layout": "fill",
+  "hook": "WIE KANN MAN SO BLÖD SEIN?",
+  "hook_full": true,
+  "title": "Wie kann ein Mensch so blöd sein? #shorts",
+  "description": "Heli, Kampfjet und ein harter Aufprall. Original-Clip: turboflocko – https://www.twitch.tv/turboflocko/clip/SuaveImportantGoblinDxAbomb-stTwqVjS9UQ5VvAI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #heli #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "heli",
+    "deutsch"
+  ],
+  "tiktok": "So blöd 😂 #gta6 #gtavi #fyp",
+  "instagram": "So blöd 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          15,
+          "Da war ein Heli. Da war ein Kampfjet.",
+          "TURBOFLOCKO"
+        ],
+        [
+          15,
+          21,
+          "Du bist so blöd. Du bist so blöd.",
+          "TURBOFLOCKO"
+        ],
+        [
+          21,
+          26,
+          "Wie kann ich nur so blöd sein?",
+          "TURBOFLOCKO"
+        ],
+        [
+          26,
+          30,
+          "Wie kann ein Mensch so blöd sein? Bro.",
+          "TURBOFLOCKO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "turboflocko",
+  "credit": "Clip: turboflocko (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
