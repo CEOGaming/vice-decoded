@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "Let's go Lucia"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "That's why you don't do a monologue"
+    },
+    {
+      "start": 36.5,
+      "end": 38.5,
+      "text": "Not morphine"
+    },
+    {
+      "start": 38.5,
+      "end": 40.5,
+      "text": "Gonna need you with me just a little longer"
+    },
+    {
+      "start": 43.7,
+      "end": 45.7,
+      "text": "You'll be fine"
+    }
+  ]
+}

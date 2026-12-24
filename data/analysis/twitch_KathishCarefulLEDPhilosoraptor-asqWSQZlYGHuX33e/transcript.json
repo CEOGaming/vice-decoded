@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "That's how you do it, babe"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "I almost made the same mistake"
+    },
+    {
+      "start": 36.2,
+      "end": 43.0,
+      "text": "Holy shit, dude, oh my god"
+    },
+    {
+      "start": 43.0,
+      "end": 52.1,
+      "text": "Okay, that was not me that was not you just see that"
+    }
+  ]
+}

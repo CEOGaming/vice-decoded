@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 4.5,
+      "text": "Bueno, ¿tú me estás diciendo que avance?"
+    },
+    {
+      "start": 4.5,
+      "end": 6.8,
+      "text": "Sí, pero sí, sí, inteligente."
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "¡Bye, pator!"
+    },
+    {
+      "start": 7.8,
+      "end": 9.0,
+      "text": "¡Bye!"
+    },
+    {
+      "start": 9.0,
+      "end": 15.9,
+      "text": "Te sabe que nosotros siempre nos portamos bien."
+    },
+    {
+      "start": 15.9,
+      "end": 20.5,
+      "text": "Oen mucho banco y manden bien."
+    },
+    {
+      "start": 20.5,
+      "end": 26.1,
+      "text": "Siempre, y claro, el 10%, el 10% de se preocupe."
+    }
+  ]
+}

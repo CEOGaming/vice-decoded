@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.4,
+      "text": "to the show, of course. My name is Latrice. I am Mrs. Grinch, Latrice Grinch, of course."
+    },
+    {
+      "start": 12.4,
+      "end": 26.6,
+      "text": "And I am Mr. Grinch's wife. I, I, my husband is busy right now. My husband gets very busy"
+    },
+    {
+      "start": 26.6,
+      "end": 30.0,
+      "text": "this time of year, so I am left up."
+    }
+  ]
+}

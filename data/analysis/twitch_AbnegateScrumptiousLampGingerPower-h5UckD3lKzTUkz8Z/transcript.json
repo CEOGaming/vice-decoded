@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "Oh, your fur is showing, miss."
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "I'm blushing."
+    },
+    {
+      "start": 7.2,
+      "end": 9.0,
+      "text": "Come and take a look."
+    },
+    {
+      "start": 9.0,
+      "end": 22.4,
+      "text": "I haven't been held like this in years."
+    },
+    {
+      "start": 22.4,
+      "end": 24.5,
+      "text": "Your fur is a little sticky."
+    },
+    {
+      "start": 24.5,
+      "end": 31.3,
+      "text": "Come here."
+    }
+  ]
+}

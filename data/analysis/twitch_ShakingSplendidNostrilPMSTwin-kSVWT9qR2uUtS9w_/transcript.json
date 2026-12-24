@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "That'll do it."
+    },
+    {
+      "start": 7.9,
+      "end": 8.9,
+      "text": "What'd you say?"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Eat that."
+    },
+    {
+      "start": 10.9,
+      "end": 11.9,
+      "text": "What now?"
+    },
+    {
+      "start": 11.9,
+      "end": 12.9,
+      "text": "Okay, what's good?"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Get it, baby."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Oh."
+    },
+    {
+      "start": 15.9,
+      "end": 20.1,
+      "text": "Oh my God."
+    },
+    {
+      "start": 20.1,
+      "end": 24.6,
+      "text": "What is going on?"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "What is going on?"
+    }
+  ]
+}

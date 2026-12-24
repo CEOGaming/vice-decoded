@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "un poquito de oro para mí y así ellos van a venir para acá y les voy a dar"
+    },
+    {
+      "start": 5.5,
+      "end": 13.7,
+      "text": "chance a mi equipo mirad si ya vienen y yo corro bueno no siguen"
+    },
+    {
+      "start": 15.7,
+      "end": 34.9,
+      "text": "siguen eh y ya y aquí ushamos no sé cómo se les dice"
+    },
+    {
+      "start": 34.9,
+      "end": 39.9,
+      "text": "ay va a ir Belín ay ay ay si se alcanzó a irme se alcanzó a irme"
+    },
+    {
+      "start": 39.9,
+      "end": 47.9,
+      "text": "ya vete ya vete ya vete ya vete me voy me voy me voy y a ver si me alcanza"
+    },
+    {
+      "start": 47.9,
+      "end": 51.2,
+      "text": "mira me alcanza para estos"
+    }
+  ]
+}

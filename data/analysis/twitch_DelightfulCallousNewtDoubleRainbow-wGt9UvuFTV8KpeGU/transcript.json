@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.3,
+      "text": "I get it. Yeah, show us what's happening there, man. I'll tell you everything you need to know. Tell us."
+    },
+    {
+      "start": 5.1,
+      "end": 7.7,
+      "text": "Quit sassin' us out. I'll be in touch."
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Man, tell us, man."
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Tell us what's happening."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "We just shot up half the city."
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Yup."
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "You're still famous."
+    }
+  ]
+}

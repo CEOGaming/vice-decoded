@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.0,
+      "text": "No, don't even worry about it. I'm the only one who knows."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "The only one."
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": "They literally can't get it open. See?"
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "text": "Two, four, two, four, two, four."
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "Presenting the discoveries of legendary beauty."
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "But now, sir..."
+    }
+  ]
+}

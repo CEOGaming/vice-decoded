@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 12.9,
+      "text": "I'm too high, that's why."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Oh, what the fuck?"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 19.4,
+      "end": 26.4,
+      "text": "Oh, love."
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "That was insane. What the hell?"
+    }
+  ]
+}

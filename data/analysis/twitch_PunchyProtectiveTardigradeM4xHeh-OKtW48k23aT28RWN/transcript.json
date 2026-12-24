@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 9.9,
+      "text": "Christmas is coming Christmas is coming"
+    },
+    {
+      "start": 9.9,
+      "end": 12.5,
+      "text": "What did they play on the speaker in the workhouse?"
+    },
+    {
+      "start": 12.5,
+      "end": 15.5,
+      "text": "Christmas is coming Oh, Philip!"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Oh, Philip!"
+    },
+    {
+      "start": 17.5,
+      "end": 22.5,
+      "text": "Oh, Mrs. Grinch, I..."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Oh, Philip!"
+    },
+    {
+      "start": 24.5,
+      "end": 29.5,
+      "text": "Oh, your fur is showing, Miss."
+    }
+  ]
+}

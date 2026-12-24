@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.8,
+      "text": "Well, maybe I'll get that one. No, what the fuck oh"
+    },
+    {
+      "start": 5.1,
+      "end": 8.9,
+      "text": "That's his car. Wait get in my car. Wait"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "No, no, no, no, no"
+    },
+    {
+      "start": 26.5,
+      "end": 29.9,
+      "text": "He doesn't know because I'm trying to steal a car at the same time"
+    },
+    {
+      "start": 32.9,
+      "end": 34.9,
+      "text": "Turn in oh god"
+    },
+    {
+      "start": 36.5,
+      "end": 38.5,
+      "text": "Damn"
+    },
+    {
+      "start": 38.8,
+      "end": 40.8,
+      "text": "He's about to die"
+    }
+  ]
+}
