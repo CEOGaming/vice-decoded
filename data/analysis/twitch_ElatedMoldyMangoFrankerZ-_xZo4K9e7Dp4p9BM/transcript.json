@@ -1,0 +1,60 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "Was hat die an?"
+    },
+    {
+      "start": 1.1,
+      "end": 2.1,
+      "text": "Du kleine Kaffee."
+    },
+    {
+      "start": 4.5,
+      "end": 5.5,
+      "text": "Wie Jason go-"
+    },
+    {
+      "start": 5.5,
+      "end": 6.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 20.1,
+      "end": 21.3,
+      "text": "Was ist da los?"
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "Alter!"
+    },
+    {
+      "start": 30.8,
+      "end": 34.9,
+      "text": "Alter, was passiert hier?"
+    },
+    {
+      "start": 42.0,
+      "end": 44.2,
+      "text": "Wenn du Lust, ihr wirst so, was hier passiert!"
+    },
+    {
+      "start": 47.3,
+      "end": 49.3,
+      "text": "Tschüüüüüüüüss..."
+    },
+    {
+      "start": 49.5,
+      "end": 51.2,
+      "text": "Sie rät sogar auf Russisch mit uns!"
+    },
+    {
+      "start": 57.1,
+      "end": 60.0,
+      "text": "Alter! Bombo klatt einfach!"
+    }
+  ]
+}

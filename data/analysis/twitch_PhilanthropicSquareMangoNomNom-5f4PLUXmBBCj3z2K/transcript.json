@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Die Motorrad ist echt entspannt."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Ah Mann, das sieht ihm ja!"
+    }
+  ]
+}
