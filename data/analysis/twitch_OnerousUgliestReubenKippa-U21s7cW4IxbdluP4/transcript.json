@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Vai ser."
+    },
+    {
+      "start": 2.2,
+      "end": 3.7,
+      "text": "Mano, o cara corre, filho."
+    },
+    {
+      "start": 4.8,
+      "end": 8.0,
+      "text": "Mano, tá um tempo cabuloso, não te averam nada."
+    },
+    {
+      "start": 15.0,
+      "end": 16.5,
+      "text": "Vixi, que isso?"
+    },
+    {
+      "start": 44.8,
+      "end": 45.8,
+      "text": "É você?"
+    },
+    {
+      "start": 46.8,
+      "end": 47.8,
+      "text": "Que bem, cara."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Macitrick?"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Macitrick?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Sim, sabemos ele."
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Meu nome é Lucia, esse é Jason."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Ok, Jason."
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Tell me, como você está me sentindo?"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Qualquer coisa seja o ordinário."
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Fever?"
+    },
+    {
+      "start": 15.9,
+      "end": 16.9,
+      "text": "Cofes?"
+    }
+  ]
+}

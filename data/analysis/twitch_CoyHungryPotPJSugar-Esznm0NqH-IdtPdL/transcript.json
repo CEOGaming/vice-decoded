@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "I'm being a little silly, yeah."
+    },
+    {
+      "start": 3.5,
+      "end": 4.5,
+      "text": "Yeah, okay."
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "What?"
+    },
+    {
+      "start": 9.7,
+      "end": 12.4,
+      "text": "What happened?"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Did I get..."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "I got shocked by the..."
+    },
+    {
+      "start": 14.4,
+      "end": 19.4,
+      "text": "Got shocked by the build, I guess, man."
+    }
+  ]
+}

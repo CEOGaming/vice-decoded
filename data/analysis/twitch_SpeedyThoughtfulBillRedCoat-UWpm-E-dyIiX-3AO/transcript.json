@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Das ist es."
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Sie werden dich essen."
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Möchtest dich essen."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "Ich habe dir gesagt, Mama."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Maje, que pedo."
+    },
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "Ese autobus de donde salio?"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Ese? Si."
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ah, esa fue Ana Maje."
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Seguro el chofer la miro madre."
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "I'm Sheen, the roomway revival."
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "Address of Maje."
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "Chill for a minute."
+    },
+    {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Chill for a minute."
+    }
+  ]
+}

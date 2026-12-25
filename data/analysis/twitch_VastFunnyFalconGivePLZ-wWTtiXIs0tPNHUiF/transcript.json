@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Yep, you're not seeing that car again."
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Do I know you asshole?"
+    },
+    {
+      "start": 8.2,
+      "end": 11.5,
+      "text": "Okay, hätte ich es irgendwie anders, warum sehr beleidigt mich? Ich möchte ihm gerne an der klatschen."
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Ist das jemand Wichtiges?"
+    }
+  ]
+}

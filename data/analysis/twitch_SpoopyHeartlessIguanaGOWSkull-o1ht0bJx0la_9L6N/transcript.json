@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 5.9,
+      "text": "Que que é isso aqui dentro do lixo?"
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "Eu vou morrer isso!"
+    },
+    {
+      "start": 7.9,
+      "end": 8.9,
+      "text": "Corre, filho!"
+    },
+    {
+      "start": 8.9,
+      "end": 9.9,
+      "text": "Corre!"
+    },
+    {
+      "start": 9.9,
+      "end": 18.7,
+      "text": "Ah, meu Deus!"
+    },
+    {
+      "start": 18.7,
+      "end": 27.4,
+      "text": "Aí, virou bag..."
+    }
+  ]
+}

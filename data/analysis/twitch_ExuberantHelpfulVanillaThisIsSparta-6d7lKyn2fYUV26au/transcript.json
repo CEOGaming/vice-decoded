@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.9,
+      "text": "Absolument pas."
+    },
+    {
+      "start": 11.9,
+      "end": 14.9,
+      "text": "Ouais, vous voulez aussi là, vous ressemblez à un poteau monsieur ?"
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Ah non !"
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "Ah yo !"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Ça va !"
+    },
+    {
+      "start": 20.9,
+      "end": 23.9,
+      "text": "Non j'ai cru que c'était un poteau dans le noir comme ça."
+    },
+    {
+      "start": 23.9,
+      "end": 28.5,
+      "text": "Désolé monsieur."
+    },
+    {
+      "start": 28.5,
+      "end": 32.1,
+      "text": "Mon chapeau."
+    },
+    {
+      "start": 32.1,
+      "end": 34.1,
+      "text": "Ah oui il va te faire foutre."
+    },
+    {
+      "start": 34.1,
+      "end": 36.1,
+      "text": "Il va aussi te faire foutre."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Was? Was?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Was passiert hier wieder?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Was stimmt mit dem Spiel nicht?"
+    },
+    {
+      "start": 13.3,
+      "end": 18.9,
+      "text": "Pro kann man dir helfen?"
+    },
+    {
+      "start": 18.9,
+      "end": 27.7,
+      "text": "Okay, mach dein Ding."
+    },
+    {
+      "start": 29.7,
+      "end": 31.7,
+      "text": "Alles gut."
+    }
+  ]
+}

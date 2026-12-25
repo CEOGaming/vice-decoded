@@ -1,0 +1,105 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Yo, come here!"
+    },
+    {
+      "start": 1.0,
+      "end": 2.0,
+      "text": "You saw a bitch!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "I'm waiting right now!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.8,
+      "text": "He's here!"
+    },
+    {
+      "start": 5.8,
+      "end": 7.3,
+      "text": "Bitch, look!"
+    },
+    {
+      "start": 7.3,
+      "end": 8.8,
+      "text": "I'm breakin' fuckin' jaw, hold up!"
+    },
+    {
+      "start": 8.8,
+      "end": 9.8,
+      "text": "Fuck!"
+    },
+    {
+      "start": 9.8,
+      "end": 10.8,
+      "text": "Come on!"
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Why don't we all just come together and fight?"
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "My people!"
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "They're goin' down!"
+    },
+    {
+      "start": 15.8,
+      "end": 18.8,
+      "text": "Yo, they really goin' at it, bruh!"
+    },
+    {
+      "start": 18.8,
+      "end": 23.1,
+      "text": "Damn!"
+    },
+    {
+      "start": 23.1,
+      "end": 24.1,
+      "text": "No!"
+    },
+    {
+      "start": 24.1,
+      "end": 25.1,
+      "text": "Oh, yeah!"
+    },
+    {
+      "start": 25.1,
+      "end": 27.9,
+      "text": "Downplay to somewhere!"
+    },
+    {
+      "start": 27.9,
+      "end": 28.9,
+      "text": "Bah!"
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "Where are you?"
+    },
+    {
+      "start": 29.9,
+      "end": 30.9,
+      "text": "Let's go!"
+    }
+  ]
+}

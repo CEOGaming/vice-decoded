@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "I knew there would be some"
+    },
+    {
+      "start": 2.7,
+      "end": 7.6,
+      "text": "I've never done this before"
+    },
+    {
+      "start": 7.9,
+      "end": 18.9,
+      "text": "How do you fucking open up the parachutes, bro? Are you serious?"
+    },
+    {
+      "start": 19.5,
+      "end": 27.5,
+      "text": "How do I shoot?"
+    }
+  ]
+}

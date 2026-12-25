@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 18.7,
+      "text": "Bien joué !"
+    },
+    {
+      "start": 18.7,
+      "end": 19.8,
+      "text": "Mais pourquoi David-Saared?"
+    },
+    {
+      "start": 19.8,
+      "end": 21.6,
+      "text": "Pourquoi de comme ça?"
+    },
+    {
+      "start": 21.6,
+      "end": 26.0,
+      "text": "Eh eh eh, vas-y."
+    },
+    {
+      "start": 26.0,
+      "end": 28.3,
+      "text": "Eh eh eh, elle a la tête de voir en frère, vas-y."
+    }
+  ]
+}

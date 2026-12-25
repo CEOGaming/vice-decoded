@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 9.4,
+      "text": "Ah man, frickin' hell."
+    },
+    {
+      "start": 9.4,
+      "end": 17.6,
+      "text": "Yeah, my truck's back in touch here."
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Oh sir, ha ha ha, clip that."
+    },
+    {
+      "start": 20.6,
+      "end": 23.0,
+      "text": "Ha ha ha."
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "Sit down."
+    },
+    {
+      "start": 24.0,
+      "end": 27.7,
+      "text": "That's jokes."
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "All right, all right."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "We're cemetery."
+    }
+  ]
+}

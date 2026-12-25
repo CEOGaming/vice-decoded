@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 2.5,
+      "text": "I see that for a second."
+    },
+    {
+      "start": 2.5,
+      "end": 3.3,
+      "text": "What the fuck are you doing?"
+    },
+    {
+      "start": 3.3,
+      "end": 4.0,
+      "text": "Wow, that's dope."
+    },
+    {
+      "start": 4.0,
+      "end": 6.3,
+      "text": "And if you fucking did it, if you broke my phone,"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "I swear to God."
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "text": "My screen better now than fucking Fred."
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "It's fine."
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "There's software in there."
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "You better fucking pray."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.8,
+      "end": 7.8,
+      "text": "AAAH ! Mais ! Oui ! Mais quoi !"
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "AAAH ! Mais quoi ! Oui !"
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Mais pourquoi il devait de sa route comme ça ?"
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "Eh, eh, vas-y."
+    },
+    {
+      "start": 14.8,
+      "end": 19.0,
+      "text": "Eh, vas-y, vas-y, vas-y."
+    },
+    {
+      "start": 19.0,
+      "end": 23.4,
+      "text": "Eh, la tête doit me créer, vas-y."
+    },
+    {
+      "start": 23.4,
+      "end": 24.4,
+      "text": "Eh, vas-y, vas-y."
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Arrête de se tromper."
+    },
+    {
+      "start": 25.4,
+      "end": 26.4,
+      "text": "On va un fondu."
+    }
+  ]
+}

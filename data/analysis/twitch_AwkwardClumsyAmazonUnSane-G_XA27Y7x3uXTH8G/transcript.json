@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 6.1,
+      "end": 10.1,
+      "text": "Miren el drop! Miren el drop! Miren el drop! Miren el drop!"
+    },
+    {
+      "start": 10.1,
+      "end": 13.1,
+      "text": "¡Augura! ¡Augura!"
+    }
+  ]
+}

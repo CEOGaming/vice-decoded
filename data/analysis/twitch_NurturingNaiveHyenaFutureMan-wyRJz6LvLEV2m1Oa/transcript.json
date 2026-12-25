@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Essa música é surreal, mas essa que pudisse é toque também."
+    },
+    {
+      "start": 6.0,
+      "end": 14.4,
+      "text": "Toma! Chega! Chega! Chega ou não chega?"
+    },
+    {
+      "start": 14.4,
+      "end": 17.4,
+      "text": "Nossa, não vai chegar mesmo. Ui, deu uma merda do caralho."
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Manobra, né? Caiu estacionado."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "text": "Ohôôôôôôôôôô!"
+    },
+    {
+      "start": 6.1,
+      "end": 10.4,
+      "text": "Dá para atacar thing!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.1,
+      "text": "Mano olha que da hora!"
+    },
+    {
+      "start": 12.1,
+      "end": 38.9,
+      "text": "Precisa pegá um outro ângulo Ai é isso, ou"
+    },
+    {
+      "start": 38.9,
+      "end": 41.2,
+      "text": "igualzinho mano!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 6.1,
+      "text": "Pai, porque tem polícia na frente da casa dele."
+    },
+    {
+      "start": 6.1,
+      "end": 10.1,
+      "text": "Helicóptero também?"
+    },
+    {
+      "start": 10.1,
+      "end": 15.7,
+      "text": "Kyle, o que que tu fez, Kyle?"
+    }
+  ]
+}

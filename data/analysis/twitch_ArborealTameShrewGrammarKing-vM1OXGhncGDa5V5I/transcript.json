@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "No, no se puede ver, solo."
+    },
+    {
+      "start": 4.0,
+      "end": 9.2,
+      "text": "¡Somniq! ¡Somniq!"
+    },
+    {
+      "start": 9.2,
+      "end": 10.2,
+      "text": "¿Tampoco era para mirarme así?"
+    },
+    {
+      "start": 10.2,
+      "end": 11.2,
+      "text": "¡Bueno, jajajaj!"
+    }
+  ]
+}

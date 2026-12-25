@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "Warum du schaffst das?"
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Erster Mann!"
+    },
+    {
+      "start": 8.1,
+      "end": 11.5,
+      "text": "Was machst du?"
+    },
+    {
+      "start": 11.5,
+      "end": 16.7,
+      "text": "Okay."
+    },
+    {
+      "start": 16.7,
+      "end": 18.7,
+      "text": "Nehmt du etwas von mir?"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "Nein, nein, du machst alles gut. Mach weiter so."
+    }
+  ]
+}

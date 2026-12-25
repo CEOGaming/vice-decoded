@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "text": "Is a good"
+    },
+    {
+      "start": 12.4,
+      "end": 19.0,
+      "text": "Hey, you heard the homey you heard the homey don't you heard the homey don't you heard the homey bro"
+    },
+    {
+      "start": 19.6,
+      "end": 35.9,
+      "text": "Get this nigga, bro. It's a snigger. Hey, who's this?"
+    },
+    {
+      "start": 39.7,
+      "end": 41.7,
+      "text": "Nigga, what you got in your pocket snigger?"
+    }
+  ]
+}

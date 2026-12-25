@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "You're gonna be"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "They're fucking going"
+    },
+    {
+      "start": 7.1,
+      "end": 13.7,
+      "text": "Go I'll get Rafa"
+    }
+  ]
+}

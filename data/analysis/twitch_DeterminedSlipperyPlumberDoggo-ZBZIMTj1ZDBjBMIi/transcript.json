@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "It's fun."
+    },
+    {
+      "start": 3.3,
+      "end": 9.3,
+      "text": "UK, ah, wait, it's, hmm, dumb question, but it's UK in America."
+    }
+  ]
+}

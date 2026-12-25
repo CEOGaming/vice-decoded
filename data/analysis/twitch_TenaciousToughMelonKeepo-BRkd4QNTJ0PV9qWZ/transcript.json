@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 11.0,
+      "text": "é que pariu"
+    },
+    {
+      "start": 11.0,
+      "end": 19.7,
+      "text": "corre o ano corre, cadê o jesus? cadê o jesus?"
+    },
+    {
+      "start": 19.7,
+      "end": 27.0,
+      "text": "jesus? cadê o j... vem jesus, vem jesus, vem jesus"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "hehehe"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich denke, du sollst, ich weiss nicht, vielleicht hängen?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh, ja, klaro."
+    },
+    {
+      "start": 8.0,
+      "end": 14.7,
+      "text": "Du bist gut."
+    },
+    {
+      "start": 23.4,
+      "end": 24.4,
+      "text": "Ich bin auf dem Spot."
+    }
+  ]
+}

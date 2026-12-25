@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Alright, Jordan Chase."
+    },
+    {
+      "start": 17.3,
+      "end": 18.3,
+      "text": "Take it!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Yeah, take it!"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.2,
+      "text": "Ich glaube nicht, dass ich so überleben werde, wenn ich da runter springe, oder?"
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "Ah!"
+    },
+    {
+      "start": 4.2,
+      "end": 14.9,
+      "text": "Kann ich in den Pool reinspringen?"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Gut, dass du dich da noch gerettet hast."
+    }
+  ]
+}

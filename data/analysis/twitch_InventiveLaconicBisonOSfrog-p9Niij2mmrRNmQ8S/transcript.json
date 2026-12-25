@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 4.6,
+      "text": "Putain !"
+    },
+    {
+      "start": 4.6,
+      "end": 10.9,
+      "text": "Ah les gars, je suis coincé !"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Mais les gars, je suis ça !"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Non, non, non, non, non !"
+    },
+    {
+      "start": 30.0,
+      "end": 44.2,
+      "text": "Mais c'est pas possible !"
+    },
+    {
+      "start": 46.2,
+      "end": 52.5,
+      "text": "Mais c'est pas possible !"
+    },
+    {
+      "start": 52.5,
+      "end": 59.5,
+      "text": "Mais c'est pas possible !"
+    }
+  ]
+}

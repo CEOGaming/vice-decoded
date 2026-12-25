@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Não, você não quer, não me quer então com licença, eu vou dar pra quem quer."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Isso!"
+    },
+    {
+      "start": 6.0,
+      "end": 9.0,
+      "text": "Denúncia, Dona Mara, aperta ali, ó!"
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "O que é que acontece?"
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "Denúncia, aperta ali, Dona Mara, denúncia!"
+    },
+    {
+      "start": 14.0,
+      "end": 17.0,
+      "text": "Dona Mara, eu vou dar pra você, André, não me quer!"
+    }
+  ]
+}
