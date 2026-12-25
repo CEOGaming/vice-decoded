@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 12.3,
+      "text": "Jump in Lucille. Should we get Jason to drive? Yeah, fuck it, we'll just get Jason to drive."
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "Jay, why are we going so slow?"
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "Just rear-end the car, Jason. That's great."
+    }
+  ]
+}
