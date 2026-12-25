@@ -1,0 +1,52 @@
+{
+  "id": "clip_ranboo_ausweiden",
+  "source": "https://www.twitch.tv/ranboolive/clip/PuzzledWiseOtterTheRinger-F4LYCAhq7ZZd_byi",
+  "layout": "fill",
+  "hook": "SCHLECHTER FAHRER?",
+  "hook_full": true,
+  "title": "Wer war nochmal ein schlechter Fahrer? #shorts",
+  "description": "Das Auto sollte eigentlich heil bleiben. Original-Clip: ranboolive – https://www.twitch.tv/ranboolive/clip/PuzzledWiseOtterTheRinger-F4LYCAhq7ZZd_byi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Schlechter Fahrer? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Schlechter Fahrer? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 10.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Wie wär's, wenn du es nicht zerlegst, bevor du es verkaufst?",
+          "RANBOO"
+        ],
+        [
+          3,
+          5,
+          "Ich zerlege das Auto doch nicht.",
+          "RANBOO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ranboolive",
+  "credit": "Clip: ranboolive (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

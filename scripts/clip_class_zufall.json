@@ -1,0 +1,52 @@
+{
+  "id": "clip_class_zufall",
+  "source": "https://www.twitch.tv/class_tv/clip/EnchantingHungryThymeDogFace-Fppmjg67ENSbi2tt",
+  "layout": "fill",
+  "hook": "WAS FÜR EIN ZUFALL",
+  "hook_full": true,
+  "title": "Wie hoch ist diese Chance? #shorts",
+  "description": "Ein Crash, ein Neustart und eine Überraschung. Original-Clip: class_tv – https://www.twitch.tv/class_tv/clip/EnchantingHungryThymeDogFace-Fppmjg67ENSbi2tt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zufall #wasted #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zufall",
+    "wasted",
+    "funny"
+  ],
+  "tiktok": "Was für ein Zufall 😂 #gta6 #gtavi #fyp",
+  "instagram": "Was für ein Zufall 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Nein, wirklich.",
+          "CLASS"
+        ],
+        [
+          36,
+          39,
+          "Bitte, bitte, clippt das! Oh mein Gott!",
+          "CLASS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "class_tv",
+  "credit": "Clip: class_tv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

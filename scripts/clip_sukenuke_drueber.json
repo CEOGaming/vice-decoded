@@ -1,0 +1,52 @@
+{
+  "id": "clip_sukenuke_drueber",
+  "source": "https://www.twitch.tv/sukenuke/clip/CrypticBlindingSwallowShazBotstix-8BaXukBcVw0JNDIg",
+  "layout": "fill",
+  "hook": "EINFACH DRÜBER",
+  "hook_full": true,
+  "title": "Ich bin über sein Auto gefahren #shorts",
+  "description": "Mit dem Motorrad über ein Auto. Original-Clip: sukenuke – https://www.twitch.tv/sukenuke/clip/CrypticBlindingSwallowShazBotstix-8BaXukBcVw0JNDIg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "funny"
+  ],
+  "tiktok": "Einfach drüber 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Einfach drüber 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          24,
+          26,
+          "Bin ich gerade über sein Auto gefahren?",
+          "SUKENUKE"
+        ],
+        [
+          26,
+          28.5,
+          "Ich weiß echt nicht, was ich sagen soll.",
+          "SUKENUKE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sukenuke",
+  "credit": "Clip: sukenuke (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

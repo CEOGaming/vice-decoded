@@ -1,0 +1,52 @@
+{
+  "id": "clip_dizzl_landung",
+  "source": "https://www.twitch.tv/dizzl/clip/CheerfulElatedLardSSSsss-XZ8DSf0zuLfya64W",
+  "layout": "fill",
+  "hook": "WIR KÖNNEN'S LANDEN",
+  "hook_full": true,
+  "title": "Verbesserungsbedarf beim Landen #shorts",
+  "description": "Fahrwerk ausfahren? Wird überbewertet. Original-Clip: dizzl – https://www.twitch.tv/dizzl/clip/CheerfulElatedLardSSSsss-XZ8DSf0zuLfya64W\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #landung #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "landung",
+    "deutsch"
+  ],
+  "tiktok": "Wir können's landen ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Wir können's landen ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          14,
+          "Wir müssen das Fahrwerk ausfahren, Leute.",
+          "DIZZL"
+        ],
+        [
+          15,
+          18,
+          "Aber ich glaub, wir können's landen.",
+          "DIZZL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dizzl",
+  "credit": "Clip: dizzl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

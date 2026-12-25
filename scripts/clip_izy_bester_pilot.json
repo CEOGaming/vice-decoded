@@ -1,0 +1,70 @@
+{
+  "id": "clip_izy_bester_pilot",
+  "source": "https://www.twitch.tv/izy471_/clip/DeliciousPricklyCougarRedCoat-caPdoR1TL2FPdR31",
+  "layout": "fill",
+  "hook": "BESTER PILOT, ABI",
+  "hook_full": true,
+  "title": "Der beste Pilot aller Zeiten #shorts",
+  "description": "Mit dem Flugzeug durch die ganze Stadt. Original-Clip: izy471_ – https://www.twitch.tv/izy471_/clip/DeliciousPricklyCougarRedCoat-caPdoR1TL2FPdR31\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Bester Pilot ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Bester Pilot ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          7,
+          "Ich kann einfach durchfliegen!",
+          "IZY"
+        ],
+        [
+          8,
+          10,
+          "Ach du heilige...!",
+          "IZY"
+        ],
+        [
+          14,
+          16,
+          "Wir haben hier alles auseinandergenommen.",
+          "IZY"
+        ],
+        [
+          21,
+          22,
+          "Boah, nein!",
+          "IZY"
+        ],
+        [
+          27,
+          28.5,
+          "Mission neu starten.",
+          "IZY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "izy471_",
+  "credit": "Clip: izy471_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

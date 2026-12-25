@@ -1,0 +1,58 @@
+{
+  "id": "clip_dizzl_rammen",
+  "source": "https://www.twitch.tv/dizzl/clip/SparklingWildWheelTTours-HwcWj0zhSCyv1jFC",
+  "layout": "fill",
+  "hook": "BLOCKIEREN NEIN, RAMMEN JA",
+  "hook_full": true,
+  "title": "Blockieren nein, rammen ja #shorts",
+  "description": "Dizzl räumt die Straße frei. Original-Clip: dizzl – https://www.twitch.tv/dizzl/clip/SparklingWildWheelTTours-HwcWj0zhSCyv1jFC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #stau #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "stau",
+    "deutsch"
+  ],
+  "tiktok": "Rammen ja 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Rammen ja 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          8,
+          "So, wir schieben euch hier mal ein bisschen weg, Leute.",
+          "DIZZL"
+        ],
+        [
+          8,
+          15,
+          "Die Straße zu blockieren ist nicht in Ordnung.",
+          "DIZZL"
+        ],
+        [
+          18,
+          20,
+          "Was ist das?",
+          "DIZZL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dizzl",
+  "credit": "Clip: dizzl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

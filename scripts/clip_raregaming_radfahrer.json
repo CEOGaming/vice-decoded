@@ -1,0 +1,76 @@
+{
+  "id": "clip_raregaming_radfahrer",
+  "source": "https://www.twitch.tv/theraregaming_/clip/HomelyHeadstrongDugongTTours-1gpLSNiFfAVnOzB0",
+  "layout": "fill",
+  "hook": "STREIT MIT DEM RADFAHRER",
+  "hook_full": true,
+  "title": "Road Rage mit dem Radfahrer #shorts",
+  "description": "Ein Radfahrer will eine Entschuldigung. Original-Clip: theraregaming_ – https://www.twitch.tv/theraregaming_/clip/HomelyHeadstrongDugongTTours-1gpLSNiFfAVnOzB0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #radfahrer #npc #streit",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "radfahrer",
+    "npc",
+    "streit"
+  ],
+  "tiktok": "Streit mit dem Radfahrer 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Streit mit dem Radfahrer 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 58,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Äh, entschuldigen Sie, Sir.",
+          "NPC"
+        ],
+        [
+          6,
+          12,
+          "So wie Sie fahren, hatte ich echt Angst um mein Leben.",
+          "NPC"
+        ],
+        [
+          12,
+          19,
+          "Jetzt willst du eine Entschuldigung? Na gut.",
+          "RAREGAMING"
+        ],
+        [
+          38,
+          41,
+          "Weg von meinem Wagen!",
+          "RAREGAMING"
+        ],
+        [
+          42,
+          48,
+          "Du hast mir die Vorfahrt genommen. Ich hab nichts zu verlieren.",
+          "NPC"
+        ],
+        [
+          55,
+          57,
+          "Tritt mich nicht!",
+          "RAREGAMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "theraregaming_",
+  "credit": "Clip: theraregaming_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

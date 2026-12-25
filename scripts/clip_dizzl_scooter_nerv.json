@@ -1,0 +1,58 @@
+{
+  "id": "clip_dizzl_scooter_nerv",
+  "source": "https://www.twitch.tv/dizzl/clip/CourageousTenuousHamsterThunBeast-ST7PgjQXdJoUbjcs",
+  "layout": "fill",
+  "hook": "JASON NIMMT DEN SCOOTER",
+  "hook_full": true,
+  "title": "Jason raubt einem den letzten Nerv #shorts",
+  "description": "Mitten in der Verfolgung nimmt Jason den Scooter. Original-Clip: dizzl – https://www.twitch.tv/dizzl/clip/CourageousTenuousHamsterThunBeast-ST7PgjQXdJoUbjcs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #scooter #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "scooter",
+    "deutsch"
+  ],
+  "tiktok": "Jason nimmt den Scooter 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Jason nimmt den Scooter 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Nimmst du gerade den Scooter, während uns der Hubschrauber jagt?",
+          "DIZZL"
+        ],
+        [
+          13,
+          17,
+          "Steig bitte sofort in das Fahrzeug ein!",
+          "DIZZL"
+        ],
+        [
+          18,
+          33,
+          "Leute, das kann man wirklich niemandem erzählen.",
+          "DIZZL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dizzl",
+  "credit": "Clip: dizzl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

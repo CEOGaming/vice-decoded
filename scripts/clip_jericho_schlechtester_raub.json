@@ -1,0 +1,64 @@
+{
+  "id": "clip_jericho_schlechtester_raub",
+  "source": "https://www.twitch.tv/jericho/clip/TemperedSneakyArtichokeWholeWheat-wsr0oSGdg5WR_T3k",
+  "layout": "fill",
+  "hook": "DER SCHLECHTESTE RAUB",
+  "hook_full": true,
+  "title": "Der schlechteste Raubversuch #shorts",
+  "description": "Das Tor ist das größte Hindernis. Original-Clip: jericho – https://www.twitch.tv/jericho/clip/TemperedSneakyArtichokeWholeWheat-wsr0oSGdg5WR_T3k\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #raub #tor #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "raub",
+    "tor",
+    "fail"
+  ],
+  "tiktok": "Schlechtester Raub 😂 #gta6 #gtavi #fyp",
+  "instagram": "Schlechtester Raub 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 57,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          15,
+          "Entschuldigung. Ich will euch nicht wehtun, Leute.",
+          "JERICHO"
+        ],
+        [
+          16,
+          30,
+          "Entschuldigung. Ist das euer Ernst?",
+          "JERICHO"
+        ],
+        [
+          30,
+          50,
+          "Schieß einfach auf das Tor! Ich hasse diese Tore!",
+          "JERICHO"
+        ],
+        [
+          51,
+          55,
+          "Gott sei Dank fährt das Ding.",
+          "JERICHO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jericho",
+  "credit": "Clip: jericho (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_stanhope_zweimal",
+  "source": "https://www.twitch.tv/stanhopegta/clip/TawdrySpineyPineappleBigBrother-d-boTGFZkRDR-Y0W",
+  "layout": "fill",
+  "hook": "GLEICH NOCHMAL!",
+  "hook_full": true,
+  "title": "Gleich nochmal, aber besser #shorts",
+  "description": "Zweimal angefahren und kaum aufgestanden. Original-Clip: stanhopegta – https://www.twitch.tv/stanhopegta/clip/TawdrySpineyPineappleBigBrother-d-boTGFZkRDR-Y0W\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "funny"
+  ],
+  "tiktok": "Gleich nochmal 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Gleich nochmal 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 54,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Nochmal! Au!",
+          "STANHOPE"
+        ],
+        [
+          6,
+          15,
+          "Das tat weh. Warum sagst du mir, ich soll aufhören?",
+          "STANHOPE"
+        ],
+        [
+          17,
+          28,
+          "Ich muss das besser ausrichten...",
+          "STANHOPE"
+        ],
+        [
+          32,
+          46,
+          "Das ist schon zweimal. Der kommt kaum noch hoch.",
+          "STANHOPE"
+        ],
+        [
+          46,
+          52,
+          "Hat das jemand geclippt?",
+          "STANHOPE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "stanhopegta",
+  "credit": "Clip: stanhopegta (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_vinesauce_scooter_flug",
+  "source": "https://www.twitch.tv/vinesauce/clip/StrangeDifferentApeFailFish-asp0lxR2BDxSmdMO",
+  "layout": "fill",
+  "hook": "SCOOTER-MANN FLIEGT",
+  "hook_full": true,
+  "title": "Der Scooter-Mann hebt ab #shorts",
+  "description": "Ein Scooter, ein Hochhaus, ein Flug. Original-Clip: vinesauce – https://www.twitch.tv/vinesauce/clip/StrangeDifferentApeFailFish-asp0lxR2BDxSmdMO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #fliegen #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "fliegen",
+    "funny"
+  ],
+  "tiktok": "Scooter-Mann fliegt 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Scooter-Mann fliegt 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          15,
+          "Wow!",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

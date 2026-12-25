@@ -1,0 +1,52 @@
+{
+  "id": "clip_jericho_fahrerflucht",
+  "source": "https://www.twitch.tv/jericho/clip/BelovedArtsyPangolinTF2John-Wr8y6BEVm8m6wbok",
+  "layout": "fill",
+  "hook": "FAHRERFLUCHT",
+  "hook_full": true,
+  "title": "Fahrerflucht mitten im Gespräch #shorts",
+  "description": "Zwanzig Arten zu kämpfen und dann das. Original-Clip: jericho – https://www.twitch.tv/jericho/clip/BelovedArtsyPangolinTF2John-Wr8y6BEVm8m6wbok\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "funny"
+  ],
+  "tiktok": "Fahrerflucht 🚗💨 #gta6 #gtavi #fyp",
+  "instagram": "Fahrerflucht 🚗💨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Du hast mir gerade 20 Arten zu kämpfen erklärt? Was zum...?",
+          "JERICHO"
+        ],
+        [
+          6,
+          8,
+          "Au!",
+          "JERICHO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jericho",
+  "credit": "Clip: jericho (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

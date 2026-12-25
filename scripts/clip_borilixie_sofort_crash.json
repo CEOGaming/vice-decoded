@@ -1,0 +1,64 @@
+{
+  "id": "clip_borilixie_sofort_crash",
+  "source": "https://www.twitch.tv/borilixie/clip/AstuteCloudyReubenOpieOP-qHmmpcYEqDTbFibP",
+  "layout": "fill",
+  "hook": "GERADE REPARIERT!",
+  "hook_full": true,
+  "title": "Sofort wieder gecrasht #shorts",
+  "description": "Tausend Dollar Reparatur, eine Sekunde Freude. Original-Clip: borilixie – https://www.twitch.tv/borilixie/clip/AstuteCloudyReubenOpieOP-qHmmpcYEqDTbFibP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Gerade repariert! 💸 #gta6 #gtavi #fyp",
+  "instagram": "Gerade repariert! 💸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Kann ich es reparieren?",
+          "BORILIXIE"
+        ],
+        [
+          6,
+          12,
+          "Tausend?",
+          "BORILIXIE"
+        ],
+        [
+          22,
+          25,
+          "Egal. Das mache ich nicht nochmal.",
+          "BORILIXIE"
+        ],
+        [
+          25,
+          29,
+          "Ich hab's gerade repariert!",
+          "BORILIXIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "borilixie",
+  "credit": "Clip: borilixie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

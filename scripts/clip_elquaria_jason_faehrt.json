@@ -1,0 +1,70 @@
+{
+  "id": "clip_elquaria_jason_faehrt",
+  "source": "https://www.twitch.tv/elquaria/clip/TolerantCorrectGnatBrokeBack-riePd0Mh1h4h2qPK",
+  "layout": "fill",
+  "hook": "JASON MACHT DAS SCHON",
+  "hook_full": true,
+  "title": "Ich lass einfach Jason fahren #shorts",
+  "description": "Elquaria vertraut Jason. Großer Fehler. Original-Clip: elquaria – https://www.twitch.tv/elquaria/clip/TolerantCorrectGnatBrokeBack-riePd0Mh1h4h2qPK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #auto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "auto",
+    "deutsch"
+  ],
+  "tiktok": "Jason macht das schon 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Jason macht das schon 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 58,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Ich lass einfach Jason fahren, ja. Der macht das schon.",
+          "ELQUARIA"
+        ],
+        [
+          6,
+          12,
+          "Ich schwöre, das war nicht mal gescriptet.",
+          "ELQUARIA"
+        ],
+        [
+          29,
+          35,
+          "Jetzt werde ich gesucht und hab nicht mal Geld davon.",
+          "ELQUARIA"
+        ],
+        [
+          41,
+          47,
+          "Es war alles für nichts. Ich werde für nichts gesucht.",
+          "ELQUARIA"
+        ],
+        [
+          47,
+          57,
+          "Aber warum hat er das gemacht? Warum ist das gerade passiert?",
+          "ELQUARIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "elquaria",
+  "credit": "Clip: elquaria (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

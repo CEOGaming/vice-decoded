@@ -1,0 +1,52 @@
+{
+  "id": "clip_bearpig_santa",
+  "source": "https://www.twitch.tv/bearpig/clip/RelievedFantasticTeaGrammarKing-46KLbWDPjAvajyG-",
+  "layout": "fill",
+  "hook": "JASON ALS WEIHNACHTSMANN",
+  "hook_full": true,
+  "title": "Jason ist jetzt der Weihnachtsmann #shorts",
+  "description": "Was soll der Weihnachtsmann ausrauben? Original-Clip: bearpig – https://www.twitch.tv/bearpig/clip/RelievedFantasticTeaGrammarKing-46KLbWDPjAvajyG-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #weihnachten #jason #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "weihnachten",
+    "jason",
+    "funny"
+  ],
+  "tiktok": "Jason als Santa 🎅 #gta6 #gtavi #fyp",
+  "instagram": "Jason als Santa 🎅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Okay, wir sind jetzt der Weihnachtsmann. Was sollen wir ausrauben?",
+          "BEARPIG"
+        ],
+        [
+          10,
+          12,
+          "Frohe Weihnachten!",
+          "BEARPIG"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bearpig",
+  "credit": "Clip: bearpig (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

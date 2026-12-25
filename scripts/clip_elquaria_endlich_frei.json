@@ -1,0 +1,70 @@
+{
+  "id": "clip_elquaria_endlich_frei",
+  "source": "https://www.twitch.tv/elquaria/clip/AbstemiousAverageDonutANELE-3nuFxJQGOZz2GX8d",
+  "layout": "fill",
+  "hook": "ICH BIN FREI! ODER?",
+  "hook_full": true,
+  "title": "Endlich frei... oder doch nicht? #shorts",
+  "description": "Eine schwere Geburt, und es geht weiter. Original-Clip: elquaria – https://www.twitch.tv/elquaria/clip/AbstemiousAverageDonutANELE-3nuFxJQGOZz2GX8d\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #wasser #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "wasser",
+    "deutsch"
+  ],
+  "tiktok": "Ich bin frei! Oder? 😩 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin frei! Oder? 😩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 58,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          10,
+          "Ich bin frei! Ich glaube, ich bin frei! Bin ich frei?",
+          "ELQUARIA"
+        ],
+        [
+          15,
+          24,
+          "Warum war das so eine schwere Geburt? Das hat sich gelohnt!",
+          "ELQUARIA"
+        ],
+        [
+          24,
+          32,
+          "Das war so hart! 30 Kilometer hab ich das durchgemacht.",
+          "ELQUARIA"
+        ],
+        [
+          32,
+          48,
+          "Ich fasse es nicht. Nein! Nein! Nein!",
+          "ELQUARIA"
+        ],
+        [
+          48,
+          58,
+          "Es geht weiter! Ich kann nicht mehr! Das ist doch nicht normal!",
+          "ELQUARIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "elquaria",
+  "credit": "Clip: elquaria (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

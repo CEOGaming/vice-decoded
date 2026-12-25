@@ -1,0 +1,52 @@
+{
+  "id": "clip_kazz_donuts",
+  "source": "https://www.twitch.tv/kazz/clip/AnnoyingSourFoxKappaWealth-FPEo3Lvgt-8Wh-SC",
+  "layout": "fill",
+  "hook": "DONUTS VORM LADEN",
+  "hook_full": true,
+  "title": "Donuts direkt aus der Werkstatt #shorts",
+  "description": "Frisch getunt, sofort geschleudert. Original-Clip: kazz – https://www.twitch.tv/kazz/clip/AnnoyingSourFoxKappaWealth-FPEo3Lvgt-8Wh-SC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #drift #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "drift",
+    "funny"
+  ],
+  "tiktok": "Donuts vorm Laden 🍩 #gta6 #gtavi #fyp",
+  "instagram": "Donuts vorm Laden 🍩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.5,
+          "Nein!",
+          "KAZZ"
+        ],
+        [
+          1.5,
+          3,
+          "Woo!",
+          "KAZZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kazz",
+  "credit": "Clip: kazz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
