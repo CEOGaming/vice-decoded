@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "I think there was a cop back there."
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Really? You see us?"
+    },
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "Yep."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Come on, man."
+    },
+    {
+      "start": 7.3,
+      "end": 11.6,
+      "text": "Fuck, man. You think you can lose him?"
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "No, it would all of the time."
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Okay, let's see it."
+    },
+    {
+      "start": 15.6,
+      "end": 22.0,
+      "text": "Okay, pay attention."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Oh, we're on the open highway?"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Oh, this is gonna be trivial."
+    },
+    {
+      "start": 26.0,
+      "end": 31.1,
+      "text": "No way you get inside of this."
+    },
+    {
+      "start": 31.1,
+      "end": 33.1,
+      "text": "Oh, no!"
+    },
+    {
+      "start": 33.1,
+      "end": 35.1,
+      "text": "Oh, no!"
+    }
+  ]
+}
