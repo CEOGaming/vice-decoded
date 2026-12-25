@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 14.1,
+      "text": "My brother's falling and he's just thinking about his brother."
+    },
+    {
+      "start": 14.1,
+      "end": 28.4,
+      "text": "It's like ice cream, seek immediate medical attention from your brother."
+    },
+    {
+      "start": 28.4,
+      "end": 33.2,
+      "text": "And then it's just like chicken steak."
+    },
+    {
+      "start": 33.2,
+      "end": 35.2,
+      "text": "Chicken steak."
+    },
+    {
+      "start": 35.2,
+      "end": 50.9,
+      "text": "She's like, seek immediate medical attention from your brother."
+    },
+    {
+      "start": 50.9,
+      "end": 53.9,
+      "text": "Yeah, I'm feeling all these kids are just laughing."
+    }
+  ]
+}

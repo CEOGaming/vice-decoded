@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 6.3,
+      "text": "Aw, I just want to let you know. Also, Merry Christmas."
+    },
+    {
+      "start": 7.5,
+      "end": 10.8,
+      "text": "Oh, Neil, I think you're the only person that wants to watch Home Alone 3."
+    },
+    {
+      "start": 13.2,
+      "end": 14.4,
+      "text": "I'm so sorry."
+    },
+    {
+      "start": 14.6,
+      "end": 19.6,
+      "text": "Okay, a lot of people wanted to watch Die Hard."
+    },
+    {
+      "start": 20.8,
+      "end": 23.5,
+      "text": "Then I might get shit for this, but I don't like Die Hard."
+    },
+    {
+      "start": 25.1,
+      "end": 28.1,
+      "text": "But I could play Die Hard and y'all can watch it. I just won't be there."
+    }
+  ]
+}

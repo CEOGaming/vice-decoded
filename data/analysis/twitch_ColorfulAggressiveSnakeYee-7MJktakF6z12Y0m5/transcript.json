@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "God damn it!"
+    },
+    {
+      "start": 15.9,
+      "end": 16.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 16.9,
+      "end": 27.1,
+      "text": "Oh, fuck you!"
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "Girl?"
+    }
+  ]
+}

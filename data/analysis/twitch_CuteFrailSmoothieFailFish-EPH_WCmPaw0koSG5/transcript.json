@@ -1,0 +1,35 @@
+{
+  "language": "da",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hvor er Leu? Så lyver vi!"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Hvor er med?"
+    },
+    {
+      "start": 5.0,
+      "end": 9.8,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Det er Elasyn, det er der."
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Hvad er der hvor ham der?"
+    },
+    {
+      "start": 15.8,
+      "end": 16.8,
+      "text": "HALO!"
+    }
+  ]
+}

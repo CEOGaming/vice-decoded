@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.9,
+      "text": "Oh shit. Oh shit, now we're on the roof."
+    },
+    {
+      "start": 12.9,
+      "end": 15.9,
+      "text": "Well, we don't actually want to chase it."
+    },
+    {
+      "start": 15.9,
+      "end": 23.6,
+      "text": "Wake on!"
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "It's a little on top of me."
+    },
+    {
+      "start": 25.6,
+      "end": 27.6,
+      "text": "It's like..."
+    }
+  ]
+}

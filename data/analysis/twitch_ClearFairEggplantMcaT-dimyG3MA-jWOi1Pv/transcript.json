@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Un jour de plus, ouais, pour vous, un jour de plus, ouais."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Fairest, putain, je m'en doutais bien, t'inquiète pas."
+    },
+    {
+      "start": 5.2,
+      "end": 8.2,
+      "text": "Je m'en suis bien douté que soit c'était..."
+    },
+    {
+      "start": 8.2,
+      "end": 12.2,
+      "text": "c'était galorent de tout ça, galorent de toutes ces histoires, t'inquiète pas."
+    },
+    {
+      "start": 12.2,
+      "end": 13.2,
+      "text": "De plus, j'attends."
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Non mais, atter, attention."
+    },
+    {
+      "start": 15.2,
+      "end": 18.2,
+      "text": "Ne tombe pas dans ce piège, d'attendre le live, parce que..."
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "à des jours, tu seras déçu."
+    },
+    {
+      "start": 20.2,
+      "end": 25.0,
+      "text": "Derrière va t'en bouger."
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "C'est Noël."
+    }
+  ]
+}

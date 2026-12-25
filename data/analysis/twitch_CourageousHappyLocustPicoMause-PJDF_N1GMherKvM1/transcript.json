@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 3.6,
+      "end": 13.4,
+      "text": "He said he's not his mom's cribby, he has his mom's cribby."
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "Luke, what the fuck?"
+    },
+    {
+      "start": 15.4,
+      "end": 17.4,
+      "text": "No, no, no, no, no, no, no."
+    }
+  ]
+}

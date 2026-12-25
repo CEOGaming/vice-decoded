@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Where's he in the shower?"
+    },
+    {
+      "start": 5.9,
+      "end": 14.5,
+      "text": "Is he going?"
+    },
+    {
+      "start": 14.5,
+      "end": 25.2,
+      "text": "Yo!"
+    },
+    {
+      "start": 25.2,
+      "end": 36.6,
+      "text": "Yo, this is mad."
+    },
+    {
+      "start": 36.6,
+      "end": 38.6,
+      "text": "Don't really do that."
+    },
+    {
+      "start": 38.6,
+      "end": 40.6,
+      "text": "Yo!"
+    }
+  ]
+}
