@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 1.2,
+      "text": "You okay?"
+    },
+    {
+      "start": 9.0,
+      "end": 9.5,
+      "text": "Yeah."
+    },
+    {
+      "start": 10.2,
+      "end": 12.3,
+      "text": "Kyle, you have to leave."
+    },
+    {
+      "start": 12.5,
+      "end": 13.8,
+      "text": "They're gonna be looking for you."
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Buddy?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.8,
+      "text": "The second at large. No description available."
+    },
+    {
+      "start": 29.5,
+      "end": 35.4,
+      "text": "Okay, okay, okay."
+    },
+    {
+      "start": 35.4,
+      "end": 37.5,
+      "text": "Look for me."
+    },
+    {
+      "start": 38.0,
+      "end": 39.4,
+      "text": "Look for you. Got it."
+    }
+  ]
+}

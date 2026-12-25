@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Get back here, buddy!"
+    },
+    {
+      "start": 8.5,
+      "end": 16.0,
+      "text": "How do I attack?"
+    }
+  ]
+}
