@@ -1,0 +1,46 @@
+{
+  "id": "clip_lctv_pro_gamer",
+  "source": "https://www.twitch.tv/lctvlive/clip/LongUgliestSamosaHassanChop-W8r97OkIQy08H6nt",
+  "layout": "fill",
+  "hook": "PRO GAMER",
+  "hook_full": true,
+  "title": "Was habe ich euch gesagt? #shorts",
+  "description": "Ein echter Pro-Gamer-Move. Original-Clip: lctvlive – https://www.twitch.tv/lctvlive/clip/LongUgliestSamosaHassanChop-W8r97OkIQy08H6nt\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "funny"
+  ],
+  "tiktok": "Pro Gamer 🎮 #gta6 #gtavi #fyp",
+  "instagram": "Pro Gamer 🎮\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 9.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Pro Gamer. Was hab ich euch gesagt, Chat?",
+          "LCTV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lctvlive",
+  "credit": "Clip: lctvlive (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

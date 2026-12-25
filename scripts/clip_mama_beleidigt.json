@@ -1,0 +1,64 @@
+{
+  "id": "clip_mama_beleidigt",
+  "source": "https://www.twitch.tv/mamaxsamedi/clip/VastFunnyFalconGivePLZ-wWTtiXIs0tPNHUiF",
+  "layout": "fill",
+  "hook": "DER BELEIDIGT MICH!",
+  "hook_full": true,
+  "title": "Warum beleidigt der mich? #shorts",
+  "description": "Ein NPC hat schlechte Laune. Original-Clip: mamaxsamedi – https://www.twitch.tv/mamaxsamedi/clip/VastFunnyFalconGivePLZ-wWTtiXIs0tPNHUiF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #streit #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "streit",
+    "deutsch"
+  ],
+  "tiktok": "Der beleidigt mich 😤 #gta6 #gtavi #fyp",
+  "instagram": "Der beleidigt mich 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Ja, das Auto siehst du nicht wieder.",
+          "NPC"
+        ],
+        [
+          4,
+          6,
+          "Kenne ich dich?",
+          "NPC"
+        ],
+        [
+          8,
+          12,
+          "Warum beleidigt der mich? Dem würde ich gern eine klatschen.",
+          "MAMAXSAMEDI"
+        ],
+        [
+          15,
+          17,
+          "Ist das jemand Wichtiges?",
+          "MAMAXSAMEDI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mamaxsamedi",
+  "credit": "Clip: mamaxsamedi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

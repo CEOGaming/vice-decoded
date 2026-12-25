@@ -1,0 +1,76 @@
+{
+  "id": "clip_packutchi_eier",
+  "source": "https://www.twitch.tv/packutchi/clip/EndearingFaithfulLardTebowing-fBJT3Lah5_LnPV2I",
+  "layout": "fill",
+  "hook": "SIND DAS EIER?",
+  "hook_full": true,
+  "title": "Ich will zu meiner Mama #shorts",
+  "description": "Im Dunkeln liegen seltsame Eier. Original-Clip: packutchi – https://www.twitch.tv/packutchi/clip/EndearingFaithfulLardTebowing-fBJT3Lah5_LnPV2I\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alien #horror #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alien",
+    "horror",
+    "deutsch"
+  ],
+  "tiktok": "Sind das Eier? 👽 #gta6 #gtavi #fyp",
+  "instagram": "Sind das Eier? 👽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 44.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Sind das Eier? Bitte lass das keine Eier sein...",
+          "PACKUTCHI"
+        ],
+        [
+          14,
+          15,
+          "Mir gefällt das auch nicht.",
+          "PACKUTCHI"
+        ],
+        [
+          23,
+          24,
+          "Gehen die jetzt alle auf?",
+          "PACKUTCHI"
+        ],
+        [
+          26,
+          30,
+          "Ich will zu meiner Mama! Was passiert hier?",
+          "PACKUTCHI"
+        ],
+        [
+          30,
+          36,
+          "Lauf, lauf, lauf! Oh nein!",
+          "PACKUTCHI"
+        ],
+        [
+          40,
+          45,
+          "Bin ich jetzt tot? Wie bei Alien!",
+          "PACKUTCHI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "packutchi",
+  "credit": "Clip: packutchi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

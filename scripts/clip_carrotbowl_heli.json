@@ -1,0 +1,46 @@
+{
+  "id": "clip_carrotbowl_heli",
+  "source": "https://www.twitch.tv/carrotbowl/clip/GrotesqueEphemeralSpiderSSSsss-VfocQE4sRr8aRrA5",
+  "layout": "fill",
+  "hook": "WAS ZUM HELI?",
+  "hook_full": true,
+  "title": "Was zum Heli war das? #shorts",
+  "description": "Am Straßenrand passiert etwas Unerwartetes. Original-Clip: carrotbowl – https://www.twitch.tv/carrotbowl/clip/GrotesqueEphemeralSpiderSSSsss-VfocQE4sRr8aRrA5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heli #npc #chaos",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heli",
+    "npc",
+    "chaos"
+  ],
+  "tiktok": "Was zum Heli? 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Was zum Heli? 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Alles klar.",
+          "CARROTBOWL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "carrotbowl",
+  "credit": "Clip: carrotbowl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

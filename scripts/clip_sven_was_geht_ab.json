@@ -1,0 +1,58 @@
+{
+  "id": "clip_sven_was_geht_ab",
+  "source": "https://www.twitch.tv/svennaturalis/clip/SassyLivelyClintUWot-z7M6xFZwnpcT9Sok",
+  "layout": "fill",
+  "hook": "WAS GEHT DA AB?",
+  "hook_full": true,
+  "title": "Warum zieht ihr direkt eine Waffe? #shorts",
+  "description": "Ein harmloser Ausflug endet anders. Original-Clip: svennaturalis – https://www.twitch.tv/svennaturalis/clip/SassyLivelyClintUWot-z7M6xFZwnpcT9Sok\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schiesserei #fail #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schiesserei",
+    "fail",
+    "deutsch"
+  ],
+  "tiktok": "Was geht da ab? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Was geht da ab? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Aaaaah!",
+          "SVEN"
+        ],
+        [
+          19,
+          25,
+          "Warum zieht ihr direkt eine Waffe? Und warum hab ich so wenig Leben?",
+          "SVEN"
+        ],
+        [
+          27,
+          30,
+          "Oh Mann, jetzt wieder zum Auto laufen.",
+          "SVEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "svennaturalis",
+  "credit": "Clip: svennaturalis (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

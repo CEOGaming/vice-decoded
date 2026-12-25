@@ -1,0 +1,64 @@
+{
+  "id": "clip_sven_abgang",
+  "source": "https://www.twitch.tv/svennaturalis/clip/StylishProductiveHyenaKappaWealth-wFu5Vev8Vf_qkc4c",
+  "layout": "fill",
+  "hook": "SCHÖNER ABGANG",
+  "hook_full": true,
+  "title": "Schöner Abgang nach unten #shorts",
+  "description": "Ganz hoch auf den Mast und dann... Original-Clip: svennaturalis – https://www.twitch.tv/svennaturalis/clip/StylishProductiveHyenaKappaWealth-wFu5Vev8Vf_qkc4c\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #klettern #sturz #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "klettern",
+    "sturz",
+    "deutsch"
+  ],
+  "tiktok": "Schöner Abgang 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Schöner Abgang 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 31,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Da müssen wir hoch. Komplett hoch.",
+          "SVEN"
+        ],
+        [
+          6,
+          14,
+          "Dann können wir einen schönen Abgang nach unten machen.",
+          "SVEN"
+        ],
+        [
+          24,
+          27,
+          "Aber sonst geht's super. Wie geht's dir?",
+          "SVEN"
+        ],
+        [
+          27,
+          30,
+          "Jason, nein!",
+          "SVEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "svennaturalis",
+  "credit": "Clip: svennaturalis (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

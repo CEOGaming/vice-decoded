@@ -1,0 +1,52 @@
+{
+  "id": "clip_icy_guck_auf_die_strasse",
+  "source": "https://www.twitch.tv/icyeclipse/clip/DoubtfulVictoriousPlumberDatBoi-l4RbuFXJvHlqv9US",
+  "layout": "fill",
+  "hook": "GUCK AUF DIE STRASSE!",
+  "hook_full": true,
+  "title": "Schaust du mich an oder die Straße? #shorts",
+  "description": "Ein Fahrer ist abgelenkt. Original-Clip: icyeclipse – https://www.twitch.tv/icyeclipse/clip/DoubtfulVictoriousPlumberDatBoi-l4RbuFXJvHlqv9US\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #npc #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "npc",
+    "funny"
+  ],
+  "tiktok": "Guck auf die Straße! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Guck auf die Straße! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Weg da! Schaust du mich an oder die Straße?",
+          "ICYECLIPSE"
+        ],
+        [
+          6,
+          13.6,
+          "Hab dich erwischt.",
+          "ICYECLIPSE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "icyeclipse",
+  "credit": "Clip: icyeclipse (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

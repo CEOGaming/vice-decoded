@@ -1,0 +1,39 @@
+{
+  "id": "clip_ghostpug_abgesprungen",
+  "source": "https://www.twitch.tv/ghostpugtv/clip/ObliviousDifferentCobraChefFrank-ajeEmWA3a8eUdRYO",
+  "layout": "fill",
+  "hook": "WARUM SPRINGT ER AB?",
+  "hook_full": true,
+  "title": "Warum ist er abgesprungen? #shorts",
+  "description": "Ein Radfahrer trifft eine schlechte Entscheidung. Original-Clip: ghostpugtv – https://www.twitch.tv/ghostpugtv/clip/ObliviousDifferentCobraChefFrank-ajeEmWA3a8eUdRYO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fahrrad #npc #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fahrrad",
+    "npc",
+    "fail"
+  ],
+  "tiktok": "Warum springt er ab? 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Warum springt er ab? 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ghostpugtv",
+  "credit": "Clip: ghostpugtv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

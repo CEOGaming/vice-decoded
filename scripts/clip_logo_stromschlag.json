@@ -1,0 +1,58 @@
+{
+  "id": "clip_logo_stromschlag",
+  "source": "https://www.twitch.tv/logo_mxed101/clip/CoyHungryPotPJSugar-Esznm0NqH-IdtPdL",
+  "layout": "fill",
+  "hook": "EIN STROMSCHLAG?",
+  "hook_full": true,
+  "title": "Bankräuber mit Stromschlag #shorts",
+  "description": "Der Überfall endet elektrisch. Original-Clip: logo_mxed101 – https://www.twitch.tv/logo_mxed101/clip/CoyHungryPotPJSugar-Esznm0NqH-IdtPdL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ueberfall #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ueberfall",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Ein Stromschlag? ⚡ #gta6 #gtavi #fyp",
+  "instagram": "Ein Stromschlag? ⚡\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Ich bin ein bisschen albern, ja.",
+          "LOGO"
+        ],
+        [
+          9,
+          13,
+          "Was? Was ist passiert?",
+          "LOGO"
+        ],
+        [
+          13,
+          19,
+          "Ich hab einen Stromschlag vom Gebäude bekommen.",
+          "LOGO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "logo_mxed101",
+  "credit": "Clip: logo_mxed101 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

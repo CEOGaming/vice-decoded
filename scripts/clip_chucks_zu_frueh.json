@@ -1,0 +1,39 @@
+{
+  "id": "clip_chucks_zu_frueh",
+  "source": "https://www.twitch.tv/chucksgreatesthitz/clip/EasySarcasticAardvarkWTRuck-x4N4MZ3k08GVUz3_",
+  "layout": "fill",
+  "hook": "ZU FRÜH",
+  "hook_full": true,
+  "title": "Zu früh abgehoben #shorts",
+  "description": "Der Flug über die Stadt endet abrupt. Original-Clip: chucksgreatesthitz – https://www.twitch.tv/chucksgreatesthitz/clip/EasySarcasticAardvarkWTRuck-x4N4MZ3k08GVUz3_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Zu früh ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Zu früh ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chucksgreatesthitz",
+  "credit": "Clip: chucksgreatesthitz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

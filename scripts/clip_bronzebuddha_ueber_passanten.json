@@ -1,0 +1,46 @@
+{
+  "id": "clip_bronzebuddha_ueber_passanten",
+  "source": "https://www.twitch.tv/bronzebuddha_streams/clip/DifficultAlluringLatteDendiFace-owURszVQTcs1Ut5c",
+  "layout": "fill",
+  "hook": "ÜBER DIE PASSANTEN",
+  "hook_full": true,
+  "title": "Mit dem Rad über die Passanten #shorts",
+  "description": "Ein Bunny Hop über die Leute am Strand. Original-Clip: bronzebuddha_streams – https://www.twitch.tv/bronzebuddha_streams/clip/DifficultAlluringLatteDendiFace-owURszVQTcs1Ut5c\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fahrrad #stunt #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fahrrad",
+    "stunt",
+    "funny"
+  ],
+  "tiktok": "Über die Passanten 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Über die Passanten 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 8.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          8,
+          "Lass es uns probieren! Geht's ihr gut? Alles gut.",
+          "BRONZEBUDDHA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bronzebuddha_streams",
+  "credit": "Clip: bronzebuddha_streams (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_myrina_profifahrerin",
+  "source": "https://www.twitch.tv/myrina/clip/SillyPlacidCoffeeWTRuck-tfYjmNT7dGgfCgcH",
+  "layout": "fill",
+  "hook": "PROFIFAHRERIN AM WERK",
+  "hook_full": true,
+  "title": "Profifahrerin Myrina #shorts",
+  "description": "Jason, steig ins Auto! Die Polizei ist schon da. Original-Clip: myrina – https://www.twitch.tv/myrina/clip/SillyPlacidCoffeeWTRuck-tfYjmNT7dGgfCgcH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #polizei #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "polizei",
+    "deutsch"
+  ],
+  "tiktok": "Profifahrerin 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Profifahrerin 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 58,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          12,
+          "Jason, steig ins Auto! Komm, komm!",
+          "MYRINA"
+        ],
+        [
+          12,
+          20,
+          "Er übertreibt schon wieder.",
+          "MYRINA"
+        ],
+        [
+          20,
+          30,
+          "Wir haben tatsächlich ein Auto. Wahnsinn, oder?",
+          "MYRINA"
+        ],
+        [
+          36,
+          47,
+          "Wir brauchen Luftunterstützung. Nein, nein, nein!",
+          "POLIZEI"
+        ],
+        [
+          47,
+          56,
+          "Luftunterstützung ist unterwegs. Mist!",
+          "MYRINA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "myrina",
+  "credit": "Clip: myrina (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

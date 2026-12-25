@@ -1,0 +1,58 @@
+{
+  "id": "clip_awk_lkw_achievement",
+  "source": "https://www.twitch.tv/awkventurer/clip/PlumpOptimisticBeeLitFam-c-Tm5M1YFGuPlcLR",
+  "layout": "fill",
+  "hook": "ERFOLG NICHT FREIGESCHALTET",
+  "hook_full": true,
+  "title": "LKW auf den Kopf für einen Erfolg #shorts",
+  "description": "Es hätte klappen sollen. Original-Clip: awkventurer – https://www.twitch.tv/awkventurer/clip/PlumpOptimisticBeeLitFam-c-Tm5M1YFGuPlcLR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #erfolg #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "erfolg",
+    "fail"
+  ],
+  "tiktok": "Erfolg verfehlt 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Erfolg verfehlt 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Schau zu, schau zu! Bereit?",
+          "AWK"
+        ],
+        [
+          8,
+          24,
+          "Der Erfolg kam nicht. Der hätte kommen sollen!",
+          "AWK"
+        ],
+        [
+          29,
+          30.2,
+          "Meine Güte.",
+          "AWK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "awkventurer",
+  "credit": "Clip: awkventurer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

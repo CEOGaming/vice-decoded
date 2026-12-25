@@ -1,0 +1,58 @@
+{
+  "id": "clip_shady_fallschirm",
+  "source": "https://www.twitch.tv/playitshady/clip/InexpensiveSpunkyHamburgerKAPOW-os4pGA_5BgM4BJ76",
+  "layout": "fill",
+  "hook": "WIE GEHT DER FALLSCHIRM?",
+  "hook_full": true,
+  "title": "Wie öffnet man den Fallschirm? #shorts",
+  "description": "Zum ersten Mal Fallschirm springen. Original-Clip: playitshady – https://www.twitch.tv/playitshady/clip/InexpensiveSpunkyHamburgerKAPOW-os4pGA_5BgM4BJ76\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #sprung #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "sprung",
+    "fail"
+  ],
+  "tiktok": "Wie geht der Fallschirm? 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Wie geht der Fallschirm? 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          8,
+          "Das habe ich noch nie gemacht.",
+          "SHADY"
+        ],
+        [
+          8,
+          19,
+          "Wie öffnet man den Fallschirm? Im Ernst?",
+          "SHADY"
+        ],
+        [
+          20,
+          28,
+          "Wie schieße ich?",
+          "SHADY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "playitshady",
+  "credit": "Clip: playitshady (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

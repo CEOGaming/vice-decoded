@@ -1,0 +1,58 @@
+{
+  "id": "clip_rabbittxi_profi",
+  "source": "https://www.twitch.tv/rabbittxi/clip/ModernSnappyLionOSkomodo-V73IP73qa4f_R7UA",
+  "layout": "fill",
+  "hook": "DER PROFI, DIGGA",
+  "hook_full": true,
+  "title": "Der Profi am Steuer #shorts",
+  "description": "Ein Unfall nach dem anderen. Original-Clip: rabbittxi – https://www.twitch.tv/rabbittxi/clip/ModernSnappyLionOSkomodo-V73IP73qa4f_R7UA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Der Profi, digga 😂 #gta6 #gtavi #fyp",
+  "instagram": "Der Profi, digga 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh nein, nein, nein, nein!",
+          "RABBITTXI"
+        ],
+        [
+          7,
+          13,
+          "Was ist das denn?",
+          "RABBITTXI"
+        ],
+        [
+          15,
+          18,
+          "Das kannst du keinem erzählen.",
+          "RABBITTXI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rabbittxi",
+  "credit": "Clip: rabbittxi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

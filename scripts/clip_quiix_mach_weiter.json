@@ -1,0 +1,58 @@
+{
+  "id": "clip_quiix_mach_weiter",
+  "source": "https://www.twitch.tv/quiix_ttv/clip/AffluentDreamyEagleTebowing-gCPKASQfMEvMulOe",
+  "layout": "fill",
+  "hook": "WAS MACHT ER DA?",
+  "hook_full": true,
+  "title": "Was macht er da? #shorts",
+  "description": "Lucia im Fitnessstudio feuert alle an. Original-Clip: quiix_ttv – https://www.twitch.tv/quiix_ttv/clip/AffluentDreamyEagleTebowing-gCPKASQfMEvMulOe\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #npc #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "npc",
+    "deutsch"
+  ],
+  "tiktok": "Was macht er da? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Was macht er da? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Warum schaffst du das? Erster Mann!",
+          "QUIIX"
+        ],
+        [
+          8,
+          12,
+          "Was machst du?",
+          "QUIIX"
+        ],
+        [
+          19,
+          24,
+          "Nein, nein, du machst alles gut. Mach weiter so!",
+          "QUIIX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "quiix_ttv",
+  "credit": "Clip: quiix_ttv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

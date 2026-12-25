@@ -1,0 +1,52 @@
+{
+  "id": "clip_mando_kein_unfall",
+  "source": "https://www.twitch.tv/mando5551/clip/GeniusNastySeahorseTinyFace-P9kwMAcvi8rjILgP",
+  "layout": "fill",
+  "hook": "DAS WAR KEIN UNFALL!",
+  "hook_full": true,
+  "title": "Ich habe keinen Unfall gebaut! #shorts",
+  "description": "Das war nur ein bisschen Rahmen. Original-Clip: mando5551 – https://www.twitch.tv/mando5551/clip/GeniusNastySeahorseTinyFace-P9kwMAcvi8rjILgP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "deutsch"
+  ],
+  "tiktok": "Kein Unfall! 🚗💥 #gta6 #gtavi #fyp",
+  "instagram": "Kein Unfall! 🚗💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 11,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Bro, ich hab keinen Unfall gebaut! Das war kein Unfall!",
+          "MANDO"
+        ],
+        [
+          6,
+          11,
+          "Ein bisschen am Rahmen ist doch kein Unfall... oh.",
+          "MANDO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mando5551",
+  "credit": "Clip: mando5551 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

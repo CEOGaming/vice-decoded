@@ -1,0 +1,58 @@
+{
+  "id": "clip_ghostpug_handy",
+  "source": "https://www.twitch.tv/ghostpugtv/clip/LuckyShinyButterRuleFive-rwoW4SHZkydUWDid",
+  "layout": "fill",
+  "hook": "SIE WIRFT IHR HANDY",
+  "hook_full": true,
+  "title": "Sie hat ihr Handy geworfen #shorts",
+  "description": "Wenn das Handy kaputt ist, gibt es Ärger. Original-Clip: ghostpugtv – https://www.twitch.tv/ghostpugtv/clip/LuckyShinyButterRuleFive-rwoW4SHZkydUWDid\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #handy #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "handy",
+    "funny"
+  ],
+  "tiktok": "Sie wirft ihr Handy 📱 #gta6 #gtavi #fyp",
+  "instagram": "Sie wirft ihr Handy 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Was machst du da?",
+          "NPC"
+        ],
+        [
+          4,
+          7,
+          "Wenn du mein Handy kaputt gemacht hast, ich schwöre...",
+          "NPC"
+        ],
+        [
+          8,
+          12,
+          "Alles gut. Du betest besser.",
+          "NPC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ghostpugtv",
+  "credit": "Clip: ghostpugtv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

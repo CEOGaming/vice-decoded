@@ -1,0 +1,58 @@
+{
+  "id": "clip_dili_bauchplatscher",
+  "source": "https://www.twitch.tv/dili/clip/CourteousLuckyTofuTF2John-A90i1qYNVjajjMTH",
+  "layout": "fill",
+  "hook": "BAUCHPLATSCHER DELUXE",
+  "hook_full": true,
+  "title": "Bauchplatscher der extremeren Art #shorts",
+  "description": "Vom Dach in den Pool? Fast. Original-Clip: dili – https://www.twitch.tv/dili/clip/CourteousLuckyTofuTF2John-A90i1qYNVjajjMTH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pool #sprung #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pool",
+    "sprung",
+    "deutsch"
+  ],
+  "tiktok": "Bauchplatscher deluxe 💦 #gta6 #gtavi #fyp",
+  "instagram": "Bauchplatscher deluxe 💦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Ich glaube nicht, dass ich das überlebe, wenn ich da runterspringe.",
+          "DILI"
+        ],
+        [
+          4,
+          15,
+          "Kann ich in den Pool springen?",
+          "DILI"
+        ],
+        [
+          18,
+          20,
+          "Gut, dass du dich noch gerettet hast.",
+          "DILI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dili",
+  "credit": "Clip: dili (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_eddik_diebstahl",
+  "source": "https://www.twitch.tv/mister_eddik/clip/BumblingCourteousOcelotPastaThat-Pr02wGmBKyhFPete",
+  "layout": "fill",
+  "hook": "WIE IM BILDERBUCH",
+  "hook_full": true,
+  "title": "Diebstahl wie im Bilderbuch #shorts",
+  "description": "Die Polizei erledigt den Rest. Original-Clip: mister_eddik – https://www.twitch.tv/mister_eddik/clip/BumblingCourteousOcelotPastaThat-Pr02wGmBKyhFPete\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #diebstahl #polizei #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "diebstahl",
+    "polizei",
+    "deutsch"
+  ],
+  "tiktok": "Wie im Bilderbuch 📖 #gta6 #gtavi #fyp",
+  "instagram": "Wie im Bilderbuch 📖\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Moment, die liefern mir das automatisch.",
+          "EDDIK"
+        ],
+        [
+          4,
+          12,
+          "Seht ihr, wie einfach das geht?",
+          "EDDIK"
+        ],
+        [
+          23,
+          25,
+          "Und die Polizei nimmt die jetzt fest.",
+          "EDDIK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mister_eddik",
+  "credit": "Clip: mister_eddik (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

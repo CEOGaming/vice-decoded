@@ -1,0 +1,46 @@
+{
+  "id": "clip_gtamen_einparken",
+  "source": "https://www.twitch.tv/gtamen/clip/DirtyReliableRabbitJonCarnage-K0VtfLo4BTAZ2ial",
+  "layout": "fill",
+  "hook": "WIE PARKT MAN DAS?",
+  "hook_full": true,
+  "title": "Wie parkt man das hier? #shorts",
+  "description": "Ein Boot auf dem Truck, ein Parkplatz. Original-Clip: gtamen – https://www.twitch.tv/gtamen/clip/DirtyReliableRabbitJonCarnage-K0VtfLo4BTAZ2ial\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #parken #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "parken",
+    "fail"
+  ],
+  "tiktok": "Wie parkt man das? 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Wie parkt man das? 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          15,
+          29,
+          "Was zum... wie parkt man das, hm?",
+          "GTAMEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gtamen",
+  "credit": "Clip: gtamen (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

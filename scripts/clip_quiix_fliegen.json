@@ -1,0 +1,64 @@
+{
+  "id": "clip_quiix_fliegen",
+  "source": "https://www.twitch.tv/quiix_ttv/clip/RacyKnottyJayPJSugar-bdHWjfjNT17qFhZv",
+  "layout": "fill",
+  "hook": "HIER KANN MAN FLIEGEN",
+  "hook_full": true,
+  "title": "Hier kann man auch fliegen #shorts",
+  "description": "Mit dem Auto über die Brücke abheben. Original-Clip: quiix_ttv – https://www.twitch.tv/quiix_ttv/clip/RacyKnottyJayPJSugar-bdHWjfjNT17qFhZv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #sprung #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "sprung",
+    "deutsch"
+  ],
+  "tiktok": "Hier kann man fliegen ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Hier kann man fliegen ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Leute, hier kann man auch fliegen. Wusstet ihr das nicht?",
+          "QUIIX"
+        ],
+        [
+          8,
+          10,
+          "Ah, bitte nicht in den Gegenverkehr!",
+          "QUIIX"
+        ],
+        [
+          11,
+          13,
+          "Flieg!",
+          "QUIIX"
+        ],
+        [
+          16,
+          18.9,
+          "Alles gewollt.",
+          "QUIIX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "quiix_ttv",
+  "credit": "Clip: quiix_ttv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
