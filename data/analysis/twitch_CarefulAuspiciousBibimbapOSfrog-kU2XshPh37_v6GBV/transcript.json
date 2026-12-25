@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 11.9,
+      "text": "En fait, je vais jouer, mais finalement, je suis fatigué."
+    },
+    {
+      "start": 11.9,
+      "end": 27.4,
+      "text": "Je vais couper, mais mon force a resté."
+    },
+    {
+      "start": 27.4,
+      "end": 29.9,
+      "text": "Je rigole, je rigole."
+    }
+  ]
+}

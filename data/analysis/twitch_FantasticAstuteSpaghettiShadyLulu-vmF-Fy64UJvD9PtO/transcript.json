@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 11.7,
+      "end": 24.0,
+      "text": "Il est fou que..."
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Fou que..."
+    },
+    {
+      "start": 25.0,
+      "end": 29.1,
+      "text": "Merci Nico, merci."
+    }
+  ]
+}

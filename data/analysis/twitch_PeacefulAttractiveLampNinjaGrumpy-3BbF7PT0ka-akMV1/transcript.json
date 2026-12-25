@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 36.9,
+      "end": 37.9,
+      "text": "Who's here?"
+    },
+    {
+      "start": 37.9,
+      "end": 39.3,
+      "text": "Well, who you got with you, huh?"
+    },
+    {
+      "start": 39.3,
+      "end": 41.6,
+      "text": "You know how to take care of yourself better than me."
+    }
+  ]
+}

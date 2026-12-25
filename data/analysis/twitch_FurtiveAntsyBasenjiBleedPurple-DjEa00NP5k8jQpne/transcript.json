@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "J'avais qu'il pécé là, c'est toi ?"
+    },
+    {
+      "start": 4.8,
+      "end": 7.6,
+      "text": "T'es déjà dit d'arrêter tes coups de nom et de live dans ma maison ?"
+    },
+    {
+      "start": 8.2,
+      "end": 12.5,
+      "text": "Non, tu arrêtes tes coups de nom, j'aime pas que tu fumes ma maison comme ça, toi."
+    },
+    {
+      "start": 13.6,
+      "end": 15.9,
+      "text": "Déjà qu'il t'a détaché, qu'il t'a détaché du radiateur."
+    },
+    {
+      "start": 16.7,
+      "end": 22.4,
+      "text": "Tu remets tes trucs et tu t'attends sur le radiateur, j'étais déjà dit. Tu te t'es,"
+    },
+    {
+      "start": 22.9,
+      "end": 39.3,
+      "text": "je t'ai pas de raison à parler. Tu veux voir de quoi, tu veux voir des gens ? T'as personne à voir."
+    },
+    {
+      "start": 40.7,
+      "end": 49.0,
+      "text": "Comment ça, ça fait six ans, t'es ici ? Où y'es ben ? T'as ma responsabilité maintenant, t'as ma responsabilité."
+    }
+  ]
+}

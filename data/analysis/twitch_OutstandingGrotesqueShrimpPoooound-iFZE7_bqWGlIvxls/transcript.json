@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Because if not, it'll be Saturday."
+    },
+    {
+      "start": 2.0,
+      "end": 6.7,
+      "text": "Oh fuck, I'm sexy."
+    },
+    {
+      "start": 6.7,
+      "end": 26.0,
+      "text": "Holy shit is right."
+    },
+    {
+      "start": 26.0,
+      "end": 29.4,
+      "text": "Jesus Christ."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Here."
+    },
+    {
+      "start": 0.8,
+      "end": 14.8,
+      "text": "Ten."
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Uh, right."
+    },
+    {
+      "start": 16.8,
+      "end": 18.3,
+      "text": "Come straight back."
+    },
+    {
+      "start": 18.3,
+      "end": 19.5,
+      "text": "Boom, boom, boom."
+    },
+    {
+      "start": 19.5,
+      "end": 22.3,
+      "text": "I know you can't take me, yes, yes, yes."
+    },
+    {
+      "start": 22.3,
+      "end": 27.8,
+      "text": "Oh, yeah."
+    },
+    {
+      "start": 27.8,
+      "end": 28.8,
+      "text": "That's how it's done."
+    },
+    {
+      "start": 28.8,
+      "end": 29.8,
+      "text": "Wow."
+    },
+    {
+      "start": 29.8,
+      "end": 31.3,
+      "text": "Here comes the money."
+    },
+    {
+      "start": 31.3,
+      "end": 32.3,
+      "text": "Here we go."
+    },
+    {
+      "start": 32.3,
+      "end": 33.3,
+      "text": "Money talk."
+    },
+    {
+      "start": 33.3,
+      "end": 34.8,
+      "text": "Here comes the money."
+    },
+    {
+      "start": 34.8,
+      "end": 39.3,
+      "text": "Money, money, money, money, money, money."
+    },
+    {
+      "start": 39.3,
+      "end": 40.3,
+      "text": "Ta-da-da!"
+    }
+  ]
+}

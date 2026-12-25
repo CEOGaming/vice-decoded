@@ -1,0 +1,30 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "valla müthiş işte abi"
+    },
+    {
+      "start": 4.9,
+      "end": 21.3,
+      "text": "yeter artık"
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "üfürü üfürü"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "fabrika dumanı gibi üfürüyor baba geysin"
+    },
+    {
+      "start": 25.3,
+      "end": 29.5,
+      "text": "çek baba çek"
+    }
+  ]
+}

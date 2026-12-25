@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Ay no, porque..."
+    },
+    {
+      "start": 3.1,
+      "end": 11.5,
+      "text": "Pues es que para que me dispara..."
+    },
+    {
+      "start": 11.5,
+      "end": 23.5,
+      "text": "Hay un poco de foto."
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "Todo."
+    },
+    {
+      "start": 40.4,
+      "end": 45.8,
+      "text": "Lo sé."
+    },
+    {
+      "start": 45.8,
+      "end": 47.8,
+      "text": "Creaba seleccionó el..."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Hey, ich lasse aber Jason fahren, ja"
+    },
+    {
+      "start": 6.3,
+      "end": 29.1,
+      "text": "Da macht er schon"
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "Ich schwöre, das war nicht mal scripted"
+    },
+    {
+      "start": 32.6,
+      "end": 36.1,
+      "text": "Das war nicht, und ich werde jetzt einfach gesucht, ich habe nicht mal Geld davon"
+    }
+  ]
+}

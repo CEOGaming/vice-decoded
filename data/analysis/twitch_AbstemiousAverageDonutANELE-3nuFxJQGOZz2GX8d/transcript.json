@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 15.3,
+      "text": "Ich bin frei, Shit! Ich glaube, ich bin frei! Ich bin frei! Bin ich frei? Oh mein Gott, warum war das so..."
+    },
+    {
+      "start": 15.3,
+      "end": 24.3,
+      "text": "Ey, warum war das so eine schwere Geburt gerade? Oh mein Gott! Das hat sich mal gelohnt für das Geld, Mann!"
+    },
+    {
+      "start": 24.3,
+      "end": 32.3,
+      "text": "Das war so hart! Für 30 km habe ich diese ganze Scheiße gerade durchgemacht."
+    },
+    {
+      "start": 32.3,
+      "end": 47.9,
+      "text": "Jetzt werde ich noch... Ey, ich fasse es nicht. Nein, ich fasse es nicht. Nein, ich fasse es nicht. Nein! Nein! Nein!"
+    },
+    {
+      "start": 47.9,
+      "end": 53.9,
+      "text": "Nein, es geht weiter! Ich kann nicht mehr! Ey, ihr könnt mir nicht sagen, dass das normal ist."
+    },
+    {
+      "start": 53.9,
+      "end": 57.9,
+      "text": "Ich schwöre, ihr könnt mir nicht sagen, dass das gerade normal ist."
+    }
+  ]
+}

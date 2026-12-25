@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.7,
+      "text": "Run, Jason! Get in the fucking car!"
+    },
+    {
+      "start": 5.7,
+      "end": 13.6,
+      "text": "Yes, yes, it's just..."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "Ich sag's wie's ist."
+    },
+    {
+      "start": 5.5,
+      "end": 8.5,
+      "text": "Ja, ja, ja, wir gehen gleich runter."
+    },
+    {
+      "start": 8.5,
+      "end": 11.5,
+      "text": "Ja, raus hier, an der Stelle."
+    },
+    {
+      "start": 13.5,
+      "end": 16.5,
+      "text": "Jason, kannst du vielleicht irgendwas machen?"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Oder stehst du einfach unter dir?"
+    },
+    {
+      "start": 18.5,
+      "end": 23.5,
+      "text": "Und nicht ausrechnen, wirklich."
+    },
+    {
+      "start": 23.5,
+      "end": 27.1,
+      "text": "Jason, rein hier!"
+    },
+    {
+      "start": 27.1,
+      "end": 44.1,
+      "text": "Wir müssen weg hier, weg hier, weg hier."
+    }
+  ]
+}

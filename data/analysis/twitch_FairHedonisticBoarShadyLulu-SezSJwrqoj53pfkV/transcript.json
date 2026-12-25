@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.2,
+      "text": "All right"
+    },
+    {
+      "start": 2.2,
+      "end": 5.4,
+      "text": "So I took it to the mine shop for y'all right so y'all can see the difference"
+    },
+    {
+      "start": 6.5,
+      "end": 8.3,
+      "text": "This is the false set up"
+    },
+    {
+      "start": 8.3,
+      "end": 15.6,
+      "text": "Start calibration now and all these kids say it's not owned not equipped"
+    },
+    {
+      "start": 20.0,
+      "end": 28.3,
+      "text": "This is the most extreme one you can get so you can see"
+    }
+  ]
+}

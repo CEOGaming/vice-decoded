@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Get that again ouch"
+    },
+    {
+      "start": 6.3,
+      "end": 12.2,
+      "text": "Damn that hurt. What do you what do you tell me to stop?"
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "What you telling me to stop for?"
+    },
+    {
+      "start": 17.1,
+      "end": 27.8,
+      "text": "Gotta line this up a little better get it getting it getting it getting it getting it"
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Got it. Oh, oh"
+    },
+    {
+      "start": 32.4,
+      "end": 46.5,
+      "text": "Damn, that's twice ain't barely getting up from that one. I"
+    },
+    {
+      "start": 46.5,
+      "end": 51.7,
+      "text": "Won't say it again. Oh my god. Did you anybody clip that? Oh, I will"
+    }
+  ]
+}

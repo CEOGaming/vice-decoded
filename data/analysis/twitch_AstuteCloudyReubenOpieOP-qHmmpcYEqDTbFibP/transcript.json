@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Can I fix it?"
+    },
+    {
+      "start": 6.0,
+      "end": 22.1,
+      "text": "A thousand?"
+    },
+    {
+      "start": 22.1,
+      "end": 23.1,
+      "text": "Fuck it."
+    },
+    {
+      "start": 23.1,
+      "end": 25.1,
+      "text": "I'm not gonna do it again."
+    },
+    {
+      "start": 25.1,
+      "end": 29.1,
+      "text": "I just fixed it!"
+    }
+  ]
+}

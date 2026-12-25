@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "Okay, we are now Santa Claus guys, what should we rob?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.1,
+      "text": "Merry Christmas Eve, Merry Christmas Eve Reeves."
+    }
+  ]
+}

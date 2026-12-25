@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "What's going on?"
+    },
+    {
+      "start": 3.0,
+      "end": 17.9,
+      "text": "What happened?"
+    },
+    {
+      "start": 18.7,
+      "end": 19.2,
+      "text": "Hm?"
+    }
+  ]
+}

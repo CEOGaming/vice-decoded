@@ -1,0 +1,30 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 8.3,
+      "text": "doğru iyi bir Jason baba için bir güzel bir şarkı ile bu işi halledeceğim"
+    },
+    {
+      "start": 8.3,
+      "end": 19.7,
+      "text": "bütün kaka kaderim akşamlarına gelsin kaka aynen o şekilde"
+    },
+    {
+      "start": 19.7,
+      "end": 21.2,
+      "text": "bugün Jason baba için"
+    },
+    {
+      "start": 21.2,
+      "end": 24.9,
+      "text": "siktirme vay siktir"
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "ana odum uçkuya gire"
+    }
+  ]
+}

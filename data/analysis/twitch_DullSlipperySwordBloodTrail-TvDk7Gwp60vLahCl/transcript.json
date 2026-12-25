@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 14.3,
+      "text": "No mami, tienes la estación de policía?"
+    },
+    {
+      "start": 14.3,
+      "end": 21.6,
+      "text": "Nooo, y como puede decir esto?"
+    },
+    {
+      "start": 21.6,
+      "end": 24.6,
+      "text": "No mami, no mami."
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "Sí, eso no."
+    },
+    {
+      "start": 26.6,
+      "end": 31.5,
+      "text": "Y mira que chingada ensalas."
+    },
+    {
+      "start": 31.5,
+      "end": 33.5,
+      "text": "Cómo me pude meter aquí."
+    },
+    {
+      "start": 33.5,
+      "end": 35.5,
+      "text": "Qué mierda."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Alayım da bizim Glocku"
+    },
+    {
+      "start": 2.2,
+      "end": 7.5,
+      "text": "Acı Mehmetler"
+    },
+    {
+      "start": 7.5,
+      "end": 22.5,
+      "text": "Kapa niye kendi kendine açılıyor? Acayip"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Batın ya sen ne yapacaksın bir insansın"
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "Allah için bir bana söylesene"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Sen nasıl alçak bir adamsın"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "Ya hadi"
+    }
+  ]
+}

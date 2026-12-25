@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 6.8,
+      "text": "Scheiße, ich kann durch die K-B fahren."
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "Ach du heilige Kacke."
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Wir haben hier alles auseinandergenommen."
+    },
+    {
+      "start": 20.9,
+      "end": 21.9,
+      "text": "Boah, nein!"
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "Mission neu starten."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 7.7,
+      "text": "So, ja, wir proxen euch bisschen weg hier, Leute."
+    },
+    {
+      "start": 7.7,
+      "end": 10.7,
+      "text": "Das ist nämlich nicht in Ordnung an der Stelle."
+    },
+    {
+      "start": 10.7,
+      "end": 14.7,
+      "text": "Nicht in Ordnung, die Straße hier zu blockieren an der Stelle."
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "Ja?"
+    },
+    {
+      "start": 15.7,
+      "end": 17.7,
+      "text": "Ich mein, gesagt haben."
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Was ist das?"
+    }
+  ]
+}

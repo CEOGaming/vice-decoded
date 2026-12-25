@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Hey, I really like this guy"
+    },
+    {
+      "start": 3.9,
+      "end": 30.0,
+      "text": "No, I really don't"
+    },
+    {
+      "start": 44.8,
+      "end": 47.5,
+      "text": "Yo, please please clip that oh my"
+    }
+  ]
+}

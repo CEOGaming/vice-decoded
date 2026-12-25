@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.6,
+      "end": 16.4,
+      "text": "The prize for winning this Christmas raffle is a lifetime ban."
+    },
+    {
+      "start": 16.4,
+      "end": 18.8,
+      "text": "The prize for winning this Christmas raffle, I hope this works."
+    },
+    {
+      "start": 18.8,
+      "end": 20.5,
+      "text": "I don't know if they're in chat right now."
+    },
+    {
+      "start": 20.5,
+      "end": 23.7,
+      "text": "If any chat, we should click this for them so that they can see this that they won."
+    },
+    {
+      "start": 23.7,
+      "end": 26.3,
+      "text": "I don't know if this works if they're not here, but let me see."
+    }
+  ]
+}

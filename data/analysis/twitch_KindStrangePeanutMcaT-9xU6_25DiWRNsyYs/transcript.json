@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "I'm gonna show it to you first."
+    },
+    {
+      "start": 1.8,
+      "end": 3.3,
+      "text": "All right, Chad, here it comes."
+    },
+    {
+      "start": 3.3,
+      "end": 6.9,
+      "text": "If it doesn't have special eyes, then nanananabubu."
+    },
+    {
+      "start": 7.9,
+      "end": 12.3,
+      "text": "Okay, ready?"
+    },
+    {
+      "start": 12.3,
+      "end": 13.1,
+      "text": "What is it?"
+    }
+  ]
+}

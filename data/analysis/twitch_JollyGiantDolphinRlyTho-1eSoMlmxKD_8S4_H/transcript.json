@@ -1,0 +1,35 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "araba yarrağı yedi ki"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "ceset ke bizden geliyor ki"
+    },
+    {
+      "start": 5.1,
+      "end": 8.5,
+      "text": "gel"
+    },
+    {
+      "start": 14.3,
+      "end": 16.3,
+      "text": "ceset ke ayaklandı ki"
+    },
+    {
+      "start": 16.3,
+      "end": 27.3,
+      "text": "yapacak bir şey yok ki"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "yapacak bir şey yok ki"
+    }
+  ]
+}

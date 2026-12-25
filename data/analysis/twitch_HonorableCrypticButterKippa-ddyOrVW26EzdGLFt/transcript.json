@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.8,
+      "end": 10.1,
+      "text": "Who the fuck taught this truck driver how to drive?"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Good God Almighty!"
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "Oh!"
+    },
+    {
+      "start": 15.1,
+      "end": 16.6,
+      "text": "Fell off the light pole."
+    },
+    {
+      "start": 19.2,
+      "end": 21.7,
+      "text": "That motherfucker gettin' fired today."
+    },
+    {
+      "start": 22.0,
+      "end": 23.7,
+      "text": "Gettin' fired."
+    }
+  ]
+}

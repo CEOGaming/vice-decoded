@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Yeah, okay"
+    },
+    {
+      "start": 3.6,
+      "end": 8.6,
+      "text": "What is this? Oh, no, no, no, no, no, no, no, no, no wrong"
+    },
+    {
+      "start": 9.8,
+      "end": 11.4,
+      "text": "wrong"
+    },
+    {
+      "start": 11.4,
+      "end": 29.8,
+      "text": "What am I doing? What am I doing? What is that? No, okay? I didn't have any cash"
+    }
+  ]
+}

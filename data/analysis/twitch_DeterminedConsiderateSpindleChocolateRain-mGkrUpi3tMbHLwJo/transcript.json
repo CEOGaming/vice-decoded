@@ -1,0 +1,30 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.1,
+      "text": "Bizden buraya kadar Vice City sonum olacaktı, sebebim oldum Vice City"
+    },
+    {
+      "start": 6.1,
+      "end": 14.6,
+      "text": "Buraya kadarmış"
+    },
+    {
+      "start": 14.6,
+      "end": 16.6,
+      "text": "Kodumun şehiri"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "Kocacınları devirdim be"
+    },
+    {
+      "start": 18.6,
+      "end": 26.6,
+      "text": "Ah ulan ah"
+    }
+  ]
+}
