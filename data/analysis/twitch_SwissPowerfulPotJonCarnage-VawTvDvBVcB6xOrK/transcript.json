@@ -1,0 +1,40 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "tem alguém tirando de lá"
+    },
+    {
+      "start": 2.8,
+      "end": 12.2,
+      "text": "olha o trem passando lá"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "eu não acertei o trem, o trem parou"
+    },
+    {
+      "start": 18.1,
+      "end": 24.3,
+      "text": "vocês conseguiram ver isso aí"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "eu acertei o trem"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "o trem chegou a parar ali"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "olha lá"
+    }
+  ]
+}
