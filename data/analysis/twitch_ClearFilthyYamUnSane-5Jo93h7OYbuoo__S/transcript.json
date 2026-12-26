@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Agora que é 3"
+    },
+    {
+      "start": 9.5,
+      "end": 39.6,
+      "text": "Ganhei, que isso é um desafio"
+    },
+    {
+      "start": 39.6,
+      "end": 41.1,
+      "text": "Ganhou?"
+    },
+    {
+      "start": 41.1,
+      "end": 43.1,
+      "text": "Ganhei, você não está vendo lá na live não?"
+    },
+    {
+      "start": 43.1,
+      "end": 46.4,
+      "text": "Desafio"
+    }
+  ]
+}

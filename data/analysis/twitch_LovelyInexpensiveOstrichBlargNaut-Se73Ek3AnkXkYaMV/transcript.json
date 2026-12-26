@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 4.5,
+      "text": "So, how long were you standing there?"
+    },
+    {
+      "start": 4.5,
+      "end": 7.7,
+      "text": "I saw the whole thing. We do a well till we charge in."
+    },
+    {
+      "start": 7.7,
+      "end": 17.3,
+      "text": "I'm supposed to feel about his entire shit, right?"
+    },
+    {
+      "start": 17.3,
+      "end": 19.8,
+      "text": "Ack!"
+    },
+    {
+      "start": 20.6,
+      "end": 24.6,
+      "text": "That's, that's like some weird king, Jason. Like, what the fuck?"
+    },
+    {
+      "start": 25.3,
+      "end": 29.0,
+      "text": "Hey, you were there just in time."
+    },
+    {
+      "start": 29.0,
+      "end": 30.0,
+      "text": "Yeah."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "¿Qué estás haciendo?"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Quiero meterlo en golpe"
+    },
+    {
+      "start": 54.2,
+      "end": 56.2,
+      "text": "Hay que seguirlo"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.9,
+      "text": "Oh, you can only do one cheat at a time?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.2,
+      "text": "Fact exploiting balls."
+    },
+    {
+      "start": 6.2,
+      "end": 9.2,
+      "text": "Down, up, left, left, right, down, down, up, right."
+    },
+    {
+      "start": 11.1,
+      "end": 14.1,
+      "text": "You can only do one cheat at a time?"
+    },
+    {
+      "start": 14.1,
+      "end": 15.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 15.0,
+      "end": 16.1,
+      "text": "Oh!"
+    },
+    {
+      "start": 16.1,
+      "end": 17.3,
+      "text": "Oh!"
+    },
+    {
+      "start": 17.3,
+      "end": 27.9,
+      "text": "It gives you balls!"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "I mean, that was exactly what I had."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.2,
+      "text": "This jackass won't leave me alone!"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Can you send someone out?"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Oh!"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Oh no!"
+    }
+  ]
+}

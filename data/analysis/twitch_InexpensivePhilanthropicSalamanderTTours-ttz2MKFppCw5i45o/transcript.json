@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Disclose a history of flooding, it's Leonida!"
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "History of flooding is assumed!"
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "What the fuck was that?!"
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "What the fuck?!"
+    }
+  ]
+}

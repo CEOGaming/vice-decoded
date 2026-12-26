@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 6.3,
+      "text": "Through the tunnel! Keep moving!"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Right after the tunnel, take him right up the hill!"
+    },
+    {
+      "start": 8.3,
+      "end": 20.3,
+      "text": "We got this! Keep moving!"
+    },
+    {
+      "start": 20.3,
+      "end": 28.9,
+      "text": "Cool. The handle's out alright."
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "Yeah, thanks for noticing."
+    },
+    {
+      "start": 30.9,
+      "end": 32.9,
+      "text": "We did alright too."
+    },
+    {
+      "start": 32.9,
+      "end": 34.9,
+      "text": "Yeah, if we're through those two and bump some catap-"
+    }
+  ]
+}

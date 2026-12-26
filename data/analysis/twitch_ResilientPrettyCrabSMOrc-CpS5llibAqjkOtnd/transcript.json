@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.9,
+      "text": "Shhhh."
+    },
+    {
+      "start": 2.9,
+      "end": 4.8,
+      "text": "Shhhh."
+    },
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "Shhhh."
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "Whose alarm is going off?"
+    },
+    {
+      "start": 8.8,
+      "end": 18.1,
+      "text": "I worked the port."
+    },
+    {
+      "start": 18.1,
+      "end": 22.0,
+      "text": "I was going to jump into this tree like in Fortnite."
+    },
+    {
+      "start": 22.0,
+      "end": 26.6,
+      "text": "Fucking died."
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "I made it that far."
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "I died."
+    }
+  ]
+}
