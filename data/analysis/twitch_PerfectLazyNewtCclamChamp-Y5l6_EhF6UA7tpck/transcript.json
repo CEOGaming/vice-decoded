@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.0,
+      "text": "Oh Mann! Der Vertreter hat sich auf den Kurs gestorben!"
+    },
+    {
+      "start": 6.2,
+      "end": 9.8,
+      "text": "Schau die Feuer, schau die Feuer, schau die Feuer!"
+    },
+    {
+      "start": 10.2,
+      "end": 14.8,
+      "text": "Schau die Feuer, schau die Feuer, schau die Feuer, schau die Feuer!"
+    },
+    {
+      "start": 15.6,
+      "end": 17.4,
+      "text": "Da steht er schon!"
+    },
+    {
+      "start": 18.0,
+      "end": 19.6,
+      "text": "Ich zeige mich um den Vertreter zu kommen!"
+    }
+  ]
+}

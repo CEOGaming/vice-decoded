@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.7,
+      "text": "What can I help you? I gave you two treats. What more do you want? We're supposed to be now"
+    },
+    {
+      "start": 6.7,
+      "end": 9.6,
+      "text": "We're on the team. Do you want we can go together? We can leave together"
+    },
+    {
+      "start": 10.2,
+      "end": 14.1,
+      "text": "Get in the car. I'll take you with me. Come on"
+    }
+  ]
+}

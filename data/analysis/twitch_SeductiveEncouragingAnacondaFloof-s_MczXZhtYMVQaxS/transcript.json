@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 9.0,
+      "text": "Okay, I'm curious. Do we like a high view or a low view? Or a straight-on view?"
+    },
+    {
+      "start": 9.5,
+      "end": 15.7,
+      "text": "Not everybody rush to tell me immediately."
+    },
+    {
+      "start": 16.2,
+      "end": 28.0,
+      "text": "Hi. Oh, we like a straight-on. Do we hate this or do we love it? Do we hate this or love this?"
+    }
+  ]
+}

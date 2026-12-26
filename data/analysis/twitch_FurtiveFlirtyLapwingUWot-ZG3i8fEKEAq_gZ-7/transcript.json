@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "It's gotta be up here."
+    },
+    {
+      "start": 2.4,
+      "end": 5.4,
+      "text": "Oh, he spawned in on top of me!"
+    },
+    {
+      "start": 5.4,
+      "end": 13.1,
+      "text": "Rude."
+    }
+  ]
+}

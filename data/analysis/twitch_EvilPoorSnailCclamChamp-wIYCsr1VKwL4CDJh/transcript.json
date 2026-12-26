@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.0,
+      "text": "Aber gleich..."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Es ist nicht mehr viel, jetzt, jetzt, jetzt, jetzt, jetzt, jetzt, jetzt, jetzt, noch einen Schuss!"
+    },
+    {
+      "start": 10.0,
+      "end": 21.7,
+      "text": "Wir haben es geschafft."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Das war anstrengend."
+    }
+  ]
+}

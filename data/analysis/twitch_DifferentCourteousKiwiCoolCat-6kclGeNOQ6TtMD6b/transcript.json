@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.3,
+      "end": 11.9,
+      "text": "Okay, hold on we can we can power through"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "We can power through"
+    },
+    {
+      "start": 15.6,
+      "end": 17.4,
+      "text": "We're almost there"
+    },
+    {
+      "start": 17.4,
+      "end": 45.5,
+      "text": "Come on. I believe I believe we can do this. I think I think I"
+    },
+    {
+      "start": 46.2,
+      "end": 48.2,
+      "text": "Think we got abandoned ship"
+    },
+    {
+      "start": 48.6,
+      "end": 50.6,
+      "text": "The skipper knows when to abandon"
+    }
+  ]
+}

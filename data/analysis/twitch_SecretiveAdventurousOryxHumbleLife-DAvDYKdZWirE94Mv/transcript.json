@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "I'm going to see what happens to this bat."
+    },
+    {
+      "start": 2.9,
+      "end": 24.7,
+      "text": "I'm probably the only person that went to that fire and punched a bat out of the sky."
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "I'm going to keep that bat."
+    }
+  ]
+}

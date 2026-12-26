@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eu consigo entrar no banco furtivamente..."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Entrar aspas furtivamente"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Aí eu entro no cofre"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Ativa o..."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Ativa o alarme"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Eu pego tudo e saio correndo, entendeu?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Quando ainda tá azulzinho"
+    },
+    {
+      "start": 14.0,
+      "end": 28.5,
+      "text": "Aí dá boa"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "Bicho"
+    }
+  ]
+}

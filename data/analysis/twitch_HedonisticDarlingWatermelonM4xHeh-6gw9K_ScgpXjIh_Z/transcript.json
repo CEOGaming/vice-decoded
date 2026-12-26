@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "I really promise I'm not a bad person."
+    },
+    {
+      "start": 3.2,
+      "end": 12.2,
+      "text": "Oh, not. Nice."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Save the corn, I'm gonna!"
+    }
+  ]
+}

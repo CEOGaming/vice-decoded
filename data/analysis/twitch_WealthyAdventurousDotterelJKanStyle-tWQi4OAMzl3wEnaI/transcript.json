@@ -1,0 +1,15 @@
+{
+  "language": "hu",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 8.3,
+      "text": "Te szusnyi engedni fogja?"
+    },
+    {
+      "start": 8.3,
+      "end": 11.3,
+      "text": "Azért lehet kéne valami nagyobb magassák, hogy ki engedni azt a szart."
+    }
+  ]
+}

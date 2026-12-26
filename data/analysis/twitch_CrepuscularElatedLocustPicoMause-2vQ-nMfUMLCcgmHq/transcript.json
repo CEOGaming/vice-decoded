@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "Oh merde."
+    },
+    {
+      "start": 21.9,
+      "end": 27.9,
+      "text": "Ouais c'est moi, c'est la salle, je fais des stuns de temps en temps, ça me régale un petit peu, ça me plaît bien ce que je fais cette histoire là. Ça me plaît, ça me régale."
+    },
+    {
+      "start": 28.9,
+      "end": 29.9,
+      "text": "C'est super."
+    }
+  ]
+}

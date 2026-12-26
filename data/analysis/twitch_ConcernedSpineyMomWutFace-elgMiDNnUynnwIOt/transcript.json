@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "There's the baddest lady I've seen for a while, there's no way."
+    },
+    {
+      "start": 3.0,
+      "end": 6.4,
+      "text": "Hit a willy in there, brother."
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "Hit a willy, hit a willy, hit a willy."
+    },
+    {
+      "start": 8.4,
+      "end": 9.4,
+      "text": "Hit a willy."
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "Oh, oh my days."
+    }
+  ]
+}

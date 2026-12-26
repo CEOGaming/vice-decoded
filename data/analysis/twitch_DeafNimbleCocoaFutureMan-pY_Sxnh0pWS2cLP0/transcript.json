@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "I don't know exactly who he is."
+    },
+    {
+      "start": 2.3,
+      "end": 10.6,
+      "text": "Why though?"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Why did you jump out?"
+    },
+    {
+      "start": 12.6,
+      "end": 14.6,
+      "text": "You think that you got off the car?"
+    }
+  ]
+}

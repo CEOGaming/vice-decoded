@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Wait, uh, what?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'm not, what's that name?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "What do you say to me?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Just say to me!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Don't say it, oh, it was an escape plan."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "I'm gonna light this up and then jump."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "I'm outta here!"
+    }
+  ]
+}

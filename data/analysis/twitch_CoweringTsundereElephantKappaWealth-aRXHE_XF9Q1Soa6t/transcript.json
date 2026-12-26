@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 5.9,
+      "text": "That's it, you're under arrest. Let me see those hands."
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "No, just don't! Why would you do the eyes-"
+    },
+    {
+      "start": 7.9,
+      "end": 16.3,
+      "text": "You're under arrest, idiot!"
+    },
+    {
+      "start": 16.3,
+      "end": 21.1,
+      "text": "You guys couldn't talk it out?"
+    },
+    {
+      "start": 21.1,
+      "end": 23.1,
+      "text": "You're under arrest, idiot!"
+    },
+    {
+      "start": 24.1,
+      "end": 26.1,
+      "text": "Okay, I don't feel like getting shot to this, so I-"
+    },
+    {
+      "start": 26.1,
+      "end": 27.1,
+      "text": "I don't see you-"
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "I don't see you-"
+    },
+    {
+      "start": 28.1,
+      "end": 31.1,
+      "text": "I changed his tune real quick!"
+    }
+  ]
+}

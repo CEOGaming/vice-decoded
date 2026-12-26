@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Who the fuck is that guy on the left?"
+    },
+    {
+      "start": 2.0,
+      "end": 9.3,
+      "text": "That's a..."
+    },
+    {
+      "start": 9.3,
+      "end": 13.7,
+      "text": "I like the controller."
+    }
+  ]
+}

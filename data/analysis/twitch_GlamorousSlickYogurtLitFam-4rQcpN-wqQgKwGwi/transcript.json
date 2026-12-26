@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "We're gonna make it out alive"
+    },
+    {
+      "start": 2.8,
+      "end": 10.2,
+      "text": "Because we're in the truck"
+    },
+    {
+      "start": 12.0,
+      "end": 23.4,
+      "text": "That was so dramatic that was so dramatic and not my fault that was so dramatic and not my fault"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "That was ridiculous"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "Absolutely ridiculous"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.1,
+      "text": "Look how cute Corbin is. Look what he made his account on the top right."
+    },
+    {
+      "start": 13.1,
+      "end": 16.4,
+      "text": "He's so cute. Isn't he so cute?"
+    },
+    {
+      "start": 16.4,
+      "end": 26.6,
+      "text": "I'll have to turn this off."
+    },
+    {
+      "start": 26.6,
+      "end": 29.9,
+      "text": "I don't want to turn it off, but it's hurting my ear."
+    }
+  ]
+}

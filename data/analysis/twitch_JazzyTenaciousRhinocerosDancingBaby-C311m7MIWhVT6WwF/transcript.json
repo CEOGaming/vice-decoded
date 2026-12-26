@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 29.1,
+      "end": 41.0,
+      "text": "Go, go, go, go, go, go."
+    },
+    {
+      "start": 41.0,
+      "end": 51.5,
+      "text": "Yeah."
+    },
+    {
+      "start": 51.5,
+      "end": 53.7,
+      "text": "Hey, man."
+    }
+  ]
+}

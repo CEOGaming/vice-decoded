@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "Oh Gott, das war nur der Schatten, das war nur der Schatten."
+    },
+    {
+      "start": 6.2,
+      "end": 10.7,
+      "text": "Das war nur der Schatten, es passiert doch nichts."
+    },
+    {
+      "start": 10.7,
+      "end": 14.7,
+      "text": "Es passiert doch nichts, es passiert nichts, alles ist gut."
+    },
+    {
+      "start": 14.7,
+      "end": 23.4,
+      "text": "Meine Fresse, Junge!"
+    }
+  ]
+}

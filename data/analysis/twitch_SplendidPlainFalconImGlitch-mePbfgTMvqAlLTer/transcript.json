@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "ahora panita neve viste, iba a robar la joyería pero ya viene la policía"
+    },
+    {
+      "start": 4.2,
+      "end": 10.1,
+      "text": "vamos no, tranquillito, tranquillito, soltamos aquí"
+    },
+    {
+      "start": 10.1,
+      "end": 12.8,
+      "text": "mierda, panita neve tuve"
+    },
+    {
+      "start": 12.8,
+      "end": 14.9,
+      "text": "tuve esto es eso, panita neve"
+    },
+    {
+      "start": 14.9,
+      "end": 17.5,
+      "text": "Jason quedó con el ala"
+    },
+    {
+      "start": 17.5,
+      "end": 22.1,
+      "text": "panita neve, se dio duro yo"
+    },
+    {
+      "start": 22.1,
+      "end": 26.1,
+      "text": "pa' ver ese parkour lo acabé de bloquear"
+    }
+  ]
+}

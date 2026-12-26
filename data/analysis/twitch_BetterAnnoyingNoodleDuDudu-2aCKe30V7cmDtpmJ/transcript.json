@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Sí, claro, parece bien."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Bien, ¿tienes tu hueco?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "No tengo mi propio hueco, pero no te doy."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "No hay problema."
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "Voy a agarrar eso para ganar dinero, ¿vale?"
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Lo haré."
+    }
+  ]
+}

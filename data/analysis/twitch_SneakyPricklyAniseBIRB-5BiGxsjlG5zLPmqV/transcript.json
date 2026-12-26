@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 18.3,
+      "text": "Do you know what I mean?"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "My aim when the aim is..."
+    },
+    {
+      "start": 20.3,
+      "end": 34.0,
+      "text": "Oh my goodness gracious."
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": "Hi..."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 7.2,
+      "text": "They should work fine now these are my dad's but I think you forgot about them. You can have them for fixing my sink"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Well, I appreciate that man"
+    },
+    {
+      "start": 10.5,
+      "end": 15.2,
+      "text": "What's up, Jason? Why don't you like me what? Who are you with?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.9,
+      "text": "nobody"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "You're lying"
+    },
+    {
+      "start": 20.1,
+      "end": 28.8,
+      "text": "No, I'm not yes, you are I talked to the bartender at the rusty anchor and she told me that you have an ex-girlfriend in prison"
+    }
+  ]
+}

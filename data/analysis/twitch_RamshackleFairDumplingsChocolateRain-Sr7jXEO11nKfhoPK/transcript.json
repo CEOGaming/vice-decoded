@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.2,
+      "text": "The master bedroom that's fine the stairs. It's got to be up there"
+    },
+    {
+      "start": 4.5,
+      "end": 6.7,
+      "text": "Hey, bro, I'm starting to hear shit"
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "Cat like reflexes I mean drunk cat"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Okay"
+    },
+    {
+      "start": 16.9,
+      "end": 28.4,
+      "text": "Now he just tripping over"
+    }
+  ]
+}
