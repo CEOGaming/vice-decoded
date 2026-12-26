@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 7.5,
+      "text": "It's a"
+    },
+    {
+      "start": 11.1,
+      "end": 18.4,
+      "text": "You think your little badge is gonna sell what you're doing"
+    },
+    {
+      "start": 31.5,
+      "end": 37.2,
+      "text": "I don't know who the hell you are, but you showed up just in time here untie me"
+    },
+    {
+      "start": 37.7,
+      "end": 42.7,
+      "text": "It's okay. You're all good. They're dead. Yeah, no shit"
+    },
+    {
+      "start": 43.5,
+      "end": 49.2,
+      "text": "I'll put the fuck down before I finish you off. Oh very fucking funny"
+    }
+  ]
+}

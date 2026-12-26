@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "I think it's also something about GTA. I don't know why! I'm just not... I think it's so overwhelming to me."
+    },
+    {
+      "start": 10.0,
+      "end": 22.4,
+      "text": "I'm just not vibing with it for some reason. It feels a bit like a chore."
+    },
+    {
+      "start": 22.4,
+      "end": 28.4,
+      "text": "And then I'm so scared all the time."
+    },
+    {
+      "start": 28.4,
+      "end": 43.3,
+      "text": "I also spent so much money on it. I spent a hundred bucks! I spent a hundred bucks on this game!"
+    },
+    {
+      "start": 43.3,
+      "end": 46.3,
+      "text": "I think I would do way better if it was PC."
+    }
+  ]
+}

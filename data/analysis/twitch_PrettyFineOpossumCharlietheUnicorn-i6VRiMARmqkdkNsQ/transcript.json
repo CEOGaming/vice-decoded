@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 8.6,
+      "text": "So what if I just left and you were fighting with it?"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Yeah, help, idiot!"
+    },
+    {
+      "start": 10.6,
+      "end": 14.0,
+      "text": "Ponyo!"
+    },
+    {
+      "start": 14.0,
+      "end": 17.0,
+      "text": "This motherfucker thinks he knows how."
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "Skinner."
+    },
+    {
+      "start": 19.0,
+      "end": 24.8,
+      "text": "I'll help you!"
+    }
+  ]
+}

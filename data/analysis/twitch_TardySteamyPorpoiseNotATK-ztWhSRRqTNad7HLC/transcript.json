@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "As much as I can do for you"
+    },
+    {
+      "start": 6.3,
+      "end": 12.7,
+      "text": "As much as I can do for you my boy, sorry someone please call 9-1-1"
+    },
+    {
+      "start": 16.6,
+      "end": 24.1,
+      "text": "Oh, he's still alive boy, get the fuck out of me boy"
+    },
+    {
+      "start": 24.9,
+      "end": 49.8,
+      "text": "Get the fuck out of me. Y'all hear shit"
+    },
+    {
+      "start": 56.6,
+      "end": 58.6,
+      "text": "Y'all hear shit"
+    }
+  ]
+}

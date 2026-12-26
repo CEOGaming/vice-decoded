@@ -1,0 +1,70 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Hey!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ich bin da!"
+    },
+    {
+      "start": 4.0,
+      "end": 10.2,
+      "text": "Ich bin da!"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Ich bin da!"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "Ich bin ein altes Auto!"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "Leute!"
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Hey!"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "Hey!"
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Hey!"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "Hey!"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "Hey!"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "Mein Motor ist beschädigt!"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Ich muss wieder ein Auto klauen!"
+    }
+  ]
+}
