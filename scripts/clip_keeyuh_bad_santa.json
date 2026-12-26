@@ -1,0 +1,46 @@
+{
+  "id": "clip_keeyuh_bad_santa",
+  "source": "https://www.twitch.tv/keeyuh/clip/PolishedTemperedMarrowSMOrc-ujg0v7U52PsXJc5Z",
+  "layout": "fill",
+  "hook": "HO HO HO, MUSS WEG!",
+  "hook_full": true,
+  "title": "Bad Santa auf der Flucht #shorts",
+  "description": "Der Weihnachtsmann hat es eilig. Original-Clip: keeyuh – https://www.twitch.tv/keeyuh/clip/PolishedTemperedMarrowSMOrc-ujg0v7U52PsXJc5Z\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #weihnachten #flucht #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "weihnachten",
+    "flucht",
+    "polizei"
+  ],
+  "tiktok": "Ho ho ho, muss weg 🎅 #gta6 #gtavi #fyp",
+  "instagram": "Ho ho ho, muss weg 🎅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          17,
+          "Sorry, Officer! Ho ho ho, muss weg! Ho ho ho!",
+          "KEEYUH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "keeyuh",
+  "credit": "Clip: keeyuh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

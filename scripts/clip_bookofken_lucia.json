@@ -1,0 +1,52 @@
+{
+  "id": "clip_bookofken_lucia",
+  "source": "https://www.twitch.tv/bookofken/clip/AstuteVainPonyFUNgineer-35oU31n_hv3ZfvZw",
+  "layout": "fill",
+  "hook": "LUCIAAA!",
+  "hook_full": true,
+  "title": "Lucia hat keinen guten Tag #shorts",
+  "description": "Ein Tanklaster, ein Unfall, eine Lucia. Original-Clip: bookofken – https://www.twitch.tv/bookofken/clip/AstuteVainPonyFUNgineer-35oU31n_hv3ZfvZw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #unfall #lkw",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "unfall",
+    "lkw"
+  ],
+  "tiktok": "Luciaaa! 😩 #gta6 #gtavi #fyp",
+  "instagram": "Luciaaa! 😩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 41.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          20,
+          "Alles okay? Du hast echt keinen guten Tag.",
+          "BOOKOFKEN"
+        ],
+        [
+          20,
+          38,
+          "Oh mein Gott, du machst gerade echt was durch.",
+          "BOOKOFKEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bookofken",
+  "credit": "Clip: bookofken (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

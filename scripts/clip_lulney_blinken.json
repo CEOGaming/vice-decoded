@@ -1,0 +1,64 @@
+{
+  "id": "clip_lulney_blinken",
+  "source": "https://www.twitch.tv/lulney/clip/AdorableChillyLlamaPeoplesChamp-eHH9hMMibVBbx1Sz",
+  "layout": "fill",
+  "hook": "BREMSEN UND BLINKEN",
+  "hook_full": true,
+  "title": "Bremsen, Blinken, Blinken, Bremsen #shorts",
+  "description": "Lulney fährt streng nach Fahrschule. Original-Clip: lulney – https://www.twitch.tv/lulney/clip/AdorableChillyLlamaPeoplesChamp-eHH9hMMibVBbx1Sz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fahrschule #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fahrschule",
+    "deutsch"
+  ],
+  "tiktok": "Bremsen und Blinken 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Bremsen und Blinken 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ja gut, fair. Ein faires Pferd.",
+          "LULNEY"
+        ],
+        [
+          13,
+          17,
+          "Achtung, bremsen. Bremsen und blinken.",
+          "LULNEY"
+        ],
+        [
+          17,
+          22,
+          "Und nochmal: bremsen, blinken, blinken, bremsen!",
+          "LULNEY"
+        ],
+        [
+          24,
+          25.8,
+          "Ich glaube, wir sind fertig mit Blinken.",
+          "LULNEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lulney",
+  "credit": "Clip: lulney (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

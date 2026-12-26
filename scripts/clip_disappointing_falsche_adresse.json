@@ -1,0 +1,52 @@
+{
+  "id": "clip_disappointing_falsche_adresse",
+  "source": "https://www.twitch.tv/disappointingtrash/clip/ModernRacyPeachStinkyCheese-EDLy3Ijx4YIhEhuV",
+  "layout": "fill",
+  "hook": "FALSCHE ADRESSE",
+  "hook_full": true,
+  "title": "Du hast mir die falsche Adresse gegeben #shorts",
+  "description": "Hier wohnt bestimmt niemand. Original-Clip: disappointingtrash – https://www.twitch.tv/disappointingtrash/clip/ModernRacyPeachStinkyCheese-EDLy3Ijx4YIhEhuV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #mission #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "mission",
+    "funny"
+  ],
+  "tiktok": "Falsche Adresse 📍 #gta6 #gtavi #fyp",
+  "instagram": "Falsche Adresse 📍\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 36.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Ich glaube, du hast mir die falsche Adresse gegeben.",
+          "DISAPPOINTINGTRASH"
+        ],
+        [
+          10,
+          16,
+          "Oh, stopp, stopp!",
+          "DISAPPOINTINGTRASH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "disappointingtrash",
+  "credit": "Clip: disappointingtrash (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_tallglass_quad",
+  "source": "https://www.twitch.tv/tallglassofbees/clip/FrozenSparklingGarageLitFam-gl0bUfmL6Pxru2vv",
+  "layout": "fill",
+  "hook": "ICH DÜSE MAL KURZ RÜBER",
+  "hook_full": true,
+  "title": "Ich düse mal kurz da rüber #shorts",
+  "description": "Mit dem Quad über die Straße. Original-Clip: tallglassofbees – https://www.twitch.tv/tallglassofbees/clip/FrozenSparklingGarageLitFam-gl0bUfmL6Pxru2vv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Kurz rüberdüsen 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Kurz rüberdüsen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Los, Mädchen!",
+          "TALLGLASS"
+        ],
+        [
+          4,
+          13,
+          "Ja, schau uns an!",
+          "TALLGLASS"
+        ],
+        [
+          14,
+          16,
+          "Ich düse mal kurz da rüber.",
+          "TALLGLASS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tallglassofbees",
+  "credit": "Clip: tallglassofbees (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

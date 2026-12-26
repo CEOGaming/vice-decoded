@@ -1,0 +1,64 @@
+{
+  "id": "clip_nicari_landung",
+  "source": "https://www.twitch.tv/nicari/clip/TrustworthyArtsyMeatloafStoneLightning-jaN6tI2UxCEVGg9V",
+  "layout": "fill",
+  "hook": "PERFEKTE LANDUNG",
+  "hook_full": true,
+  "title": "Perfekte Fahrkünste, perfekte Landung #shorts",
+  "description": "Wo soll ich das bloß landen? Original-Clip: nicari – https://www.twitch.tv/nicari/clip/TrustworthyArtsyMeatloafStoneLightning-jaN6tI2UxCEVGg9V\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #landung #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "landung",
+    "funny"
+  ],
+  "tiktok": "Perfekte Landung ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Perfekte Landung ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          12,
+          "Ich sehe nichts, aber meine Fahrkünste sind perfekt!",
+          "NICARI"
+        ],
+        [
+          14,
+          16,
+          "Wo soll ich das bloß landen?",
+          "NICARI"
+        ],
+        [
+          24,
+          30,
+          "Raus, raus, raus! Okay, wir sind nicht gecrasht.",
+          "NICARI"
+        ],
+        [
+          34,
+          38,
+          "Seht ihr, hab ich doch gesagt!",
+          "NICARI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nicari",
+  "credit": "Clip: nicari (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

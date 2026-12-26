@@ -1,0 +1,64 @@
+{
+  "id": "clip_nolz_sie_ist_nicht_ich",
+  "source": "https://www.twitch.tv/nolzwanted/clip/AliveBreakableFungusTwitchRaid-6t-ojLXhb7zjgAWS",
+  "layout": "fill",
+  "hook": "SIE HIELT SICH FÜR MICH",
+  "hook_full": true,
+  "title": "Sie dachte, sie wäre ich #shorts",
+  "description": "Eine Passantin kopiert den Sprung. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/AliveBreakableFungusTwitchRaid-6t-ojLXhb7zjgAWS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #sprung #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "sprung",
+    "fail"
+  ],
+  "tiktok": "Sie hielt sich für mich 😂 #gta6 #gtavi #fyp",
+  "instagram": "Sie hielt sich für mich 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          8,
+          "Ach du...!",
+          "NOLZ"
+        ],
+        [
+          19,
+          22,
+          "Sie dachte wohl, sie wäre ich.",
+          "NOLZ"
+        ],
+        [
+          22,
+          26,
+          "Ich dachte, ich scheitere. Aber nein, sie!",
+          "NOLZ"
+        ],
+        [
+          26,
+          29,
+          "Sie hat sich selbst ausgeknockt.",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: nolzwanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

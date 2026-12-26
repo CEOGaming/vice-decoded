@@ -1,0 +1,46 @@
+{
+  "id": "clip_krysttl_explosion",
+  "source": "https://www.twitch.tv/krysttl/clip/ArborealHilariousMuleAMPEnergy-AB4hrD2iHJt6otm7",
+  "layout": "fill",
+  "hook": "ICH HAB MICH GESPRENGT",
+  "hook_full": true,
+  "title": "Ich habe mich selbst in die Luft gejagt #shorts",
+  "description": "Die Polizei hatte gewarnt. Original-Clip: krysttl – https://www.twitch.tv/krysttl/clip/ArborealHilariousMuleAMPEnergy-AB4hrD2iHJt6otm7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #explosion #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "explosion",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "Selbst gesprengt 💥 #gta6 #gtavi #fyp",
+  "instagram": "Selbst gesprengt 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Mach es nicht noch schlimmer!",
+          "POLIZEI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "krysttl",
+  "credit": "Clip: krysttl (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

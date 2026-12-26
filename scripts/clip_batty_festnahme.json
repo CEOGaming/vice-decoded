@@ -1,0 +1,70 @@
+{
+  "id": "clip_batty_festnahme",
+  "source": "https://www.twitch.tv/battyboi86/clip/CoweringTsundereElephantKappaWealth-aRXHE_XF9Q1Soa6t",
+  "layout": "fill",
+  "hook": "DER HARTE KERL",
+  "hook_full": true,
+  "title": "Der harte Kerl ist gar nicht so hart #shorts",
+  "description": "Plötzlich klingt er ganz anders. Original-Clip: battyboi86 – https://www.twitch.tv/battyboi86/clip/CoweringTsundereElephantKappaWealth-aRXHE_XF9Q1Soa6t\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #npc #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "npc",
+    "funny"
+  ],
+  "tiktok": "Der harte Kerl 😂 #gta6 #gtavi #fyp",
+  "instagram": "Der harte Kerl 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 32,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Das war's, Sie sind festgenommen. Hände zeigen!",
+          "POLIZIST"
+        ],
+        [
+          8,
+          16,
+          "Sie sind festgenommen, Sie Idiot!",
+          "POLIZIST"
+        ],
+        [
+          16,
+          21,
+          "Konntet ihr das nicht ausdiskutieren?",
+          "BATTYBOI"
+        ],
+        [
+          24,
+          26,
+          "Okay, ich will nicht erschossen werden...",
+          "NPC"
+        ],
+        [
+          28,
+          31,
+          "Der hat seine Meinung aber schnell geändert!",
+          "BATTYBOI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "battyboi86",
+  "credit": "Clip: battyboi86 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

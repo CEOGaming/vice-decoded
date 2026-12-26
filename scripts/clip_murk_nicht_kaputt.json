@@ -1,0 +1,52 @@
+{
+  "id": "clip_murk_nicht_kaputt",
+  "source": "https://www.twitch.tv/murkmach1ne/clip/VibrantSpinelessStingrayJonCarnage-c-GDyF3dZ1Pem3ne",
+  "layout": "fill",
+  "hook": "NICHT VOR DER ANMELDUNG!",
+  "hook_full": true,
+  "title": "Bloß nicht vor der Anmeldung schrotten #shorts",
+  "description": "Alle anderen stehen im Weg. Original-Clip: murkmach1ne – https://www.twitch.tv/murkmach1ne/clip/VibrantSpinelessStingrayJonCarnage-c-GDyF3dZ1Pem3ne\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #verkehr #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "verkehr",
+    "fail"
+  ],
+  "tiktok": "Nicht vor der Anmeldung 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Nicht vor der Anmeldung 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 10.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          9,
+          "Bloß nicht kaputt machen, bevor er angemeldet ist.",
+          "MURK"
+        ],
+        [
+          9,
+          10.9,
+          "Die stehen mir alle im Weg!",
+          "MURK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "murkmach1ne",
+  "credit": "Clip: murkmach1ne (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_nolz_ab_hier",
+  "source": "https://www.twitch.tv/nolzwanted/clip/BusyProtectivePineappleCharlietheUnicorn-xgXeCrBQ-xpErvQC",
+  "layout": "fill",
+  "hook": "ICH BIN RAUS!",
+  "hook_full": true,
+  "title": "Der Fluchtplan #shorts",
+  "description": "Anzünden und springen. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/BusyProtectivePineappleCharlietheUnicorn-xgXeCrBQ-xpErvQC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #flucht #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "flucht",
+    "funny"
+  ],
+  "tiktok": "Ich bin raus! 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin raus! 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Warte, was? Was sagst du zu mir?",
+          "NOLZ"
+        ],
+        [
+          8,
+          12,
+          "Das war ein Fluchtplan.",
+          "NOLZ"
+        ],
+        [
+          12,
+          16,
+          "Ich zünde das an und springe.",
+          "NOLZ"
+        ],
+        [
+          16,
+          18.7,
+          "Ich bin raus!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: nolzwanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

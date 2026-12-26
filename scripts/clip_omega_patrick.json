@@ -1,0 +1,52 @@
+{
+  "id": "clip_omega_patrick",
+  "source": "https://www.twitch.tv/omega_zero12/clip/UnsightlySpeedyAdminTheRinger-oAFjrWf4_tPQAVay",
+  "layout": "fill",
+  "hook": "JASON IST PATRICK STAR",
+  "hook_full": true,
+  "title": "Jason Duval ist Patrick Star #shorts",
+  "description": "Wenn das Jason nicht zum Schreien bringt... Original-Clip: omega_zero12 – https://www.twitch.tv/omega_zero12/clip/UnsightlySpeedyAdminTheRinger-oAFjrWf4_tPQAVay\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #sprung #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "sprung",
+    "funny"
+  ],
+  "tiktok": "Jason ist Patrick 😂 #gta6 #gtavi #fyp",
+  "instagram": "Jason ist Patrick 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          6,
+          "Wenn das Jason nicht zum Schreien bringt, höre ich auf.",
+          "OMEGA"
+        ],
+        [
+          6,
+          25,
+          "Endlich der Patrick-Star-Schrei!",
+          "OMEGA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "omega_zero12",
+  "credit": "Clip: omega_zero12 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

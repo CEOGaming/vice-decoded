@@ -1,0 +1,58 @@
+{
+  "id": "clip_bigbruddah_looping",
+  "source": "https://www.twitch.tv/bigbruddahhh/clip/DeafAssiduousKumquatTheThing-xRfhjSDxuJWV3_AY",
+  "layout": "fill",
+  "hook": "WIE LEBE ICH NOCH?",
+  "hook_full": true,
+  "title": "Wie bin ich noch am Leben? #shorts",
+  "description": "Ein Looping bei Nacht. Original-Clip: bigbruddahhh – https://www.twitch.tv/bigbruddahhh/clip/DeafAssiduousKumquatTheThing-xRfhjSDxuJWV3_AY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #looping #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "looping",
+    "funny"
+  ],
+  "tiktok": "Wie lebe ich noch? ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Wie lebe ich noch? ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          15,
+          "Ich muss einen Looping drehen...",
+          "BIGBRUDDAH"
+        ],
+        [
+          15,
+          24,
+          "Was hab ich da gerade gemacht?",
+          "BIGBRUDDAH"
+        ],
+        [
+          24,
+          27,
+          "Wie bin ich noch am Leben?",
+          "BIGBRUDDAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bigbruddahhh",
+  "credit": "Clip: bigbruddahhh (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_jimmy_wie_geschafft",
+  "source": "https://www.twitch.tv/jimmywhetzel/clip/ImpartialBombasticSeahorseDatBoi-KTebsgPjnE-zFeT7",
+  "layout": "fill",
+  "hook": "WIE HAB ICH DAS GESCHAFFT?",
+  "hook_full": true,
+  "title": "Wie habe ich das gerade geschafft? #shorts",
+  "description": "Er weiß selbst nicht, was passiert ist. Original-Clip: jimmywhetzel – https://www.twitch.tv/jimmywhetzel/clip/ImpartialBombasticSeahorseDatBoi-KTebsgPjnE-zFeT7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #chaos #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "chaos",
+    "funny"
+  ],
+  "tiktok": "Wie geschafft? 🤯 #gta6 #gtavi #fyp",
+  "instagram": "Wie geschafft? 🤯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Wie zum Teufel habe ich das gerade alles geschafft?",
+          "JIMMY"
+        ],
+        [
+          18,
+          28,
+          "Okay.",
+          "JIMMY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jimmywhetzel",
+  "credit": "Clip: jimmywhetzel (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

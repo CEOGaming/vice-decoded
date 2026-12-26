@@ -1,0 +1,46 @@
+{
+  "id": "clip_tomcat_grand_slam",
+  "source": "https://www.twitch.tv/thetomcat_10/clip/MushyDepressedYakWoofer-BDgizP5XieMbg02-",
+  "layout": "fill",
+  "hook": "GRAND SLAM",
+  "hook_full": true,
+  "title": "Grand Slam #shorts",
+  "description": "Ein Schlag wie aus dem Lehrbuch. Original-Clip: thetomcat_10 – https://www.twitch.tv/thetomcat_10/clip/MushyDepressedYakWoofer-BDgizP5XieMbg02-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baseball #npc #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baseball",
+    "npc",
+    "funny"
+  ],
+  "tiktok": "Grand Slam ⚾ #gta6 #gtavi #fyp",
+  "instagram": "Grand Slam ⚾\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 16.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          10,
+          "Bitte schön.",
+          "TOMCAT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "thetomcat_10",
+  "credit": "Clip: thetomcat_10 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_koolkarsy_hauptfigur",
+  "source": "https://www.twitch.tv/koolkarsy/clip/JazzyBoxyTarsierCorgiDerp-yZtuV4T2ljm-4cm2",
+  "layout": "fill",
+  "hook": "ER DACHTE, ER IST DER HELD",
+  "hook_full": true,
+  "title": "Der NPC hielt sich für die Hauptfigur #shorts",
+  "description": "Ein NPC will mitspielen. Original-Clip: koolkarsy – https://www.twitch.tv/koolkarsy/clip/JazzyBoxyTarsierCorgiDerp-yZtuV4T2ljm-4cm2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Er dachte, er ist der Held 😂 #gta6 #gtavi #fyp",
+  "instagram": "Er dachte, er ist der Held 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          9,
+          "Ich hab doch gesagt, du kannst sie umdrehen, wenn du willst.",
+          "KOOLKARSY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "koolkarsy",
+  "credit": "Clip: koolkarsy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_ludawissy_feuerwehr",
+  "source": "https://www.twitch.tv/ludawissy/clip/HedonisticDarlingWatermelonM4xHeh-6gw9K_ScgpXjIh_Z",
+  "layout": "fill",
+  "hook": "ICH BIN KEIN SCHLECHTER MENSCH",
+  "hook_full": true,
+  "title": "Ich bin wirklich kein schlechter Mensch #shorts",
+  "description": "Mit dem Feuerwehrauto durch den Verkehr. Original-Clip: ludawissy – https://www.twitch.tv/ludawissy/clip/HedonisticDarlingWatermelonM4xHeh-6gw9K_ScgpXjIh_Z\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #feuerwehr #auto #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "feuerwehr",
+    "auto",
+    "funny"
+  ],
+  "tiktok": "Kein schlechter Mensch 🚒 #gta6 #gtavi #fyp",
+  "instagram": "Kein schlechter Mensch 🚒\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Ich verspreche, ich bin kein schlechter Mensch.",
+          "LUDAWISSY"
+        ],
+        [
+          3,
+          12,
+          "Oh nein. Schön.",
+          "LUDAWISSY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ludawissy",
+  "credit": "Clip: ludawissy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

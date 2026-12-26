@@ -1,0 +1,46 @@
+{
+  "id": "clip_alfredo_zerquetscht",
+  "source": "https://www.twitch.tv/alfredoplays/clip/FreezingCrypticTardigradeBlargNaut-dGLd2A5E51R5iEYh",
+  "layout": "fill",
+  "hook": "SO NAH DRAN",
+  "hook_full": true,
+  "title": "Fredo wird zerquetscht #shorts",
+  "description": "So nah war er dem Sprengstoff noch nie. Original-Clip: alfredoplays – https://www.twitch.tv/alfredoplays/clip/FreezingCrypticTardigradeBlargNaut-dGLd2A5E51R5iEYh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #explosion #wasted #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "explosion",
+    "wasted",
+    "fail"
+  ],
+  "tiktok": "So nah dran 💥 #gta6 #gtavi #fyp",
+  "instagram": "So nah dran 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20,
+      "focus": 0.5,
+      "subs": [
+        [
+          10,
+          16,
+          "Ehrlich gesagt war ich schon mal so nah am Sprengstoff.",
+          "ALFREDO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "alfredoplays",
+  "credit": "Clip: alfredoplays (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

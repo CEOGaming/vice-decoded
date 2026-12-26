@@ -1,0 +1,64 @@
+{
+  "id": "clip_lauren_dramatisch",
+  "source": "https://www.twitch.tv/laurenfreemusic/clip/GlamorousSlickYogurtLitFam-4rQcpN-wqQgKwGwi",
+  "layout": "fill",
+  "hook": "SO DRAMATISCH",
+  "hook_full": true,
+  "title": "Das war so dramatisch #shorts",
+  "description": "Und überhaupt nicht ihre Schuld. Original-Clip: laurenfreemusic – https://www.twitch.tv/laurenfreemusic/clip/GlamorousSlickYogurtLitFam-4rQcpN-wqQgKwGwi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #flucht #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "flucht",
+    "funny"
+  ],
+  "tiktok": "So dramatisch 🎭 #gta6 #gtavi #fyp",
+  "instagram": "So dramatisch 🎭\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Wir kommen lebend raus.",
+          "LAUREN"
+        ],
+        [
+          3,
+          10,
+          "Weil wir im Truck sitzen.",
+          "LAUREN"
+        ],
+        [
+          12,
+          23,
+          "Das war so dramatisch und nicht meine Schuld!",
+          "LAUREN"
+        ],
+        [
+          24,
+          29,
+          "Lächerlich. Absolut lächerlich.",
+          "LAUREN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "laurenfreemusic",
+  "credit": "Clip: laurenfreemusic (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

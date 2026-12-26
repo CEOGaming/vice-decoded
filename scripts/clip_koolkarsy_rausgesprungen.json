@@ -1,0 +1,52 @@
+{
+  "id": "clip_koolkarsy_rausgesprungen",
+  "source": "https://www.twitch.tv/koolkarsy/clip/DeafNimbleCocoaFutureMan-pY_Sxnh0pWS2cLP0",
+  "layout": "fill",
+  "hook": "WARUM SPRINGST DU RAUS?",
+  "hook_full": true,
+  "title": "Warum bist du rausgesprungen? #shorts",
+  "description": "Die neue Steuerung braucht Übung. Original-Clip: koolkarsy – https://www.twitch.tv/koolkarsy/clip/DeafNimbleCocoaFutureMan-pY_Sxnh0pWS2cLP0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #npc #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "npc",
+    "fail"
+  ],
+  "tiktok": "Warum springst du raus? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Warum springst du raus? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          11,
+          "Warum denn?",
+          "KOOLKARSY"
+        ],
+        [
+          11,
+          14.4,
+          "Warum bist du rausgesprungen?",
+          "KOOLKARSY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "koolkarsy",
+  "credit": "Clip: koolkarsy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

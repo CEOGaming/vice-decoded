@@ -1,0 +1,58 @@
+{
+  "id": "clip_nolz_karma",
+  "source": "https://www.twitch.tv/nolzwanted/clip/RoughPlayfulTortoiseCoolCat-Bx4XsLGzJ9pWRfWD",
+  "layout": "fill",
+  "hook": "SOFORT-KARMA",
+  "hook_full": true,
+  "title": "Sofort-Karma #shorts",
+  "description": "Wer mein Auto anfährt, bekommt es zurück. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/RoughPlayfulTortoiseCoolCat-Bx4XsLGzJ9pWRfWD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #karma #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "karma",
+    "funny"
+  ],
+  "tiktok": "Sofort-Karma 💥 #gta6 #gtavi #fyp",
+  "instagram": "Sofort-Karma 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Was? Hast du gerade mein Auto angefahren?",
+          "NOLZ"
+        ],
+        [
+          8,
+          21,
+          "Komm schon, die hat mein Auto angefahren!",
+          "NOLZ"
+        ],
+        [
+          21,
+          22,
+          "Unterschreib auf deiner Windschutzscheibe!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: nolzwanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
