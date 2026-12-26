@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Hallo, du brauchst meine Brille nicht putzen mit deinem Schwänzchen, Hallo!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Ah, Charlie, ey."
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Hallo, ich hab ein Scheib im Scheimgesicht."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Ich hab ein Scheib im Scheimgesicht."
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Hallo, ey, Charlie!"
+    },
+    {
+      "start": 20.9,
+      "end": 21.9,
+      "text": "Hör doch mal auf!"
+    },
+    {
+      "start": 25.6,
+      "end": 26.6,
+      "text": "Ey!"
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "Hallo!"
+    }
+  ]
+}

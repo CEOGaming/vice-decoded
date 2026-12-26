@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.9,
+      "text": "Okay, I'm trying again."
+    },
+    {
+      "start": 2.9,
+      "end": 8.8,
+      "text": "I'm cracked!"
+    },
+    {
+      "start": 8.8,
+      "end": 9.6,
+      "text": "I'm actually crying."
+    },
+    {
+      "start": 9.6,
+      "end": 10.4,
+      "text": "Oh."
+    },
+    {
+      "start": 10.4,
+      "end": 11.3,
+      "text": "Oh."
+    }
+  ]
+}

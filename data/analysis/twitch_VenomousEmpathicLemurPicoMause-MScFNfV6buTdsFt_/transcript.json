@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.2,
+      "text": "I mean, I didn't lose that much time, technically."
+    },
+    {
+      "start": 4.2,
+      "end": 9.2,
+      "text": "What are you doing, game?"
+    }
+  ]
+}

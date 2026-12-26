@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ja, gut, 1000 bucks."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Oh, ich wollte die Knar nicht rausholen."
+    },
+    {
+      "start": 19.9,
+      "end": 26.8,
+      "text": "Was jetzt, was?"
+    }
+  ]
+}

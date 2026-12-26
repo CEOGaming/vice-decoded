@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.3,
+      "text": "You trying to regulate me? Got a problem?"
+    },
+    {
+      "start": 3.3,
+      "end": 5.1,
+      "text": "Why you bringing robots?"
+    },
+    {
+      "start": 5.1,
+      "end": 12.1,
+      "text": "Kay, why don't you get on with it and take yourself out of the gene pool?"
+    },
+    {
+      "start": 12.1,
+      "end": 15.1,
+      "text": "Mmmmm, yeah me, yeah me, yeah me!"
+    },
+    {
+      "start": 15.1,
+      "end": 21.8,
+      "text": "Shit, oh fuck!"
+    },
+    {
+      "start": 21.8,
+      "end": 32.8,
+      "text": "Fucking robots trying to kill me."
+    },
+    {
+      "start": 32.8,
+      "end": 36.2,
+      "text": "Bear with me, close."
+    },
+    {
+      "start": 36.2,
+      "end": 43.4,
+      "text": "Bye, yo bro."
+    },
+    {
+      "start": 43.4,
+      "end": 45.4,
+      "text": "Suck my dick, yo robot!"
+    }
+  ]
+}

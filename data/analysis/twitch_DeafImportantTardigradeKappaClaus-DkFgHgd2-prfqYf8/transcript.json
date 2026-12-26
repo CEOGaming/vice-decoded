@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 7.8,
+      "text": "All I got to do is panic, which I will do naturally anyway, and then I have permission to leave."
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "Okay, bye."
+    },
+    {
+      "start": 9.8,
+      "end": 11.8,
+      "text": "Imagine if I did that."
+    },
+    {
+      "start": 11.8,
+      "end": 17.9,
+      "text": "That would be so funny, like, to study history and be like, I don't really, I don't really"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "feel today."
+    },
+    {
+      "start": 19.9,
+      "end": 25.3,
+      "text": "All right, I should use my free will, okay, bye."
+    }
+  ]
+}

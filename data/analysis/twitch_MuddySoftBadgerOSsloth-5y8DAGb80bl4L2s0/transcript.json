@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "I'm so sneaky they don't even know what I look like."
+    },
+    {
+      "start": 3.0,
+      "end": 7.0,
+      "text": "I'm so sneaky they can't."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Arrête."
+    },
+    {
+      "start": 2.2,
+      "end": 8.0,
+      "text": "Oh non, il se passe un truc !"
+    },
+    {
+      "start": 8.0,
+      "end": 16.5,
+      "text": "Oh putain, c'est pas possible. C'est pas vrai."
+    },
+    {
+      "start": 16.5,
+      "end": 20.3,
+      "text": "Quoi ?"
+    },
+    {
+      "start": 20.3,
+      "end": 27.4,
+      "text": "Attends, comment ça ? Il y a le ciel ? Hein ?"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "Hein ?"
+    }
+  ]
+}

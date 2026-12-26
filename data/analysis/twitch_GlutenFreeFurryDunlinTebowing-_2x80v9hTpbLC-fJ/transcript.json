@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.2,
+      "text": "On voit à travers la vitre."
+    },
+    {
+      "start": 6.2,
+      "end": 9.2,
+      "text": "J.J."
+    },
+    {
+      "start": 9.2,
+      "end": 12.2,
+      "text": "C'est sérieux là ?"
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "C'est bien sérieux Saint J.J.?"
+    }
+  ]
+}

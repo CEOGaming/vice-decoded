@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.8,
+      "text": "Peut-être pas, je suis pro."
+    },
+    {
+      "start": 5.8,
+      "end": 9.6,
+      "text": "Je vais me faire arracher, voilà."
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "Voilà, c'était sûr."
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Voilà, voilà."
+    },
+    {
+      "start": 15.6,
+      "end": 20.7,
+      "text": "C'est vraiment détestable ce mode course."
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Ah bah en plus je suis bien dans les graviers."
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "Nickel."
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Ouais bah je crois que je vais pas en faire beaucoup."
+    },
+    {
+      "start": 26.7,
+      "end": 29.7,
+      "text": "C'est vraiment détestable."
+    }
+  ]
+}

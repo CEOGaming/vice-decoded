@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "Tommy loved the pigs. This scares me. I feel like the pig is gonna eat the child"
+    },
+    {
+      "start": 4.1,
+      "end": 7.4,
+      "text": "Especially after the stuff was seen earlier. Yeah in the game"
+    },
+    {
+      "start": 8.2,
+      "end": 11.3,
+      "text": "Was it Donnie who got eaten by the pigs?"
+    },
+    {
+      "start": 11.3,
+      "end": 14.5,
+      "text": "This just freaks me out now. The pig is much bigger than the child"
+    },
+    {
+      "start": 14.5,
+      "end": 20.8,
+      "text": "I don't think a pig generally has this like desire to eat humans, especially when they're still alive, but"
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "It's just scary"
+    }
+  ]
+}

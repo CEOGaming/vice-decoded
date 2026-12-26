@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "Estás beselos y podiste."
+    },
+    {
+      "start": 13.6,
+      "end": 14.6,
+      "text": "Eso me decían."
+    },
+    {
+      "start": 23.7,
+      "end": 24.7,
+      "text": "Más gente, bro."
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "¡Eh, gromo!"
+    }
+  ]
+}

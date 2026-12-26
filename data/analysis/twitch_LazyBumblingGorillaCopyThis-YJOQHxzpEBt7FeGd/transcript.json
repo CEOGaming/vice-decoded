@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "oi!"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "nossa"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "acidente de trânsito"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "o vei, não mexa no celular galera"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "o carro vei"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "porra acabei de tomar o carro"
+    }
+  ]
+}

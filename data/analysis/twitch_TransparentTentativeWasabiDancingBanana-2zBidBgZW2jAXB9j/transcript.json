@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 5.3,
+      "text": "Oh, the last one was the best one."
+    },
+    {
+      "start": 5.3,
+      "end": 8.3,
+      "text": "I've been playing a normal game right now."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Fuck, that ain't my ass!"
+    },
+    {
+      "start": 10.3,
+      "end": 19.1,
+      "text": "I mean, say fuck it. I... this is the..."
+    },
+    {
+      "start": 19.1,
+      "end": 26.0,
+      "text": "I had nothing special."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "This isn't the one thing no one gave me."
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "It's the slightest fuck you."
+    }
+  ]
+}

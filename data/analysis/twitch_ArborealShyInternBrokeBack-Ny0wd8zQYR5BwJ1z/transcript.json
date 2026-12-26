@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.7,
+      "text": "You VIP nigga, they want you all up in there."
+    },
+    {
+      "start": 3.7,
+      "end": 6.3,
+      "text": "Shit, like put my face in between and..."
+    },
+    {
+      "start": 7.3,
+      "end": 8.7,
+      "text": "Nah, nah, nah, nah."
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "You serious, bruv?"
+    },
+    {
+      "start": 9.7,
+      "end": 12.3,
+      "text": "Hey, it's alright, bruv."
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "It's alright, isn't it?"
+    },
+    {
+      "start": 14.3,
+      "end": 16.7,
+      "text": "That's how the men don't do it, isn't it?"
+    },
+    {
+      "start": 16.7,
+      "end": 17.9,
+      "text": "Yeah, I hear you, man."
+    }
+  ]
+}

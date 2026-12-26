@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.8,
+      "end": 16.4,
+      "text": "Why are you running? Why is everybody running? Why is everybody running?"
+    },
+    {
+      "start": 18.2,
+      "end": 30.6,
+      "text": "Why is everybody running? Y'all don't need to run! Y'all don't need to run. Y'all don't need to run at all."
+    },
+    {
+      "start": 30.6,
+      "end": 32.6,
+      "text": "I'm a safe guy."
+    }
+  ]
+}

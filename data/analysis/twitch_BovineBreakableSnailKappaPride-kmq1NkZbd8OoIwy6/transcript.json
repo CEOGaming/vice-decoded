@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Okay, I got you."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Get me your hands."
+    },
+    {
+      "start": 5.0,
+      "end": 10.0,
+      "text": "Easy. Easy."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Shit."
+    },
+    {
+      "start": 12.0,
+      "end": 19.8,
+      "text": "Truck, Lou. Get the truck."
+    },
+    {
+      "start": 19.8,
+      "end": 46.9,
+      "text": "Get out of here, babe."
+    }
+  ]
+}
