@@ -1,0 +1,46 @@
+{
+  "id": "clip_ben_heli_tipp",
+  "source": "https://www.twitch.tv/english_ben/clip/SnappyFaithfulDonkeyMrDestructoid-ZFcT2FL2EaU08bwv",
+  "layout": "fill",
+  "hook": "NICHT DIREKT DRAUF",
+  "hook_full": true,
+  "title": "Den Heli nicht direkt über das Ziel #shorts",
+  "description": "Ein Fallschirmsprung mit Lektion. Original-Clip: english_ben – https://www.twitch.tv/english_ben/clip/SnappyFaithfulDonkeyMrDestructoid-ZFcT2FL2EaU08bwv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heli #fallschirm #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heli",
+    "fallschirm",
+    "fail"
+  ],
+  "tiktok": "Nicht direkt drauf 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Nicht direkt drauf 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 37.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          27,
+          36,
+          "Merken: den Heli nicht direkt über das Ziel stellen.",
+          "BEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "english_ben",
+  "credit": "Clip: english_ben (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

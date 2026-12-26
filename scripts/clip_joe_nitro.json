@@ -1,0 +1,52 @@
+{
+  "id": "clip_joe_nitro",
+  "source": "https://www.twitch.tv/joe_bartolozzi/clip/ArtisticSuspiciousFloofAliens-LnSwfZ21A2A3qka0",
+  "layout": "fill",
+  "hook": "NITRO AKTIVIERT",
+  "hook_full": true,
+  "title": "Wie hab ich das verloren? #shorts",
+  "description": "Nitro an, Problem gelöst. Original-Clip: joe_bartolozzi – https://www.twitch.tv/joe_bartolozzi/clip/ArtisticSuspiciousFloofAliens-LnSwfZ21A2A3qka0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #rennen #nitro",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "rennen",
+    "nitro"
+  ],
+  "tiktok": "Nitro aktiviert 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Nitro aktiviert 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Wie hab ich das gerade verloren?",
+          "JOE"
+        ],
+        [
+          7,
+          10,
+          "Okay, Nitro aktiviert.",
+          "JOE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "joe_bartolozzi",
+  "credit": "Clip: joe_bartolozzi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

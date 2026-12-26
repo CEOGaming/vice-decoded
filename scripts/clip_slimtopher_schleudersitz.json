@@ -1,0 +1,64 @@
+{
+  "id": "clip_slimtopher_schleudersitz",
+  "source": "https://www.twitch.tv/slimtopher/clip/GrossAltruisticTitanTBCheesePull-E8Pzasque71SaVGv",
+  "layout": "fill",
+  "hook": "SCHLEUDERSITZ",
+  "hook_full": true,
+  "title": "Der GTA-Schleudersitz #shorts",
+  "description": "Aus dem Auto geflogen und auf den Füßen gelandet. Original-Clip: slimtopher – https://www.twitch.tv/slimtopher/clip/GrossAltruisticTitanTBCheesePull-E8Pzasque71SaVGv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #physik #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "physik",
+    "funny"
+  ],
+  "tiktok": "Schleudersitz 🚀 #gta6 #gtavi #fyp",
+  "instagram": "Schleudersitz 🚀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 33,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3,
+          "Oh nein, oh nein!",
+          "SLIMTOPHER"
+        ],
+        [
+          3,
+          11,
+          "Woah!",
+          "SLIMTOPHER"
+        ],
+        [
+          15,
+          20,
+          "Was ist gerade passiert?",
+          "SLIMTOPHER"
+        ],
+        [
+          22,
+          31,
+          "Wir sind aus dem Auto geflogen und auf den Füßen gelandet!",
+          "SLIMTOPHER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "slimtopher",
+  "credit": "Clip: slimtopher (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

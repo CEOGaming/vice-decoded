@@ -1,0 +1,52 @@
+{
+  "id": "clip_volkan_schwimm",
+  "source": "https://www.twitch.tv/volkanesmer/clip/ShortTrappedMangoKappaWealth-9Gfi0Pnx3pNirgZD",
+  "layout": "fill",
+  "hook": "SCHWIMM EINFACH!",
+  "hook_full": true,
+  "title": "Schwimm einfach, ohne dass dich das Krokodil erwischt #shorts",
+  "description": "Leichter gesagt als getan. Original-Clip: volkanesmer – https://www.twitch.tv/volkanesmer/clip/ShortTrappedMangoKappaWealth-9Gfi0Pnx3pNirgZD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wasser #sprung #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wasser",
+    "sprung",
+    "deutsch"
+  ],
+  "tiktok": "Schwimm einfach! 🏊 #gta6 #gtavi #fyp",
+  "instagram": "Schwimm einfach! 🏊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          5,
+          "Schwimm einfach, ohne dass dich das Krokodil erwischt!",
+          "VOLKAN"
+        ],
+        [
+          7,
+          14,
+          "Leichter gesagt als getan. Und dann noch eine Arschbombe!",
+          "VOLKAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "volkanesmer",
+  "credit": "Clip: volkanesmer (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

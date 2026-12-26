@@ -1,0 +1,52 @@
+{
+  "id": "clip_fibii_sofort",
+  "source": "https://www.twitch.tv/fibii/clip/FlirtyViscousDogRitzMitz-TynQas5yhmOcG-VK",
+  "layout": "fill",
+  "hook": "HAB ICH SUPER KAPIERT",
+  "hook_full": true,
+  "title": "Sofort verstanden #shorts",
+  "description": "Fibii hat das Spiel komplett durchschaut. Original-Clip: fibii – https://www.twitch.tv/fibii/clip/FlirtyViscousDogRitzMitz-TynQas5yhmOcG-VK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Super kapiert 😂 #gta6 #gtavi #fyp",
+  "instagram": "Super kapiert 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 5.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Ich hab's grad super kapiert, ja!",
+          "FIBII"
+        ],
+        [
+          2,
+          5.3,
+          "Ach du Schande!",
+          "FIBII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fibii",
+  "credit": "Clip: fibii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

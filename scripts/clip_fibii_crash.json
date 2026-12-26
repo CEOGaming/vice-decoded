@@ -1,0 +1,70 @@
+{
+  "id": "clip_fibii_crash",
+  "source": "https://www.twitch.tv/fibii/clip/StylishHotShrewFrankerZ-kC50L1V_7hn4qI6A",
+  "layout": "fill",
+  "hook": "WIE OFT CRASHT SIE?",
+  "hook_full": true,
+  "title": "Wie oft crasht sie noch? #shorts",
+  "description": "Ein Unfall jagt den nächsten. Original-Clip: fibii – https://www.twitch.tv/fibii/clip/StylishHotShrewFrankerZ-kC50L1V_7hn4qI6A\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Wie oft crasht sie? 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Wie oft crasht sie? 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          10,
+          "Oh, ey! Leute! Ich hab Hunger!",
+          "FIBII"
+        ],
+        [
+          14,
+          16,
+          "Ich weiß nicht, was hier gerade passiert.",
+          "FIBII"
+        ],
+        [
+          18,
+          20,
+          "Ich glaube, ich muss den Autopiloten anmachen.",
+          "FIBII"
+        ],
+        [
+          20,
+          28,
+          "Die Autos sind heute echt schlimm. Wir haben keinen guten Tag.",
+          "FIBII"
+        ],
+        [
+          28,
+          32,
+          "Bruder, was mach ich hier?",
+          "FIBII"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fibii",
+  "credit": "Clip: fibii (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

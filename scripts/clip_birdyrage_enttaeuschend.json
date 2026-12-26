@@ -1,0 +1,52 @@
+{
+  "id": "clip_birdyrage_enttaeuschend",
+  "source": "https://www.twitch.tv/birdyrage/clip/ThankfulPoorPizzaDoubleRainbow-ivKoLXd7DHuxhxH4",
+  "layout": "fill",
+  "hook": "DAS WAR ENTTÄUSCHEND",
+  "hook_full": true,
+  "title": "Das war enttäuschend #shorts",
+  "description": "Hier gibt's nichts zu sehen, außer Feuerwerk. Original-Clip: birdyrage – https://www.twitch.tv/birdyrage/clip/ThankfulPoorPizzaDoubleRainbow-ivKoLXd7DHuxhxH4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #feuerwerk #lucia #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "feuerwerk",
+    "lucia",
+    "funny"
+  ],
+  "tiktok": "Enttäuschend 🎆 #gta6 #gtavi #fyp",
+  "instagram": "Enttäuschend 🎆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          12,
+          "Okay, warte, komm rein.",
+          "BIRDYRAGE"
+        ],
+        [
+          12,
+          22,
+          "Hier gibt's nichts zu sehen, außer vielleicht Feuerwerk.",
+          "BIRDYRAGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "birdyrage",
+  "credit": "Clip: birdyrage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

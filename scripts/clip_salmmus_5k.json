@@ -1,0 +1,52 @@
+{
+  "id": "clip_salmmus_5k",
+  "source": "https://www.twitch.tv/salmmus/clip/StupidRespectfulClamMcaT-NZYh6IiyE2cRyopb",
+  "layout": "fill",
+  "hook": "DIE LEICHTESTEN 5K",
+  "hook_full": true,
+  "title": "Die leichtesten 5000 aller Zeiten #shorts",
+  "description": "Oder doch nicht. Original-Clip: salmmus – https://www.twitch.tv/salmmus/clip/StupidRespectfulClamMcaT-NZYh6IiyE2cRyopb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #geld #motorrad #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "geld",
+    "motorrad",
+    "wasted"
+  ],
+  "tiktok": "Die leichtesten 5k 💸 #gta6 #gtavi #fyp",
+  "instagram": "Die leichtesten 5k 💸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 21.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          12,
+          "Die leichtesten 5000, die ich je verdient habe!",
+          "SALMMUS"
+        ],
+        [
+          12,
+          16,
+          "Vergesst es.",
+          "SALMMUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "salmmus",
+  "credit": "Clip: salmmus (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

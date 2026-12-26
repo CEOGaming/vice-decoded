@@ -1,0 +1,64 @@
+{
+  "id": "clip_budibros_hundi",
+  "source": "https://www.twitch.tv/budibros/clip/HonestMotionlessQueleaBudBlast-cbniNqJMhushxUJj",
+  "layout": "fill",
+  "hook": "HUNDI STREICHELN",
+  "hook_full": true,
+  "title": "Erstmal den Hund streicheln #shorts",
+  "description": "Wichtiger als jede Mission. Original-Clip: budibros – https://www.twitch.tv/budibros/clip/HonestMotionlessQueleaBudBlast-cbniNqJMhushxUJj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hund #streicheln #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hund",
+    "streicheln",
+    "deutsch"
+  ],
+  "tiktok": "Hundi streicheln 🐶 #gta6 #gtavi #fyp",
+  "instagram": "Hundi streicheln 🐶\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          9,
+          "So, jetzt muss ich um die Ecke gehen. Oh!",
+          "BUDIBROS"
+        ],
+        [
+          10,
+          18,
+          "Hier, hier, hier! Streicheln!",
+          "BUDIBROS"
+        ],
+        [
+          19,
+          25,
+          "Ja, du Kleine! Ja, nochmal streicheln!",
+          "BUDIBROS"
+        ],
+        [
+          27,
+          33,
+          "Ja, süß, süß, süß! Na gut.",
+          "BUDIBROS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "budibros",
+  "credit": "Clip: budibros (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

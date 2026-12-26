@@ -1,0 +1,46 @@
+{
+  "id": "clip_righthand_road_rage",
+  "source": "https://www.twitch.tv/righthandleader/clip/EnjoyableEsteemedBaguetteANELE-HMe_CbwHWsyyY5cp",
+  "layout": "fill",
+  "hook": "ROAD RAGE",
+  "hook_full": true,
+  "title": "Road Rage auf offener Straße #shorts",
+  "description": "Ein Danke zur rechten Zeit. Original-Clip: righthandleader – https://www.twitch.tv/righthandleader/clip/EnjoyableEsteemedBaguetteANELE-HMe_CbwHWsyyY5cp\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #streit #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "streit",
+    "funny"
+  ],
+  "tiktok": "Road Rage 😤 #gta6 #gtavi #fyp",
+  "instagram": "Road Rage 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          27,
+          "Danke.",
+          "RIGHTHANDLEADER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "righthandleader",
+  "credit": "Clip: righthandleader (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

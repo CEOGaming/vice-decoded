@@ -1,0 +1,58 @@
+{
+  "id": "clip_knirpz_code_7777",
+  "source": "https://www.twitch.tv/knirpzbanane/clip/SweetAnnoyingNewtDeIlluminati-2_ospwV4ea22cKAY",
+  "layout": "fill",
+  "hook": "CODE 7777?",
+  "hook_full": true,
+  "title": "Ich versuch mal 7777 #shorts",
+  "description": "Ein Tresor, ein geratener Code. Original-Clip: knirpzbanane – https://www.twitch.tv/knirpzbanane/clip/SweetAnnoyingNewtDeIlluminati-2_ospwV4ea22cKAY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tresor #code #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tresor",
+    "code",
+    "deutsch"
+  ],
+  "tiktok": "Code 7777? 🔐 #gta6 #gtavi #fyp",
+  "instagram": "Code 7777? 🔐\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7,
+          "Gar nicht gut. Ich versuche mal einen Code einzugeben.",
+          "KNIRPZ"
+        ],
+        [
+          7,
+          15,
+          "7777... Digga, was?",
+          "KNIRPZ"
+        ],
+        [
+          15,
+          23,
+          "Bro, was zur Hölle?",
+          "KNIRPZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "knirpzbanane",
+  "credit": "Clip: knirpzbanane (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

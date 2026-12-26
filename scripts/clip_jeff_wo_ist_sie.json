@@ -1,0 +1,52 @@
+{
+  "id": "clip_jeff_wo_ist_sie",
+  "source": "https://www.twitch.tv/jeffderipper22ttv/clip/ProudPeppyPepperoniWoofer-Zklh47ANLmBtg7Fp",
+  "layout": "fill",
+  "hook": "WO IST SIE DENN?",
+  "hook_full": true,
+  "title": "Was macht die da? #shorts",
+  "description": "Eine NPC verschwindet hinter der Wand. Original-Clip: jeffderipper22ttv – https://www.twitch.tv/jeffderipper22ttv/clip/ProudPeppyPepperoniWoofer-Zklh47ANLmBtg7Fp\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #fail #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "fail",
+    "deutsch"
+  ],
+  "tiktok": "Wo ist sie denn? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist sie denn? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          10,
+          "Die stirbt wahrscheinlich gerade hinter der Wand. Wo ist sie denn?",
+          "JEFF"
+        ],
+        [
+          17,
+          30,
+          "Was macht die, Digga? Ich schwöre...",
+          "JEFF"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jeffderipper22ttv",
+  "credit": "Clip: jeffderipper22ttv (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

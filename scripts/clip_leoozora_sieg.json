@@ -1,0 +1,70 @@
+{
+  "id": "clip_leoozora_sieg",
+  "source": "https://www.twitch.tv/leoozora/clip/TiredImportantBaconItsBoshyTime-UF7ZBvisv2e-J5eP",
+  "layout": "fill",
+  "hook": "ZÄHLT ALS SIEG!",
+  "hook_full": true,
+  "title": "Zählt als Sieg #shorts",
+  "description": "Ein Rennen zur Ausfahrt 19. Original-Clip: leoozora – https://www.twitch.tv/leoozora/clip/TiredImportantBaconItsBoshyTime-UF7ZBvisv2e-J5eP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #auto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "auto",
+    "deutsch"
+  ],
+  "tiktok": "Zählt als Sieg! 🏁 #gta6 #gtavi #fyp",
+  "instagram": "Zählt als Sieg! 🏁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 39.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          6,
+          "Bock auf ein Rennen? Natürlich!",
+          "LEOOZORA"
+        ],
+        [
+          11,
+          13,
+          "Fahr ein Rennen zur Ausfahrt 19!",
+          "NPC"
+        ],
+        [
+          20,
+          29,
+          "Alter!",
+          "LEOOZORA"
+        ],
+        [
+          29,
+          38,
+          "Ups!",
+          "LEOOZORA"
+        ],
+        [
+          38,
+          39.8,
+          "Zählt als Sieg!",
+          "LEOOZORA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "leoozora",
+  "credit": "Clip: leoozora (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

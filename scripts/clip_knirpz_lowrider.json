@@ -1,0 +1,64 @@
+{
+  "id": "clip_knirpz_lowrider",
+  "source": "https://www.twitch.tv/knirpzbanane/clip/DelightfulAffluentGorillaKappaWealth-alYpvSWWOgAshMZW",
+  "layout": "fill",
+  "hook": "LOWRIDER!",
+  "hook_full": true,
+  "title": "Lowrider wie in San Andreas #shorts",
+  "description": "Kann man die Hydraulik benutzen? Original-Clip: knirpzbanane – https://www.twitch.tv/knirpzbanane/clip/DelightfulAffluentGorillaKappaWealth-alYpvSWWOgAshMZW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lowrider #auto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lowrider",
+    "auto",
+    "deutsch"
+  ],
+  "tiktok": "Lowrider! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Lowrider! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          9,
+          "Okay, schnell weg hier.",
+          "KNIRPZ"
+        ],
+        [
+          9,
+          21,
+          "Lowrider! Boah! Geil!",
+          "KNIRPZ"
+        ],
+        [
+          23,
+          27,
+          "Kann man hier irgendwie die Hydraulik benutzen?",
+          "KNIRPZ"
+        ],
+        [
+          27,
+          30,
+          "Ich sag immer wieder: bei GTA San Andreas...",
+          "KNIRPZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "knirpzbanane",
+  "credit": "Clip: knirpzbanane (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

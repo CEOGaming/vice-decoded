@@ -1,0 +1,64 @@
+{
+  "id": "clip_rapdon_npcs",
+  "source": "https://www.twitch.tv/rapdon44328/clip/RacyPlayfulPeanutFloof-nZucH9zwHNSwyly7",
+  "layout": "fill",
+  "hook": "NPCS SIND ZU WILD",
+  "hook_full": true,
+  "title": "Die NPCs sind zu wild #shorts",
+  "description": "Ein Ruf, ein Auto, ein Motorschaden. Original-Clip: rapdon44328 – https://www.twitch.tv/rapdon44328/clip/RacyPlayfulPeanutFloof-nZucH9zwHNSwyly7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #auto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "auto",
+    "deutsch"
+  ],
+  "tiktok": "NPCs zu wild 😂 #gta6 #gtavi #fyp",
+  "instagram": "NPCs zu wild 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10,
+          "Hey! Ich bin da! Ich bin da!",
+          "NPC"
+        ],
+        [
+          12,
+          16,
+          "Ich bin in einem Auto! Leute!",
+          "NPC"
+        ],
+        [
+          26,
+          28,
+          "Mein Motor ist kaputt!",
+          "RAPDON"
+        ],
+        [
+          28,
+          29.7,
+          "Ich muss wieder ein Auto klauen!",
+          "RAPDON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rapdon44328",
+  "credit": "Clip: rapdon44328 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

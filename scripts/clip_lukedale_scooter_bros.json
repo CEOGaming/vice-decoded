@@ -1,0 +1,52 @@
+{
+  "id": "clip_lukedale_scooter_bros",
+  "source": "https://www.twitch.tv/lukedalelive/clip/GlutenFreeShakingHamsterHeyGuys-AhKHvdkFiqFRcODK",
+  "layout": "fill",
+  "hook": "DANKE FÜR SCOOTER BROS",
+  "hook_full": true,
+  "title": "Danke, dass du Scooter Bros nutzt #shorts",
+  "description": "Einen wunderschönen Tag noch. Original-Clip: lukedalelive – https://www.twitch.tv/lukedalelive/clip/GlutenFreeShakingHamsterHeyGuys-AhKHvdkFiqFRcODK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #lucia #funny",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "lucia",
+    "funny"
+  ],
+  "tiktok": "Scooter Bros 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Scooter Bros 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 32.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Danke, dass du Scooter Bros nutzt. Hab einen tollen Tag!",
+          "LUKEDALE"
+        ],
+        [
+          11,
+          14,
+          "So hat sie das nicht gesagt.",
+          "LUKEDALE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "lukedalelive",
+  "credit": "Clip: lukedalelive (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

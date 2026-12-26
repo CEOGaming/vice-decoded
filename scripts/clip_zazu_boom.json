@@ -1,0 +1,46 @@
+{
+  "id": "clip_zazu_boom",
+  "source": "https://www.twitch.tv/zazu_live/clip/ClearExcitedBottleGingerPower-3eMiPgTj7JZC-yQj",
+  "layout": "fill",
+  "hook": "ICH WOLLTE NUR AUSRAUBEN",
+  "hook_full": true,
+  "title": "Boom! #shorts",
+  "description": "Ein Überfall mit Feuerwerk. Original-Clip: zazu_live – https://www.twitch.tv/zazu_live/clip/ClearExcitedBottleGingerPower-3eMiPgTj7JZC-yQj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #explosion #ueberfall #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "explosion",
+    "ueberfall",
+    "deutsch"
+  ],
+  "tiktok": "Boom! 💥 #gta6 #gtavi #fyp",
+  "instagram": "Boom! 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 21.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          16,
+          "Wow, ich wollte doch nur jemanden ausrauben. Was ist denn da los?",
+          "ZAZU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "zazu_live",
+  "credit": "Clip: zazu_live (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

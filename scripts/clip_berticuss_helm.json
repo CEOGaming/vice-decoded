@@ -1,0 +1,46 @@
+{
+  "id": "clip_berticuss_helm",
+  "source": "https://www.twitch.tv/berticuss/clip/TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U",
+  "layout": "fill",
+  "hook": "DESHALB HELM TRAGEN",
+  "hook_full": true,
+  "title": "Deshalb tragt man einen Helm #shorts",
+  "description": "Ein Motorradunfall mit Lerneffekt. Original-Clip: berticuss – https://www.twitch.tv/berticuss/clip/TemperedMotionlessOpossumVoHiYo-x4Kdfsda8utQ5P0U\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #crash #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "crash",
+    "fail"
+  ],
+  "tiktok": "Deshalb Helm tragen ⛑️ #gta6 #gtavi #fyp",
+  "instagram": "Deshalb Helm tragen ⛑️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28,
+      "focus": 0.5,
+      "subs": [
+        [
+          6,
+          12,
+          "Was ist passiert? Das ist nicht gut.",
+          "BERTICUSS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "berticuss",
+  "credit": "Clip: berticuss (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

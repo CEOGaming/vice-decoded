@@ -1,0 +1,52 @@
+{
+  "id": "clip_ricardo_handy",
+  "source": "https://www.twitch.tv/ricardo_vsg/clip/GenerousAmorphousGuanacoBloodTrail--K2-0ujlSMyuKfju",
+  "layout": "fill",
+  "hook": "HANDY WEG AM STEUER",
+  "hook_full": true,
+  "title": "Deshalb: Handy weg am Steuer #shorts",
+  "description": "Ein kurzer Blick aufs Handy reicht. Original-Clip: ricardo_vsg – https://www.twitch.tv/ricardo_vsg/clip/GenerousAmorphousGuanacoBloodTrail--K2-0ujlSMyuKfju\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #handy #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "handy",
+    "deutsch"
+  ],
+  "tiktok": "Handy weg am Steuer 📱 #gta6 #gtavi #fyp",
+  "instagram": "Handy weg am Steuer 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          15,
+          "Der Profi hat alles im Griff.",
+          "RICARDO"
+        ],
+        [
+          15,
+          18,
+          "Deswegen: Handy weg am Steuer.",
+          "RICARDO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ricardo_vsg",
+  "credit": "Clip: ricardo_vsg (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
