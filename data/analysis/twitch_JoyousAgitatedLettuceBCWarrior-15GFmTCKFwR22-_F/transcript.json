@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 11.9,
+      "text": "Okay, the stunt jump I'm looking for is most likely this, so let's hit it. I need to hit it a little faster next time"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "Okay, we failed"
+    },
+    {
+      "start": 15.3,
+      "end": 31.4,
+      "text": "Let's do it on our motorbike next time. That's everyone freaking out. Are you the woman I hit?"
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "Lucia, help me"
+    },
+    {
+      "start": 37.8,
+      "end": 40.2,
+      "text": "Jeez, Lucia, did you just snap her fucking wrist?"
+    }
+  ]
+}

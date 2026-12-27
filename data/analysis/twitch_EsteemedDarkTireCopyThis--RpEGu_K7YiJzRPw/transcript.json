@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 6.5,
+      "text": "C'est en espèce de perlé un peu avec des reflets un peu rosé putain c'est beau hein."
+    },
+    {
+      "start": 7.5,
+      "end": 8.5,
+      "text": "Magnifique."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Merde Jay !"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Non ! Arrête !"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Que s'il s'est passé ?"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Merde il s'est passé quoi ?"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Mais attends je roulais, il n'y a rien eu de spécial ?"
+    },
+    {
+      "start": 25.0,
+      "end": 26.0,
+      "text": "Oh non !"
+    },
+    {
+      "start": 27.0,
+      "end": 28.0,
+      "text": "Merde !"
+    }
+  ]
+}

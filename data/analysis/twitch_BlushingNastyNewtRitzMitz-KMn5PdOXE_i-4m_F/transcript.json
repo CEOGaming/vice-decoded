@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I did it with the online mode"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "as you can see"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "it's really hard"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "I really hate it"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "it's annoying"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "you did it"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "you did it"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "did you clip it?"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "okay"
+    }
+  ]
+}

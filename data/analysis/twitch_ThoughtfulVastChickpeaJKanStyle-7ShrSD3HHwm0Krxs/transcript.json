@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 5.2,
+      "text": "Like you know what I mean like like so can I do this and just like change?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.8,
+      "text": "Yeah, oh, you should tell me that"
+    },
+    {
+      "start": 12.6,
+      "end": 24.5,
+      "text": "But we really did all that"
+    },
+    {
+      "start": 24.6,
+      "end": 29.8,
+      "text": "No, it's not funny. We really did all that. No, it's not funny. So we really did all that just so"
+    },
+    {
+      "start": 30.4,
+      "end": 34.3,
+      "text": "No, it's not funny. So we really just did all no, I'm not laughing"
+    },
+    {
+      "start": 34.3,
+      "end": 39.4,
+      "text": "So we did all that evading all of that like all of that just so that that"
+    },
+    {
+      "start": 39.4,
+      "end": 47.7,
+      "text": "Okay, got it. Okay. Okay. No, no, no, that's fine with me. I still got my"
+    }
+  ]
+}

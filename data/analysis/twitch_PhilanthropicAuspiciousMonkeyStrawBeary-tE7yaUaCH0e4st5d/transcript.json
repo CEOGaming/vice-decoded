@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Oh"
+    },
+    {
+      "start": 20.2,
+      "end": 27.9,
+      "text": "No, I don't want to I don't want to know I did it"
+    },
+    {
+      "start": 28.7,
+      "end": 32.7,
+      "text": "You know what I'm doing"
+    },
+    {
+      "start": 41.9,
+      "end": 43.9,
+      "text": "Thing goes too fast"
+    }
+  ]
+}

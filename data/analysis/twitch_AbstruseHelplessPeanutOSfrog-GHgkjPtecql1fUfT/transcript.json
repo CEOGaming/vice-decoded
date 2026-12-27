@@ -9,35 +9,30 @@
     {
       "start": 2.0,
       "end": 5.6,
-      "text": "GIN!"
+      "text": "Yeah!"
     },
     {
       "start": 5.6,
       "end": 11.2,
-      "text": "Yo, they killed him!"
+      "text": "Yo, they killed me!"
     },
     {
       "start": 11.2,
       "end": 16.9,
-      "text": "You gotta see the chug, bro."
+      "text": "You gotta see the chuck, bro."
     },
     {
       "start": 16.9,
       "end": 23.9,
-      "text": "It's the chug on me."
+      "text": "It's the chuck on me, too."
     },
     {
-      "start": 23.9,
-      "end": 25.9,
-      "text": "Dude..."
-    },
-    {
-      "start": 25.9,
-      "end": 27.9,
+      "start": 26.9,
+      "end": 28.9,
       "text": "He dropped the bag!"
     },
     {
-      "start": 27.9,
+      "start": 28.9,
       "end": 29.9,
       "text": "They killed him on the..."
     }

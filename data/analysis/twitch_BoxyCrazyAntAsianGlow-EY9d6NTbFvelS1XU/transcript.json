@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.1,
+      "text": "Yo creo que soy un poco, la verdad."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Yo creo que soy un poco... Vale, espérate."
+    }
+  ]
+}

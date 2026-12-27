@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Dann kannst du mal nach vorne laufen."
+    },
+    {
+      "start": 7.0,
+      "end": 16.3,
+      "text": "Ob ich polizär komme, kannst du alles luten da drin."
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "Geh mal in die Dusse hinten rein."
+    },
+    {
+      "start": 18.3,
+      "end": 22.0,
+      "text": "Da liegt noch noch was."
+    },
+    {
+      "start": 22.0,
+      "end": 24.4,
+      "text": "Ah, jetzt."
+    },
+    {
+      "start": 24.4,
+      "end": 27.7,
+      "text": "Oh."
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "Ah."
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Da ist niemand."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "You see y'all, y'all been the best couple in town."
+    },
+    {
+      "start": 3.3,
+      "end": 5.7,
+      "text": "I like y'all, y'all look good together."
+    },
+    {
+      "start": 5.7,
+      "end": 7.6,
+      "text": "Y'all stupid, being a racially married."
+    },
+    {
+      "start": 7.6,
+      "end": 10.5,
+      "text": "That's when two races get together and marry each other."
+    },
+    {
+      "start": 10.5,
+      "end": 12.4,
+      "text": "Y'all should do that."
+    },
+    {
+      "start": 12.4,
+      "end": 14.7,
+      "text": "Some places we're in like that, but I don't care."
+    },
+    {
+      "start": 14.7,
+      "end": 16.9,
+      "text": "Y'all good people to this neighborhood, so."
+    },
+    {
+      "start": 16.9,
+      "end": 17.9,
+      "text": "Yeah, do that."
+    }
+  ]
+}

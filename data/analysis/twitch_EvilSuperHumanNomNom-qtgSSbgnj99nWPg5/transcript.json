@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "C'est ce que j'ai, c'est ce qu'il y a, j'te crois que j'ai mis."
+    },
+    {
+      "start": 4.0,
+      "end": 7.4,
+      "text": "Ah t'en penses quoi, du brevet."
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "C'est du loup, c'est du loup."
+    },
+    {
+      "start": 9.4,
+      "end": 19.8,
+      "text": "Même un mec qui t'explote le raté, il peut pas le rater, c'est impossible."
+    },
+    {
+      "start": 19.8,
+      "end": 20.8,
+      "text": "Tu l'as?"
+    },
+    {
+      "start": 20.8,
+      "end": 22.8,
+      "text": "Bien sûr, je l'ai mentionné en preuve, j'crois."
+    }
+  ]
+}

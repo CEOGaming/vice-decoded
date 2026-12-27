@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.8,
+      "text": "I have to kill this guy, no."
+    },
+    {
+      "start": 6.8,
+      "end": 8.0,
+      "text": "I'm not going to kill him."
+    },
+    {
+      "start": 8.0,
+      "end": 10.2,
+      "text": "I'm not going to kill him!"
+    },
+    {
+      "start": 15.5,
+      "end": 16.4,
+      "text": "There you go."
+    },
+    {
+      "start": 16.4,
+      "end": 17.5,
+      "text": "Name!"
+    },
+    {
+      "start": 20.1,
+      "end": 22.7,
+      "text": "Go, go, go, go, go, go, go, go!"
+    },
+    {
+      "start": 22.7,
+      "end": 26.9,
+      "text": "Stop!"
+    },
+    {
+      "start": 29.5,
+      "end": 32.2,
+      "text": "Quiet, quiet, quiet, quiet, quiet, quiet!"
+    },
+    {
+      "start": 32.2,
+      "end": 33.7,
+      "text": "Do you want to play?"
+    },
+    {
+      "start": 33.7,
+      "end": 34.8,
+      "text": "There you go."
+    },
+    {
+      "start": 34.8,
+      "end": 59.3,
+      "text": "What's your word, then?"
+    }
+  ]
+}

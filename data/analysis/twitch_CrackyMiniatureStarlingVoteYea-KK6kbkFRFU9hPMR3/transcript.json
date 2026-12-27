@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "What's up? Hold on, I'm with the HOOLS!"
+    },
+    {
+      "start": 2.8,
+      "end": 5.4,
+      "text": "Man, I don't give a fuck! Y'all can kill him right now!"
+    },
+    {
+      "start": 5.4,
+      "end": 8.7,
+      "text": "I'm with the HOOLS! My girl out here with the dudes at the gym!"
+    },
+    {
+      "start": 8.7,
+      "end": 11.7,
+      "text": "I gotta get- I gotta get it how I live!"
+    },
+    {
+      "start": 11.7,
+      "end": 15.7,
+      "text": "I gotta get it how I live! I'm in the function right now."
+    },
+    {
+      "start": 15.7,
+      "end": 18.7,
+      "text": "I'm with the bitches right now."
+    },
+    {
+      "start": 18.7,
+      "end": 20.2,
+      "text": "I'm making it happen."
+    }
+  ]
+}

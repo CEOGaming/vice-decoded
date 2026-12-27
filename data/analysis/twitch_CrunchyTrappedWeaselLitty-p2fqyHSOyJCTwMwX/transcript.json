@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "I can't really buck anything yet."
+    },
+    {
+      "start": 3.8,
+      "end": 7.6,
+      "text": "I'm just gonna sleep."
+    },
+    {
+      "start": 7.6,
+      "end": 10.8,
+      "text": "Aw, that's me liking our friend."
+    },
+    {
+      "start": 10.8,
+      "end": 20.8,
+      "text": "Look at the zombies."
+    },
+    {
+      "start": 20.8,
+      "end": 22.9,
+      "text": "Thank you for the seven streams streak."
+    },
+    {
+      "start": 22.9,
+      "end": 24.2,
+      "text": "Thank you guys for watching."
+    },
+    {
+      "start": 24.2,
+      "end": 25.6,
+      "text": "Thank you for the bits."
+    }
+  ]
+}

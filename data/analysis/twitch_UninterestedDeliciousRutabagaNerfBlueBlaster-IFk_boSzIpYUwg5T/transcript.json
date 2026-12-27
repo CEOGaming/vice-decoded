@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 12.4,
+      "end": 27.1,
+      "text": "Want this job now, how do I apply hello cutie pie wait wait what's happening now stay away from my what?"
+    },
+    {
+      "start": 33.6,
+      "end": 35.6,
+      "text": "I thought we were friends"
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "Oh boy"
+    },
+    {
+      "start": 42.9,
+      "end": 45.8,
+      "text": "Give me a good one. Oh, yeah, clean"
+    },
+    {
+      "start": 57.6,
+      "end": 59.8,
+      "text": "It's fine you can't see them now you can't see them"
+    }
+  ]
+}

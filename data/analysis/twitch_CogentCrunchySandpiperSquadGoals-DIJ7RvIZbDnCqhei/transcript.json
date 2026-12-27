@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "What the hell? What's going on?"
+    },
+    {
+      "start": 5.7,
+      "end": 8.7,
+      "text": "What the fuck? What the hell was that?"
+    }
+  ]
+}

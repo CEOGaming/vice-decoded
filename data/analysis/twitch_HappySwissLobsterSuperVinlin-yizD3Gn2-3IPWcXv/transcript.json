@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Good"
+    },
+    {
+      "start": 5.8,
+      "end": 10.1,
+      "text": "Is that a pause is that a dog or a squirrel which one"
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "What is that? That's a dog"
+    },
+    {
+      "start": 14.6,
+      "end": 19.0,
+      "text": "Get out of the road"
+    },
+    {
+      "start": 19.0,
+      "end": 27.8,
+      "text": "Get out of the room"
+    },
+    {
+      "start": 27.8,
+      "end": 32.1,
+      "text": "No"
+    },
+    {
+      "start": 32.1,
+      "end": 34.5,
+      "text": "What is it doing? It's just standing there"
+    },
+    {
+      "start": 35.2,
+      "end": 39.0,
+      "text": "Well, no one's hit it so far"
+    },
+    {
+      "start": 39.2,
+      "end": 41.2,
+      "text": "Get out of the room! Get out of the room!"
+    },
+    {
+      "start": 41.6,
+      "end": 46.7,
+      "text": "It's the fucking king at a highway. Oh my god. Did the dog change?"
+    },
+    {
+      "start": 47.4,
+      "end": 50.5,
+      "text": "That's a different dog. What the fuck just happened?"
+    }
+  ]
+}

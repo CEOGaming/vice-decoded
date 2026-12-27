@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "We need to be honest. What's happening?"
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "I put the duck."
+    },
+    {
+      "start": 6.8,
+      "end": 9.8,
+      "text": "I saw a meme of like pretending to be like a bugle or something."
+    },
+    {
+      "start": 9.8,
+      "end": 18.8,
+      "text": "Hey, what's your name?"
+    },
+    {
+      "start": 18.8,
+      "end": 19.8,
+      "text": "Hi."
+    },
+    {
+      "start": 19.8,
+      "end": 31.7,
+      "text": "Where'd you duck?"
+    },
+    {
+      "start": 31.7,
+      "end": 53.5,
+      "text": "He goes, am I gone?"
+    },
+    {
+      "start": 53.5,
+      "end": 54.5,
+      "text": "I've never."
+    },
+    {
+      "start": 54.5,
+      "end": 55.5,
+      "text": "Where'd you duck, kitty?"
+    },
+    {
+      "start": 55.5,
+      "end": 57.5,
+      "text": "I heard him like..."
+    },
+    {
+      "start": 57.5,
+      "end": 59.5,
+      "text": "But I never heard him do this."
+    },
+    {
+      "start": 59.5,
+      "end": 60.5,
+      "text": "What's up?"
+    }
+  ]
+}

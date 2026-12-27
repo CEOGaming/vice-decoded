@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "fixtures"
+    },
+    {
+      "start": 19.9,
+      "end": 23.7,
+      "text": "That's a close-up that's a nice nice camera angle there"
+    }
+  ]
+}

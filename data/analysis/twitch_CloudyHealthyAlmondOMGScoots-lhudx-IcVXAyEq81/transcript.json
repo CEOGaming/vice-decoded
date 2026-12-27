@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Yeah"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "This isn't a good look for you"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "You gonna do something about it?"
+    },
+    {
+      "start": 10.3,
+      "end": 22.6,
+      "text": "Telegraphing bro"
+    },
+    {
+      "start": 22.6,
+      "end": 29.4,
+      "text": "Still telegraphing"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "You're honestly quick bro but you're heavy"
+    },
+    {
+      "start": 31.4,
+      "end": 42.6,
+      "text": "Heavy"
+    },
+    {
+      "start": 42.6,
+      "end": 51.0,
+      "text": "Footwork dude"
+    },
+    {
+      "start": 51.0,
+      "end": 53.0,
+      "text": "Shift that stance"
+    }
+  ]
+}

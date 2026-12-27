@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.7,
+      "text": "pero espero que estés dos semanas en el truco"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "para siempre las mismas."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "¡Dos semanas!"
+    },
+    {
+      "start": 9.7,
+      "end": 16.0,
+      "text": "Eso siempre lo hago, ¿no?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Suman dos, ¿no?"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Es por dos para todos, yes."
+    }
+  ]
+}

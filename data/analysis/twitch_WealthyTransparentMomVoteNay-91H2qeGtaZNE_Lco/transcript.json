@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.4,
+      "text": "do you think I'm great look I didn't see it okay but look do you think I'm"
+    },
+    {
+      "start": 10.4,
+      "end": 19.3,
+      "text": "great no it was a bear do you think daddy's great do you think daddy's"
+    },
+    {
+      "start": 19.3,
+      "end": 28.6,
+      "text": "great yeah do you think okay but do you think daddy's great"
+    }
+  ]
+}

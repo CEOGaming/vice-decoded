@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.6,
+      "text": "Suspect is an X-30."
+    },
+    {
+      "start": 3.6,
+      "end": 5.4,
+      "text": "Cockation bail."
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "You must pull..."
+    }
+  ]
+}

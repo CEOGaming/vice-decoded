@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "It's just you and me."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Oh my god, they better not die right now."
+    },
+    {
+      "start": 5.2,
+      "end": 27.1,
+      "text": "I'm gonna be so upset."
+    },
+    {
+      "start": 27.1,
+      "end": 30.1,
+      "text": "Aw, bro! I'm fucking dead!"
+    }
+  ]
+}

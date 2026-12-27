@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Just go ahead and like"
+    },
+    {
+      "start": 3.5,
+      "end": 10.0,
+      "text": "Just copy that copy that copy that exact length of"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "strange things"
+    },
+    {
+      "start": 13.2,
+      "end": 15.2,
+      "text": "strange"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "That's that's the right phrase"
+    },
+    {
+      "start": 19.5,
+      "end": 25.4,
+      "text": "All right y'all go go check out my best friend Sophie's stream and"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "Go go show her some support"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 5.3,
+      "text": "Haha!"
+    },
+    {
+      "start": 20.5,
+      "end": 23.5,
+      "text": "Ow, Oh my God, fuck it!"
+    },
+    {
+      "start": 32.4,
+      "end": 33.4,
+      "text": "Can you drive?"
+    },
+    {
+      "start": 33.4,
+      "end": 34.4,
+      "text": "Sure, no problem."
+    },
+    {
+      "start": 34.4,
+      "end": 54.0,
+      "text": "I think I had to."
+    },
+    {
+      "start": 54.0,
+      "end": 56.0,
+      "text": "Ow, oh my God, ow."
+    }
+  ]
+}

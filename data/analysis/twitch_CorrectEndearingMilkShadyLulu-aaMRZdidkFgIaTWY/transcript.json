@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.1,
+      "text": "una nota"
+    },
+    {
+      "start": 11.2,
+      "end": 13.8,
+      "text": "si llega, si llega, si llega, si llega, si llega"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "si llega, si llega, si llega, si llega"
+    },
+    {
+      "start": 17.9,
+      "end": 20.2,
+      "text": "si llega, si llega, si llega"
+    },
+    {
+      "start": 20.4,
+      "end": 22.9,
+      "text": "ah, no"
+    },
+    {
+      "start": 23.6,
+      "end": 42.9,
+      "text": "asi que si llegaba"
+    },
+    {
+      "start": 43.5,
+      "end": 46.6,
+      "text": "es que no había visto que explotaran cuando se prenden en fuego"
+    },
+    {
+      "start": 46.9,
+      "end": 49.0,
+      "text": "osea no en el 6, en el 5 o yo si"
+    },
+    {
+      "start": 49.0,
+      "end": 51.5,
+      "text": "y en el 4, y en el 3 y en el 2"
+    },
+    {
+      "start": 51.6,
+      "end": 53.6,
+      "text": "en bay city, en san andreas"
+    }
+  ]
+}

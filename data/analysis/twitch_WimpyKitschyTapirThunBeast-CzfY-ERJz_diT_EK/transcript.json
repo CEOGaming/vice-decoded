@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 7.0,
+      "text": "Oh, that stopped me."
+    },
+    {
+      "start": 7.0,
+      "end": 11.5,
+      "text": "Did I hit this with full speed?"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Nope."
+    },
+    {
+      "start": 13.5,
+      "end": 19.5,
+      "text": "Oh my god, did you see Lucia?"
+    },
+    {
+      "start": 19.5,
+      "end": 22.5,
+      "text": "Holy crap, it's a fucking dolphin!"
+    },
+    {
+      "start": 22.5,
+      "end": 28.0,
+      "text": "Dude, Lucia's scream was insane there."
+    }
+  ]
+}
