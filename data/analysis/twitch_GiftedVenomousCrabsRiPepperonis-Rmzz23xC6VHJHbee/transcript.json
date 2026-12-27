@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "My music"
+    },
+    {
+      "start": 2.3,
+      "end": 21.3,
+      "text": "They saying the game is loud"
+    },
+    {
+      "start": 22.1,
+      "end": 27.6,
+      "text": "We not gonna talk about that. We're not gonna talk about that. We're not gonna talk about that"
+    },
+    {
+      "start": 28.9,
+      "end": 32.6,
+      "text": "We're not gonna talk about"
+    },
+    {
+      "start": 34.0,
+      "end": 36.0,
+      "text": "You say you follow me on instagram w"
+    },
+    {
+      "start": 37.0,
+      "end": 39.0,
+      "text": "Am I you like my bike for real?"
+    },
+    {
+      "start": 39.8,
+      "end": 42.7,
+      "text": "Hey, y'all what time is it for you? It's 12 47"
+    },
+    {
+      "start": 44.2,
+      "end": 47.2,
+      "text": "Oh"
+    },
+    {
+      "start": 47.2,
+      "end": 49.2,
+      "text": "It's your fault. It's your fault"
+    },
+    {
+      "start": 49.2,
+      "end": 52.1,
+      "text": "It's your fault"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 4.8,
+      "text": "Can we speed it up please?"
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "Now check."
+    },
+    {
+      "start": 5.8,
+      "end": 6.8,
+      "text": "Let's kick it up."
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "The weather just started doing this cuz."
+    },
+    {
+      "start": 8.8,
+      "end": 11.4,
+      "text": "Huh?"
+    },
+    {
+      "start": 11.4,
+      "end": 14.7,
+      "text": "Yeah."
+    },
+    {
+      "start": 14.7,
+      "end": 15.7,
+      "text": "No, no."
+    },
+    {
+      "start": 15.7,
+      "end": 16.7,
+      "text": "I gotta go do."
+    },
+    {
+      "start": 16.7,
+      "end": 17.7,
+      "text": "No."
+    },
+    {
+      "start": 17.7,
+      "end": 18.7,
+      "text": "It's something I'm about to do."
+    },
+    {
+      "start": 18.7,
+      "end": 19.7,
+      "text": "Yeah, I'm about to see it though."
+    },
+    {
+      "start": 19.7,
+      "end": 23.5,
+      "text": "Check this."
+    },
+    {
+      "start": 23.5,
+      "end": 29.3,
+      "text": "One of the viewers called me scared."
+    },
+    {
+      "start": 29.3,
+      "end": 29.8,
+      "text": "Watch this."
+    }
+  ]
+}

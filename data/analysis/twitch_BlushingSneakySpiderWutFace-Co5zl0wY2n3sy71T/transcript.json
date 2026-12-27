@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 17.6,
+      "text": "Das war nicht der NPC, Digger."
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Der ist die, das ist der NPC, oder?"
+    },
+    {
+      "start": 20.6,
+      "end": 21.6,
+      "text": "Na Mann."
+    },
+    {
+      "start": 21.6,
+      "end": 27.1,
+      "text": "Wäre das er, werde ich schon längst oben Digger."
+    },
+    {
+      "start": 27.1,
+      "end": 28.1,
+      "text": "Das ist ein Wegsporn, Digger."
+    },
+    {
+      "start": 28.1,
+      "end": 29.1,
+      "text": "Geist ist krank."
+    }
+  ]
+}
