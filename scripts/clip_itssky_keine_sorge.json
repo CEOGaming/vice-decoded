@@ -1,0 +1,64 @@
+{
+  "id": "clip_itssky_keine_sorge",
+  "source": "https://www.twitch.tv/itssky/clip/GlutenFreeBumblingKleeKreygasm-1Nsoek51sofh8p1R",
+  "layout": "fill",
+  "hook": "KEINE SORGE",
+  "hook_full": true,
+  "title": "Keine Sorge, ich komm gleich #shorts",
+  "description": "Verfolgung mit Überschlag. Original-Clip: itssky – https://www.twitch.tv/itssky/clip/GlutenFreeBumblingKleeKreygasm-1Nsoek51sofh8p1R\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #verfolgung #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "verfolgung",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Keine Sorge 🙃 #gta6 #gtavi #fyp",
+  "instagram": "Keine Sorge 🙃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          3.5,
+          "Warum ist er schneller? Ich jage nie wieder.",
+          "ITSSKY"
+        ],
+        [
+          8.1,
+          15,
+          "Soll ich ihm folgen? Keine Sorge, ich komm gleich.",
+          "ITSSKY"
+        ],
+        [
+          20.4,
+          26.7,
+          "Was ist passiert?",
+          "ITSSKY"
+        ],
+        [
+          26.7,
+          29,
+          "Ist er im Eimer?",
+          "ITSSKY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "itssky",
+  "credit": "Clip: itssky (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

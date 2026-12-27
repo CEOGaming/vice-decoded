@@ -1,0 +1,76 @@
+{
+  "id": "clip_ghouly_kleiner_stoss",
+  "source": "https://www.twitch.tv/ghouly/clip/SuperDeafShieldTriHard-gAvTde3XY3T6XYzR",
+  "layout": "fill",
+  "hook": "NUR EIN KLEINER STOSS",
+  "hook_full": true,
+  "title": "Nur ein kleiner Stoß #shorts",
+  "description": "Ein kleiner Stoß mit großer Wirkung. Original-Clip: ghouly – https://www.twitch.tv/ghouly/clip/SuperDeafShieldTriHard-gAvTde3XY3T6XYzR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #physik #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "physik",
+    "lustig"
+  ],
+  "tiktok": "Nur ein kleiner Stoß 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein kleiner Stoß 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 35.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          5,
+          "Nein, ich schaff das nicht.",
+          "GHOULY"
+        ],
+        [
+          5,
+          7,
+          "Oh, sorry.",
+          "GHOULY"
+        ],
+        [
+          11,
+          18.5,
+          "Was? Was?",
+          "GHOULY"
+        ],
+        [
+          18.5,
+          20.5,
+          "Whoa!",
+          "GHOULY"
+        ],
+        [
+          26.5,
+          27.5,
+          "Was ist passiert?",
+          "GHOULY"
+        ],
+        [
+          28.5,
+          29.5,
+          "Hä?",
+          "GHOULY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ghouly",
+  "credit": "Clip: ghouly (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

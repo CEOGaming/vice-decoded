@@ -1,0 +1,58 @@
+{
+  "id": "clip_apollo_pickup",
+  "source": "https://www.twitch.tv/apollolol/clip/SpinelessSmallTireTebowing-7-cnmOZ9FJMiI3Q4",
+  "layout": "fill",
+  "hook": "WAS MACHT DER DA?",
+  "hook_full": true,
+  "title": "Was macht der da? #shorts",
+  "description": "Ein Pick-up, ein Fahrer, ein Plan. Original-Clip: apollolol – https://www.twitch.tv/apollolol/clip/SpinelessSmallTireTebowing-7-cnmOZ9FJMiI3Q4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pickup #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pickup",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Was macht der da? 🤨 #gta6 #gtavi #fyp",
+  "instagram": "Was macht der da? 🤨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 31.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.2,
+          7.1,
+          "Nehmen wir einfach ein anderes Auto.",
+          "APOLLOLOL"
+        ],
+        [
+          14.3,
+          19.3,
+          "Du kommst drüber weg. Warte, was macht der?",
+          "APOLLOLOL"
+        ],
+        [
+          26.7,
+          30,
+          "Darum gibt's hier Polizei.",
+          "APOLLOLOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "apollolol",
+  "credit": "Clip: apollolol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

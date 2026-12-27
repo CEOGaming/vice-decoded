@@ -1,0 +1,52 @@
+{
+  "id": "clip_apollo_ducken",
+  "source": "https://www.twitch.tv/apollolol/clip/RelatedPlainCobblerRlyTho-DmYMlhx_LkYc_JP9",
+  "layout": "fill",
+  "hook": "DUCKEN HILFT",
+  "hook_full": true,
+  "title": "Man kann sich vor der Polizei ducken #shorts",
+  "description": "Ein Trick, den sie nicht kannte. Original-Clip: apollolol – https://www.twitch.tv/apollolol/clip/RelatedPlainCobblerRlyTho-DmYMlhx_LkYc_JP9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #tipp #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "tipp",
+    "lustig"
+  ],
+  "tiktok": "Ducken hilft 🙈 #gta6 #gtavi #fyp",
+  "instagram": "Ducken hilft 🙈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.8,
+          7.9,
+          "Man kann sich hinterm Lenkrad ducken? Echt?",
+          "APOLLOLOL"
+        ],
+        [
+          10.1,
+          15.4,
+          "Krass, man kann sich vor der Polizei ducken!",
+          "APOLLOLOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "apollolol",
+  "credit": "Clip: apollolol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

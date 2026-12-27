@@ -1,0 +1,58 @@
+{
+  "id": "clip_cedrilc_container",
+  "source": "https://www.twitch.tv/cedrilc/clip/GoodObeseSheepTBTacoLeft-yBiNK8vDNcct8rG8",
+  "layout": "fill",
+  "hook": "WIR SIND DRIN!",
+  "hook_full": true,
+  "title": "Rückwärts in den Container #shorts",
+  "description": "Feuer frei und rückwärts rein. Original-Clip: cedrilc – https://www.twitch.tv/cedrilc/clip/GoodObeseSheepTBTacoLeft-yBiNK8vDNcct8rG8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #stunt #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "stunt",
+    "deutsch"
+  ],
+  "tiktok": "Wir sind drin! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wir sind drin! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 33.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.9,
+          15,
+          "Feuer frei! Let's go, wir machen es. Oh mein Gott!",
+          "CEDRILC"
+        ],
+        [
+          15.6,
+          20.9,
+          "Fahr rückwärts, rückwärts, rückwärts!",
+          "CEDRILC"
+        ],
+        [
+          21.4,
+          30.6,
+          "Wir sind drin! Was ein geiler Stand!",
+          "CEDRILC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cedrilc",
+  "credit": "Clip: cedrilc (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

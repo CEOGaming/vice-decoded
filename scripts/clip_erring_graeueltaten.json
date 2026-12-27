@@ -1,0 +1,70 @@
+{
+  "id": "clip_erring_graeueltaten",
+  "source": "https://www.twitch.tv/erringkarma6/clip/DiligentFastPheasantRalpherZ-il7Gcut1MUfEPDxl",
+  "layout": "fill",
+  "hook": "WAS WAR DAS?",
+  "hook_full": true,
+  "title": "So was hab ich noch nie gesehen #shorts",
+  "description": "Ein Cabrio und ein schneller Tod. Original-Clip: erringkarma6 – https://www.twitch.tv/erringkarma6/clip/DiligentFastPheasantRalpherZ-il7Gcut1MUfEPDxl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Was war das? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Was war das? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.2,
+          9.2,
+          "Was ist hier los?",
+          "ERRINGKARMA"
+        ],
+        [
+          10,
+          12,
+          "Was? Ich bin tot!",
+          "ERRINGKARMA"
+        ],
+        [
+          12.8,
+          14.3,
+          "Oh mein Gott!",
+          "ERRINGKARMA"
+        ],
+        [
+          14.3,
+          16,
+          "Was war das?",
+          "ERRINGKARMA"
+        ],
+        [
+          16,
+          26.2,
+          "So etwas Schlimmes hab ich noch nie gesehen.",
+          "ERRINGKARMA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "erringkarma6",
+  "credit": "Clip: erringkarma6 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

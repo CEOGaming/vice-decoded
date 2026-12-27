@@ -1,0 +1,64 @@
+{
+  "id": "clip_knirpz_abschiessen",
+  "source": "https://www.twitch.tv/knirpz/clip/OnerousHeadstrongPancakeCharlietheUnicorn-oWBfX6Le0De9ipdS",
+  "layout": "fill",
+  "hook": "KANN MAN DAMIT SCHIESSEN?",
+  "hook_full": true,
+  "title": "Kann man damit jemanden abschießen? #shorts",
+  "description": "Neue Ausrüstung, große Frage. Original-Clip: knirpz – https://www.twitch.tv/knirpz/clip/OnerousHeadstrongPancakeCharlietheUnicorn-oWBfX6Le0De9ipdS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #test #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "test",
+    "deutsch"
+  ],
+  "tiktok": "Kann man damit schießen? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Kann man damit schießen? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 36.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          2.9,
+          "Kann man damit auch jemanden abschießen?",
+          "KNIRPZ"
+        ],
+        [
+          14.6,
+          19.5,
+          "Alter, alles klar.",
+          "KNIRPZ"
+        ],
+        [
+          27.1,
+          29.1,
+          "Oh, ich glaub, ich hau auch mal ab.",
+          "KNIRPZ"
+        ],
+        [
+          31.3,
+          36,
+          "Okay, tschau, ich geh dann mal.",
+          "KNIRPZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "knirpz",
+  "credit": "Clip: knirpz (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

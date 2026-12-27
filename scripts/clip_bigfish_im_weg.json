@@ -1,0 +1,46 @@
+{
+  "id": "clip_bigfish_im_weg",
+  "source": "https://www.twitch.tv/bigfishmaino/clip/BenevolentHardShingleBCouch-zWSgWsl4BgDaNV3H",
+  "layout": "fill",
+  "hook": "DIE WAREN IM WEG",
+  "hook_full": true,
+  "title": "Die standen einfach im Weg #shorts",
+  "description": "Raus aus der Stadt, so schnell es geht. Original-Clip: bigfishmaino – https://www.twitch.tv/bigfishmaino/clip/BenevolentHardShingleBCouch-zWSgWsl4BgDaNV3H\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Die waren im Weg 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Die waren im Weg 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          16,
+          20.2,
+          "Wir müssen hier weg, wir müssen hier weg!",
+          "BIGFISH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bigfishmaino",
+  "credit": "Clip: bigfishmaino (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

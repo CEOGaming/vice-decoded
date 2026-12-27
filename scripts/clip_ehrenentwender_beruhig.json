@@ -1,0 +1,64 @@
+{
+  "id": "clip_ehrenentwender_beruhig",
+  "source": "https://www.twitch.tv/0derehrenentwender0/clip/PluckyMoistDeerPJSalt-MTM_07qT-Xj6N_CJ",
+  "layout": "fill",
+  "hook": "BERUHIG DICH",
+  "hook_full": true,
+  "title": "Dazu sagen wir jetzt nix #shorts",
+  "description": "Er wollte die Autobahn-Clips nicht nachmachen. Original-Clip: 0derehrenentwender0 – https://www.twitch.tv/0derehrenentwender0/clip/PluckyMoistDeerPJSalt-MTM_07qT-Xj6N_CJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #autobahn #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "autobahn",
+    "deutsch"
+  ],
+  "tiktok": "Beruhig dich 😅 #gta6 #gtavi #fyp",
+  "instagram": "Beruhig dich 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.1,
+          5.1,
+          "Beruhig dich, beruhig dich, beruhig dich.",
+          "EHRENENTWENDER"
+        ],
+        [
+          5.1,
+          16,
+          "All diese Clips, wo auf der Autobahn alles zerstört wird...",
+          "EHRENENTWENDER"
+        ],
+        [
+          16,
+          28.4,
+          "Okay, dazu sagen wir jetzt nix.",
+          "EHRENENTWENDER"
+        ],
+        [
+          28.4,
+          30,
+          "Dazu sagen wir...",
+          "EHRENENTWENDER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "0derehrenentwender0",
+  "credit": "Clip: 0derehrenentwender0 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

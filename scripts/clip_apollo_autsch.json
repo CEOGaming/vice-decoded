@@ -1,0 +1,46 @@
+{
+  "id": "clip_apollo_autsch",
+  "source": "https://www.twitch.tv/apollolol/clip/CorrectOpenPastaDuDudu-FyA9ZlLP5zyzmbNs",
+  "layout": "fill",
+  "hook": "AUTSCH",
+  "hook_full": true,
+  "title": "Autsch #shorts",
+  "description": "Ein rosa Sportwagen, ein harter Aufprall. Original-Clip: apollolol – https://www.twitch.tv/apollolol/clip/CorrectOpenPastaDuDudu-FyA9ZlLP5zyzmbNs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Autsch 😬 #gta6 #gtavi #fyp",
+  "instagram": "Autsch 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 9.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          9.4,
+          "Meine Güte!",
+          "APOLLOLOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "apollolol",
+  "credit": "Clip: apollolol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

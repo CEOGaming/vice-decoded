@@ -1,0 +1,70 @@
+{
+  "id": "clip_itssky_nicht_fahren",
+  "source": "https://www.twitch.tv/itssky/clip/ElegantStrangeTurnipCurseLit-5hI9kUMB2xvcI9X2",
+  "layout": "fill",
+  "hook": "KANN NICHT FAHREN",
+  "hook_full": true,
+  "title": "Am Ende kann ich auch nicht fahren #shorts",
+  "description": "Der Pick-up landet im Graben. Original-Clip: itssky – https://www.twitch.tv/itssky/clip/ElegantStrangeTurnipCurseLit-5hI9kUMB2xvcI9X2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pickup #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pickup",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Kann nicht fahren 🙈 #gta6 #gtavi #fyp",
+  "instagram": "Kann nicht fahren 🙈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2.1,
+          "Moment, jetzt sind die hinter mir her?",
+          "ITSSKY"
+        ],
+        [
+          3.1,
+          4.1,
+          "Oh!",
+          "ITSSKY"
+        ],
+        [
+          8.7,
+          10.7,
+          "Du bist nur sauer, weil...",
+          "ITSSKY"
+        ],
+        [
+          10.7,
+          12.7,
+          "Nein!",
+          "ITSSKY"
+        ],
+        [
+          21.6,
+          26.6,
+          "...weil du nicht fahren kannst. Tja, ich kann's auch nicht.",
+          "ITSSKY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "itssky",
+  "credit": "Clip: itssky (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

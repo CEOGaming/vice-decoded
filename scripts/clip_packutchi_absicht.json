@@ -1,0 +1,52 @@
+{
+  "id": "clip_packutchi_absicht",
+  "source": "https://www.twitch.tv/packutchi/clip/BumblingWildJellyfishOneHand-AVfwMz7leXd1zK8i",
+  "layout": "fill",
+  "hook": "DAS WAR ABSICHT!",
+  "hook_full": true,
+  "title": "Das hat er doch mit Absicht gemacht #shorts",
+  "description": "Vom Motorrad direkt in die Luft. Original-Clip: packutchi – https://www.twitch.tv/packutchi/clip/BumblingWildJellyfishOneHand-AVfwMz7leXd1zK8i\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Das war Absicht! 😤 #gta6 #gtavi #fyp",
+  "instagram": "Das war Absicht! 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          8.5,
+          "Mist!",
+          "PACKUTCHI"
+        ],
+        [
+          8.5,
+          14.3,
+          "Das hat er doch mit Absicht gemacht!",
+          "PACKUTCHI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "packutchi",
+  "credit": "Clip: packutchi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

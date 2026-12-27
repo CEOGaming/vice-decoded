@@ -1,0 +1,58 @@
+{
+  "id": "clip_nathxn_stuntfahrer",
+  "source": "https://www.twitch.tv/nathxn/clip/BovineCuriousManateeTheThing-rH5aPWvPOc3ZtLbK",
+  "layout": "fill",
+  "hook": "STUNTFAHRER",
+  "hook_full": true,
+  "title": "Der beste Stuntfahrer in GTA #shorts",
+  "description": "Nerven aus Stahl. Original-Clip: nathxn – https://www.twitch.tv/nathxn/clip/BovineCuriousManateeTheThing-rH5aPWvPOc3ZtLbK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Stuntfahrer 😎 #gta6 #gtavi #fyp",
+  "instagram": "Stuntfahrer 😎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6,
+          "Was war das? Nur ein Hubbel auf der Straße.",
+          "NATHXN"
+        ],
+        [
+          6,
+          13.2,
+          "Weißt du was? Ich sollte Stuntfahrer werden.",
+          "NATHXN"
+        ],
+        [
+          13.2,
+          20.3,
+          "Perfekt gelandet.",
+          "NATHXN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nathxn",
+  "credit": "Clip: nathxn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

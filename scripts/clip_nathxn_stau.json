@@ -1,0 +1,64 @@
+{
+  "id": "clip_nathxn_stau",
+  "source": "https://www.twitch.tv/nathxn/clip/DeliciousSlipperyAxeBabyRage-yvLKTLjcRgscEBGK",
+  "layout": "fill",
+  "hook": "GEBAUT WIE EIN PANZER",
+  "hook_full": true,
+  "title": "Das Auto ist gebaut wie ein Panzer #shorts",
+  "description": "Rückwärts kann er besser als vorwärts. Original-Clip: nathxn – https://www.twitch.tv/nathxn/clip/DeliciousSlipperyAxeBabyRage-yvLKTLjcRgscEBGK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #stau #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "stau",
+    "lustig"
+  ],
+  "tiktok": "Gebaut wie ein Panzer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Gebaut wie ein Panzer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.6,
+          7.7,
+          "Rückwärts kann ich besser als vorwärts.",
+          "NATHXN"
+        ],
+        [
+          7.7,
+          14.9,
+          "Die Leute sind verrückt, guck dir die an.",
+          "NATHXN"
+        ],
+        [
+          14.9,
+          19.9,
+          "Guck dir diesen Stau an, Kumpel.",
+          "NATHXN"
+        ],
+        [
+          19.9,
+          28.1,
+          "Gut, dass das Auto wie ein Panzer gebaut ist. Red nicht mit mir beim Fahren.",
+          "NATHXN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nathxn",
+  "credit": "Clip: nathxn (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
