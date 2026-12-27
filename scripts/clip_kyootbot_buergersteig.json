@@ -1,0 +1,70 @@
+{
+  "id": "clip_kyootbot_buergersteig",
+  "source": "https://www.twitch.tv/kyootbot/clip/AmazingAntsyFinchDAESuppy-30tgONTXHB0HiP75",
+  "layout": "fill",
+  "hook": "DUELL AUF DEM GEHWEG",
+  "hook_full": true,
+  "title": "Duell auf dem Gehweg #shorts",
+  "description": "Eine Passantin legt sich mit der Falschen an. Original-Clip: kyootbot – https://www.twitch.tv/kyootbot/clip/AmazingAntsyFinchDAESuppy-30tgONTXHB0HiP75\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #duell #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "duell",
+    "lustig"
+  ],
+  "tiktok": "Duell auf dem Gehweg 🥊 #gta6 #gtavi #fyp",
+  "instagram": "Duell auf dem Gehweg 🥊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 45,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.1,
+          "Oh Gott, sie macht mich fertig!",
+          "KYOOTBOT"
+        ],
+        [
+          4.4,
+          6.4,
+          "Sie macht mich fertig!",
+          "KYOOTBOT"
+        ],
+        [
+          6.4,
+          17.1,
+          "Ich erledige euch mit meinem Furz.",
+          "KYOOTBOT"
+        ],
+        [
+          18.1,
+          30.1,
+          "Oh nein, Polizei! Weg, weg, weg!",
+          "KYOOTBOT"
+        ],
+        [
+          38.2,
+          43.7,
+          "Sie hat mich geschubst, ich musste sie überfahren.",
+          "KYOOTBOT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kyootbot",
+  "credit": "Clip: kyootbot (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

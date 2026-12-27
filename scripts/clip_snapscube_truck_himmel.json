@@ -1,0 +1,58 @@
+{
+  "id": "clip_snapscube_truck_himmel",
+  "source": "https://www.twitch.tv/snapscube/clip/ObliqueNaiveSowFailFish-DB0rLXlpqnj0F-5t",
+  "layout": "fill",
+  "hook": "DER TRUCK FLIEGT",
+  "hook_full": true,
+  "title": "Der Truck hängt am Himmel #shorts",
+  "description": "Ein Hubwagen hängt plötzlich in der Luft. Original-Clip: snapscube – https://www.twitch.tv/snapscube/clip/ObliqueNaiveSowFailFish-DB0rLXlpqnj0F-5t\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #truck #glitch #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "truck",
+    "glitch",
+    "lustig"
+  ],
+  "tiktok": "Der Truck fliegt 🛻 #gta6 #gtavi #fyp",
+  "instagram": "Der Truck fliegt 🛻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          13,
+          "Dude, das ist der neue Mond, Bro!",
+          "SNAPSCUBE"
+        ],
+        [
+          13,
+          26.7,
+          "Das ist kein Mond, das ist verrückt!",
+          "SNAPSCUBE"
+        ],
+        [
+          26.7,
+          30,
+          "Wir brauchen einen neuen Hubwagen.",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "snapscube",
+  "credit": "Clip: snapscube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

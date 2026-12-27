@@ -1,0 +1,52 @@
+{
+  "id": "clip_nicari_crash_physik",
+  "source": "https://www.twitch.tv/nicari/clip/EnthusiasticProtectiveMonkeyPeteZarollTie-cfDZ8tvEkJJrkFAQ",
+  "layout": "fill",
+  "hook": "CRASH-PHYSIK",
+  "hook_full": true,
+  "title": "GTA-Crash-Physik #shorts",
+  "description": "Motorrad, Hauswand, Überschlag. Original-Clip: nicari – https://www.twitch.tv/nicari/clip/EnthusiasticProtectiveMonkeyPeteZarollTie-cfDZ8tvEkJJrkFAQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #crash #physik #motorrad",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "crash",
+    "physik",
+    "motorrad"
+  ],
+  "tiktok": "Crash-Physik 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Crash-Physik 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh mein Gott.",
+          "NICARI"
+        ],
+        [
+          7.8,
+          9.5,
+          "Was zum...?",
+          "NICARI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nicari",
+  "credit": "Clip: nicari (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

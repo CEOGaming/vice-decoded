@@ -1,0 +1,70 @@
+{
+  "id": "clip_snapscube_wissenschaft",
+  "source": "https://www.twitch.tv/snapscube/clip/ShortAgileRabbitStrawBeary-ked5FDGatak0Iua4",
+  "layout": "fill",
+  "hook": "FÜR DIE WISSENSCHAFT",
+  "hook_full": true,
+  "title": "Das ist Wissenschaft #shorts",
+  "description": "Ein Experiment im Sumpf. Original-Clip: snapscube – https://www.twitch.tv/snapscube/clip/ShortAgileRabbitStrawBeary-ked5FDGatak0Iua4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sumpf #experiment #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sumpf",
+    "experiment",
+    "lustig"
+  ],
+  "tiktok": "Für die Wissenschaft 🧪 #gta6 #gtavi #fyp",
+  "instagram": "Für die Wissenschaft 🧪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 47.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Das Chaos wird dir gleich den Hintern versohlen.",
+          "SNAPSCUBE"
+        ],
+        [
+          5,
+          10.6,
+          "Oh, das war knapp, richtig knapp!",
+          "SNAPSCUBE"
+        ],
+        [
+          10.6,
+          18,
+          "Genau darum geht es in der Wissenschaft!",
+          "SNAPSCUBE"
+        ],
+        [
+          18,
+          25.2,
+          "Wir werden besser, warte!",
+          "SNAPSCUBE"
+        ],
+        [
+          25.2,
+          40,
+          "Wir kommen näher... und er ist drin!",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "snapscube",
+  "credit": "Clip: snapscube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

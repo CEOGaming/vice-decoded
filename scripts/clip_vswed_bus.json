@@ -1,0 +1,58 @@
+{
+  "id": "clip_vswed_bus",
+  "source": "https://www.twitch.tv/vswed/clip/AstuteIgnorantNewtFUNgineer-ml5rimlXTFXxkXgh",
+  "layout": "fill",
+  "hook": "DIESER BUS!",
+  "hook_full": true,
+  "title": "Lucia gegen den Bus #shorts",
+  "description": "Ein Bus und eine Lucia-Pfannkuchen. Original-Clip: vswed – https://www.twitch.tv/vswed/clip/AstuteIgnorantNewtFUNgineer-ml5rimlXTFXxkXgh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bus #lucia #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bus",
+    "lucia",
+    "lustig"
+  ],
+  "tiktok": "Dieser Bus! 🚌 #gta6 #gtavi #fyp",
+  "instagram": "Dieser Bus! 🚌\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 21.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.6,
+          "Was machst du?",
+          "VSWED"
+        ],
+        [
+          1.6,
+          7.2,
+          "Warum machst du das?",
+          "VSWED"
+        ],
+        [
+          7.2,
+          9,
+          "Blöder Bus.",
+          "VSWED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vswed",
+  "credit": "Clip: vswed (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

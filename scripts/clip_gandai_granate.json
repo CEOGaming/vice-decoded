@@ -1,0 +1,46 @@
+{
+  "id": "clip_gandai_granate",
+  "source": "https://www.twitch.tv/gandai_gaming/clip/CooperativeBumblingRaccoonPartyTime-2YoVrLfNEy_qhxc-",
+  "layout": "fill",
+  "hook": "WURFTALENT",
+  "hook_full": true,
+  "title": "Die Granate landet im Boot #shorts",
+  "description": "Ein Wurf, ein Boot, ein Problem. Original-Clip: gandai_gaming – https://www.twitch.tv/gandai_gaming/clip/CooperativeBumblingRaccoonPartyTime-2YoVrLfNEy_qhxc-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #granate #boot #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "granate",
+    "boot",
+    "lustig"
+  ],
+  "tiktok": "Wurftalent 💣 #gta6 #gtavi #fyp",
+  "instagram": "Wurftalent 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          15,
+          "Oh oh, ich bin tot. Die ist direkt im Boot gelandet.",
+          "GANDAI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gandai_gaming",
+  "credit": "Clip: gandai_gaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

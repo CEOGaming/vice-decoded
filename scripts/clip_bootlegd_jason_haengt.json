@@ -1,0 +1,58 @@
+{
+  "id": "clip_bootlegd_jason_haengt",
+  "source": "https://www.twitch.tv/bootlegd/clip/ArtsyBelovedCormorantWTRuck-UyF-tbPUDZI21RgT",
+  "layout": "fill",
+  "hook": "STEIG EIN, JASON!",
+  "hook_full": true,
+  "title": "Jason hängt um sein Leben #shorts",
+  "description": "Die Flucht wartet nicht. Original-Clip: bootlegd – https://www.twitch.tv/bootlegd/clip/ArtsyBelovedCormorantWTRuck-UyF-tbPUDZI21RgT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #flucht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "flucht",
+    "lustig"
+  ],
+  "tiktok": "Steig ein, Jason! 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Steig ein, Jason! 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.4,
+          4.4,
+          "Steig ein, steig ein!",
+          "BOOTLEGD"
+        ],
+        [
+          4.6,
+          9.2,
+          "Wo bist du, Jason? Steig ein, sonst sterben wir!",
+          "BOOTLEGD"
+        ],
+        [
+          10.2,
+          12.6,
+          "Jason, hör auf rumzustehen!",
+          "BOOTLEGD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bootlegd",
+  "credit": "Clip: bootlegd (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

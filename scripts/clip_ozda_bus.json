@@ -1,0 +1,46 @@
+{
+  "id": "clip_ozda_bus",
+  "source": "https://www.twitch.tv/ozdagreats/clip/BoldPerfectClamHassaanChop-gk6gB-qhlpiwo2mv",
+  "layout": "fill",
+  "hook": "WAS HAB ICH GETAN?",
+  "hook_full": true,
+  "title": "Was hab ich dem Bus getan? #shorts",
+  "description": "Plötzlich kommt der Bus. Original-Clip: ozdagreats – https://www.twitch.tv/ozdagreats/clip/BoldPerfectClamHassaanChop-gk6gB-qhlpiwo2mv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bus #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bus",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Was hab ich getan? 🚌 #gta6 #gtavi #fyp",
+  "instagram": "Was hab ich getan? 🚌\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 32.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          15.4,
+          17.4,
+          "Na gut.",
+          "OZDAGREATS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "ozdagreats",
+  "credit": "Clip: ozdagreats (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

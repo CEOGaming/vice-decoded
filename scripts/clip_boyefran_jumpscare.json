@@ -1,0 +1,58 @@
+{
+  "id": "clip_boyefran_jumpscare",
+  "source": "https://www.twitch.tv/boyefran/clip/SlickRudeWrenGrammarKing-1CgQEqG84obWgUqR",
+  "layout": "fill",
+  "hook": "AUTO-GLITCH",
+  "hook_full": true,
+  "title": "Auto-Glitch als Jumpscare #shorts",
+  "description": "Plötzlich steht da ein Auto. Original-Clip: boyefran – https://www.twitch.tv/boyefran/clip/SlickRudeWrenGrammarKing-1CgQEqG84obWgUqR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #glitch #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "glitch",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Auto-Glitch 😱 #gta6 #gtavi #fyp",
+  "instagram": "Auto-Glitch 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.8,
+          14.6,
+          "Hallo? Was zum...? Was?",
+          "BOYEFRAN"
+        ],
+        [
+          17.4,
+          22,
+          "Alles okay? Lass mich in Ruhe.",
+          "BOYEFRAN"
+        ],
+        [
+          22,
+          24.8,
+          "Okay. Er ist raus.",
+          "BOYEFRAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "boyefran",
+  "credit": "Clip: boyefran (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

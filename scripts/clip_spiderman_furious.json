@@ -1,0 +1,52 @@
+{
+  "id": "clip_spiderman_furious",
+  "source": "https://www.twitch.tv/spidermanmode/clip/TameRoundAntBlargNaut-k9hZc7kxN6TOTHum",
+  "layout": "fill",
+  "hook": "FAST & FURIOUS",
+  "hook_full": true,
+  "title": "Langsam und explosiv #shorts",
+  "description": "Fast & Furious auf GTA-Art. Original-Clip: spidermanmode – https://www.twitch.tv/spidermanmode/clip/TameRoundAntBlargNaut-k9hZc7kxN6TOTHum\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #explosion #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "explosion",
+    "lustig"
+  ],
+  "tiktok": "Fast & Furious 💥 #gta6 #gtavi #fyp",
+  "instagram": "Fast & Furious 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          5.4,
+          "Welcher Fast-&-Furious-Film war das nochmal?",
+          "SPIDERMANMODE"
+        ],
+        [
+          8.4,
+          11.2,
+          "Okay, das Spiel stürzt doch nicht ab, oder?",
+          "SPIDERMANMODE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "spidermanmode",
+  "credit": "Clip: spidermanmode (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

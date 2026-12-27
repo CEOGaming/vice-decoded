@@ -1,0 +1,46 @@
+{
+  "id": "clip_vswed_heli",
+  "source": "https://www.twitch.tv/vswed/clip/FrozenLivelyMarjoramRitzMitz-uBfEHpWdC6A9akbW",
+  "layout": "fill",
+  "hook": "ICH KANN HIER LANDEN",
+  "hook_full": true,
+  "title": "Ich bin ein GTA-Profi #shorts",
+  "description": "Landung auf dem Schornstein. Original-Clip: vswed – https://www.twitch.tv/vswed/clip/FrozenLivelyMarjoramRitzMitz-uBfEHpWdC6A9akbW\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heli #landung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heli",
+    "landung",
+    "lustig"
+  ],
+  "tiktok": "Ich kann hier landen 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Ich kann hier landen 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          3.3,
+          "Nein, nein, ich kann hier landen!",
+          "VSWED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vswed",
+  "credit": "Clip: vswed (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

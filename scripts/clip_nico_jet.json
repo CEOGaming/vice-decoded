@@ -1,0 +1,64 @@
+{
+  "id": "clip_nico_jet",
+  "source": "https://www.twitch.tv/nightblossomnico/clip/CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE",
+  "layout": "fill",
+  "hook": "LUFTKAMPF",
+  "hook_full": true,
+  "title": "Luftkampf über den Keys #shorts",
+  "description": "Ein Jet, ein Treffer. Original-Clip: nightblossomnico – https://www.twitch.tv/nightblossomnico/clip/CoweringFaithfulDragonflyPunchTrees-hAEXFg0HG5Djh6GE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jet #luftkampf #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jet",
+    "luftkampf",
+    "lustig"
+  ],
+  "tiktok": "Luftkampf ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Luftkampf ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.8,
+          9.8,
+          "Wo sind sie?",
+          "NICO"
+        ],
+        [
+          9.8,
+          11.8,
+          "Da sind sie.",
+          "NICO"
+        ],
+        [
+          11.8,
+          22.8,
+          "Oh nein!",
+          "NICO"
+        ],
+        [
+          22.8,
+          24.8,
+          "Ich bin getroffen, getroffen!",
+          "NICO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nightblossomnico",
+  "credit": "Clip: nightblossomnico (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

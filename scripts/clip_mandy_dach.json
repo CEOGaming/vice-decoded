@@ -1,0 +1,52 @@
+{
+  "id": "clip_mandy_dach",
+  "source": "https://www.twitch.tv/teawithmandy/clip/LovelySmokyGooseMoreCowbell-g52O1BuBfwQqJyza",
+  "layout": "fill",
+  "hook": "DACH-FAIL",
+  "hook_full": true,
+  "title": "Der Dach-Fail #shorts",
+  "description": "Der Sprung war doch so tief. Original-Clip: teawithmandy – https://www.twitch.tv/teawithmandy/clip/LovelySmokyGooseMoreCowbell-g52O1BuBfwQqJyza\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dach #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dach",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Dach-Fail 🫠 #gta6 #gtavi #fyp",
+  "instagram": "Dach-Fail 🫠\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          11,
+          15,
+          "Oh Gott, warum ist das passiert?",
+          "TEAWITHMANDY"
+        ],
+        [
+          15,
+          19,
+          "Es war so weit unter ihr. Warum?",
+          "TEAWITHMANDY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "teawithmandy",
+  "credit": "Clip: teawithmandy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

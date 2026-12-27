@@ -1,0 +1,76 @@
+{
+  "id": "clip_kyr_ueberreaktion",
+  "source": "https://www.twitch.tv/kyr_sp33dy/clip/JoyousAgitatedLettuceBCWarrior-15GFmTCKFwR22-_F",
+  "layout": "fill",
+  "hook": "STUNT GESCHEITERT",
+  "hook_full": true,
+  "title": "Sie übertreibt nach dem Unfall #shorts",
+  "description": "Stuntsprung verpasst, Passantin sauer. Original-Clip: kyr_sp33dy – https://www.twitch.tv/kyr_sp33dy/clip/JoyousAgitatedLettuceBCWarrior-15GFmTCKFwR22-_F\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Stunt gescheitert 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Stunt gescheitert 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 41.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.8,
+          11.9,
+          "Der Stuntsprung ist wohl hier. Schneller nächstes Mal.",
+          "KYR_SP33DY"
+        ],
+        [
+          13.2,
+          15.2,
+          "Okay, gescheitert.",
+          "KYR_SP33DY"
+        ],
+        [
+          15.3,
+          24,
+          "Nächstes Mal mit dem Motorrad.",
+          "KYR_SP33DY"
+        ],
+        [
+          24,
+          31.4,
+          "Alle drehen durch. Sind Sie die Frau, die ich angefahren hab?",
+          "KYR_SP33DY"
+        ],
+        [
+          35,
+          37,
+          "Lucia, hilf mir!",
+          "KYR_SP33DY"
+        ],
+        [
+          37.8,
+          41.5,
+          "Lucia, hast du ihr gerade das Handgelenk gebrochen?",
+          "KYR_SP33DY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kyr_sp33dy",
+  "credit": "Clip: kyr_sp33dy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

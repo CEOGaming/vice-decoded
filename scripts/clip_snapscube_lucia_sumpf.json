@@ -1,0 +1,58 @@
+{
+  "id": "clip_snapscube_lucia_sumpf",
+  "source": "https://www.twitch.tv/snapscube/clip/EnjoyableBeautifulLadiesKreygasm-ayUqbO3XHPcnYdox",
+  "layout": "fill",
+  "hook": "LUCIA IM SUMPF",
+  "hook_full": true,
+  "title": "Lucia wirft Jason in den Sumpf #shorts",
+  "description": "Ein Motorrad, ein Sumpf, ein Überschlag. Original-Clip: snapscube – https://www.twitch.tv/snapscube/clip/EnjoyableBeautifulLadiesKreygasm-ayUqbO3XHPcnYdox\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #sumpf #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "sumpf",
+    "lustig"
+  ],
+  "tiktok": "Lucia im Sumpf 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Lucia im Sumpf 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5,
+          "Halt das Bike an, bleib kurz hier.",
+          "SNAPSCUBE"
+        ],
+        [
+          5,
+          10.1,
+          "Okay. Oh mein Gott, oh mein Gott!",
+          "SNAPSCUBE"
+        ],
+        [
+          10.4,
+          13.4,
+          "Schieb, schieb! Du musst sofort los!",
+          "SNAPSCUBE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "snapscube",
+  "credit": "Clip: snapscube (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

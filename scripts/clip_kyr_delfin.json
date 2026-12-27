@@ -1,0 +1,76 @@
+{
+  "id": "clip_kyr_delfin",
+  "source": "https://www.twitch.tv/kyr_sp33dy/clip/WimpyKitschyTapirThunBeast-CzfY-ERJz_diT_EK",
+  "layout": "fill",
+  "hook": "EIN DELFIN?!",
+  "hook_full": true,
+  "title": "Lucia schreit wegen eines Delfins #shorts",
+  "description": "Vom Motorrad direkt ins Wasser. Original-Clip: kyr_sp33dy – https://www.twitch.tv/kyr_sp33dy/clip/WimpyKitschyTapirThunBeast-CzfY-ERJz_diT_EK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #delfin #lucia #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "delfin",
+    "lucia",
+    "lustig"
+  ],
+  "tiktok": "Ein Delfin?! 🐬 #gta6 #gtavi #fyp",
+  "instagram": "Ein Delfin?! 🐬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.7,
+          7,
+          "Oh, das hat mich gestoppt.",
+          "KYR_SP33DY"
+        ],
+        [
+          7,
+          11.5,
+          "Bin ich mit Vollgas reingefahren?",
+          "KYR_SP33DY"
+        ],
+        [
+          11.5,
+          13.5,
+          "Nein.",
+          "KYR_SP33DY"
+        ],
+        [
+          13.5,
+          19.5,
+          "Oh Gott, hast du Lucia gesehen?",
+          "KYR_SP33DY"
+        ],
+        [
+          19.5,
+          22.5,
+          "Krass, ein Delfin!",
+          "KYR_SP33DY"
+        ],
+        [
+          22.5,
+          28,
+          "Lucias Schrei war heftig.",
+          "KYR_SP33DY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kyr_sp33dy",
+  "credit": "Clip: kyr_sp33dy (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

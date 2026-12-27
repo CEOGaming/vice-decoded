@@ -1,0 +1,58 @@
+{
+  "id": "clip_nico_flugplatz",
+  "source": "https://www.twitch.tv/nightblossomnico/clip/PhilanthropicAuspiciousMonkeyStrawBeary-tE7yaUaCH0e4st5d",
+  "layout": "fill",
+  "hook": "AB AUF DEN FLUGPLATZ",
+  "hook_full": true,
+  "title": "Mit dem Auto auf den Militärflugplatz #shorts",
+  "description": "Einfach mal durchs Tor. Original-Clip: nightblossomnico – https://www.twitch.tv/nightblossomnico/clip/PhilanthropicAuspiciousMonkeyStrawBeary-tE7yaUaCH0e4st5d\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugplatz #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugplatz",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Ab auf den Flugplatz ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Ab auf den Flugplatz ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 15,
+      "end": 45,
+      "focus": 0.5,
+      "subs": [
+        [
+          20.2,
+          27.9,
+          "Ich will's gar nicht wissen, ich hab's gemacht.",
+          "NICO"
+        ],
+        [
+          28.7,
+          32.7,
+          "Du weißt, was ich mache.",
+          "NICO"
+        ],
+        [
+          41.9,
+          44,
+          "Das Ding ist zu schnell.",
+          "NICO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nightblossomnico",
+  "credit": "Clip: nightblossomnico (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

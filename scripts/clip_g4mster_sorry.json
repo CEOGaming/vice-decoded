@@ -1,0 +1,52 @@
+{
+  "id": "clip_g4mster_sorry",
+  "source": "https://www.twitch.tv/theg4mster/clip/ResoluteSarcasticEggplantMcaT-igYGfMYNpb5gDc4Y",
+  "layout": "fill",
+  "hook": "SORRY BRO",
+  "hook_full": true,
+  "title": "Der Stunt ging daneben #shorts",
+  "description": "Rampe, Motorrad, Fehlschlag. Original-Clip: theg4mster – https://www.twitch.tv/theg4mster/clip/ResoluteSarcasticEggplantMcaT-igYGfMYNpb5gDc4Y\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #motorrad #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "motorrad",
+    "deutsch"
+  ],
+  "tiktok": "Sorry Bro 😭 #gta6 #gtavi #fyp",
+  "instagram": "Sorry Bro 😭\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          7.3,
+          "Pass auf, die Rampe!",
+          "THEG4MSTER"
+        ],
+        [
+          9.9,
+          16.1,
+          "Halt, nicht springen!",
+          "THEG4MSTER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "theg4mster",
+  "credit": "Clip: theg4mster (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
