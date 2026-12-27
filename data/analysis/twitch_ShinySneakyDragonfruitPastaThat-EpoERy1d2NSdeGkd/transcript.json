@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 4.3,
+      "text": "Oh my god"
+    },
+    {
+      "start": 19.2,
+      "end": 26.5,
+      "text": "Yo, this car is actually kind of bad, I just I feel like I"
+    },
+    {
+      "start": 27.6,
+      "end": 31.4,
+      "text": "Gotta get used to it, but I'm driving so many different cars at once"
+    },
+    {
+      "start": 35.2,
+      "end": 37.5,
+      "text": "Because can't drive I mean I could drive"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "I feel it! We're connecting!"
+    },
+    {
+      "start": 2.7,
+      "end": 3.7,
+      "text": "We're connecting!"
+    },
+    {
+      "start": 3.7,
+      "end": 13.4,
+      "text": "You good?"
+    },
+    {
+      "start": 13.4,
+      "end": 29.2,
+      "text": "Well, that was weird."
+    }
+  ]
+}

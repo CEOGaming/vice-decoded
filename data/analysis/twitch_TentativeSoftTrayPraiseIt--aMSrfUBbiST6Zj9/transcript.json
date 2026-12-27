@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 5.9,
+      "end": 8.2,
+      "text": "Rauuuul"
+    },
+    {
+      "start": 9.0,
+      "end": 11.5,
+      "text": "Uwaga, kukuryniasz, dobra"
+    },
+    {
+      "start": 12.1,
+      "end": 17.5,
+      "text": "Co się wydarzyło?"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "A do banku ma tu jeszcze do..."
+    }
+  ]
+}

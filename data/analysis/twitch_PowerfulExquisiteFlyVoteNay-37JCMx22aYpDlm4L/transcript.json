@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Ach komm, ah, der ist..."
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "text": "Ja toll, jetzt ist der auch noch tot."
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Oh mein Gott!"
+    }
+  ]
+}
