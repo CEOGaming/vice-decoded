@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Oh that's foul? I don't know what that means to me."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "You gotta read your van, dude."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Oh shit, oh shit."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Do you know what I mean?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Oh god."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Oopsie daisy."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Oh, sorry."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "I killed a man."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "And I'm not proud."
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Shit."
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "Oh, it's a rough day."
+    },
+    {
+      "start": 28.0,
+      "end": 31.0,
+      "text": "Oh, it's a rough day, man."
+    }
+  ]
+}

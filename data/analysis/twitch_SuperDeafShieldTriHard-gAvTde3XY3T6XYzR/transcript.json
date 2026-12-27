@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.0,
+      "text": "No, I can't do it."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Oh, sorry."
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "What?"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "What?"
+    },
+    {
+      "start": 14.0,
+      "end": 18.5,
+      "text": "What?"
+    },
+    {
+      "start": 18.5,
+      "end": 19.5,
+      "text": "Whoa!"
+    },
+    {
+      "start": 19.5,
+      "end": 20.5,
+      "text": "Whoa!"
+    },
+    {
+      "start": 26.5,
+      "end": 27.5,
+      "text": "What the fuck happened?"
+    },
+    {
+      "start": 28.5,
+      "end": 29.5,
+      "text": "Huh?"
+    },
+    {
+      "start": 35.5,
+      "end": 36.5,
+      "text": "Oh."
+    }
+  ]
+}

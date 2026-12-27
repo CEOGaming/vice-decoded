@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 12.2,
+      "text": "Vete Navarra, vete Navarra, que ando hombriado, ando hombriado, ando robándome aquí en Senatralía."
+    },
+    {
+      "start": 12.2,
+      "end": 15.0,
+      "text": "Se ando hombriado, así que suelte todo lo que tenga, mi reina."
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "¡Nagampeo! ¡Nagampeo! Porque ando hombriado."
+    },
+    {
+      "start": 26.5,
+      "end": 30.5,
+      "text": "Vale, Espíritu Santo, goñate, que se tranquila y nada más coopere."
+    },
+    {
+      "start": 30.5,
+      "end": 33.4,
+      "text": "Te quedo bien."
+    }
+  ]
+}

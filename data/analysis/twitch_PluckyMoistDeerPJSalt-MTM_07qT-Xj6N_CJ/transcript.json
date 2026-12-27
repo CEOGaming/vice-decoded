@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 5.1,
+      "text": "Beruhig dich, beruhig dich, beruhig dich."
+    },
+    {
+      "start": 5.1,
+      "end": 16.0,
+      "text": "So, diese ganzen Clips von wegen, so ja, Autobahn geholt, wo das zerstört."
+    },
+    {
+      "start": 16.0,
+      "end": 28.4,
+      "text": "Okay, dazu sagen wir jetzt nix."
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "Dazu sagen wir..."
+    }
+  ]
+}

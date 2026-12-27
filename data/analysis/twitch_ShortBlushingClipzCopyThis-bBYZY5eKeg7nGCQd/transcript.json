@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.1,
+      "text": "Wow"
+    },
+    {
+      "start": 2.1,
+      "end": 6.6,
+      "text": "You just gonna take that speak up Cassie say it to my fucking face"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Peach bitch"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "Bitch"
+    },
+    {
+      "start": 33.9,
+      "end": 35.9,
+      "text": "Bitch"
+    }
+  ]
+}

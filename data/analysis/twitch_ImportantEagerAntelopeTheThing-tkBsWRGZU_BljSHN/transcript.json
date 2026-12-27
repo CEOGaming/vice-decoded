@@ -1,0 +1,55 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¡Tú andas ahora! ¡Tú andas!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "¡Oye, hermanito! ¿Qué yo he hecho?"
+    },
+    {
+      "start": 5.0,
+      "end": 11.3,
+      "text": "¿Qué hice mal, hermano?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Yo no voy a enderse ese carro ahora, como sea"
+    },
+    {
+      "start": 13.3,
+      "end": 16.3,
+      "text": "Yo no voy a tener más notificaciones a mí, te voy a estar atafando ahí"
+    },
+    {
+      "start": 16.3,
+      "end": 19.3,
+      "text": "¿Verdad? Estás atafando a los cobaltos, o sea, con los cobaltos"
+    },
+    {
+      "start": 19.3,
+      "end": 21.3,
+      "text": "¿Qué llamas, la grúa?"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "No lo he oído, hermanito, ¿qué contigo?"
+    },
+    {
+      "start": 25.3,
+      "end": 28.7,
+      "text": "Estamos acá, te voy a ir conmigo"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "Voy a enderse ese carro una"
+    }
+  ]
+}

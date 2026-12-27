@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 7.2,
+      "text": "Can you check your hairline for microchips recently?"
+    },
+    {
+      "start": 7.2,
+      "end": 12.9,
+      "text": "Yeah, and that outfit I thought you were a cousin in or something, but you're just as close."
+    },
+    {
+      "start": 14.3,
+      "end": 17.4,
+      "text": "Hey, who's at the bottom of that shit?"
+    },
+    {
+      "start": 17.4,
+      "end": 23.3,
+      "text": "I don't love it!"
+    },
+    {
+      "start": 23.3,
+      "end": 24.3,
+      "text": "Oh, what?!"
+    }
+  ]
+}

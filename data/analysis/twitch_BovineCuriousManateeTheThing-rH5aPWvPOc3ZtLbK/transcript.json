@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.2,
+      "text": "What was that? Just a random bumper on the road. Alright. You know what? I should be a stunt driver."
+    },
+    {
+      "start": 13.2,
+      "end": 20.3,
+      "text": "Nailed it."
+    }
+  ]
+}

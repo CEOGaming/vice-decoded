@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 3.6,
+      "text": "I'm gonna try, I'm trying again guys, okay?"
+    },
+    {
+      "start": 3.6,
+      "end": 6.6,
+      "text": "Let's see if Cooldog comes to us."
+    },
+    {
+      "start": 6.6,
+      "end": 11.5,
+      "text": "There's a boat though, that's what, if he crashes again,"
+    },
+    {
+      "start": 11.5,
+      "end": 12.5,
+      "text": "I swerve."
+    },
+    {
+      "start": 12.5,
+      "end": 17.9,
+      "text": "Right, we need to be aware."
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Boat away!"
+    },
+    {
+      "start": 19.9,
+      "end": 22.9,
+      "text": "We need to be aware of boat, we need to be aware of land."
+    },
+    {
+      "start": 22.9,
+      "end": 29.3,
+      "text": "Wait, don't die."
+    },
+    {
+      "start": 29.3,
+      "end": 31.3,
+      "text": "Oh my god, he's here!"
+    },
+    {
+      "start": 31.3,
+      "end": 40.0,
+      "text": "Cooldog!"
+    }
+  ]
+}

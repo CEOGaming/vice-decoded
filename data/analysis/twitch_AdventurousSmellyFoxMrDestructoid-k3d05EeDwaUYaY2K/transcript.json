@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Nossa Senhora!"
+    },
+    {
+      "start": 2.0,
+      "end": 8.5,
+      "text": "Tio Fino!"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Desacelerar encostar, não!"
+    },
+    {
+      "start": 10.5,
+      "end": 13.5,
+      "text": "Oh mano, vou colocar sempre o outro pra dirigir!"
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "E colocar assim, acelerar!"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Aí vai, hein!"
+    },
+    {
+      "start": 17.5,
+      "end": 22.7,
+      "text": "Aí vai, hein!"
+    },
+    {
+      "start": 22.7,
+      "end": 23.7,
+      "text": "Aí vai!"
+    },
+    {
+      "start": 23.7,
+      "end": 28.4,
+      "text": "Aí vai, hein!"
+    }
+  ]
+}

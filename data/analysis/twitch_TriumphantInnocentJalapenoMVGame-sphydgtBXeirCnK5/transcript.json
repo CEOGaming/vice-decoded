@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "Order a ride me"
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "Yeah, I'll ride you. Yep"
+    },
+    {
+      "start": 6.6,
+      "end": 19.6,
+      "text": "Let's go Jason. Uh, IRL not Aussie. We have alerts. We had a um, uh, like trap muller. Oh shit"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "Where's this guy yelling at? Um, oh"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "i feel like that wasn't meant to happen"
+    },
+    {
+      "start": 3.7,
+      "end": 5.5,
+      "text": "because see how it usually just does that"
+    },
+    {
+      "start": 7.5,
+      "end": 9.1,
+      "text": "like how did i even see that?"
+    },
+    {
+      "start": 15.8,
+      "end": 16.6,
+      "text": "inspect!"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "it's giving me the option to inspect!"
+    }
+  ]
+}

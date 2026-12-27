@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "¿Vale? Puedo hacer eso."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "¿Para una silla? ¿Para la policía?"
+    },
+    {
+      "start": 25.1,
+      "end": 27.1,
+      "text": "A ver, ¿o llaman a la policía o me empiezan a pegar?"
+    }
+  ]
+}

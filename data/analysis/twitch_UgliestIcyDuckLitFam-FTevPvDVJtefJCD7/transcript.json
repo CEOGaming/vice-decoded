@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 6.4,
+      "text": "You can't be telling people you finger me."
+    },
+    {
+      "start": 6.4,
+      "end": 10.3,
+      "text": "Hold on, wait a minute, what?"
+    },
+    {
+      "start": 10.3,
+      "end": 20.9,
+      "text": "Hey man, look bruh, look bruh, whoa, whoa, whoa, hey, I'll be right back."
+    }
+  ]
+}

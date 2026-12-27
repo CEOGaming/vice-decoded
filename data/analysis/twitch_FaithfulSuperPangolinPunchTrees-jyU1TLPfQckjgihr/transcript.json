@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.9,
+      "end": 9.5,
+      "text": "shit"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "crying out loud"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "god dammit"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "it's a day"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "i thought"
+    }
+  ]
+}

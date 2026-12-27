@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 4.4,
+      "text": "Shit, where am I? I don't even see what you're up to now!"
+    },
+    {
+      "start": 5.4,
+      "end": 8.4,
+      "text": "Did it crash? Oh, perfect."
+    }
+  ]
+}

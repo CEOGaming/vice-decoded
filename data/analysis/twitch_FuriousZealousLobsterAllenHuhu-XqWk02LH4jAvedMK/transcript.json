@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 5.0,
+      "text": "Eh, looks like there's a dude rowing around here mate."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "What's up here? Let's go!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 9.0,
+      "end": 26.3,
+      "text": "Bro one!"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "You wrecked my car man!"
+    }
+  ]
+}

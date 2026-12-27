@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "Bonjour."
+    },
+    {
+      "start": 16.8,
+      "end": 22.5,
+      "text": "Putain, qu'est-ce que je fous ?"
+    },
+    {
+      "start": 30.3,
+      "end": 33.3,
+      "text": "Qu'est-ce que j'ai sorti là ? Mais j'ai sorti mon arme, c'est pas du tout ce que je veux faire !"
+    },
+    {
+      "start": 36.1,
+      "end": 36.6,
+      "text": "Alors."
+    },
+    {
+      "start": 44.9,
+      "end": 46.9,
+      "text": "Oh ! Wesh ! Wesh ! Wesh ! Wesh ! Wesh !"
+    }
+  ]
+}

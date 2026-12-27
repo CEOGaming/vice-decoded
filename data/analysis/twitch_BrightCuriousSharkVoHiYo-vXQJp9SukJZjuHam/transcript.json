@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Look at that, bro"
+    },
+    {
+      "start": 3.7,
+      "end": 15.6,
+      "text": "BLEH"
+    },
+    {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "OH"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "OH SHIT"
+    },
+    {
+      "start": 18.6,
+      "end": 21.7,
+      "text": "HAHA"
+    },
+    {
+      "start": 21.7,
+      "end": 26.0,
+      "text": "I have to show it to you, it's not a joke"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm not used to that."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "No!"
+    },
+    {
+      "start": 7.0,
+      "end": 20.9,
+      "text": "Oh my god."
+    },
+    {
+      "start": 21.9,
+      "end": 26.6,
+      "text": "Welp."
+    }
+  ]
+}

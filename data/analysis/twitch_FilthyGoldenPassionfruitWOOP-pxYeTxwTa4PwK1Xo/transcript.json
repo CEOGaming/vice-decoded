@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 34.7,
+      "end": 35.7,
+      "text": "¡Ah!"
+    },
+    {
+      "start": 36.2,
+      "end": 37.2,
+      "text": "¡Langua no tanto!"
+    },
+    {
+      "start": 37.2,
+      "end": 38.2,
+      "text": "¡No, tu no, tu no!"
+    },
+    {
+      "start": 38.2,
+      "end": 39.2,
+      "text": "¡Debo saberlo, tu!"
+    },
+    {
+      "start": 40.7,
+      "end": 42.2,
+      "text": "¡Pero que me la voy a decir!"
+    },
+    {
+      "start": 43.2,
+      "end": 44.7,
+      "text": "¡Pero que me la voy a decir!"
+    },
+    {
+      "start": 55.1,
+      "end": 56.1,
+      "text": "¡Eh, no, no, no!"
+    },
+    {
+      "start": 56.1,
+      "end": 57.1,
+      "text": "¡Ah, no, no, no, no!"
+    }
+  ]
+}

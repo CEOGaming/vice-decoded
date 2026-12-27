@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Nach dem was da mit dem Dodo passiert ist"
+    },
+    {
+      "start": 8.0,
+      "end": 12.3,
+      "text": "Wie machen wir es?"
+    },
+    {
+      "start": 13.5,
+      "end": 17.1,
+      "text": "Wie kriege ich das jetzt wieder runter?"
+    },
+    {
+      "start": 17.9,
+      "end": 29.7,
+      "text": "Ich glaube ja gut. Das war absichtlich wollte nämlich genau hier rein"
+    }
+  ]
+}

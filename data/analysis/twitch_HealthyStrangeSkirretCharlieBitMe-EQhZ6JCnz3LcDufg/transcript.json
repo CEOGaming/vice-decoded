@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Can we- should we blackmail him? No."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "No, no, no, no."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Let's get the payout. We want the payout. I want the payout."
+    },
+    {
+      "start": 8.0,
+      "end": 16.3,
+      "text": "Let's be good. Let's be good citizens. Good citizens here."
+    },
+    {
+      "start": 16.3,
+      "end": 17.3,
+      "text": "What the fuck-"
+    }
+  ]
+}

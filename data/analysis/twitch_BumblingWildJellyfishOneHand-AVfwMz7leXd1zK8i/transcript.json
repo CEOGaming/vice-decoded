@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 8.5,
+      "text": "Scheiße!"
+    },
+    {
+      "start": 8.5,
+      "end": 14.3,
+      "text": "Das hat er doch mit Absicht gemacht."
+    }
+  ]
+}

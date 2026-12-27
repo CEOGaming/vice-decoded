@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "You keep this up."
+    },
+    {
+      "start": 15.0,
+      "end": 22.3,
+      "text": "I'm gonna let her drive."
+    },
+    {
+      "start": 22.3,
+      "end": 23.1,
+      "text": "Yeah."
+    }
+  ]
+}

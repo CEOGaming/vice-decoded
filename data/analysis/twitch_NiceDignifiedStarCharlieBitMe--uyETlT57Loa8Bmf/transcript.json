@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 7.4,
+      "text": "voy a intentar no chocarme con nada pero vaya"
+    },
+    {
+      "start": 7.4,
+      "end": 10.5,
+      "text": "hostia, bueno pues nada"
+    },
+    {
+      "start": 10.5,
+      "end": 13.5,
+      "text": "bueno pues nada, oh hay macho"
+    },
+    {
+      "start": 13.5,
+      "end": 14.5,
+      "text": "oh que pereza"
+    },
+    {
+      "start": 14.5,
+      "end": 16.5,
+      "text": "cuidado te esperan en casa"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "está re perchado"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "al oninete"
+    }
+  ]
+}

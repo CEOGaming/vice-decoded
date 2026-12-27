@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 5.5,
+      "text": "Abstellen, ich dachte, ich kann das nicht richtig vorbeibringen."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Wer ist er denn?"
+    },
+    {
+      "start": 27.5,
+      "end": 30.0,
+      "text": "Ne, ich will ein Foto davon machen."
+    },
+    {
+      "start": 32.8,
+      "end": 33.8,
+      "text": "Danke."
+    },
+    {
+      "start": 38.3,
+      "end": 39.8,
+      "text": "Dude, that was sick!"
+    }
+  ]
+}

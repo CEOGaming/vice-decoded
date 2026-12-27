@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.5,
+      "text": "Why does he come faster? I will never chase"
+    },
+    {
+      "start": 8.1,
+      "end": 15.0,
+      "text": "Wait am I supposed to follow him there? Don't worry. I'm gonna come to you after"
+    },
+    {
+      "start": 20.4,
+      "end": 26.7,
+      "text": "What happened?"
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "Is he fucked up? He said"
+    }
+  ]
+}

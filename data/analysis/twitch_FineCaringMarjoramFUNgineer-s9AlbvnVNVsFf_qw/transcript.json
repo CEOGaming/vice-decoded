@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 3.1,
+      "text": "Oh putain, 3 étoiles directes ? Oh c'est la merde."
+    },
+    {
+      "start": 8.3,
+      "end": 9.3,
+      "text": "Attends, parce que là..."
+    },
+    {
+      "start": 12.3,
+      "end": 13.1,
+      "text": "Mais qu'est-ce que..."
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "Je voulais te souhaiter !"
+    },
+    {
+      "start": 14.1,
+      "end": 17.7,
+      "text": "Attends, je voulais te souhaiter !"
+    },
+    {
+      "start": 20.8,
+      "end": 22.3,
+      "text": "Allez ciao Lucia, bon courage !"
+    },
+    {
+      "start": 25.3,
+      "end": 25.8,
+      "text": "Je voulais..."
+    },
+    {
+      "start": 25.8,
+      "end": 28.3,
+      "text": "Je voulais prendre de l'adrénaline, je voulais pas faire ça !"
+    }
+  ]
+}

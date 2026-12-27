@@ -1,0 +1,20 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.4,
+      "text": "Dzień dobry, przepraszam, muszę mojej lesencji ukraść wóz."
+    },
+    {
+      "start": 9.4,
+      "end": 15.6,
+      "text": "Dziękuję ci pięknie."
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Dobrze, dobrze, dziękuję."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Jason, would you crack Lucia if you didn't have a child with a girl?"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Yeah, we might be okay."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "If I answer that?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "If I answer that?"
+    },
+    {
+      "start": 10.0,
+      "end": 14.8,
+      "text": "If I answer that?"
+    }
+  ]
+}

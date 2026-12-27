@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 4.0,
+      "text": "Ne pousse pas après on ne pousse pas, ne pousse pas, ne pousse pas."
+    },
+    {
+      "start": 4.0,
+      "end": 12.0,
+      "text": "Allez ouais ouais ouais ouais ouais ouais ouais ouais bien sûr monsieur, bien sûr, oui monsieur."
+    },
+    {
+      "start": 12.0,
+      "end": 16.4,
+      "text": "Ah ouais, non mais..."
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Eh si vous plaît faites moi un clip."
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Yung, ça plaît fait moi un clip."
+    },
+    {
+      "start": 21.4,
+      "end": 25.4,
+      "text": "Eh j'avais l'impression, c'était un joueur de foot qui était en train de dribbler avec ma voiture."
+    },
+    {
+      "start": 25.4,
+      "end": 28.4,
+      "text": "La vie de ma mère j'ai fait combien de roubons sur des voitures ?"
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "Un joueur de foot qui était en train de dribbler avec ma..."
+    }
+  ]
+}
