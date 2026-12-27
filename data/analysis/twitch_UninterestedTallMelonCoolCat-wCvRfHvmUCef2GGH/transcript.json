@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Oh, Scheiße. Oh, das war knapp."
+    },
+    {
+      "start": 3.2,
+      "end": 11.8,
+      "text": "Saat, Chat!"
+    },
+    {
+      "start": 11.8,
+      "end": 14.8,
+      "text": "Ich habe herausgefunden, Chat."
+    },
+    {
+      "start": 14.8,
+      "end": 17.8,
+      "text": "Eine pädnare Abkürzung."
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Fahrzeuge für Randy."
+    },
+    {
+      "start": 19.8,
+      "end": 22.8,
+      "text": "Perfekt in den Stühlamretter."
+    },
+    {
+      "start": 22.8,
+      "end": 26.8,
+      "text": "Oh, shit."
+    }
+  ]
+}
