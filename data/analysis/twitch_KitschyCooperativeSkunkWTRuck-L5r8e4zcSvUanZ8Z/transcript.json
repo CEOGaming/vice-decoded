@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 12.7,
+      "text": "We have a robbery suspect on security footage. Description for incoming."
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "What's your call, Simba?"
+    },
+    {
+      "start": 14.7,
+      "end": 17.7,
+      "text": "We have two suspects in large. Can I have your descriptions?"
+    },
+    {
+      "start": 17.7,
+      "end": 20.7,
+      "text": "One suspect is in a 20th of Latino female."
+    },
+    {
+      "start": 20.7,
+      "end": 26.7,
+      "text": "He's wearing a great bra. Suspect is wearing an excessive amount of jewelry."
+    },
+    {
+      "start": 26.7,
+      "end": 32.7,
+      "text": "Second suspect is a Caucasian male. But we're in a blue shirt and took him shortly."
+    },
+    {
+      "start": 32.7,
+      "end": 39.2,
+      "text": "Suspect in 261."
+    }
+  ]
+}

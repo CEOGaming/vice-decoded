@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm close, so look at that."
+    },
+    {
+      "start": 28.2,
+      "end": 33.0,
+      "text": "Falling broke."
+    },
+    {
+      "start": 33.0,
+      "end": 35.0,
+      "text": "She did not see me put 800..."
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "18 bands? Wait a minute."
+    },
+    {
+      "start": 37.0,
+      "end": 40.5,
+      "text": "Do you like someone like me like that?"
+    },
+    {
+      "start": 40.5,
+      "end": 55.0,
+      "text": "We're done here."
+    },
+    {
+      "start": 55.0,
+      "end": 60.2,
+      "text": "They're gonna get out of here."
+    }
+  ]
+}

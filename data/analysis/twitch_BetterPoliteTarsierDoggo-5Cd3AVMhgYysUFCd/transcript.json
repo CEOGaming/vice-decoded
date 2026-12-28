@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "text": "You want a basic airbag?"
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "You're just jealous bro."
+    },
+    {
+      "start": 5.9,
+      "end": 12.8,
+      "text": "You're just jealous of my airbags."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "That's okay."
+    },
+    {
+      "start": 14.8,
+      "end": 16.9,
+      "text": "Oh my god."
+    },
+    {
+      "start": 16.9,
+      "end": 20.9,
+      "text": "I killed her."
+    },
+    {
+      "start": 20.9,
+      "end": 26.5,
+      "text": "Oh my god."
+    },
+    {
+      "start": 26.5,
+      "end": 29.9,
+      "text": "I do love"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 8.9,
+      "text": "O cara sentado na minha mulher ali, cara! Desgraçado!"
+    },
+    {
+      "start": 8.9,
+      "end": 12.1,
+      "text": "O cara sentado na minha mulher ali, velho!"
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Olha lá o cara dançando com a Lúcia!"
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "Dá um soco nele, Jason!"
+    }
+  ]
+}

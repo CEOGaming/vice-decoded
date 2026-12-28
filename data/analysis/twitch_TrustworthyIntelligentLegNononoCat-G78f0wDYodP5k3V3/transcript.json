@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Somebody go"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "I'm a crook you got a shot"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "Oh"
+    },
+    {
+      "start": 46.1,
+      "end": 48.1,
+      "text": "Oh"
+    }
+  ]
+}

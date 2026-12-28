@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "What? Hey, what's the world record?"
+    },
+    {
+      "start": 7.5,
+      "end": 14.0,
+      "text": "Exactly."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Yo, I'm tired of these niggas bumping."
+    },
+    {
+      "start": 16.0,
+      "end": 25.9,
+      "text": "Alright, but you know what? Come here."
+    },
+    {
+      "start": 25.9,
+      "end": 27.9,
+      "text": "Push it, man! Push it!"
+    }
+  ]
+}
