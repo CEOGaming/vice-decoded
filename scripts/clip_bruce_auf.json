@@ -1,0 +1,58 @@
+{
+  "id": "clip_bruce_auf",
+  "source": "https://www.twitch.tv/brucedropemoff/clip/SavageKathishCroquetteBloodTrail-UisKXwb7PHGIM5YV",
+  "layout": "fill",
+  "hook": "MACH AUF!",
+  "hook_full": true,
+  "title": "Mach endlich auf! #shorts",
+  "description": "Das Tor bleibt zu. Original-Clip: brucedropemoff – https://www.twitch.tv/brucedropemoff/clip/SavageKathishCroquetteBloodTrail-UisKXwb7PHGIM5YV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tor #flucht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tor",
+    "flucht",
+    "lustig"
+  ],
+  "tiktok": "Mach auf! 🚪 #gta6 #gtavi #fyp",
+  "instagram": "Mach auf! 🚪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.9,
+          6.9,
+          "MACH AUF!",
+          "BRUCEDROPEMOFF"
+        ],
+        [
+          6.9,
+          8.9,
+          "Mist!",
+          "BRUCEDROPEMOFF"
+        ],
+        [
+          8.9,
+          10.9,
+          "MACH AUF!",
+          "BRUCEDROPEMOFF"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "brucedropemoff",
+  "credit": "Clip: brucedropemoff (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

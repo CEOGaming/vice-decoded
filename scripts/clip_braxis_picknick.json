@@ -1,0 +1,52 @@
+{
+  "id": "clip_braxis_picknick",
+  "source": "https://www.twitch.tv/braxishim/clip/TrappedJollyStinkbugPogChamp-u5sWhKVu5-lo1h_K",
+  "layout": "fill",
+  "hook": "PICKNICK VORBEI",
+  "hook_full": true,
+  "title": "So beendet man ein Picknick #shorts",
+  "description": "Mit dem Pick-up mitten durchs Picknick. Original-Clip: braxishim – https://www.twitch.tv/braxishim/clip/TrappedJollyStinkbugPogChamp-u5sWhKVu5-lo1h_K\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pickup #picknick #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pickup",
+    "picknick",
+    "lustig"
+  ],
+  "tiktok": "Picknick vorbei 🧺 #gta6 #gtavi #fyp",
+  "instagram": "Picknick vorbei 🧺\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.7,
+          9.7,
+          "So beendet man ein Picknick. Moment, hab ich wen überfahren?",
+          "BRAXISHIM"
+        ],
+        [
+          9.7,
+          12.5,
+          "Wen hab ich da überfahren?",
+          "BRAXISHIM"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "braxishim",
+  "credit": "Clip: braxishim (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

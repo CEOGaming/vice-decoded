@@ -1,0 +1,52 @@
+{
+  "id": "clip_perxitaa_grosser_fisch",
+  "source": "https://www.twitch.tv/perxitaa/clip/PlainDiligentLadiesCopyThis-TpulybvNr9DQ4Ygg",
+  "layout": "fill",
+  "hook": "DER GROSSE FISCH",
+  "hook_full": true,
+  "title": "Den großen Fisch gefangen #shorts",
+  "description": "Gefangen und wieder freigelassen. Original-Clip: perxitaa – https://www.twitch.tv/perxitaa/clip/PlainDiligentLadiesCopyThis-TpulybvNr9DQ4Ygg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #angeln #fisch #boot",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "angeln",
+    "fisch",
+    "boot"
+  ],
+  "tiktok": "Der große Fisch 🐟 #gta6 #gtavi #fyp",
+  "instagram": "Der große Fisch 🐟\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1,
+          "Kann ich den nicht essen?",
+          "PERXITAA"
+        ],
+        [
+          6.2,
+          8.6,
+          "Ich kann ihn nicht essen, ich muss ihn zurück ins Wasser lassen.",
+          "PERXITAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "perxitaa",
+  "credit": "Clip: perxitaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

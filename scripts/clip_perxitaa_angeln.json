@@ -1,0 +1,46 @@
+{
+  "id": "clip_perxitaa_angeln",
+  "source": "https://www.twitch.tv/perxitaa/clip/AgitatedIronicCheddarDatSheffy-QtY7JhrWa9ENZxr5",
+  "layout": "fill",
+  "hook": "ICH KANN NICHT ANGELN",
+  "hook_full": true,
+  "title": "Ich kann nicht angeln #shorts",
+  "description": "Der Fisch kämpft, Jason verliert. Original-Clip: perxitaa – https://www.twitch.tv/perxitaa/clip/AgitatedIronicCheddarDatSheffy-QtY7JhrWa9ENZxr5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #angeln #fisch #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "angeln",
+    "fisch",
+    "lustig"
+  ],
+  "tiktok": "Ich kann nicht angeln 🎣 #gta6 #gtavi #fyp",
+  "instagram": "Ich kann nicht angeln 🎣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 29.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          25.3,
+          29.1,
+          "Er haut ab! Ich zieh nur zur Seite, nicht nach oben.",
+          "PERXITAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "perxitaa",
+  "credit": "Clip: perxitaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

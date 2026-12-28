@@ -1,0 +1,64 @@
+{
+  "id": "clip_cliff_weg_hier",
+  "source": "https://www.twitch.tv/cliffsavage/clip/WiseCuriousGorillaStinkyCheese-x3KkRRqLx5W4_vQi",
+  "layout": "fill",
+  "hook": "NICHTS WIE WEG",
+  "hook_full": true,
+  "title": "Nichts wie weg hier #shorts",
+  "description": "Eine Nachtfahrt, die schnell eskaliert. Original-Clip: cliffsavage – https://www.twitch.tv/cliffsavage/clip/WiseCuriousGorillaStinkyCheese-x3KkRRqLx5W4_vQi\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Nichts wie weg 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Nichts wie weg 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          8.3,
+          "Bro, das ist nicht mal seine Schuld! Raus da!",
+          "CLIFFSAVAGE"
+        ],
+        [
+          8.3,
+          11.3,
+          "Raus da, raus da! Wir sind weg!",
+          "CLIFFSAVAGE"
+        ],
+        [
+          11.3,
+          22.5,
+          "Wir sind weg, Bro! Wir müssen aus dem Auto!",
+          "CLIFFSAVAGE"
+        ],
+        [
+          22.5,
+          30,
+          "Ich komm vorbei, bleib da! Moment, was?",
+          "CLIFFSAVAGE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cliffsavage",
+  "credit": "Clip: cliffsavage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

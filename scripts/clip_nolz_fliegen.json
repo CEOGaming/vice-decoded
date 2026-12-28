@@ -1,0 +1,64 @@
+{
+  "id": "clip_nolz_fliegen",
+  "source": "https://www.twitch.tv/nolzwanted/clip/FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3",
+  "layout": "fill",
+  "hook": "NICHT TEXTEN BEIM FLIEGEN",
+  "hook_full": true,
+  "title": "Warum man beim Fliegen nicht schreiben sollte #shorts",
+  "description": "Ein Flugzeug, ein Handy, eine Explosion. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/FurtivePopularTermiteDendiFace-6kd9Q6OIStRtqjs3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Nicht texten beim Fliegen ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Nicht texten beim Fliegen ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Stell dir vor... Oh, fast hätten sie mich.",
+          "NOLZ"
+        ],
+        [
+          8,
+          16,
+          "Ich will einfach nur weg. Tschüss, ich bin raus.",
+          "NOLZ"
+        ],
+        [
+          16,
+          24,
+          "Oh...",
+          "NOLZ"
+        ],
+        [
+          24,
+          26.7,
+          "Das wäre fast die Flucht gewesen.",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

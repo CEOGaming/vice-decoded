@@ -1,0 +1,76 @@
+{
+  "id": "clip_chris_fallschirm",
+  "source": "https://www.twitch.tv/chrismelberger/clip/OriginalDarkSheepBIRB-M_AmHEHsuPUI1Jo7",
+  "layout": "fill",
+  "hook": "10 VON 10, JASON",
+  "hook_full": true,
+  "title": "Jason springt vom Dach #shorts",
+  "description": "Fallschirm auf, sicher gelandet. Original-Clip: chrismelberger – https://www.twitch.tv/chrismelberger/clip/OriginalDarkSheepBIRB-M_AmHEHsuPUI1Jo7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #dach #jason",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "dach",
+    "jason"
+  ],
+  "tiktok": "10 von 10, Jason 🪂 #gta6 #gtavi #fyp",
+  "instagram": "10 von 10, Jason 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.8,
+          8.8,
+          "Ein Manager im Urlaub aus Alderney.",
+          "CHRISMELBERGER"
+        ],
+        [
+          8.8,
+          9.8,
+          "Alles okay, Jay?",
+          "CHRISMELBERGER"
+        ],
+        [
+          9.8,
+          10.8,
+          "Jaa.",
+          "CHRISMELBERGER"
+        ],
+        [
+          14.9,
+          15.9,
+          "Wow!",
+          "CHRISMELBERGER"
+        ],
+        [
+          17.9,
+          20.9,
+          "Ja! Gut!",
+          "CHRISMELBERGER"
+        ],
+        [
+          21.9,
+          25.9,
+          "Warum hat das so lange gedauert?",
+          "CHRISMELBERGER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chrismelberger",
+  "credit": "Clip: chrismelberger (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

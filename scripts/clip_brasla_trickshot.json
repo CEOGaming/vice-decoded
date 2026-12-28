@@ -1,0 +1,58 @@
+{
+  "id": "clip_brasla_trickshot",
+  "source": "https://www.twitch.tv/brasla_/clip/WealthyBlueCheetahStrawBeary-VDJ0B5ErEOKOh7dY",
+  "layout": "fill",
+  "hook": "TRICKSHOT",
+  "hook_full": true,
+  "title": "Der Trickshot #shorts",
+  "description": "Ein Rennen mit einem Abgang. Original-Clip: brasla_ – https://www.twitch.tv/brasla_/clip/WealthyBlueCheetahStrawBeary-VDJ0B5ErEOKOh7dY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Trickshot 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Trickshot 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Lass es mal ein bisschen wackeln.",
+          "BRASLA"
+        ],
+        [
+          2,
+          12.2,
+          "Witzig, ich hab das Gefühl, gleich sterb ich.",
+          "BRASLA"
+        ],
+        [
+          12.2,
+          14.2,
+          "Noch Lust auf mehr?",
+          "BRASLA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "brasla_",
+  "credit": "Clip: brasla_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

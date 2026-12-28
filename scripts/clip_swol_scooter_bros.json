@@ -1,0 +1,64 @@
+{
+  "id": "clip_swol_scooter_bros",
+  "source": "https://www.twitch.tv/swol/clip/BombasticManlySamosaKappaClaus-Qadj_OwwdzX2CW3h",
+  "layout": "fill",
+  "hook": "ARMER SCOOTER-TYP",
+  "hook_full": true,
+  "title": "Der arme Scooter-Bros-Typ #shorts",
+  "description": "Kaum geliefert, schon erwischt. Original-Clip: swol – https://www.twitch.tv/swol/clip/BombasticManlySamosaKappaClaus-Qadj_OwwdzX2CW3h\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooterbros #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooterbros",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Armer Scooter-Typ 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Armer Scooter-Typ 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          7.6,
+          "Jemand ist schon aufgefahren. Oh nein, der Scooter-Bros-Typ wurde erwischt.",
+          "SWOL"
+        ],
+        [
+          13.8,
+          17.7,
+          "Nein, der ist weg, Mann.",
+          "SWOL"
+        ],
+        [
+          18.9,
+          25.7,
+          "Armer Kerl.",
+          "SWOL"
+        ],
+        [
+          25.7,
+          28,
+          "Verdammte Scooter Bros.",
+          "SWOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "swol",
+  "credit": "Clip: swol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

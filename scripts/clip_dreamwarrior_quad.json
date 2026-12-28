@@ -1,0 +1,52 @@
+{
+  "id": "clip_dreamwarrior_quad",
+  "source": "https://www.twitch.tv/dreamwarrior/clip/ArtisticSpikySoybeanFeelsBadMan-FhRZglY5YWtipuIV",
+  "layout": "fill",
+  "hook": "WIE BIN ICH TOT?",
+  "hook_full": true,
+  "title": "Wie bin ich gestorben? #shorts",
+  "description": "Quad, Wald, Explosion. Original-Clip: dreamwarrior – https://www.twitch.tv/dreamwarrior/clip/ArtisticSpikySoybeanFeelsBadMan-FhRZglY5YWtipuIV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #explosion #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "explosion",
+    "lustig"
+  ],
+  "tiktok": "Wie bin ich tot? 💀 #gta6 #gtavi #fyp",
+  "instagram": "Wie bin ich tot? 💀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          10,
+          "Ein toter Baum... Oh!",
+          "DREAMWARRIOR"
+        ],
+        [
+          10,
+          20.6,
+          "Nein! Okay, wie mach ich das jetzt?",
+          "DREAMWARRIOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dreamwarrior",
+  "credit": "Clip: dreamwarrior (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

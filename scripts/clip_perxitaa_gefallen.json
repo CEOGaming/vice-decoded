@@ -1,0 +1,52 @@
+{
+  "id": "clip_perxitaa_gefallen",
+  "source": "https://www.twitch.tv/perxitaa/clip/HilariousCheerfulDragonfruitWutFace-Um-cV1uFWfzjdDWb",
+  "layout": "fill",
+  "hook": "ICH BIN GEFALLEN!",
+  "hook_full": true,
+  "title": "Ich bin gefallen #shorts",
+  "description": "Über die Mauer und auf die Nase. Original-Clip: perxitaa – https://www.twitch.tv/perxitaa/clip/HilariousCheerfulDragonfruitWutFace-Um-cV1uFWfzjdDWb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fall #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fall",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Ich bin gefallen! 🤕 #gta6 #gtavi #fyp",
+  "instagram": "Ich bin gefallen! 🤕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          16.4,
+          17.4,
+          "Ich komm zu dir!",
+          "PERXITAA"
+        ],
+        [
+          22.5,
+          29,
+          "Hau ab!",
+          "PERXITAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "perxitaa",
+  "credit": "Clip: perxitaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

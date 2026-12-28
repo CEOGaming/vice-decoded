@@ -1,0 +1,82 @@
+{
+  "id": "clip_fuslie_alligator",
+  "source": "https://www.twitch.tv/fuslie/clip/ResilientCreativeWalrusStinkyCheese-isHmzfr2wR2I1A9H",
+  "layout": "fill",
+  "hook": "ALLIGATOR-SCHRECK",
+  "hook_full": true,
+  "title": "Der Alligator-Schreck #shorts",
+  "description": "Mitten in der Aufgabe taucht ein Alligator auf. Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/ResilientCreativeWalrusStinkyCheese-isHmzfr2wR2I1A9H\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alligator #schreck #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alligator",
+    "schreck",
+    "lustig"
+  ],
+  "tiktok": "Alligator-Schreck 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Alligator-Schreck 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 45,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.7,
+          "Ich versteh das nicht.",
+          "FUSLIE"
+        ],
+        [
+          1.7,
+          4.2,
+          "Okay, weiter.",
+          "FUSLIE"
+        ],
+        [
+          4.2,
+          9.2,
+          "Das hier greifen und dann ziehen, oder?",
+          "FUSLIE"
+        ],
+        [
+          9.2,
+          13.3,
+          "Wir müssen das gleichzeitig machen.",
+          "FUSLIE"
+        ],
+        [
+          36.5,
+          38.9,
+          "Danke, Santa Maria!",
+          "FUSLIE"
+        ],
+        [
+          38.9,
+          40.3,
+          "Bist du rausgekommen?",
+          "FUSLIE"
+        ],
+        [
+          40.3,
+          43,
+          "Nein, mir geht's nicht gut.",
+          "FUSLIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

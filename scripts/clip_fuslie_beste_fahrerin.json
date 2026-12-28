@@ -1,0 +1,76 @@
+{
+  "id": "clip_fuslie_beste_fahrerin",
+  "source": "https://www.twitch.tv/fuslie/clip/HomelySpotlessCattleWholeWheat-wFItg16rGLHZ02ie",
+  "layout": "fill",
+  "hook": "BESTE FAHRERIN",
+  "hook_full": true,
+  "title": "Die beste Fahrerin in Vice City #shorts",
+  "description": "Sie entschuldigt sich bei jedem Auto. Original-Clip: fuslie – https://www.twitch.tv/fuslie/clip/HomelySpotlessCattleWholeWheat-wFItg16rGLHZ02ie\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fahren #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fahren",
+    "lustig"
+  ],
+  "tiktok": "Beste Fahrerin 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Beste Fahrerin 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Eigentlich eine Katastrophe.",
+          "FUSLIE"
+        ],
+        [
+          3.1,
+          8.6,
+          "Okay, ich hab ein kleines Problem verursacht. Entschuldigung.",
+          "FUSLIE"
+        ],
+        [
+          9.6,
+          12.6,
+          "Ich muss da links rüber.",
+          "FUSLIE"
+        ],
+        [
+          14.4,
+          17.8,
+          "Danke! Perfekt!",
+          "FUSLIE"
+        ],
+        [
+          19.5,
+          25.2,
+          "Danke, danke, danke!",
+          "FUSLIE"
+        ],
+        [
+          26.6,
+          29.9,
+          "Okay, okay, du hast recht.",
+          "FUSLIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "fuslie",
+  "credit": "Clip: fuslie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

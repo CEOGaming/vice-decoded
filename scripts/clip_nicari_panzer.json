@@ -1,0 +1,64 @@
+{
+  "id": "clip_nicari_panzer",
+  "source": "https://www.twitch.tv/nicari/clip/TriumphantGiftedCrowWholeWheat-2kORfSFfJ9bxOkSm",
+  "layout": "fill",
+  "hook": "PANZER GEGEN PANZER",
+  "hook_full": true,
+  "title": "Panzer gegen Panzer #shorts",
+  "description": "Sie haben den Panzer auf mich gerichtet. Original-Clip: nicari – https://www.twitch.tv/nicari/clip/TriumphantGiftedCrowWholeWheat-2kORfSFfJ9bxOkSm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #panzer #explosion #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "panzer",
+    "explosion",
+    "lustig"
+  ],
+  "tiktok": "Panzer gegen Panzer 💥 #gta6 #gtavi #fyp",
+  "instagram": "Panzer gegen Panzer 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6.2,
+          "Mist!",
+          "NICARI"
+        ],
+        [
+          6.2,
+          8.2,
+          "Oh!",
+          "NICARI"
+        ],
+        [
+          8.2,
+          10.2,
+          "Die wollen mich in die Luft jagen!",
+          "NICARI"
+        ],
+        [
+          10.2,
+          13,
+          "Wow, die haben den Panzer auf mich gerichtet.",
+          "NICARI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nicari",
+  "credit": "Clip: nicari (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

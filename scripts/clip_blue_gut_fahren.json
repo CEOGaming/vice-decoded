@@ -1,0 +1,52 @@
+{
+  "id": "clip_blue_gut_fahren",
+  "source": "https://www.twitch.tv/bluebringsblues/clip/ResilientCrispyTurnipMVGame-77ivDnZvc_ybPU1Y",
+  "layout": "fill",
+  "hook": "WIR FAHREN SUPER",
+  "hook_full": true,
+  "title": "Wir fahren richtig gut #shorts",
+  "description": "Nur ein winziger Kratzer. Original-Clip: bluebringsblues – https://www.twitch.tv/bluebringsblues/clip/ResilientCrispyTurnipMVGame-77ivDnZvc_ybPU1Y\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fahren #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fahren",
+    "lustig"
+  ],
+  "tiktok": "Wir fahren super 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wir fahren super 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          10.2,
+          "Wir fahren richtig gut, wir wollen ja nicht, dass der hier stirbt.",
+          "BLUEBRINGSBLUES"
+        ],
+        [
+          10.2,
+          15,
+          "Ist nur ein winziger Kratzer.",
+          "BLUEBRINGSBLUES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "bluebringsblues",
+  "credit": "Clip: bluebringsblues (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

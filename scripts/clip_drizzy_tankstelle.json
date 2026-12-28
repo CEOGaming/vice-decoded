@@ -1,0 +1,58 @@
+{
+  "id": "clip_drizzy_tankstelle",
+  "source": "https://www.twitch.tv/drizzy18dre3000/clip/PrettiestStormyCobraAMPTropPunch-bnye_FHFenR9TGIM",
+  "layout": "fill",
+  "hook": "WO IST DIE TANKSTELLE?",
+  "hook_full": true,
+  "title": "Gab's hier nicht eine Tankstelle? #shorts",
+  "description": "Nachtfahrt mit Überraschung. Original-Clip: drizzy18dre3000 – https://www.twitch.tv/drizzy18dre3000/clip/PrettiestStormyCobraAMPTropPunch-bnye_FHFenR9TGIM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #nacht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "nacht",
+    "lustig"
+  ],
+  "tiktok": "Wo ist die Tankstelle? ⛽ #gta6 #gtavi #fyp",
+  "instagram": "Wo ist die Tankstelle? ⛽\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.4,
+          21.9,
+          "War hier nicht eine Tankstelle?",
+          "DRIZZY"
+        ],
+        [
+          23.4,
+          26.9,
+          "Oh mein Gott, Bro!",
+          "DRIZZY"
+        ],
+        [
+          27,
+          30,
+          "Was zum...",
+          "DRIZZY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "drizzy18dre3000",
+  "credit": "Clip: drizzy18dre3000 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
