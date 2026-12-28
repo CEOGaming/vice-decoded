@@ -1,0 +1,58 @@
+{
+  "id": "clip_meloonie_klippe",
+  "source": "https://www.twitch.tv/meloonie/clip/ProtectivePunchySrirachaRuleFive-I9iM6CG7E7R8KSIV",
+  "layout": "fill",
+  "hook": "AUS DEM NICHTS",
+  "hook_full": true,
+  "title": "Zurück im Geschäft und direkt die Klippe runter #shorts",
+  "description": "Wieder da, Chat... und dann der Abgrund. Original-Clip: meloonie – https://www.twitch.tv/meloonie/clip/ProtectivePunchySrirachaRuleFive-I9iM6CG7E7R8KSIV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #klippe #fail #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "klippe",
+    "fail",
+    "deutsch"
+  ],
+  "tiktok": "Aus dem Nichts 😵 #gta6 #gtavi #fyp",
+  "instagram": "Aus dem Nichts 😵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5.2,
+          "Wir sind wieder back in business, Chat.",
+          "MELOONIE"
+        ],
+        [
+          5.2,
+          7,
+          "Oh, hell yeah!",
+          "MELOONIE"
+        ],
+        [
+          7,
+          12.4,
+          "Die kommt jetzt hierhin. Bringt das Flugzeug mit.",
+          "MELOONIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "meloonie",
+  "credit": "Clip: meloonie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

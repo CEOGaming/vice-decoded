@@ -1,0 +1,46 @@
+{
+  "id": "clip_hokus_rueckenbruch",
+  "source": "https://www.twitch.tv/hokusfocu/clip/LovelyAdorableDadKevinTurtle-XUOhmI7kDEZTDqEJ",
+  "layout": "fill",
+  "hook": "RÜCKENBRUCH",
+  "hook_full": true,
+  "title": "Motorrad, Wald, Rückenbruch #shorts",
+  "description": "Querfeldein endet abrupt. Original-Clip: hokusfocu – https://www.twitch.tv/hokusfocu/clip/LovelyAdorableDadKevinTurtle-XUOhmI7kDEZTDqEJ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Rückenbruch 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Rückenbruch 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.2,
+          13,
+          "Das clippe ich mal, wenn's lädt.",
+          "HOKUSFOCU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "hokusfocu",
+  "credit": "Clip: hokusfocu (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_jack_boost",
+  "source": "https://www.twitch.tv/jack_ma8/clip/FurryLivelyWoodpeckerAllenHuhu-zR7zG4Evivueuki9",
+  "layout": "fill",
+  "hook": "FALSCHER KNOPF",
+  "hook_full": true,
+  "title": "Der falsche Knopf im Wasserflugzeug #shorts",
+  "description": "Warum hab ich das gedrückt? Original-Clip: jack_ma8 – https://www.twitch.tv/jack_ma8/clip/FurryLivelyWoodpeckerAllenHuhu-zR7zG4Evivueuki9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Falscher Knopf ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Falscher Knopf ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          8,
+          "Dreieck zum Boosten. Oh nein!",
+          "JACK_MA8"
+        ],
+        [
+          8,
+          13.5,
+          "Warum hab ich das gedrückt?",
+          "JACK_MA8"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jack_ma8",
+  "credit": "Clip: jack_ma8 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

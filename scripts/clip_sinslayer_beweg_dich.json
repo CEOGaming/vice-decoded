@@ -1,0 +1,46 @@
+{
+  "id": "clip_sinslayer_beweg_dich",
+  "source": "https://www.twitch.tv/sinslayer14/clip/SparklyRelievedWombatTakeNRG-Bv5NOfcOB_C5Fa9G",
+  "layout": "fill",
+  "hook": "BEWEG DICH!",
+  "hook_full": true,
+  "title": "Beweg dich, Kumpel #shorts",
+  "description": "Wer zögert, wird geschoben. Original-Clip: sinslayer14 – https://www.twitch.tv/sinslayer14/clip/SparklyRelievedWombatTakeNRG-Bv5NOfcOB_C5Fa9G\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #verkehr #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "verkehr",
+    "lustig"
+  ],
+  "tiktok": "Beweg dich! 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Beweg dich! 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          4,
+          "Ich schieb dich weg, Kumpel, du musst schneller sein!",
+          "SINSLAYER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sinslayer14",
+  "credit": "Clip: sinslayer14 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

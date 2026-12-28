@@ -1,0 +1,70 @@
+{
+  "id": "clip_everything_halt_fest",
+  "source": "https://www.twitch.tv/everythingtes/clip/TolerantCleanKiwiSaltBae-XahDeSeen1rVTQKK",
+  "layout": "fill",
+  "hook": "HALT DICH FEST!",
+  "hook_full": true,
+  "title": "Halt dich fest! #shorts",
+  "description": "Rettung in letzter Sekunde, mehr oder weniger. Original-Clip: everythingtes – https://www.twitch.tv/everythingtes/clip/TolerantCleanKiwiSaltBae-XahDeSeen1rVTQKK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rettung #chaos #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rettung",
+    "chaos",
+    "lustig"
+  ],
+  "tiktok": "Halt dich fest! 😱 #gta6 #gtavi #fyp",
+  "instagram": "Halt dich fest! 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.1,
+          8.1,
+          "Ich brauch dich!",
+          "EVERYTHINGTES"
+        ],
+        [
+          8.1,
+          10.1,
+          "Halt dich fest!",
+          "EVERYTHINGTES"
+        ],
+        [
+          10.1,
+          13.1,
+          "Halt dich fest! Fuß weg!",
+          "EVERYTHINGTES"
+        ],
+        [
+          14.1,
+          23.4,
+          "Schießt Jason für ihn?",
+          "EVERYTHINGTES"
+        ],
+        [
+          23.4,
+          25.4,
+          "Was, wenn ich ihn mit dem Raketenwerfer...?",
+          "EVERYTHINGTES"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "everythingtes",
+  "credit": "Clip: everythingtes (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

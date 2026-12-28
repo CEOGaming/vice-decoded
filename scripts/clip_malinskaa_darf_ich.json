@@ -1,0 +1,58 @@
+{
+  "id": "clip_malinskaa_darf_ich",
+  "source": "https://www.twitch.tv/malinskaa/clip/BrightWiseLocustBrainSlug-AMa3E47C-sQWAGfO",
+  "layout": "fill",
+  "hook": "DARF ICH MAL?",
+  "hook_full": true,
+  "title": "Darf ich mal? #shorts",
+  "description": "Höflich nach dem Auto fragen. Original-Clip: malinskaa – https://www.twitch.tv/malinskaa/clip/BrightWiseLocustBrainSlug-AMa3E47C-sQWAGfO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #npc #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "npc",
+    "deutsch"
+  ],
+  "tiktok": "Darf ich mal? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Darf ich mal? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          4.8,
+          "Das Auto steht hier vorne, ich muss einsteigen. Darf ich mal?",
+          "MALINSKAA"
+        ],
+        [
+          8.4,
+          10.4,
+          "Okay. Gut. Ja.",
+          "MALINSKAA"
+        ],
+        [
+          11.9,
+          15.9,
+          "Hi.",
+          "MALINSKAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "malinskaa",
+  "credit": "Clip: malinskaa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

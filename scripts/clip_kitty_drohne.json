@@ -1,0 +1,52 @@
+{
+  "id": "clip_kitty_drohne",
+  "source": "https://www.twitch.tv/karelesskitty/clip/SpookyGenerousRatSmoocherZ-h-EpIcVNNqXV2c2C",
+  "layout": "fill",
+  "hook": "DROHNE VERSENKT",
+  "hook_full": true,
+  "title": "Die Drohne ist ertrunken #shorts",
+  "description": "Drohnen-Training mit Wasserlandung. Original-Clip: karelesskitty – https://www.twitch.tv/karelesskitty/clip/SpookyGenerousRatSmoocherZ-h-EpIcVNNqXV2c2C\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #drohne #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "drohne",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Drohne versenkt 🛸 #gta6 #gtavi #fyp",
+  "instagram": "Drohne versenkt 🛸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          6.6,
+          "Dafür übe ich ja. Die hier ist eigentlich cool.",
+          "KARELESSKITTY"
+        ],
+        [
+          7.6,
+          12.7,
+          "Und diese Strecke ist ganz gut. Vergiss es.",
+          "KARELESSKITTY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "karelesskitty",
+  "credit": "Clip: karelesskitty (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

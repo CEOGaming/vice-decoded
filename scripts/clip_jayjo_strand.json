@@ -1,0 +1,76 @@
+{
+  "id": "clip_jayjo_strand",
+  "source": "https://www.twitch.tv/jayjo_capone/clip/NiceViscousAlligatorFutureMan-8z49L5_3-suXLq46",
+  "layout": "fill",
+  "hook": "CHAOS AM STRAND",
+  "hook_full": true,
+  "title": "Chaos mit dem Boot am Strand #shorts",
+  "description": "Ein Boot und sehr viele Badegäste. Original-Clip: jayjo_capone – https://www.twitch.tv/jayjo_capone/clip/NiceViscousAlligatorFutureMan-8z49L5_3-suXLq46\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #strand #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "strand",
+    "deutsch"
+  ],
+  "tiktok": "Chaos am Strand 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Chaos am Strand 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 33,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Hier ist eine Menge los, ne? Was ist hier los?",
+          "JAYJO"
+        ],
+        [
+          5,
+          7,
+          "Oh nein!",
+          "JAYJO"
+        ],
+        [
+          7,
+          10,
+          "Hilfe! Er ist runtergefallen!",
+          "JAYJO"
+        ],
+        [
+          11,
+          15,
+          "Oh la la! Hups, hups, hups!",
+          "JAYJO"
+        ],
+        [
+          17,
+          21,
+          "Da qualmt es ein bisschen, ne? Schwierig.",
+          "JAYJO"
+        ],
+        [
+          23,
+          32.5,
+          "Das Chaos!",
+          "JAYJO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jayjo_capone",
+  "credit": "Clip: jayjo_capone (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

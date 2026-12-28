@@ -1,0 +1,58 @@
+{
+  "id": "clip_mustard_was",
+  "source": "https://www.twitch.tv/mustardmafia/clip/PeacefulVibrantTortoiseNerfRedBlaster-q_hZTkG4XtJG_zgy",
+  "layout": "fill",
+  "hook": "WAS IST PASSIERT?!",
+  "hook_full": true,
+  "title": "Was ist da gerade passiert? #shorts",
+  "description": "Ein pinker Wagen und eine Tankstelle. Original-Clip: mustardmafia – https://www.twitch.tv/mustardmafia/clip/PeacefulVibrantTortoiseNerfRedBlaster-q_hZTkG4XtJG_zgy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #tankstelle #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "tankstelle",
+    "lustig"
+  ],
+  "tiktok": "Was ist passiert?! 😳 #gta6 #gtavi #fyp",
+  "instagram": "Was ist passiert?! 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          2.3,
+          "Oh mein Gott.",
+          "MUSTARDMAFIA"
+        ],
+        [
+          5.7,
+          9,
+          "Wir gehen gleich auf TikTok live.",
+          "MUSTARDMAFIA"
+        ],
+        [
+          9,
+          19.9,
+          "Ich richte alles ein, weil... was?",
+          "MUSTARDMAFIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mustardmafia",
+  "credit": "Clip: mustardmafia (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_kai_raub",
+  "source": "https://www.twitch.tv/kaicenat/clip/BrightSpookyBananaJebaited-32GVptvAWZ06QuH0",
+  "layout": "fill",
+  "hook": "DIE LETZTEN SEKUNDEN",
+  "hook_full": true,
+  "title": "Die letzten Sekunden zählen #shorts",
+  "description": "Wer schafft den Laden zuerst? Original-Clip: kaicenat – https://www.twitch.tv/kaicenat/clip/BrightSpookyBananaJebaited-32GVptvAWZ06QuH0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #raub #rennen #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "raub",
+    "rennen",
+    "lustig"
+  ],
+  "tiktok": "Die letzten Sekunden ⏱️ #gta6 #gtavi #fyp",
+  "instagram": "Die letzten Sekunden ⏱️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 54.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          20,
+          "Was ist passiert? Hat er es geklaut?",
+          "KAICENAT"
+        ],
+        [
+          20,
+          40,
+          "Oh warte, oh warte.",
+          "KAICENAT"
+        ],
+        [
+          40,
+          51.5,
+          "Sieben Sekunden. Fünf. Vier. Ja!",
+          "KAICENAT"
+        ],
+        [
+          51.5,
+          54.5,
+          "Oh mein Gott!",
+          "KAICENAT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kaicenat",
+  "credit": "Clip: kaicenat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

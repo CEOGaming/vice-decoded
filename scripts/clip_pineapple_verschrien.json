@@ -1,0 +1,58 @@
+{
+  "id": "clip_pineapple_verschrien",
+  "source": "https://www.twitch.tv/pineapplefilms/clip/FlirtySmilingLadiesDatBoi-YIO0wgGXsuTZqhF3",
+  "layout": "fill",
+  "hook": "VERSCHRIEN",
+  "hook_full": true,
+  "title": "Musste es ja verschreien #shorts",
+  "description": "Gerade lief das Fahren noch gut. Original-Clip: pineapplefilms – https://www.twitch.tv/pineapplefilms/clip/FlirtySmilingLadiesDatBoi-YIO0wgGXsuTZqhF3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Verschrien 🤞 #gta6 #gtavi #fyp",
+  "instagram": "Verschrien 🤞\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          14.5,
+          "Das Fahren lief bisher echt gut... oh nein.",
+          "PINEAPPLEFILMS"
+        ],
+        [
+          14.5,
+          22.7,
+          "Hätte schlimmer sein können... warte, was? Oh nein!",
+          "PINEAPPLEFILMS"
+        ],
+        [
+          22.7,
+          30,
+          "Meine Lucia ist die Gewalttätigste.",
+          "PINEAPPLEFILMS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pineapplefilms",
+  "credit": "Clip: pineapplefilms (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "clip_panda_rettung",
+  "source": "https://www.twitch.tv/deadpanda_gaming/clip/CuteElatedWerewolfRuleFive-hLs9dE7Lws6ooreg",
+  "layout": "fill",
+  "hook": "WAS FÜR EINE RETTUNG",
+  "hook_full": true,
+  "title": "Was für eine Rettung #shorts",
+  "description": "Fast verloren, dann doch gefangen. Original-Clip: deadpanda_gaming – https://www.twitch.tv/deadpanda_gaming/clip/CuteElatedWerewolfRuleFive-hLs9dE7Lws6ooreg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #stunt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "stunt",
+    "lustig"
+  ],
+  "tiktok": "Was für eine Rettung 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Was für eine Rettung 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 10,
+      "end": 50,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "deadpanda_gaming",
+  "credit": "Clip: deadpanda_gaming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

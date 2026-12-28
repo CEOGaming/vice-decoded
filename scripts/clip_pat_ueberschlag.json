@@ -1,0 +1,46 @@
+{
+  "id": "clip_pat_ueberschlag",
+  "source": "https://www.twitch.tv/patstaresat/clip/BlushingLachrymoseBoarPermaSmug-VCOvzG1Z8RnHVQ_K",
+  "layout": "fill",
+  "hook": "IST DAS NICHT COOL?",
+  "hook_full": true,
+  "title": "Überschlag mit dem SUV #shorts",
+  "description": "Ein SUV, ein Überschlag, ein stolzer Fahrer. Original-Clip: patstaresat – https://www.twitch.tv/patstaresat/clip/BlushingLachrymoseBoarPermaSmug-VCOvzG1Z8RnHVQ_K\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #suv #stunt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "suv",
+    "stunt",
+    "lustig"
+  ],
+  "tiktok": "Ist das nicht cool? 😎 #gta6 #gtavi #fyp",
+  "instagram": "Ist das nicht cool? 😎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 11.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.4,
+          8.7,
+          "Gefällt dir das? Ist das nicht cool?",
+          "PATSTARESAT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "patstaresat",
+  "credit": "Clip: patstaresat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_luca_zu_dunkel",
+  "source": "https://www.twitch.tv/legend_luca/clip/WildFastVultureHeyGuys-MbIGPnCpeO3Y6ivD",
+  "layout": "fill",
+  "hook": "ZU DUNKEL",
+  "hook_full": true,
+  "title": "Es war einfach zu dunkel #shorts",
+  "description": "Nachts sieht man halt nichts. Original-Clip: legend_luca – https://www.twitch.tv/legend_luca/clip/WildFastVultureHeyGuys-MbIGPnCpeO3Y6ivD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #nacht #motorrad #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "nacht",
+    "motorrad",
+    "deutsch"
+  ],
+  "tiktok": "Zu dunkel 🌙 #gta6 #gtavi #fyp",
+  "instagram": "Zu dunkel 🌙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.1,
+          10.6,
+          "Alter, ist es so dunkel, dass ich das nicht erkannt hab?",
+          "LEGEND_LUCA"
+        ],
+        [
+          10.6,
+          15.5,
+          "Okay, sorry...",
+          "LEGEND_LUCA"
+        ],
+        [
+          15.5,
+          18.9,
+          "Ist das Peran?",
+          "LEGEND_LUCA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "legend_luca",
+  "credit": "Clip: legend_luca (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

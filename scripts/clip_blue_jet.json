@@ -1,0 +1,64 @@
+{
+  "id": "clip_blue_jet",
+  "source": "https://www.twitch.tv/readyplayerblue_/clip/KathishFriendlyCobraArsonNoSexy-bvKJA85YQfSjV5j0",
+  "layout": "fill",
+  "hook": "TIEFFLUG",
+  "hook_full": true,
+  "title": "Tiefflug mit dem Jet #shorts",
+  "description": "Ganz knapp über dem Wasser. Original-Clip: readyplayerblue_ – https://www.twitch.tv/readyplayerblue_/clip/KathishFriendlyCobraArsonNoSexy-bvKJA85YQfSjV5j0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jet #tiefflug #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jet",
+    "tiefflug",
+    "lustig"
+  ],
+  "tiktok": "Tiefflug ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Tiefflug ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          9,
+          "Oh Mist, Mist, Mist!",
+          "READYPLAYERBLUE"
+        ],
+        [
+          9,
+          14.2,
+          "Dreh, dreh, dreh!",
+          "READYPLAYERBLUE"
+        ],
+        [
+          14.3,
+          17.6,
+          "OH NEIN!",
+          "READYPLAYERBLUE"
+        ],
+        [
+          26.4,
+          27.7,
+          "Tief fliegen, tief fliegen!",
+          "READYPLAYERBLUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "readyplayerblue_",
+  "credit": "Clip: readyplayerblue_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

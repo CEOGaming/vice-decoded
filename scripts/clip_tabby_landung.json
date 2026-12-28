@@ -1,0 +1,58 @@
+{
+  "id": "clip_tabby_landung",
+  "source": "https://www.twitch.tv/tabbythe_kat/clip/FamousPlainEelDoubleRainbow-negvIPcFHrDOG9o6",
+  "layout": "fill",
+  "hook": "NOCH 'NE LANDUNG",
+  "hook_full": true,
+  "title": "Wieder eine glückliche Landung #shorts",
+  "description": "Nicht gestorben, oder doch? Original-Clip: tabbythe_kat – https://www.twitch.tv/tabbythe_kat/clip/FamousPlainEelDoubleRainbow-negvIPcFHrDOG9o6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #landung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "landung",
+    "lustig"
+  ],
+  "tiktok": "Noch 'ne Landung 🛬 #gta6 #gtavi #fyp",
+  "instagram": "Noch 'ne Landung 🛬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5,
+      "end": 32,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          21.5,
+          "Oh nein, wieder eine glückliche Landung.",
+          "TABBY"
+        ],
+        [
+          23.3,
+          26.3,
+          "Wir sind nicht gestorben, aber bist du gestorben?",
+          "TABBY"
+        ],
+        [
+          27.4,
+          29.4,
+          "Bist du gestorben?",
+          "TABBY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tabbythe_kat",
+  "credit": "Clip: tabbythe_kat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

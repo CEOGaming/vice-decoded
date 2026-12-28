@@ -1,0 +1,46 @@
+{
+  "id": "clip_doro_los_gehts",
+  "source": "https://www.twitch.tv/dorozea/clip/CharmingMuddySmoothieThisIsSparta-mMi_PQl6przs2G-6",
+  "layout": "fill",
+  "hook": "LOS GEHT'S!",
+  "hook_full": true,
+  "title": "Los geht's mit dem Sportwagen #shorts",
+  "description": "Ein Start, ein Transporter. Original-Clip: dorozea – https://www.twitch.tv/dorozea/clip/CharmingMuddySmoothieThisIsSparta-mMi_PQl6przs2G-6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Los geht's! 🏎️ #gta6 #gtavi #fyp",
+  "instagram": "Los geht's! 🏎️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Los geht's!",
+          "DOROZEA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dorozea",
+  "credit": "Clip: dorozea (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

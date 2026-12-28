@@ -1,0 +1,46 @@
+{
+  "id": "clip_blu_flucht",
+  "source": "https://www.twitch.tv/blukitsune9/clip/BlazingRoundDogeM4xHeh-J0keq2OLWyKER_Xp",
+  "layout": "fill",
+  "hook": "SCHLECHTESTE FLUCHT",
+  "hook_full": true,
+  "title": "Die schlechteste Flucht aller Zeiten #shorts",
+  "description": "Motorrad, Baustelle, Chaos. Original-Clip: blukitsune9 – https://www.twitch.tv/blukitsune9/clip/BlazingRoundDogeM4xHeh-J0keq2OLWyKER_Xp\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #motorrad #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "motorrad",
+    "lustig"
+  ],
+  "tiktok": "Schlechteste Flucht 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Schlechteste Flucht 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          14.7,
+          15.7,
+          "Okay.",
+          "BLUKITSUNE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "blukitsune9",
+  "credit": "Clip: blukitsune9 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

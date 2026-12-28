@@ -1,0 +1,58 @@
+{
+  "id": "clip_tabby_pilotin",
+  "source": "https://www.twitch.tv/tabbythe_kat/clip/ThankfulSillyEndivePunchTrees-4MCNnL8KIdHgki6R",
+  "layout": "fill",
+  "hook": "KEINE PILOTIN",
+  "hook_full": true,
+  "title": "Ich werde keine Pilotin #shorts",
+  "description": "Zu 60 Prozent würde sie es schaffen. Original-Clip: tabbythe_kat – https://www.twitch.tv/tabbythe_kat/clip/ThankfulSillyEndivePunchTrees-4MCNnL8KIdHgki6R\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #landung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "landung",
+    "lustig"
+  ],
+  "tiktok": "Keine Pilotin ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Keine Pilotin ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          4.8,
+          "Ich werde ein Flugzeug crashen. Ganz sicher.",
+          "TABBY"
+        ],
+        [
+          14.3,
+          18.3,
+          "Gelernt hab ich: Im nächsten Leben werd ich keine Pilotin.",
+          "TABBY"
+        ],
+        [
+          18.3,
+          27.2,
+          "Aber im Notfall könnte ich landen. Mit 60 Prozent Erfolg.",
+          "TABBY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tabbythe_kat",
+  "credit": "Clip: tabbythe_kat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

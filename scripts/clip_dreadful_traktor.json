@@ -1,0 +1,64 @@
+{
+  "id": "clip_dreadful_traktor",
+  "source": "https://www.twitch.tv/dreadfulbird/clip/SuspiciousSnappyPizzaRalpherZ-PqN_i-iKs83CLxLc",
+  "layout": "fill",
+  "hook": "TRAKTOR-CHAOS",
+  "hook_full": true,
+  "title": "Traktor-Chaos auf der Straße #shorts",
+  "description": "Ein Traktor und viel zu viele Autos. Original-Clip: dreadfulbird – https://www.twitch.tv/dreadfulbird/clip/SuspiciousSnappyPizzaRalpherZ-PqN_i-iKs83CLxLc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #traktor #chaos #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "traktor",
+    "chaos",
+    "lustig"
+  ],
+  "tiktok": "Traktor-Chaos 🚜 #gta6 #gtavi #fyp",
+  "instagram": "Traktor-Chaos 🚜\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          20.8,
+          "Lass mich das mal für dich wegräumen.",
+          "DREADFULBIRD"
+        ],
+        [
+          20.8,
+          21.8,
+          "Guck dir das an.",
+          "DREADFULBIRD"
+        ],
+        [
+          40.4,
+          41.4,
+          "Los geht's, los geht's.",
+          "DREADFULBIRD"
+        ],
+        [
+          56.8,
+          58,
+          "Wow!",
+          "DREADFULBIRD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "dreadfulbird",
+  "credit": "Clip: dreadfulbird (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_loya_ueberraschung",
+  "source": "https://www.twitch.tv/loya/clip/InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY",
+  "layout": "fill",
+  "hook": "ÜBERRASCHUNG!",
+  "hook_full": true,
+  "title": "Überraschung von der Polizei #shorts",
+  "description": "Als käme er direkt aus der Hölle. Original-Clip: loya – https://www.twitch.tv/loya/clip/InspiringHeartlessPandaWholeWheat-HHci0vueXqF3oBFY\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #flucht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "flucht",
+    "lustig"
+  ],
+  "tiktok": "Überraschung! 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Überraschung! 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          19,
+          "Die haben den direkt hinter mir gespawnt!",
+          "LOYA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "loya",
+  "credit": "Clip: loya (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

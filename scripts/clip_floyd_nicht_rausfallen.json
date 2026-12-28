@@ -1,0 +1,46 @@
+{
+  "id": "clip_floyd_nicht_rausfallen",
+  "source": "https://www.twitch.tv/floydschov/clip/CredulousFitPrariedogDogFace-J9xNR8Xd8OJQ5EuB",
+  "layout": "fill",
+  "hook": "NICHT RAUSFALLEN!",
+  "hook_full": true,
+  "title": "Nicht rausfallen! #shorts",
+  "description": "Ein Heli, eine offene Tür, viel Hoffnung. Original-Clip: floydschov – https://www.twitch.tv/floydschov/clip/CredulousFitPrariedogDogFace-J9xNR8Xd8OJQ5EuB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #heli #fail #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "heli",
+    "fail",
+    "deutsch"
+  ],
+  "tiktok": "Nicht rausfallen! 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Nicht rausfallen! 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 9.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7.2,
+          "Nicht rausfallen! Nicht rausfallen!",
+          "FLOYDSCHOV"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "floydschov",
+  "credit": "Clip: floydschov (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
