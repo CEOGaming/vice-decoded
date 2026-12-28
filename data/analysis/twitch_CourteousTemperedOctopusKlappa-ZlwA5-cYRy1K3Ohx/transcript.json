@@ -1,0 +1,60 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "La entrada fue muy bueno, pero me extraña que le haya enseñado la amarilla."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "¡Ah!"
+    },
+    {
+      "start": 5.0,
+      "end": 7.4,
+      "text": "Ha esperado que el juego se detuviera, pero la tarjeta es justa."
+    },
+    {
+      "start": 7.4,
+      "end": 8.9,
+      "text": "Gente, Thiago, Thiago."
+    },
+    {
+      "start": 8.9,
+      "end": 14.4,
+      "text": "Todos juntos, todos juntos."
+    },
+    {
+      "start": 14.4,
+      "end": 18.0,
+      "text": "La presión alta está dando resultados, un robo muy prometedor."
+    },
+    {
+      "start": 19.5,
+      "end": 21.0,
+      "text": "¡Qué perolitos!"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "¡Qué malo que eres, tío!"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "¡Qué malo que eres, tío!"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "¡Qué malo que eres!"
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "¡Ojo! ¿Dónde está Thiago?"
+    }
+  ]
+}

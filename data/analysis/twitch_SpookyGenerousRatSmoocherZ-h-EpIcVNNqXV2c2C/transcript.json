@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.6,
+      "text": "This is what I practice on time. Actually, this one's actually cool."
+    },
+    {
+      "start": 7.6,
+      "end": 12.7,
+      "text": "And this trial is pretty good. Never mind."
+    }
+  ]
+}

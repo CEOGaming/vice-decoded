@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Das auspackt die schöne Dörftike."
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "Tee, tee, tee, tee, tee, tee, tee, tee, tee, tee."
+    }
+  ]
+}

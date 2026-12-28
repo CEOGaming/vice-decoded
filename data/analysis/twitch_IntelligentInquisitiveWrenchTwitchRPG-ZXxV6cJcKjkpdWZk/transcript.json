@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 5.5,
+      "text": "do do do do do do do do do do do do do do do do do do do do do do do, you're trying to have a fancy date"
+    },
+    {
+      "start": 5.5,
+      "end": 8.3,
+      "text": "oh, she kind of refined an elevator"
+    },
+    {
+      "start": 8.3,
+      "end": 11.4,
+      "text": "oh no no no no no, Lucia no no no no"
+    }
+  ]
+}

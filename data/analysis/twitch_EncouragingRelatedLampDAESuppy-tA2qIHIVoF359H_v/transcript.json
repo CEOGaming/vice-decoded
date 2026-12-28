@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.7,
+      "text": "Yo, I appreciate you getting me all set up, bro"
+    },
+    {
+      "start": 6.8,
+      "end": 12.5,
+      "text": "Well, you should you should you should tell grandma that you've seen it before that you've seen it before Christmas"
+    },
+    {
+      "start": 13.2,
+      "end": 16.6,
+      "text": "It's just like missing one little thing"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "We'll see this place before Christmas"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.7,
+      "text": "Oh, c'est un vent !"
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "Non, non, non, non, non, non !"
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "Allons voir ce qu'on a fait."
+    }
+  ]
+}

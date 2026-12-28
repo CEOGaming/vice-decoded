@@ -1,0 +1,45 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "UAH!"
+    },
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "La testata!"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Dai una manora!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Vieni qua bimbo mio!"
+    },
+    {
+      "start": 11.1,
+      "end": 14.7,
+      "text": "Dai!"
+    },
+    {
+      "start": 14.7,
+      "end": 17.7,
+      "text": "Dai dai dai dai, vieni qua, vieni qua, vieni qua, vieni qua!"
+    },
+    {
+      "start": 17.7,
+      "end": 21.5,
+      "text": "Vieni qua, vieni qua!"
+    },
+    {
+      "start": 21.5,
+      "end": 25.4,
+      "text": "Godo!"
+    }
+  ]
+}

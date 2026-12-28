@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Ah, mais ça c'est exceptionnel ça."
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Ah ça c'est exceptionnel ça."
+    },
+    {
+      "start": 9.1,
+      "end": 21.0,
+      "text": "On va se quitter là-dessus."
+    },
+    {
+      "start": 21.0,
+      "end": 24.9,
+      "text": "On peut se laisser sur un clip comme ça."
+    },
+    {
+      "start": 24.9,
+      "end": 28.2,
+      "text": "Merde, il n'y arrive pas."
+    }
+  ]
+}

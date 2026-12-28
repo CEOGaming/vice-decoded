@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "I guess those dorks how many wind chimes they sold since they moved in there."
+    },
+    {
+      "start": 3.6,
+      "end": 4.8,
+      "text": "It's an acid lab."
+    },
+    {
+      "start": 4.8,
+      "end": 5.8,
+      "text": "Okay."
+    },
+    {
+      "start": 5.8,
+      "end": 7.0,
+      "text": "So how do you want me to play this?"
+    },
+    {
+      "start": 7.0,
+      "end": 11.4,
+      "text": "However you like, I want my cut, and I want them out of there."
+    },
+    {
+      "start": 11.4,
+      "end": 13.4,
+      "text": "I covered them for long enough."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Les gammaux pour la durage ?"
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "Oui."
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "Merci."
+    },
+    {
+      "start": 8.4,
+      "end": 14.3,
+      "text": "Bonne soirée."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Get back here"
+    },
+    {
+      "start": 5.2,
+      "end": 10.8,
+      "text": "Back you go get it. I'll go after this guy. My stuff my stuff"
+    },
+    {
+      "start": 12.2,
+      "end": 20.7,
+      "text": "Okay, the more you finish it never"
+    },
+    {
+      "start": 21.2,
+      "end": 25.2,
+      "text": "The game never wants me to finish our three to lock on"
+    }
+  ]
+}

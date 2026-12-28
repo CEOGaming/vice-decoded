@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.2,
+      "text": "No way. I mean, look, he's not all there, but at least he's loyal."
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "Wimbledon."
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Fuck it."
+    },
+    {
+      "start": 6.2,
+      "end": 8.2,
+      "text": "She knows her baby too."
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "George is her worst nightmare."
+    }
+  ]
+}

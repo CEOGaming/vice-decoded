@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 29.2,
+      "text": "Over here, Mr."
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "No, it's already finished."
+    }
+  ]
+}

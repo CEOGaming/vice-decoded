@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 11.4,
+      "text": "Oh my god. Oh my god. Oh my god"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Hold on oh"
+    },
+    {
+      "start": 17.1,
+      "end": 18.4,
+      "text": "Hold on"
+    },
+    {
+      "start": 18.4,
+      "end": 28.2,
+      "text": "Wait, wait"
+    },
+    {
+      "start": 28.2,
+      "end": 33.0,
+      "text": "Maybe the red because it matches the little logo on his pants. Yo"
+    },
+    {
+      "start": 35.3,
+      "end": 37.3,
+      "text": "We did something, no"
+    }
+  ]
+}

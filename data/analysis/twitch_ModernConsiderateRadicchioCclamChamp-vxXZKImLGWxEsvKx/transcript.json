@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.9,
+      "end": 15.9,
+      "text": "We know, we know, we know, we know, we know, we know."
+    },
+    {
+      "start": 15.9,
+      "end": 49.0,
+      "text": "Flip him!"
+    },
+    {
+      "start": 50.0,
+      "end": 52.0,
+      "text": "Where's the helicopter at?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 4.8,
+      "text": "Jetzt haben wir natürlich das Problem, aber das Auto steht hier vorne. Ich muss hier einsteigen. Darf ich mal?"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Okay. Gut. Ja."
+    },
+    {
+      "start": 11.9,
+      "end": 15.9,
+      "text": "Hi."
+    }
+  ]
+}

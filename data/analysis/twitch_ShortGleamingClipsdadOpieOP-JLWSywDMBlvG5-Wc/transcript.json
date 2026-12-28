@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Qu'est-ce qu'il fait Jason ?"
+    },
+    {
+      "start": 2.0,
+      "end": 8.2,
+      "text": "Oh bah..."
+    },
+    {
+      "start": 8.2,
+      "end": 12.7,
+      "text": "Ah ouais moi j'ai pensé dire que t'as tiré dans les pneus ouais"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Je me suis dit il va se barrer là le mec"
+    },
+    {
+      "start": 15.7,
+      "end": 17.6,
+      "text": "Jason il en branle pas une"
+    },
+    {
+      "start": 17.6,
+      "end": 29.6,
+      "text": "Ah mais ça c'est exceptionnel ça"
+    },
+    {
+      "start": 30.6,
+      "end": 32.6,
+      "text": "Ah ça c'est exceptionnel ça"
+    },
+    {
+      "start": 32.6,
+      "end": 36.0,
+      "text": "Ah on va se quitter là dessus"
+    },
+    {
+      "start": 36.0,
+      "end": 46.7,
+      "text": "Ah non on peut se laisser sur la clip"
+    }
+  ]
+}

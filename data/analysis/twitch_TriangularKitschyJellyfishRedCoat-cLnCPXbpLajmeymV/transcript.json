@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.4,
+      "end": 10.4,
+      "text": "Take the money. Take my car."
+    },
+    {
+      "start": 10.4,
+      "end": 13.4,
+      "text": "If you win even one race in it, maybe you'll forgive me."
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": "You are fucking nuts, dude."
+    },
+    {
+      "start": 15.4,
+      "end": 19.4,
+      "text": "Just take it or run, and let this be for nothing."
+    },
+    {
+      "start": 19.4,
+      "end": 22.4,
+      "text": "You're right. We should make some memories, right?"
+    },
+    {
+      "start": 22.4,
+      "end": 25.4,
+      "text": "I'll never forget you! Yeah, I said!"
+    }
+  ]
+}

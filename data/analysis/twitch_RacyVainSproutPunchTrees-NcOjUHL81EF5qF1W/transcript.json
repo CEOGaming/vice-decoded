@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "A drone flying a drone."
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "PZ?"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Every..."
+    },
+    {
+      "start": 4.4,
+      "end": 5.4,
+      "text": "Ooh!"
+    },
+    {
+      "start": 5.4,
+      "end": 6.4,
+      "text": "Every..."
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "You know what?"
+    },
+    {
+      "start": 8.4,
+      "end": 14.7,
+      "text": "I won't take it out on you."
+    },
+    {
+      "start": 14.7,
+      "end": 32.8,
+      "text": "Just like my sister."
+    },
+    {
+      "start": 32.8,
+      "end": 47.4,
+      "text": "Oh wow."
+    },
+    {
+      "start": 47.4,
+      "end": 50.4,
+      "text": "Fourth vehicle destruction in Boston Bay."
+    }
+  ]
+}

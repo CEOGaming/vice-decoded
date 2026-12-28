@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "y"
+    },
+    {
+      "start": 3.6,
+      "end": 41.9,
+      "text": "logo"
+    },
+    {
+      "start": 41.9,
+      "end": 58.9,
+      "text": "¡Mente! ¡Motor dañado! ¡No, no, no, no! ¡Hay que darle! ¡Hombre, no manche!"
+    },
+    {
+      "start": 58.9,
+      "end": 59.9,
+      "text": "¡Eh! ¡Reiniciar!"
+    }
+  ]
+}

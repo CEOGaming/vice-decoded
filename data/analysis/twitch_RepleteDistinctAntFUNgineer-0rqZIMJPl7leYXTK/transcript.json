@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Which one is he going to pick in terms of kicks?"
+    },
+    {
+      "start": 2.8,
+      "end": 4.2,
+      "text": "Can the kicker execute it?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.1,
+      "text": "Can the team wait for 10 yards?"
+    },
+    {
+      "start": 6.1,
+      "end": 9.4,
+      "text": "So many variables, and in this case, they didn't get it done."
+    },
+    {
+      "start": 9.4,
+      "end": 12.7,
+      "text": "Whistles now in a timeout defensively."
+    },
+    {
+      "start": 12.7,
+      "end": 15.6,
+      "text": "For a wise move as they'll use the first of their timeouts"
+    },
+    {
+      "start": 15.6,
+      "end": 18.2,
+      "text": "to force one more play before the two-minute warning."
+    },
+    {
+      "start": 18.2,
+      "end": 22.0,
+      "text": "And the ball onto 30 here, seconded four."
+    }
+  ]
+}

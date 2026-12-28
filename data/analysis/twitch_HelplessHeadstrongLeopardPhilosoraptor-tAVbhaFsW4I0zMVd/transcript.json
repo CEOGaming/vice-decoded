@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "¡Vamos! ¡Joderos! ¡Joderos! ¡Joderos!"
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "¡Que te calles! ¡Que me comas el rabo!"
+    },
+    {
+      "start": 12.0,
+      "end": 17.8,
+      "text": "¡Gol! ¡Pensaba, pensaba!"
+    },
+    {
+      "start": 19.8,
+      "end": 23.8,
+      "text": "¡Gol, ha sido gol! ¡Vamos! ¡Vamos!"
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "¡Toca! A mí."
+    }
+  ]
+}

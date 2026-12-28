@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "vamos a recogir todo de todo el lado"
+    },
+    {
+      "start": 12.9,
+      "end": 27.0,
+      "text": "ya lo que hay a no recogirle"
+    },
+    {
+      "start": 27.0,
+      "end": 44.5,
+      "text": "lo de la caja, nos llevamos lo de la caja"
+    },
+    {
+      "start": 44.5,
+      "end": 59.4,
+      "text": "que con dos castagas"
+    }
+  ]
+}

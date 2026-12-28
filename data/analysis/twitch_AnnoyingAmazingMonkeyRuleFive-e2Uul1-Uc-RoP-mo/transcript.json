@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 5.8,
+      "text": "Oh non, il y a des buggy là, il faut que je m'en ramène pour conduire en ville."
+    },
+    {
+      "start": 6.8,
+      "end": 7.8,
+      "text": "Je vois."
+    },
+    {
+      "start": 8.8,
+      "end": 9.8,
+      "text": "Je vais le tuer un peu là."
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "Mais le casque mon ami."
+    },
+    {
+      "start": 46.0,
+      "end": 48.0,
+      "text": "Oh non, je vais sauter de la route."
+    },
+    {
+      "start": 48.0,
+      "end": 49.0,
+      "text": "Non, c'est bon, je reste sur..."
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "Noooon !"
+    },
+    {
+      "start": 51.0,
+      "end": 52.0,
+      "text": "Non !"
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "text": "Non, mais comme..."
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "text": "Mais comme..."
+    }
+  ]
+}

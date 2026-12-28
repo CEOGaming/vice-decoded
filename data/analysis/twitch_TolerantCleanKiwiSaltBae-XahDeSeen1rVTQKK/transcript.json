@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.1,
+      "end": 8.1,
+      "text": "I need you!"
+    },
+    {
+      "start": 8.1,
+      "end": 9.1,
+      "text": "Oh, you're under my hand!"
+    },
+    {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Take a hold of it!"
+    },
+    {
+      "start": 10.1,
+      "end": 11.1,
+      "text": "Take a hold of it!"
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "On your mother!"
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Take your foot off!"
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "One in front!"
+    },
+    {
+      "start": 14.1,
+      "end": 23.4,
+      "text": "Is Jason shooting for him?"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "What if I'm gonna shoot him at his rocket launcher?"
+    },
+    {
+      "start": 26.4,
+      "end": 27.4,
+      "text": "What happens?"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "What happens if I shoot him at this?"
+    },
+    {
+      "start": 29.4,
+      "end": 38.0,
+      "text": "Don't do that."
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "text": "That's for sure."
+    }
+  ]
+}

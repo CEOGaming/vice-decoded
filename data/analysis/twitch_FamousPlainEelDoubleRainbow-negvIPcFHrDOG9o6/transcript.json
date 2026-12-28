@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.0,
+      "end": 21.5,
+      "text": "Oh, no another happy landing"
+    },
+    {
+      "start": 23.3,
+      "end": 26.3,
+      "text": "Listen, we didn't die, but did you die?"
+    },
+    {
+      "start": 27.4,
+      "end": 29.4,
+      "text": "But did you die?"
+    }
+  ]
+}

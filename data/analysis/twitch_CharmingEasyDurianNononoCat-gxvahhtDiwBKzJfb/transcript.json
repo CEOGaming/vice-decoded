@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.4,
+      "end": 13.1,
+      "text": "Someone clipped that burrini."
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Switch clipped the..."
+    },
+    {
+      "start": 15.1,
+      "end": 35.3,
+      "text": "No one's ran."
+    },
+    {
+      "start": 35.3,
+      "end": 37.3,
+      "text": "I'm literally right fucking here."
+    },
+    {
+      "start": 37.3,
+      "end": 38.3,
+      "text": "I'm great!"
+    }
+  ]
+}
