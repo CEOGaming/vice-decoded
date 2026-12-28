@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "c'est mon morage frère"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "ouais aussi"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "il se passe quoi là voilà"
+    },
+    {
+      "start": 18.7,
+      "end": 20.7,
+      "text": "pourquoi je t'ai fait courir rage"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "on nous balade je dirais"
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "voilà clip 5"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "j'ai fait courir lui"
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "et ses collègues"
+    },
+    {
+      "start": 28.7,
+      "end": 30.7,
+      "text": "clip clip"
+    }
+  ]
+}

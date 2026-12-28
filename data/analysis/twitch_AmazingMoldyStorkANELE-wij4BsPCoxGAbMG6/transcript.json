@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 4.7,
+      "text": "You don't like it when you fly"
+    },
+    {
+      "start": 4.7,
+      "end": 7.7,
+      "text": "Back to put the G4 in the sky"
+    },
+    {
+      "start": 7.7,
+      "end": 11.7,
+      "text": "Try to take my shorty nice stride"
+    },
+    {
+      "start": 11.7,
+      "end": 14.7,
+      "text": "I got a G check you on site"
+    },
+    {
+      "start": 14.7,
+      "end": 18.7,
+      "text": "I get all my beans by the bundles"
+    },
+    {
+      "start": 18.7,
+      "end": 21.7,
+      "text": "I've been on a trail like a bumper"
+    },
+    {
+      "start": 21.7,
+      "end": 24.7,
+      "text": "I bought horse thing right in the stunger"
+    }
+  ]
+}

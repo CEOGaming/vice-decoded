@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "I don't know what's up. I don't know what's up. Stop. I don't know what's up."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Oh shit, bro. See, guys, stop."
+    },
+    {
+      "start": 8.5,
+      "end": 11.8,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 11.8,
+      "end": 13.3,
+      "text": "Bro, John, stop, bro!"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "No, John! John! John!"
+    },
+    {
+      "start": 18.1,
+      "end": 20.1,
+      "text": "No, John. Are you serious?"
+    },
+    {
+      "start": 21.6,
+      "end": 23.1,
+      "text": "John, are you serious?"
+    },
+    {
+      "start": 24.1,
+      "end": 27.1,
+      "text": "No, no, no. No, bro. Get out of my house."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "We don't have to, we don't have to force anything."
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "Shut up!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Okay, yeah."
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Get this life!"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Get this life!"
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "I'm here, I'm here, I'm here, I'm here. Get to your waist, get to your waist, get to your waist."
+    },
+    {
+      "start": 14.5,
+      "end": 16.5,
+      "text": "Shut up!"
+    },
+    {
+      "start": 18.5,
+      "end": 26.5,
+      "text": "Let's go."
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Here we go."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Let's put it shake it a bit."
+    },
+    {
+      "start": 2.0,
+      "end": 12.2,
+      "text": "It's funny, I feel like I'm going to die."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "You still here for another spice?"
+    }
+  ]
+}

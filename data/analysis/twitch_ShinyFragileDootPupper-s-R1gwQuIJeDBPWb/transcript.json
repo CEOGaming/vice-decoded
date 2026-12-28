@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "I had to lock in, I had to lock in, I couldn't keep getting caught up."
+    },
+    {
+      "start": 5.0,
+      "end": 16.0,
+      "text": "I drive better when I'm not overstimulated by car chasing me, look at me go."
+    },
+    {
+      "start": 16.0,
+      "end": 22.0,
+      "text": "Yay, look at me go, look at me go, I'm doing so good."
+    },
+    {
+      "start": 22.0,
+      "end": 26.0,
+      "text": "I'm doing so good."
+    },
+    {
+      "start": 26.0,
+      "end": 30.0,
+      "text": "Look at me go."
+    }
+  ]
+}

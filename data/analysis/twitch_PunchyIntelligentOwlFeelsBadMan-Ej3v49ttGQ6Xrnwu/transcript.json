@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "I'm here once every seven months, and today's the day."
+    },
+    {
+      "start": 3.6,
+      "end": 4.6,
+      "text": "Ha ha ha ha ha!"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh"
+    },
+    {
+      "start": 6.4,
+      "end": 8.4,
+      "text": "Yo"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "What happened man, so no"
+    },
+    {
+      "start": 15.4,
+      "end": 17.8,
+      "text": "Well, and did it look real yeah"
+    }
+  ]
+}

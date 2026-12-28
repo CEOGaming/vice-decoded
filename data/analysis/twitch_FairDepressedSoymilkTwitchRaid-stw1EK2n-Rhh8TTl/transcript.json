@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 4.0,
+      "text": "They're not kidding. I've only made steaks on the grill"
+    },
+    {
+      "start": 4.7,
+      "end": 10.5,
+      "text": "I've only made steaks on the grill like I've never done the prime rib successfully like I don't it's just like big meat"
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "It's different"
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "It's different"
+    },
+    {
+      "start": 24.0,
+      "end": 26.5,
+      "text": "It's simple no it's not I swear"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "Oh, Yago, how much shit are you eating back there?"
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "text": "You still hungry?"
+    },
+    {
+      "start": 6.3,
+      "end": 9.3,
+      "text": "Yes, I'm hungry. I'm hungry."
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "You heard him, bro. Give him some more."
+    }
+  ]
+}

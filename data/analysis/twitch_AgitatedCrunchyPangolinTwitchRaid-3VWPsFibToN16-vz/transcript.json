@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.9,
+      "text": "Yeah, that's hot, isn't it, lady?"
+    },
+    {
+      "start": 2.9,
+      "end": 3.9,
+      "text": "Whoa, fuck."
+    },
+    {
+      "start": 3.9,
+      "end": 4.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 4.9,
+      "end": 10.6,
+      "text": "Make shit!"
+    },
+    {
+      "start": 10.6,
+      "end": 34.2,
+      "text": "I'll buy you chips later."
+    },
+    {
+      "start": 34.2,
+      "end": 35.7,
+      "text": "I'll buy you whatever you want."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.1,
+      "text": "Je vais pas passer, mon héros d'arrêt !"
+    },
+    {
+      "start": 2.1,
+      "end": 4.7,
+      "text": "Bon non, bah dis, c'est mort, euh, plus l'aise, je peux pas..."
+    },
+    {
+      "start": 7.3,
+      "end": 9.7,
+      "text": "Je peux pas passer, je..."
+    },
+    {
+      "start": 9.7,
+      "end": 11.2,
+      "text": "Ah mais je vais jamais pouvoir passer là, hein !"
+    },
+    {
+      "start": 11.2,
+      "end": 12.7,
+      "text": "Je vais jamais pouvoir passer, si !"
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "Oh putain !"
+    }
+  ]
+}

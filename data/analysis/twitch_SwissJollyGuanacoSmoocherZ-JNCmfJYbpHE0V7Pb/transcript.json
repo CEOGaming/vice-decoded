@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 19.7,
+      "end": 24.0,
+      "text": "Bog, you saw nothing. Bog, you saw nothing. Bog, you didn't see anything."
+    },
+    {
+      "start": 24.0,
+      "end": 29.3,
+      "text": "Bog, you saw nothing. No, there was it. No, no, there was no dog. There was no dog."
+    },
+    {
+      "start": 29.3,
+      "end": 33.3,
+      "text": "A dog wasn't there. There wasn't a dog. I don't know what they're talking about."
+    }
+  ]
+}

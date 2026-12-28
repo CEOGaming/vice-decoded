@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "crowd control up here. We stay in contact. We work fast. Any questions?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Yeah. I have a few."
+    },
+    {
+      "start": 8.0,
+      "end": 14.0,
+      "text": "No, not you. Anyone else? Okay, good. Andrea, make sure everyone has what they need."
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "text": "Get changed, get set, meet back here, a go time."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Got your outfits upstairs."
+    },
+    {
+      "start": 20.0,
+      "end": 29.9,
+      "text": "Alright. Now, they ain't many jobs..."
+    }
+  ]
+}

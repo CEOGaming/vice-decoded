@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 18.9,
+      "text": "Bueno amanecer"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Si desea que tienes que me conciera"
+    },
+    {
+      "start": 20.9,
+      "end": 26.8,
+      "text": "No, no pende"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Te dije, les dije"
+    }
+  ]
+}

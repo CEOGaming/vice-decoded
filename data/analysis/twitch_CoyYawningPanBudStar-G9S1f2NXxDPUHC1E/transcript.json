@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I put my shoes on, I suited up, and I went down to the yard."
+    },
+    {
+      "start": 2.0,
+      "end": 4.2,
+      "text": "I see Bando, you know, and I'm just thinking in my head,"
+    },
+    {
+      "start": 4.2,
+      "end": 5.8,
+      "text": "like, bitch, this is really what you want,"
+    },
+    {
+      "start": 5.8,
+      "end": 8.4,
+      "text": "like this is really what you want to do, like,"
+    },
+    {
+      "start": 8.4,
+      "end": 10.1,
+      "text": "this is what you want."
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "All right, let's do it, let's do it, let's do this,"
+    },
+    {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "let's do this, ding, ding, ding, y'all ready?"
+    }
+  ]
+}

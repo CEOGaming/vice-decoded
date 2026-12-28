@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.2,
+      "text": "Go to bathroom. Sorry not go to bathroom. It's a good bed. It's a good bed do all these things, okay?"
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "I'm good. I"
+    },
+    {
+      "start": 10.7,
+      "end": 14.3,
+      "text": "Gotta do a bunch of stuff. I gotta go to San Diego. I'm not showering"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Did you go to shower?"
+    },
+    {
+      "start": 17.8,
+      "end": 20.3,
+      "text": "Wait, let me check actually might be efficient to shower tonight"
+    },
+    {
+      "start": 21.0,
+      "end": 24.2,
+      "text": "Well, no because I showered yesterday. Let me check my let me check"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "Maybe a shower"
+    },
+    {
+      "start": 30.7,
+      "end": 39.5,
+      "text": "Nope, I don't want to shower. I'll shower tomorrow. Let's go to the airport then I'm gonna drive hmm. Okay, I"
+    },
+    {
+      "start": 40.9,
+      "end": 42.9,
+      "text": "Don't need to poop"
+    },
+    {
+      "start": 43.0,
+      "end": 46.5,
+      "text": "There's nothing wrong with needing to poop, but right now. I just don't need a poop"
+    },
+    {
+      "start": 48.6,
+      "end": 50.0,
+      "text": "Okay"
+    },
+    {
+      "start": 50.0,
+      "end": 55.8,
+      "text": "Okay, fine. I gotta go poop. Is that what you want to hear? I just pooped my pants. If you want me to"
+    },
+    {
+      "start": 57.5,
+      "end": 60.0,
+      "text": "Stay off the streets everyone. It's not safe"
+    }
+  ]
+}

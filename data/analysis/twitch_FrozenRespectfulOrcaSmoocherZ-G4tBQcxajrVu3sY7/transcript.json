@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Oh, if I throw this for them will they like it?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 13.3,
+      "end": 18.9,
+      "text": "Did it get it? Oh my god, it got it! Oh my god!"
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "That's just what Michael does."
+    },
+    {
+      "start": 25.4,
+      "end": 29.6,
+      "text": "Alright, I'll throw it again one more time, one more time."
+    },
+    {
+      "start": 34.0,
+      "end": 38.0,
+      "text": "Wait, this is actually paradise. Is that island just for dogs?"
+    },
+    {
+      "start": 40.0,
+      "end": 44.0,
+      "text": "And then there's a soccer ball too? Wonder if they like the soccer ball."
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "Thanks for watching!"
+    }
+  ]
+}

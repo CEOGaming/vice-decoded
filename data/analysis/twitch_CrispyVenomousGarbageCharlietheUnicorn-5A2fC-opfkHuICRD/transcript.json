@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "How would you do that mistake, bro?"
+    },
+    {
+      "start": 1.4,
+      "end": 2.4,
+      "text": "That was your best."
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "Stop, bro."
+    },
+    {
+      "start": 3.4,
+      "end": 4.9,
+      "text": "I'm not playing with you."
+    },
+    {
+      "start": 4.9,
+      "end": 5.4,
+      "text": "How'd you do that?"
+    },
+    {
+      "start": 5.4,
+      "end": 7.9,
+      "text": "Stop, bro."
+    },
+    {
+      "start": 7.9,
+      "end": 8.4,
+      "text": "Joe!"
+    },
+    {
+      "start": 8.4,
+      "end": 8.9,
+      "text": "John!"
+    },
+    {
+      "start": 8.9,
+      "end": 11.2,
+      "text": "John, what's wrong with you?"
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "What's wrong with you?"
+    }
+  ]
+}

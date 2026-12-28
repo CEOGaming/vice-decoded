@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Actually a disaster"
+    },
+    {
+      "start": 3.1,
+      "end": 8.6,
+      "text": "Okay, I see this this I've caused a little bit of a problem. Excuse me. I"
+    },
+    {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Need to go to the left right there"
+    },
+    {
+      "start": 14.4,
+      "end": 17.8,
+      "text": "Thank you so much. All right, perfect. Whoo"
+    },
+    {
+      "start": 19.5,
+      "end": 25.2,
+      "text": "Thank you. Thank you. Thank you. Thank you. Wait, wait, that's still longer than it was before. I was like at point eights. Whoa"
+    },
+    {
+      "start": 26.6,
+      "end": 29.9,
+      "text": "Okay, okay, I understand. You know what you're right"
+    },
+    {
+      "start": 30.0,
+      "end": 32.0,
+      "text": "You"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Uh, thanks."
+    },
+    {
+      "start": 2.9,
+      "end": 9.4,
+      "text": "Dude, that was sick!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.2,
+      "text": "Check out the wreckage. See if there's anything we can save."
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "Bringo!"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "You get to work on the lift bags."
+    }
+  ]
+}

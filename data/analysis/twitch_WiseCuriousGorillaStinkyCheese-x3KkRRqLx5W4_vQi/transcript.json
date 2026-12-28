@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 8.3,
+      "text": "bro that's not even his fault game oh shit get out of there bro get out of"
+    },
+    {
+      "start": 8.3,
+      "end": 11.3,
+      "text": "there get out of there get out of there fuck it we're gone we're gone we're"
+    },
+    {
+      "start": 11.3,
+      "end": 22.5,
+      "text": "gone we're gone we're gone bro we're gone yo bro we gotta get out the car"
+    },
+    {
+      "start": 22.5,
+      "end": 31.8,
+      "text": "I'm coming to stop by the crib don't go nowhere wait for me wait what"
+    }
+  ]
+}

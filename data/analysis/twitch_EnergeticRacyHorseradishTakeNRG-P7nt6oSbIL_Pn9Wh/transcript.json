@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 3.6,
+      "text": "Schmuck."
+    },
+    {
+      "start": 7.9,
+      "end": 10.5,
+      "text": "67.000 Dollar?"
+    },
+    {
+      "start": 10.5,
+      "end": 24.8,
+      "text": "Sie hat es gerade gekommen, ich schwöre."
+    }
+  ]
+}

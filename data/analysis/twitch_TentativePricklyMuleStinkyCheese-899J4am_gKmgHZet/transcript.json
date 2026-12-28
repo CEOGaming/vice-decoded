@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¿Qué se lo digo?"
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Pero es bien, Raul, lo está tapando."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "¡Lo está tapando!"
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "¿Qué? ¿Eso es medio analgazía?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "¡Echéis! ¡Echéis!"
+    }
+  ]
+}

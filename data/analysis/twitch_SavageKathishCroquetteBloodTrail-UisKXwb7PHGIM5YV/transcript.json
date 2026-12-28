@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "OPEN!"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "FUCK!"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "OPEN!"
+    }
+  ]
+}

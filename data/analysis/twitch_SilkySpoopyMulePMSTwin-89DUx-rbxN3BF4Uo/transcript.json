@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "My manager's a stupid fucking AI chatbot!"
+    },
+    {
+      "start": 3.0,
+      "end": 3.5,
+      "text": "Did I say that?"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "I mean, I can deliver them."
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "text": "Oh, really?"
+    },
+    {
+      "start": 6.5,
+      "end": 7.5,
+      "text": "Oh!"
+    },
+    {
+      "start": 7.5,
+      "end": 8.5,
+      "text": "Well, thank-"
+    }
+  ]
+}
