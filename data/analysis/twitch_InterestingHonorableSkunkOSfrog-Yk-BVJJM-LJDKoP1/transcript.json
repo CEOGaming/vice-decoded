@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.7,
+      "text": "Yo listen he's an official lawyer okay chill on my burrow you can pull over here"
+    },
+    {
+      "start": 8.5,
+      "end": 11.3,
+      "text": "Well, okay, that's not what I wanted"
+    },
+    {
+      "start": 12.5,
+      "end": 16.1,
+      "text": "We're here. Thank you. No, no, no, no, no, no. Oh"
+    },
+    {
+      "start": 20.7,
+      "end": 26.9,
+      "text": "That's not what I wanted. Oh, I guess I guess I'm taking your car. Sorry. I just wanted to skip the ride"
+    }
+  ]
+}

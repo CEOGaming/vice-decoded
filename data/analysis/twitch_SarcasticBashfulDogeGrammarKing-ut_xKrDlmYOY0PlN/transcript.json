@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 9.3,
+      "text": "I could have listened to Sir Todd's wise words all day."
+    },
+    {
+      "start": 9.3,
+      "end": 12.3,
+      "text": "His connection to that was truly inspiring."
+    },
+    {
+      "start": 12.3,
+      "end": 14.3,
+      "text": "But alas, it was..."
+    }
+  ]
+}

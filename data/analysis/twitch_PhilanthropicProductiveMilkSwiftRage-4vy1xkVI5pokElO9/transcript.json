@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 18.5,
+      "text": "You're on your way now."
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "Oh, damn it."
+    }
+  ]
+}

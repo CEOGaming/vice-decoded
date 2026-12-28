@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 9.3,
+      "text": "¿Por qué? ¿Por qué está acaba de parar?"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "¡Entro lo que le está aguchando a nuevo el hula!"
+    },
+    {
+      "start": 11.3,
+      "end": 19.0,
+      "text": "¡Entro lo que le está aguchando a nuevo el hula!"
+    },
+    {
+      "start": 19.0,
+      "end": 22.7,
+      "text": "No sé si se aguchan o no."
+    },
+    {
+      "start": 26.4,
+      "end": 27.4,
+      "text": "Hacete."
+    },
+    {
+      "start": 27.4,
+      "end": 30.3,
+      "text": "No me voy a aguchar."
+    },
+    {
+      "start": 30.3,
+      "end": 34.0,
+      "text": "¡Se agucha a nuevo el hula!"
+    }
+  ]
+}

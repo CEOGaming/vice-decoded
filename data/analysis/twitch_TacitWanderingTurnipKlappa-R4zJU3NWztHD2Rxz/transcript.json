@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ja, schön."
+    },
+    {
+      "start": 2.0,
+      "end": 8.6,
+      "text": "Ach du Scheiße."
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Willst du mich verarschen?"
+    },
+    {
+      "start": 10.6,
+      "end": 39.1,
+      "text": "Was? Zum Fick ging er gerade ab?"
+    },
+    {
+      "start": 39.1,
+      "end": 41.1,
+      "text": "Was?"
+    }
+  ]
+}
