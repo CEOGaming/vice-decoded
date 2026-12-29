@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "Do you see the time? You do on the map! Okay."
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "Wait..."
+    },
+    {
+      "start": 7.9,
+      "end": 8.9,
+      "text": "They're not..."
+    },
+    {
+      "start": 8.9,
+      "end": 12.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "Jason..."
+    },
+    {
+      "start": 13.9,
+      "end": 16.6,
+      "text": "Jason..."
+    }
+  ]
+}

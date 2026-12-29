@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.1,
+      "text": "bien bien bien bien"
+    },
+    {
+      "start": 4.1,
+      "end": 5.1,
+      "text": "vale"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "tenemos tres minutos tenemos tres minutos tenemos tres minutos"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "rápido rápido rápido rápido"
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "como que cero"
+    },
+    {
+      "start": 19.6,
+      "end": 22.6,
+      "text": "no dice ahí que te damos, eh por qué dice que te damos tres minutos"
+    },
+    {
+      "start": 26.6,
+      "end": 33.4,
+      "text": "oigan oigan, yo vi que ahí decía tres minutos y de la nada pasó a cero o por qué"
+    }
+  ]
+}

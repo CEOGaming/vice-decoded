@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I can't even see it."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I can't even see it."
+    },
+    {
+      "start": 4.0,
+      "end": 10.9,
+      "text": "Damn, okay."
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Okay, that's not my fault."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "That's not my fault that a fucking bird."
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "That a bird."
+    },
+    {
+      "start": 16.9,
+      "end": 18.9,
+      "text": "A bird?"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "That's a bird?"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Thank you."
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "He's just a bird."
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Unbelievable timing on the ring."
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "What? Is that really a bird?"
+    }
+  ]
+}

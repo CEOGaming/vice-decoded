@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "Eekaboo!"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "Girl, let's go."
+    }
+  ]
+}

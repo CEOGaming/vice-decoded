@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "esta está rica yo la recomiendo en la primera barrita de las 30 que vamos a"
+    },
+    {
+      "start": 4.1,
+      "end": 8.0,
+      "text": "probar esta sería la número uno vamos a ver cómo va las demás hasta ahora a"
+    },
+    {
+      "start": 8.0,
+      "end": 10.9,
+      "text": "esta yo le doy un"
+    },
+    {
+      "start": 11.0,
+      "end": 28.1,
+      "text": "me cayé se volvió a mutirme gente ojalá no se escucha"
+    }
+  ]
+}

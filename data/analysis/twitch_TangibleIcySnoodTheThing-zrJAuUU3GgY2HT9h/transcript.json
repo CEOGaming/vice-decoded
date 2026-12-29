@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.7,
+      "end": 3.7,
+      "text": "Babe"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "Baby"
+    },
+    {
+      "start": 8.6,
+      "end": 16.9,
+      "text": "That's good your skincare routine must be crazy. I mean look at me. I'm so good"
+    },
+    {
+      "start": 19.1,
+      "end": 20.6,
+      "text": "Yes"
+    },
+    {
+      "start": 20.6,
+      "end": 30.0,
+      "text": "So how we doing more? Oh, I love it"
+    },
+    {
+      "start": 31.0,
+      "end": 45.2,
+      "text": "You look amazing. Are you waiting for thank you? That's crazy"
+    },
+    {
+      "start": 46.8,
+      "end": 48.8,
+      "text": "Come on girl"
+    }
+  ]
+}

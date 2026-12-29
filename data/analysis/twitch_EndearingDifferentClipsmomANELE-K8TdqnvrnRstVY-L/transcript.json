@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 16.0,
+      "text": "This ain't a fair fight."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Don't hurt me if I try, lady."
+    },
+    {
+      "start": 18.0,
+      "end": 20.7,
+      "text": "Fuck it!"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Damn you, bitch!"
+    }
+  ]
+}

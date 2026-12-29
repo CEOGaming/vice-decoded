@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.6,
+      "text": "Frank grenade time it's time for the cops say goodnight oh my gosh oh my gosh"
+    },
+    {
+      "start": 7.6,
+      "end": 18.8,
+      "text": "holy crap that was close damn time for the cops to say goodbye oh my god oh my"
+    },
+    {
+      "start": 18.8,
+      "end": 24.7,
+      "text": "crap oh my gosh song for the cops to say but what is going on here what is"
+    },
+    {
+      "start": 24.7,
+      "end": 29.4,
+      "text": "going on right now"
+    }
+  ]
+}

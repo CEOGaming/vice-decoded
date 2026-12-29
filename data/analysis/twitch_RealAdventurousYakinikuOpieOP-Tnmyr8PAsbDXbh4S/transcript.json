@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "I've seen this man, you can't see shit."
+    },
+    {
+      "start": 2.3,
+      "end": 7.3,
+      "text": "I must be playing the fucking Sesame Street version."
+    },
+    {
+      "start": 7.3,
+      "end": 8.8,
+      "text": "I'm gonna come."
+    },
+    {
+      "start": 8.8,
+      "end": 16.8,
+      "text": "I'm gonna come."
+    }
+  ]
+}

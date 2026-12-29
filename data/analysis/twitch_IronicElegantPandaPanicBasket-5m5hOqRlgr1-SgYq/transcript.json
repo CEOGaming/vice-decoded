@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.4,
+      "text": "the carefueliest I've ever driven to get our peach home."
+    },
+    {
+      "start": 10.6,
+      "end": 14.1,
+      "text": "Guys, this is gonna be the most careful driving"
+    },
+    {
+      "start": 14.1,
+      "end": 24.3,
+      "text": "you've ever seen me do because this peach is precious."
+    },
+    {
+      "start": 24.3,
+      "end": 28.8,
+      "text": "No, no, no, no, no, no, no, no!"
+    }
+  ]
+}

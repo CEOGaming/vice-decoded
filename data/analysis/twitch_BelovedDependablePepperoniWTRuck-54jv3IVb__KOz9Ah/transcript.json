@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "text": "Where were you wait where were you what where did you come from?"
+    },
+    {
+      "start": 34.7,
+      "end": 40.0,
+      "text": "You didn't even get the job then you didn't get a paycheck. Yeah, you didn't even get on the payroll. I didn't know"
+    },
+    {
+      "start": 40.5,
+      "end": 44.1,
+      "text": "Is it buffering on your end too?"
+    },
+    {
+      "start": 45.7,
+      "end": 51.3,
+      "text": "Let's get some money wait do I have money all right, I forgot I got in the car accident"
+    },
+    {
+      "start": 52.6,
+      "end": 59.2,
+      "text": "Yeah, never get in the car accident because then you lose money you right"
+    }
+  ]
+}

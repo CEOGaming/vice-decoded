@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Assaulted"
+    },
+    {
+      "start": 3.7,
+      "end": 13.3,
+      "text": "No, but that's good. I'm gonna be killed soon. You're out of ammo. Yeah, you are out of ammo here. Yeah, I guess I'm"
+    },
+    {
+      "start": 14.6,
+      "end": 19.2,
+      "text": "Am I on fire fire? You are on fire. What happened? The car is on fire"
+    },
+    {
+      "start": 23.2,
+      "end": 30.0,
+      "text": "Okay, okay, so you died. I didn't know that could happen it can happen. Yeah, very cool. That was that was"
+    }
+  ]
+}

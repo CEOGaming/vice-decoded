@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.7,
+      "text": "What are you doing now?"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "I felt some more horses."
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "You found more horses?"
+    },
+    {
+      "start": 9.7,
+      "end": 11.7,
+      "text": "Are you going to try to open them up?"
+    },
+    {
+      "start": 11.7,
+      "end": 13.7,
+      "text": "Yeah! Yeah!"
+    },
+    {
+      "start": 17.7,
+      "end": 19.7,
+      "text": "Good doctor, welcome back. Thank you."
+    }
+  ]
+}

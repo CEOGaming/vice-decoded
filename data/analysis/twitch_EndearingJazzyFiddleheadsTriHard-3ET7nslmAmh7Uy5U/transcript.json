@@ -3,18 +3,18 @@
   "segments": [
     {
       "start": 0.1,
-      "end": 4.1,
+      "end": 2.1,
+      "text": "Whass-ups?"
+    },
+    {
+      "start": 2.1,
+      "end": 3.4,
       "text": "Or anyone can drive by the fire."
     },
     {
-      "start": 4.1,
-      "end": 7.9,
-      "text": "Wheeeeee!"
-    },
-    {
-      "start": 7.9,
-      "end": 9.9,
-      "text": "God!"
+      "start": 4.4,
+      "end": 9.7,
+      "text": "Whaaaaaayyyyyy yaaas!"
     }
   ]
 }

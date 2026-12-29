@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "¿Qué estás haciendo por favor?"
+    },
+    {
+      "start": 5.0,
+      "end": 10.4,
+      "text": "Me van a matar."
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "¡Ochía!"
+    },
+    {
+      "start": 12.4,
+      "end": 16.4,
+      "text": "¡No, no escondente aquí, no salga!"
+    },
+    {
+      "start": 16.4,
+      "end": 19.4,
+      "text": "¿R1? ¿Cuál es el R1?"
+    },
+    {
+      "start": 19.4,
+      "end": 26.0,
+      "text": "Vale, un momento. ¿Cómo saco mi puño? ¿Una pistola?"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "¿Algo?"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "Aquí."
+    }
+  ]
+}

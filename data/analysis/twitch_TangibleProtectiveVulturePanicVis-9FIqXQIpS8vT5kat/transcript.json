@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 6.0,
+      "text": "So, uh, who is this guy, you know besides Brian's old cellmate? I don't know as much as you"
+    },
+    {
+      "start": 6.8,
+      "end": 8.3,
+      "text": "I don't know"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Cal miner said he was like"
+    },
+    {
+      "start": 12.0,
+      "end": 16.9,
+      "text": "Like a cop former anyway, we need someone at their level if you say so"
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "So, um, why we meeting for dinner"
+    }
+  ]
+}

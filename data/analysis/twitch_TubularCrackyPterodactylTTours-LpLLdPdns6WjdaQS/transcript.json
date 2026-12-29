@@ -4,22 +4,32 @@
     {
       "start": 0.0,
       "end": 2.0,
-      "text": "and that's not what it really is."
+      "text": "What the fuck is this?"
     },
     {
       "start": 2.0,
       "end": 23.5,
-      "text": "What the?"
+      "text": "What the fuck?"
     },
     {
       "start": 23.5,
+      "end": 26.3,
+      "text": "What's up?"
+    },
+    {
+      "start": 26.3,
       "end": 27.3,
-      "text": "So, who's in here?"
+      "text": "Who's in here?"
     },
     {
       "start": 27.3,
+      "end": 33.2,
+      "text": "Dumbies."
+    },
+    {
+      "start": 33.2,
       "end": 48.8,
-      "text": "Tell me, knock me off my bike."
+      "text": "Knock me off my bike."
     }
   ]
 }
