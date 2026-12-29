@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.1,
+      "end": 7.1,
+      "text": "Oh, shit. I just chucked this shit."
+    },
+    {
+      "start": 7.1,
+      "end": 28.1,
+      "text": "Oh! No, no, no!"
+    },
+    {
+      "start": 28.1,
+      "end": 30.1,
+      "text": "What?"
+    }
+  ]
+}

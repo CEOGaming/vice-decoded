@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "fazer aqui umas, umas iluminações"
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "quantas, quantas iluminações vocês fazem, pessoal, eu faço 10 da vida real"
+    },
+    {
+      "start": 5.2,
+      "end": 8.6,
+      "text": "quantas iluminações vocês fazem?"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "já consigo fazer 10 infelizmente"
+    },
+    {
+      "start": 10.6,
+      "end": 12.6,
+      "text": "vou tentar subir o pé"
+    }
+  ]
+}
