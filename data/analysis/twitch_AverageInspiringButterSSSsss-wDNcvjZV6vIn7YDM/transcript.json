@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "Oh mon dieu !"
+    },
+    {
+      "start": 3.4,
+      "end": 19.2,
+      "text": "Bon alors, vous avancez ou pas ?"
+    }
+  ]
+}

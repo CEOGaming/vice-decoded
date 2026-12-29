@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.3,
+      "text": "Fuck it!"
+    },
+    {
+      "start": 2.3,
+      "end": 3.3,
+      "text": "Shit!"
+    },
+    {
+      "start": 3.3,
+      "end": 5.3,
+      "text": "Show us your willy, Black Dragon Billy!"
+    },
+    {
+      "start": 7.3,
+      "end": 8.3,
+      "text": "Alright, watch this!"
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Woo!"
+    },
+    {
+      "start": 11.3,
+      "end": 12.3,
+      "text": "Woo!"
+    },
+    {
+      "start": 12.3,
+      "end": 16.1,
+      "text": "Done again!"
+    },
+    {
+      "start": 21.8,
+      "end": 22.8,
+      "text": "Woo!"
+    },
+    {
+      "start": 22.8,
+      "end": 23.8,
+      "text": "You got it!"
+    }
+  ]
+}

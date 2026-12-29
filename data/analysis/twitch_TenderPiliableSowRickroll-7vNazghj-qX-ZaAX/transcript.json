@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.7,
+      "text": "That's that thing, I'm lost, I genuinely lost, I don't know what to do, is it because it's"
+    },
+    {
+      "start": 26.7,
+      "end": 27.7,
+      "text": "not daytime?"
+    },
+    {
+      "start": 27.7,
+      "end": 45.0,
+      "text": "I mean that can't be the reason, but like y'all just drop it right here."
+    },
+    {
+      "start": 45.0,
+      "end": 55.5,
+      "text": "My rod isn't moving, I don't understand, is my rod broken?"
+    },
+    {
+      "start": 55.5,
+      "end": 59.6,
+      "text": "The shit isn't moving, nothing's happening."
+    }
+  ]
+}

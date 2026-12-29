@@ -1,0 +1,75 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "O que é que é perto?"
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Aí!"
+    },
+    {
+      "start": 8.7,
+      "end": 9.7,
+      "text": "Boa!"
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "Ré!"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "Solera!"
+    },
+    {
+      "start": 11.7,
+      "end": 12.7,
+      "text": "Ré!"
+    },
+    {
+      "start": 12.7,
+      "end": 15.1,
+      "text": "Pra frente!"
+    },
+    {
+      "start": 15.1,
+      "end": 19.0,
+      "text": "Pra frente!"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "Me pegou!"
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "Lê!"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Perdeu mano!"
+    },
+    {
+      "start": 23.0,
+      "end": 27.6,
+      "text": "Isso!"
+    },
+    {
+      "start": 27.6,
+      "end": 28.6,
+      "text": "Ah nem!"
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "Deixa eu ir de novo!"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.6,
+      "text": "Aww, they're in love."
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "So, you want to mess around?"
+    },
+    {
+      "start": 8.6,
+      "end": 11.4,
+      "text": "Oh, here we are."
+    },
+    {
+      "start": 11.4,
+      "end": 41.5,
+      "text": "I'm so personal."
+    },
+    {
+      "start": 41.5,
+      "end": 43.5,
+      "text": "Actually, pissing me off."
+    }
+  ]
+}

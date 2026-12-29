@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.5,
+      "text": "or just the Vice City, uh, MTA thing in the, in the, in the thingamajig."
+    },
+    {
+      "start": 7.0,
+      "end": 8.5,
+      "text": "Uh, yeah, that's it."
+    },
+    {
+      "start": 9.0,
+      "end": 9.5,
+      "text": "Alright."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "See you guys next time."
+    },
+    {
+      "start": 11.5,
+      "end": 14.5,
+      "text": "I'll find someone to raid if there is anyone called a raid and stuff."
+    },
+    {
+      "start": 15.0,
+      "end": 17.5,
+      "text": "Alright, and uh, yeah, see you tomorrow."
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "text": "Goodbye!"
+    }
+  ]
+}

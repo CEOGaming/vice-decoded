@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Monge, t'as pas vu de la smoke s'il te plaît ?"
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Excusez."
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Wesh ! Pardon !"
+    },
+    {
+      "start": 12.9,
+      "end": 18.2,
+      "text": "Wesh, t'étais bon !"
+    },
+    {
+      "start": 18.2,
+      "end": 22.5,
+      "text": "Tout ça pour une body là ?"
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Tout ça pour une body ?"
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "Wesh."
+    }
+  ]
+}

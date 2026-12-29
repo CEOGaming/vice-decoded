@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 8.3,
+      "text": "Oh, motherfucker!"
+    },
+    {
+      "start": 8.3,
+      "end": 11.5,
+      "text": "I'm gonna push it."
+    },
+    {
+      "start": 11.5,
+      "end": 14.0,
+      "text": "All right, Jason, I'll do it."
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Okay?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 18.9,
+      "end": 19.9,
+      "text": "Oh!"
+    },
+    {
+      "start": 19.9,
+      "end": 20.9,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 20.9,
+      "end": 21.9,
+      "text": "Ugh!"
+    },
+    {
+      "start": 21.9,
+      "end": 22.9,
+      "text": "Ugh!"
+    },
+    {
+      "start": 22.9,
+      "end": 23.9,
+      "text": "Ugh!"
+    },
+    {
+      "start": 23.9,
+      "end": 24.9,
+      "text": "Ugh!"
+    }
+  ]
+}

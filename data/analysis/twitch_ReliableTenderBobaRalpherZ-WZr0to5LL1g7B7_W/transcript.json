@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "We got to get out stay low"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Just leave as quick as possible"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Just take the money. It's yours"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Sirens we should move"
+    },
+    {
+      "start": 18.0,
+      "end": 21.7,
+      "text": "Call the cops tough guy. No, I don't know. It wasn't me. Get a few spots"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.7,
+      "text": "Capitalism! Capitalism! Capitalism!"
+    },
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "You know what I'm doing for New Years?"
+    },
+    {
+      "start": 4.7,
+      "end": 7.7,
+      "text": "I'm going to the one place without capitalism!"
+    },
+    {
+      "start": 7.7,
+      "end": 9.7,
+      "text": "SPACE!"
+    }
+  ]
+}

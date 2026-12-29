@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I thought I'd be good at this."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "How funny is that?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "What you're trying to prove, Mama?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Oh, you'll find out."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "I gave you hell!"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Come on, I wanna win!"
+    },
+    {
+      "start": 18.0,
+      "end": 23.1,
+      "text": "I!"
+    },
+    {
+      "start": 23.1,
+      "end": 27.1,
+      "text": "Well."
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "Well."
+    }
+  ]
+}

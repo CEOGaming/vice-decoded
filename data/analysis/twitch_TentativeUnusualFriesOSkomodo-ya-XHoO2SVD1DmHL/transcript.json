@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "me ha dado... te ha sonado mucho hongo, ¿sí?"
+    },
+    {
+      "start": 4.2,
+      "end": 9.7,
+      "text": "¡Hola Sakura, bienvenida! ¿Qué tal? ¿Cómo estás?"
+    },
+    {
+      "start": 9.7,
+      "end": 13.5,
+      "text": "Me pillas ahora mismo a venir un poquito de droga, o sea..."
+    },
+    {
+      "start": 13.5,
+      "end": 29.8,
+      "text": "Piensa antes de hablar, no es tan difícil."
+    }
+  ]
+}

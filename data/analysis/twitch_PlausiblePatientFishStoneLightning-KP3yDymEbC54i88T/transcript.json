@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "This is fucking amazing"
+    },
+    {
+      "start": 3.3,
+      "end": 15.2,
+      "text": "Here where I'm about to wreak fucking havoc my friend. Where's the nice area?"
+    },
+    {
+      "start": 15.8,
+      "end": 55.3,
+      "text": "You good? You good gee huh? Oh, he's not good"
+    }
+  ]
+}

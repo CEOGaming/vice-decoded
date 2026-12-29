@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 12.3,
+      "text": "oh my gosh dude yo holy crap chat holy crap I mean dude this man is insane guys"
+    },
+    {
+      "start": 12.3,
+      "end": 18.1,
+      "text": "this man is insane he is single-handedly gifting subs to everybody on the"
+    },
+    {
+      "start": 18.1,
+      "end": 21.7,
+      "text": "twitch that doesn't have a gifted sub he just hit the gifting to all live"
+    },
+    {
+      "start": 21.7,
+      "end": 26.2,
+      "text": "followers that don't have a gifted sub now everybody watch"
+    }
+  ]
+}

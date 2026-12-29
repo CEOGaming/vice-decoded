@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.1,
+      "text": "Oh focus stamina and help"
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Think I'll take juice"
+    },
+    {
+      "start": 14.4,
+      "end": 20.2,
+      "text": "How close is that nice down the road a little bit, okay. Oh"
+    },
+    {
+      "start": 35.5,
+      "end": 38.8,
+      "text": "That was it that was it that really triggered me. You know what he said yesterday"
+    },
+    {
+      "start": 39.9,
+      "end": 44.7,
+      "text": "He goes I'm getting deja vu every time I get my car delivered. There's a guy on a scooter"
+    },
+    {
+      "start": 49.5,
+      "end": 50.5,
+      "text": "Yeah"
+    },
+    {
+      "start": 50.5,
+      "end": 52.5,
+      "text": "Yeah"
+    }
+  ]
+}

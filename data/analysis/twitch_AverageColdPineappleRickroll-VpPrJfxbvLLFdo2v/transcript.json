@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.3,
+      "text": "I got a lot of likes, but I got a lot of tips on the step, girl."
+    },
+    {
+      "start": 6.3,
+      "end": 16.9,
+      "text": "I made too much money."
+    },
+    {
+      "start": 16.9,
+      "end": 19.9,
+      "text": "I ain't making enough money, so I scrapped it."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "Yes, should use the best shot."
+    },
+    {
+      "start": 21.9,
+      "end": 28.3,
+      "text": "I'm your hood on the back."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "And that's why we so painless."
+    }
+  ]
+}

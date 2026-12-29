@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 6.5,
+      "text": "Oh Mann!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Du Scheiße hier!"
+    },
+    {
+      "start": 8.5,
+      "end": 14.0,
+      "text": "Ich hab dich mir erschoppt."
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "Verdammt!"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 10.2,
+      "text": "Please, thumb, guess what you get in."
+    },
+    {
+      "start": 10.2,
+      "end": 12.4,
+      "text": "I come here once every seven months,"
+    },
+    {
+      "start": 12.4,
+      "end": 14.2,
+      "text": "and today's the day."
+    },
+    {
+      "start": 14.2,
+      "end": 16.4,
+      "text": "Ha!"
+    },
+    {
+      "start": 16.4,
+      "end": 17.2,
+      "text": "Oh!"
+    }
+  ]
+}

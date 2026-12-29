@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 5.5,
+      "text": "Il y a aussi console de jeu. Ouais mais quand on dit console de jeu pour moi c'est TV. Pour moi c'est la télé."
+    },
+    {
+      "start": 6.1,
+      "end": 14.6,
+      "text": "Tu vois je pensais qu'il y aurait plus de téléphone que ça."
+    },
+    {
+      "start": 15.3,
+      "end": 20.7,
+      "text": "Mais je pense que quand vous parlez PC c'est parce que vous êtes en télétravail ou vous êtes au boulot."
+    },
+    {
+      "start": 22.6,
+      "end": 25.8,
+      "text": "TV mais le chat via téléphone. Ouais je le fais aussi."
+    },
+    {
+      "start": 26.2,
+      "end": 29.8,
+      "text": "Je le fais je le fais aussi. J'avoue que moi je regarde plutôt Twitch."
+    }
+  ]
+}

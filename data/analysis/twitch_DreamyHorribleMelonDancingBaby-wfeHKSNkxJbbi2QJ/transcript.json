@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Okay, we'll do it now. There we go."
+    },
+    {
+      "start": 2.2,
+      "end": 8.3,
+      "text": "Stay safe first, watch out!"
+    },
+    {
+      "start": 8.3,
+      "end": 22.7,
+      "text": "Oh my god, I need to clip that."
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "That, oh my god."
+    },
+    {
+      "start": 26.5,
+      "end": 29.8,
+      "text": "Finish! Did I-"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 6.7,
+      "text": "We eat interesting interesting look. I'll call you"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Yeah, look at the physics over there"
+    },
+    {
+      "start": 16.4,
+      "end": 29.9,
+      "text": "Mesmerized all that mellow good stuff"
+    }
+  ]
+}

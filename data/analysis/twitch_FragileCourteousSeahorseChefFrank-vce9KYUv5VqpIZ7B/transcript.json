@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.6,
+      "text": "Oh non, juste..."
+    },
+    {
+      "start": 4.6,
+      "end": 10.6,
+      "text": "Ouais, je pousse à but, donc ça c'est grâce pour la assurance, là."
+    },
+    {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "Putain de bêta, attends, je vais te montrer c'est qui le Alphamon, là."
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Ah oh, ton BMX, là."
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "Voilà."
+    },
+    {
+      "start": 17.6,
+      "end": 24.1,
+      "text": "Pourra."
+    },
+    {
+      "start": 24.1,
+      "end": 28.4,
+      "text": "Putain de merde."
+    },
+    {
+      "start": 28.4,
+      "end": 34.0,
+      "text": "C'est qui le bêta, maintenant, hein?"
+    },
+    {
+      "start": 34.0,
+      "end": 35.0,
+      "text": "Ah bon."
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "Est-ce que c'est un ou..."
+    }
+  ]
+}

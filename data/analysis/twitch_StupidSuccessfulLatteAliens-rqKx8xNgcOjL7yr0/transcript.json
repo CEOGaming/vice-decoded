@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Tu connais pas Romano comment ça ?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Romano le sans frère, regarde le batch fondateur qu'il a"
+    },
+    {
+      "start": 6.0,
+      "end": 9.5,
+      "text": "Premier abonné de la chaîne"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "Va bien me le faire lui par derrière"
+    }
+  ]
+}

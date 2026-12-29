@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "I'm about to wreak fucking havoc, my friend."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Jesus."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Where's the nice area?"
+    },
+    {
+      "start": 7.0,
+      "end": 32.0,
+      "text": "You good?"
+    },
+    {
+      "start": 32.0,
+      "end": 39.5,
+      "text": "You good, G?"
+    },
+    {
+      "start": 39.5,
+      "end": 40.5,
+      "text": "Come on."
+    }
+  ]
+}

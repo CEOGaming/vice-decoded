@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 13.2,
+      "text": "NON ! NON ! NON ! NON ! NON ! NON !"
+    },
+    {
+      "start": 13.7,
+      "end": 17.2,
+      "text": "Il tapait la voiture !"
+    },
+    {
+      "start": 17.2,
+      "end": 21.6,
+      "text": "Oui !"
+    },
+    {
+      "start": 28.3,
+      "end": 29.8,
+      "text": "DOOR !"
+    }
+  ]
+}

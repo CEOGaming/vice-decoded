@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Qu'est-ce que tu fais, mec ? Juste, vas-y, vas-y !"
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "Hey, tu es en train de me faire couper !"
+    },
+    {
+      "start": 4.3,
+      "end": 5.3,
+      "text": "Vas-y, vas-y !"
+    },
+    {
+      "start": 5.3,
+      "end": 6.3,
+      "text": "Hey, vas-y !"
+    },
+    {
+      "start": 6.3,
+      "end": 7.3,
+      "text": "Vas-y !"
+    }
+  ]
+}

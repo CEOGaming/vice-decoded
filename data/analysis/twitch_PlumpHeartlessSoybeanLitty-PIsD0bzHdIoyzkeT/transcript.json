@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.1,
+      "end": 6.6,
+      "text": "I don't know about that car, we think they're on to me."
+    },
+    {
+      "start": 6.6,
+      "end": 9.9,
+      "text": "Oh, what did that say?"
+    },
+    {
+      "start": 9.9,
+      "end": 14.0,
+      "text": "Request a tow?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "Is it circle? No, I think it's circle."
+    },
+    {
+      "start": 17.0,
+      "end": 25.1,
+      "text": "We'll try pushing it over."
+    },
+    {
+      "start": 25.1,
+      "end": 27.1,
+      "text": "Lucia, push it."
+    },
+    {
+      "start": 27.1,
+      "end": 30.1,
+      "text": "Oh, we fucked up, guys."
+    }
+  ]
+}

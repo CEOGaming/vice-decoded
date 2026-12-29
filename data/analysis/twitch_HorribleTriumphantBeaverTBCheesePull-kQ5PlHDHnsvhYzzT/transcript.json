@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Oh, come on, seriously?"
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "What?"
+    },
+    {
+      "start": 3.8,
+      "end": 15.5,
+      "text": "Oh, we got it, we got it, we got it."
+    },
+    {
+      "start": 15.5,
+      "end": 16.5,
+      "text": "Come on."
+    }
+  ]
+}

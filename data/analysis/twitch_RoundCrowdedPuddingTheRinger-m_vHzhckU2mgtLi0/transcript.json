@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 8.0,
+      "text": "Let's go buy all the guns I want, but don't buy no card and buy guns with the money I got."
+    },
+    {
+      "start": 8.0,
+      "end": 12.2,
+      "text": "Yeah, if you want, yeah, if you want to."
+    },
+    {
+      "start": 12.2,
+      "end": 25.4,
+      "text": "So with the money, let's go buy guns then."
+    },
+    {
+      "start": 25.4,
+      "end": 26.4,
+      "text": "Andy."
+    }
+  ]
+}

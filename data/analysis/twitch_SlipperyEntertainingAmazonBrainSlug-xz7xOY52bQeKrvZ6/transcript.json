@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "En vrai ça va quand même être stylé en moto hein."
+    },
+    {
+      "start": 5.7,
+      "end": 12.3,
+      "text": "Parce que je me plaignais mais en vrai ça va être stylé en moto."
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Va faire tamponner mais moi je suis neutre en moto."
+    },
+    {
+      "start": 22.9,
+      "end": 24.9,
+      "text": "Y'a personne qui va me tamponner."
+    },
+    {
+      "start": 24.9,
+      "end": 40.7,
+      "text": "Je vais les choquer."
+    }
+  ]
+}
