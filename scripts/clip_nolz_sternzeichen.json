@@ -1,0 +1,76 @@
+{
+  "id": "clip_nolz_sternzeichen",
+  "source": "https://www.twitch.tv/nolzwanted/clip/PrettyKnottyPigeonSwiftRage-KrAyRcj7as_KseSX",
+  "layout": "fill",
+  "hook": "PLATZ DA!",
+  "hook_full": true,
+  "title": "Mitten ins Sternzeichen-Schild #shorts",
+  "description": "Platz da, Leute! Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/PrettyKnottyPigeonSwiftRage-KrAyRcj7as_KseSX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Platz da! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Platz da! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich mach einfach mal. Platz da, Leute!",
+          "NOLZ"
+        ],
+        [
+          4,
+          10,
+          "Jemand crasht in ein Sternzeichen-Schild!",
+          "NOLZ"
+        ],
+        [
+          10,
+          13,
+          "Nein! Oh mein Gott.",
+          "NOLZ"
+        ],
+        [
+          13,
+          15,
+          "Oh, tut mir leid, Sir.",
+          "NOLZ"
+        ],
+        [
+          15,
+          20.3,
+          "Was?",
+          "NOLZ"
+        ],
+        [
+          20.3,
+          29.1,
+          "Wo ist er hin?",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

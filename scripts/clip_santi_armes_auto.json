@@ -1,0 +1,58 @@
+{
+  "id": "clip_santi_armes_auto",
+  "source": "https://www.twitch.tv/santibarrfa/clip/GeniusProtectiveSkirretThunBeast-torMDjfScWhj0kf0",
+  "layout": "fill",
+  "hook": "ARMES AUTO",
+  "hook_full": true,
+  "title": "Dann eben zu Fuß #shorts",
+  "description": "Das Auto ist hinüber. Original-Clip: santibarrfa – https://www.twitch.tv/santibarrfa/clip/GeniusProtectiveSkirretThunBeast-torMDjfScWhj0kf0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Armes Auto 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Armes Auto 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8,
+          "Nein, armes Auto! Na ja, der Motor ist aus.",
+          "SANTIBARRFA"
+        ],
+        [
+          8,
+          19.5,
+          "Kein Problem, Entschuldigung, Entschuldigung.",
+          "SANTIBARRFA"
+        ],
+        [
+          20.8,
+          28.3,
+          "Gehört zur Show. Gehen wir lieber zu Fuß.",
+          "SANTIBARRFA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "santibarrfa",
+  "credit": "Clip: santibarrfa (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

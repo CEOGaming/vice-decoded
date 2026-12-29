@@ -1,0 +1,39 @@
+{
+  "id": "clip_flash_rueckstoss",
+  "source": "https://www.twitch.tv/flashmanwade/clip/MoldyPowerfulJackalCharlietheUnicorn-52IGaAf01fMYRIn8",
+  "layout": "fill",
+  "hook": "DIESER RÜCKSTOSS",
+  "hook_full": true,
+  "title": "Dieser Rückstoß #shorts",
+  "description": "Die Waffe hat mehr Kraft als gedacht. Original-Clip: flashmanwade – https://www.twitch.tv/flashmanwade/clip/MoldyPowerfulJackalCharlietheUnicorn-52IGaAf01fMYRIn8\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #waffe #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "waffe",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Dieser Rückstoß 💥 #gta6 #gtavi #fyp",
+  "instagram": "Dieser Rückstoß 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "flashmanwade",
+  "credit": "Clip: flashmanwade (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

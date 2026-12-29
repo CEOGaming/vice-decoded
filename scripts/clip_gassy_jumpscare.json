@@ -1,0 +1,46 @@
+{
+  "id": "clip_gassy_jumpscare",
+  "source": "https://www.twitch.tv/gassymexican/clip/VibrantStrongLarkLitFam-qbwR1lUp4M2GNEBR",
+  "layout": "fill",
+  "hook": "JUMPSCARE",
+  "hook_full": true,
+  "title": "Jumpscare im Hochhaus #shorts",
+  "description": "Durchs Gebäude abgekürzt. Original-Clip: gassymexican – https://www.twitch.tv/gassymexican/clip/VibrantStrongLarkLitFam-qbwR1lUp4M2GNEBR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jumpscare #nacht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jumpscare",
+    "nacht",
+    "lustig"
+  ],
+  "tiktok": "Jumpscare 😱 #gta6 #gtavi #fyp",
+  "instagram": "Jumpscare 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Oh!",
+          "GASSYMEXICAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gassymexican",
+  "credit": "Clip: gassymexican (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_kata_zielen",
+  "source": "https://www.twitch.tv/imkataclysm/clip/AbstruseCarefulCobraDeIlluminati-1y6EimBjXbbaylVd",
+  "layout": "fill",
+  "hook": "NUR ZIELEN!",
+  "hook_full": true,
+  "title": "Zielen hieß nicht schießen #shorts",
+  "description": "Missverständnis mit Folgen. Original-Clip: imkataclysm – https://www.twitch.tv/imkataclysm/clip/AbstruseCarefulCobraDeIlluminati-1y6EimBjXbbaylVd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #waffe #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "waffe",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Nur zielen! 🎯 #gta6 #gtavi #fyp",
+  "instagram": "Nur zielen! 🎯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          2.9,
+          "Komm schon, Mann.",
+          "IMKATACLYSM"
+        ],
+        [
+          5.4,
+          10,
+          "Ich wollte nur zielen, nicht schießen!",
+          "IMKATACLYSM"
+        ],
+        [
+          26.6,
+          31.4,
+          "Da stand zielen, nicht schießen!",
+          "IMKATACLYSM"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "imkataclysm",
+  "credit": "Clip: imkataclysm (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "clip_minnie_kreuzung",
+  "source": "https://www.twitch.tv/minniemorgan/clip/SteamyDaintyGoldfishRaccAttack-8pJsUP2zxt1kCJCD",
+  "layout": "fill",
+  "hook": "VOLLE KREUZUNG",
+  "hook_full": true,
+  "title": "Ganz schön was los an der Kreuzung #shorts",
+  "description": "Unsichtbarer Anhänger, Schießerei, McDonald's. Original-Clip: minniemorgan – https://www.twitch.tv/minniemorgan/clip/SteamyDaintyGoldfishRaccAttack-8pJsUP2zxt1kCJCD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kreuzung #nacht #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kreuzung",
+    "nacht",
+    "lustig"
+  ],
+  "tiktok": "Volle Kreuzung 🚦 #gta6 #gtavi #fyp",
+  "instagram": "Volle Kreuzung 🚦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          11.4,
+          13.1,
+          "Na gut.",
+          "MINNIEMORGAN"
+        ],
+        [
+          13.1,
+          21.1,
+          "Dein Anhänger ist nachts unsichtbar!",
+          "MINNIEMORGAN"
+        ],
+        [
+          21.1,
+          27.7,
+          "Siehst du nicht, dass hier geschossen wird?",
+          "MINNIEMORGAN"
+        ],
+        [
+          27.7,
+          30.2,
+          "Und die Leute so: Ich muss aber zu McDonald's!",
+          "MINNIEMORGAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "minniemorgan",
+  "credit": "Clip: minniemorgan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

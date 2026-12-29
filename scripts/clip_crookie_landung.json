@@ -1,0 +1,52 @@
+{
+  "id": "clip_crookie_landung",
+  "source": "https://www.twitch.tv/crookiemnstr/clip/PoisedCourteousBeaverDoubleRainbow-qZwlcJzirxiYRSSR",
+  "layout": "fill",
+  "hook": "SO VIEL ZUR LANDUNG",
+  "hook_full": true,
+  "title": "So viel zur Landung #shorts",
+  "description": "Das Motorrad landet im Baum. Original-Clip: crookiemnstr – https://www.twitch.tv/crookiemnstr/clip/PoisedCourteousBeaverDoubleRainbow-qZwlcJzirxiYRSSR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #sprung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "sprung",
+    "lustig"
+  ],
+  "tiktok": "So viel zur Landung 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "So viel zur Landung 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.8,
+          8.3,
+          "Was zum...?",
+          "CROOKIEMNSTR"
+        ],
+        [
+          8.3,
+          10.3,
+          "Keine Ahnung, warum er das gesagt hat.",
+          "CROOKIEMNSTR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "crookiemnstr",
+  "credit": "Clip: crookiemnstr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

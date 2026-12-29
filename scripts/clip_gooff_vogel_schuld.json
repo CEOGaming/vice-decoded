@@ -1,0 +1,70 @@
+{
+  "id": "clip_gooff_vogel_schuld",
+  "source": "https://www.twitch.tv/gooffkings/clip/OutstandingFineCrabsHeyGuys-W3qMXXnkFWUZXsSZ",
+  "layout": "fill",
+  "hook": "NICHT MEINE SCHULD",
+  "hook_full": true,
+  "title": "Ein Vogel war schuld #shorts",
+  "description": "Ein Vogel und ein Scooter. Original-Clip: gooffkings – https://www.twitch.tv/gooffkings/clip/OutstandingFineCrabsHeyGuys-W3qMXXnkFWUZXsSZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #vogel #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "vogel",
+    "lustig"
+  ],
+  "tiktok": "Nicht meine Schuld 🐦 #gta6 #gtavi #fyp",
+  "instagram": "Nicht meine Schuld 🐦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich kann's nicht mal sehen.",
+          "GOOFFKINGS"
+        ],
+        [
+          4,
+          10.9,
+          "Okay, na gut.",
+          "GOOFFKINGS"
+        ],
+        [
+          10.9,
+          14.9,
+          "Das ist nicht meine Schuld, das war ein Vogel!",
+          "GOOFFKINGS"
+        ],
+        [
+          14.9,
+          20.9,
+          "Ein Vogel? Das ist ein Vogel?",
+          "GOOFFKINGS"
+        ],
+        [
+          20.9,
+          22.9,
+          "Danke.",
+          "GOOFFKINGS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "gooffkings",
+  "credit": "Clip: gooffkings (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

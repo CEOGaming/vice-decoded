@@ -1,0 +1,58 @@
+{
+  "id": "clip_nolz_granate",
+  "source": "https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L",
+  "layout": "fill",
+  "hook": "GRANATEN-ZEIT",
+  "hook_full": true,
+  "title": "Gute Nacht, Polizei #shorts",
+  "description": "Granaten im Kontrollturm. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/NastyLaconicWoodpeckerYouDontSay-xCxj8r2plJiH7g5L\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #granate #polizei #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "granate",
+    "polizei",
+    "lustig"
+  ],
+  "tiktok": "Granaten-Zeit 💣 #gta6 #gtavi #fyp",
+  "instagram": "Granaten-Zeit 💣\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          7.6,
+          "Granaten-Zeit! Polizei, sag gute Nacht! Oh mein Gott!",
+          "NOLZ"
+        ],
+        [
+          7.6,
+          18.8,
+          "Meine Güte, das war knapp!",
+          "NOLZ"
+        ],
+        [
+          18.8,
+          24.7,
+          "Was ist hier los?",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "clip_nolz_oma",
+  "source": "https://www.twitch.tv/nolzwanted/clip/ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm",
+  "layout": "fill",
+  "hook": "DIE SCHNELLSTE OMA",
+  "hook_full": true,
+  "title": "Die schnellste Oma der Welt #shorts",
+  "description": "Sie gibt einfach nicht auf. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/ReliableThankfulGoldfishRalpherZ-vCu5UFfR7xF1QcLm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #oma #verfolgung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "oma",
+    "verfolgung",
+    "lustig"
+  ],
+  "tiktok": "Die schnellste Oma 👵 #gta6 #gtavi #fyp",
+  "instagram": "Die schnellste Oma 👵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.9,
+          "Ich glaub, sie ist weg. Wir sind gut.",
+          "NOLZ"
+        ],
+        [
+          5.9,
+          11.6,
+          "Oh, jetzt ist sie wieder da! Warum verfolgt sie mich?",
+          "NOLZ"
+        ],
+        [
+          12,
+          19.1,
+          "Lass mich in Ruhe, Oma! Ich war's nicht!",
+          "NOLZ"
+        ],
+        [
+          19.8,
+          21.8,
+          "Ich war's nicht, Oma!",
+          "NOLZ"
+        ],
+        [
+          22.1,
+          24.1,
+          "Sie will mich echt umbringen.",
+          "NOLZ"
+        ],
+        [
+          25.1,
+          29.5,
+          "Die schnellste Oma der Welt!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

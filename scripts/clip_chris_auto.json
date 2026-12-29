@@ -1,0 +1,58 @@
+{
+  "id": "clip_chris_auto",
+  "source": "https://www.twitch.tv/chrismelberger/clip/AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22",
+  "layout": "fill",
+  "hook": "WARUM DIESES AUTO?",
+  "hook_full": true,
+  "title": "Warum gibt es mir dieses Auto? #shorts",
+  "description": "Das Wunschauto sieht anders aus. Original-Clip: chrismelberger – https://www.twitch.tv/chrismelberger/clip/AbrasiveProductiveSandpiperSuperVinlin-8MVOVWqCWCSJ5W22\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Warum dieses Auto? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Warum dieses Auto? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 37.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.6,
+          6.4,
+          "Ruf mein Fahrzeug, den Cipher. Klar.",
+          "CHRISMELBERGER"
+        ],
+        [
+          8.1,
+          14.2,
+          "Das ist doch dumm.",
+          "CHRISMELBERGER"
+        ],
+        [
+          22.2,
+          31.8,
+          "Warum gibt es mir dieses Ding?",
+          "CHRISMELBERGER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "chrismelberger",
+  "credit": "Clip: chrismelberger (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

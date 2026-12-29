@@ -1,0 +1,70 @@
+{
+  "id": "clip_nolz_welp",
+  "source": "https://www.twitch.tv/nolzwanted/clip/TenuousHonorableSproutTTours-Awkq8c5pHsAYWEHU",
+  "layout": "fill",
+  "hook": "ICH FLIEGE!",
+  "hook_full": true,
+  "title": "Wenigstens lebe ich noch #shorts",
+  "description": "Mit dem Motorrad an der Polizei vorbei. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/TenuousHonorableSproutTTours-Awkq8c5pHsAYWEHU\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #polizei #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "polizei",
+    "lustig"
+  ],
+  "tiktok": "Ich fliege! 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Ich fliege! 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.9,
+          "Ich fliege! Direkt an der Polizei vorbei!",
+          "NOLZ"
+        ],
+        [
+          4.4,
+          9.5,
+          "Oh ja, los geht's.",
+          "NOLZ"
+        ],
+        [
+          11.1,
+          16.7,
+          "Das Auto ist im Weg, aber egal.",
+          "NOLZ"
+        ],
+        [
+          16.7,
+          21.7,
+          "Oh! Oh Mist!",
+          "NOLZ"
+        ],
+        [
+          21.7,
+          23,
+          "Wenigstens lebe ich noch.",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

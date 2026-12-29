@@ -1,0 +1,52 @@
+{
+  "id": "clip_swol_schlagloch",
+  "source": "https://www.twitch.tv/swol/clip/NastySingleRabbitItsBoshyTime-R_s3VZszAO9sNAhQ",
+  "layout": "fill",
+  "hook": "NUR EIN SCHLAGLOCH",
+  "hook_full": true,
+  "title": "Nur ein Schlagloch #shorts",
+  "description": "Mit dem Supersportwagen ins Aus. Original-Clip: swol – https://www.twitch.tv/swol/clip/NastySingleRabbitItsBoshyTime-R_s3VZszAO9sNAhQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Nur ein Schlagloch 🕳️ #gta6 #gtavi #fyp",
+  "instagram": "Nur ein Schlagloch 🕳️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Ich...",
+          "SWOL"
+        ],
+        [
+          4,
+          12,
+          "Was? Was ist passiert? Ein Schlagloch?",
+          "SWOL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "swol",
+  "credit": "Clip: swol (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

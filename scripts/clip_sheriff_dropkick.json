@@ -1,0 +1,52 @@
+{
+  "id": "clip_sheriff_dropkick",
+  "source": "https://www.twitch.tv/sheriffeli/clip/EnthusiasticAgileBoarHassanChop-ZcH68gSedLubTDIC",
+  "layout": "fill",
+  "hook": "DROPKICK!",
+  "hook_full": true,
+  "title": "Der Dropkick #shorts",
+  "description": "Ein Kick aus dem Nichts. Original-Clip: sheriffeli – https://www.twitch.tv/sheriffeli/clip/EnthusiasticAgileBoarHassanChop-ZcH68gSedLubTDIC\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dropkick #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dropkick",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Dropkick! 🦵 #gta6 #gtavi #fyp",
+  "instagram": "Dropkick! 🦵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          10.1,
+          12.1,
+          "JAAAH!",
+          "SHERIFFELI"
+        ],
+        [
+          15.4,
+          29.5,
+          "Knapp!",
+          "SHERIFFELI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "sheriffeli",
+  "credit": "Clip: sheriffeli (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

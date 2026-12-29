@@ -1,0 +1,46 @@
+{
+  "id": "clip_steph_moped",
+  "source": "https://www.twitch.tv/earthtosteph/clip/ClumsyScrumptiousChickenMVGame-VjpCxgJQWLJBnwhZ",
+  "layout": "fill",
+  "hook": "DAS SCHLAGLOCH",
+  "hook_full": true,
+  "title": "Das Schlagloch auf dem Radweg #shorts",
+  "description": "Ein Moped und ein Loch in der Straße. Original-Clip: earthtosteph – https://www.twitch.tv/earthtosteph/clip/ClumsyScrumptiousChickenMVGame-VjpCxgJQWLJBnwhZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #moped #strasse #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "moped",
+    "strasse",
+    "lustig"
+  ],
+  "tiktok": "Das Schlagloch 🛵 #gta6 #gtavi #fyp",
+  "instagram": "Das Schlagloch 🛵\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.5,
+          "Ihr ruiniert euer Auto echt mit diesem Loch.",
+          "EARTHTOSTEPH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "earthtosteph",
+  "credit": "Clip: earthtosteph (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "clip_vine_macht",
+  "source": "https://www.twitch.tv/vinesauce/clip/MildPricklySwallowGingerPower-5mG9cw4JeXymFpln",
+  "layout": "fill",
+  "hook": "DIE MACHT",
+  "hook_full": true,
+  "title": "Benutze die Macht #shorts",
+  "description": "Zeitlupe beim Schubsen. Original-Clip: vinesauce – https://www.twitch.tv/vinesauce/clip/MildPricklySwallowGingerPower-5mG9cw4JeXymFpln\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #zeitlupe #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "zeitlupe",
+    "lustig"
+  ],
+  "tiktok": "Die Macht 🌀 #gta6 #gtavi #fyp",
+  "instagram": "Die Macht 🌀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.7,
+          4.7,
+          "Zeitlupe halten, während man schubst.",
+          "VINESAUCE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "vinesauce",
+  "credit": "Clip: vinesauce (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

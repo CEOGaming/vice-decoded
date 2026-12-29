@@ -1,0 +1,46 @@
+{
+  "id": "clip_jennyan_wasserflugzeug",
+  "source": "https://www.twitch.tv/jennyan/clip/DifferentReliableCarrotDeIlluminati-Iy9JB-kgDtqK-waD",
+  "layout": "fill",
+  "hook": "ICH BIN UNGEKICKT",
+  "hook_full": true,
+  "title": "Flug mit dem Wasserflugzeug #shorts",
+  "description": "Ein ruhiger Flug über die Keys. Original-Clip: jennyan – https://www.twitch.tv/jennyan/clip/DifferentReliableCarrotDeIlluminati-Iy9JB-kgDtqK-waD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #keys #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "keys",
+    "deutsch"
+  ],
+  "tiktok": "Ich bin ungekickt ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Ich bin ungekickt ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          27.5,
+          29.8,
+          "Ich bin ungekickt.",
+          "JENNYAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jennyan",
+  "credit": "Clip: jennyan (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

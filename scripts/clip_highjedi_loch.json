@@ -1,0 +1,52 @@
+{
+  "id": "clip_highjedi_loch",
+  "source": "https://www.twitch.tv/highjedi/clip/PricklySpineyToothNotLikeThis-mcz0kLfyKqsRqKAr",
+  "layout": "fill",
+  "hook": "KEIN LOCH",
+  "hook_full": true,
+  "title": "Ich falle einfach durch #shorts",
+  "description": "Mit dreitausend Dollar in der Tasche. Original-Clip: highjedi – https://www.twitch.tv/highjedi/clip/PricklySpineyToothNotLikeThis-mcz0kLfyKqsRqKAr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fall #glitch #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fall",
+    "glitch",
+    "lustig"
+  ],
+  "tiktok": "Kein Loch 🕳️ #gta6 #gtavi #fyp",
+  "instagram": "Kein Loch 🕳️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.2,
+          13,
+          "Oh mein Gott, ich falle! Nein!",
+          "HIGHJEDI"
+        ],
+        [
+          13,
+          19.9,
+          "Ich bin gestorben, mit dreitausend Dollar dabei!",
+          "HIGHJEDI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "highjedi",
+  "credit": "Clip: highjedi (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

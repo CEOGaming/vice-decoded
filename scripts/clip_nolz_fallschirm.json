@@ -1,0 +1,64 @@
+{
+  "id": "clip_nolz_fallschirm",
+  "source": "https://www.twitch.tv/nolzwanted/clip/BigMuddyDurianCorgiDerp-lK_nTZOQflcyAF1J",
+  "layout": "fill",
+  "hook": "HAB ICH 'NEN FALLSCHIRM?",
+  "hook_full": true,
+  "title": "Hätte ich mal den Fallschirm gecheckt #shorts",
+  "description": "Springen und hoffen. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/BigMuddyDurianCorgiDerp-lK_nTZOQflcyAF1J\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Hab ich 'nen Fallschirm? 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Hab ich 'nen Fallschirm? 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6.4,
+          "Okay, jetzt kann ich was sehen.",
+          "NOLZ"
+        ],
+        [
+          6.4,
+          12.2,
+          "Gab's hier nicht einen Fallschirm? Ich spring einfach.",
+          "NOLZ"
+        ],
+        [
+          12.2,
+          17.8,
+          "Okay, ich spring hier raus.",
+          "NOLZ"
+        ],
+        [
+          17.8,
+          30,
+          "Hoffentlich hab ich einen Fallschirm. Hätte ich vorher checken sollen...",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

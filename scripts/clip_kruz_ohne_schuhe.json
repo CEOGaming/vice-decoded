@@ -1,0 +1,82 @@
+{
+  "id": "clip_kruz_ohne_schuhe",
+  "source": "https://www.twitch.tv/kruzadar/clip/CleanGracefulBarracudaDendiFace-I419h4dtLu-mBAnf",
+  "layout": "fill",
+  "hook": "JASON OHNE SCHUHE",
+  "hook_full": true,
+  "title": "Jason hat keine Schuhe an #shorts",
+  "description": "Seit wann läuft er barfuß? Original-Clip: kruzadar – https://www.twitch.tv/kruzadar/clip/CleanGracefulBarracudaDendiFace-I419h4dtLu-mBAnf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #schuhe #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "schuhe",
+    "lustig"
+  ],
+  "tiktok": "Jason ohne Schuhe 👟 #gta6 #gtavi #fyp",
+  "instagram": "Jason ohne Schuhe 👟\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 50,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          3.3,
+          "Hoffentlich haben wir gut Geld gemacht.",
+          "KRUZADAR"
+        ],
+        [
+          11.5,
+          15.4,
+          "Jason hat keine Schuhe an!",
+          "KRUZADAR"
+        ],
+        [
+          15.9,
+          17.9,
+          "Jason, wie lange bist du schon barfuß?",
+          "KRUZADAR"
+        ],
+        [
+          20.7,
+          23,
+          "Seit wir ausgeraubt wurden?",
+          "KRUZADAR"
+        ],
+        [
+          24.2,
+          26.8,
+          "Haben die uns die Schuhe geklaut?",
+          "KRUZADAR"
+        ],
+        [
+          35.4,
+          37.4,
+          "So lange schon?",
+          "KRUZADAR"
+        ],
+        [
+          46.4,
+          48.4,
+          "Die tragen schöne Schuhe.",
+          "KRUZADAR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kruzadar",
+  "credit": "Clip: kruzadar (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

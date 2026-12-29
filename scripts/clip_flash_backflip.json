@@ -1,0 +1,64 @@
+{
+  "id": "clip_flash_backflip",
+  "source": "https://www.twitch.tv/flashmanwade/clip/HealthyIronicWhaleKAPOW-zUQ_i5UawfrxNLiL",
+  "layout": "fill",
+  "hook": "MEIN MARKENZEICHEN",
+  "hook_full": true,
+  "title": "Der Backflip als Markenzeichen #shorts",
+  "description": "Stunts bei Nacht. Original-Clip: flashmanwade – https://www.twitch.tv/flashmanwade/clip/HealthyIronicWhaleKAPOW-zUQ_i5UawfrxNLiL\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "lustig"
+  ],
+  "tiktok": "Mein Markenzeichen 🤸 #gta6 #gtavi #fyp",
+  "instagram": "Mein Markenzeichen 🤸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          8,
+          "Wir machen auch einen Backflip, das ist mein Markenzeichen.",
+          "FLASHMANWADE"
+        ],
+        [
+          8,
+          16,
+          "Oh ja, wir sind drin! Komm schon!",
+          "FLASHMANWADE"
+        ],
+        [
+          16.3,
+          18.9,
+          "Wir sind krass.",
+          "FLASHMANWADE"
+        ],
+        [
+          19.5,
+          24.7,
+          "Alle geschafft. Prinz der Stunts!",
+          "FLASHMANWADE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "flashmanwade",
+  "credit": "Clip: flashmanwade (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
