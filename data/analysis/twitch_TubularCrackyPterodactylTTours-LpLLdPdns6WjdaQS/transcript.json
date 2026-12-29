@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "and that's not what it really is."
+    },
+    {
+      "start": 2.0,
+      "end": 23.5,
+      "text": "What the?"
+    },
+    {
+      "start": 23.5,
+      "end": 27.3,
+      "text": "So, who's in here?"
+    },
+    {
+      "start": 27.3,
+      "end": 48.8,
+      "text": "Tell me, knock me off my bike."
+    }
+  ]
+}

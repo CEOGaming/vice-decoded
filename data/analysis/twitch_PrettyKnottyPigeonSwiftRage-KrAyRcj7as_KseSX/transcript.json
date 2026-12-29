@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'll go with it."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Going through guys."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "Someone's gonna smash with a star sign!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "On my star sign!"
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "text": "No! Oh my gosh, oh damn."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Oh, I'm sorry. I'm so sorry, sir."
+    },
+    {
+      "start": 15.0,
+      "end": 20.3,
+      "text": "Oh, dang. What?"
+    },
+    {
+      "start": 20.3,
+      "end": 29.1,
+      "text": "Where'd he go? Where'd he go?"
+    }
+  ]
+}

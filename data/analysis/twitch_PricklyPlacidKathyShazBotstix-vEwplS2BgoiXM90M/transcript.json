@@ -1,0 +1,75 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Et je te jure, il est..."
+    },
+    {
+      "start": 2.2,
+      "end": 6.4,
+      "text": "...conbonné."
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Ah, attendez, je vais repasser..."
+    },
+    {
+      "start": 9.4,
+      "end": 12.4,
+      "text": "Je vais repasser son Jason, je vais le foutre dans l'ascenseur."
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "Mais qu'est-ce qu'il fait ?"
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "Mais qu'est..."
+    },
+    {
+      "start": 18.2,
+      "end": 28.2,
+      "text": "Mais..."
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "Mais t'as conduit tout ça, je peux rien !"
+    },
+    {
+      "start": 30.2,
+      "end": 34.9,
+      "text": "T'as conduit tout ça ?"
+    },
+    {
+      "start": 34.9,
+      "end": 38.9,
+      "text": "Là, c'est le jeu qui me contrôle, c'est pas moi qui contrôle le jeu, je vous jure !"
+    },
+    {
+      "start": 38.9,
+      "end": 40.9,
+      "text": "Mais qu'est-ce que c'est que ce délire ?"
+    },
+    {
+      "start": 40.9,
+      "end": 51.7,
+      "text": "Alors là, c'est..."
+    },
+    {
+      "start": 51.7,
+      "end": 53.7,
+      "text": "...incompréhensible."
+    },
+    {
+      "start": 53.7,
+      "end": 55.7,
+      "text": "Ah mais vas-y, hein !"
+    }
+  ]
+}
