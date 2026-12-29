@@ -1,0 +1,39 @@
+{
+  "id": "clip_cresta_luftkampf",
+  "source": "https://www.twitch.tv/cresta56/clip/BashfulFancyPepperCoolCat-trkH381SvvnuIjiO",
+  "layout": "fill",
+  "hook": "LUFTKAMPF",
+  "hook_full": true,
+  "title": "Luftkampf zwischen Hochhäusern #shorts",
+  "description": "Der Jet fliegt mitten durch die Skyline. Original-Clip: cresta56 – https://www.twitch.tv/cresta56/clip/BashfulFancyPepperCoolCat-trkH381SvvnuIjiO\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jet #luftkampf #skyline",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jet",
+    "luftkampf",
+    "skyline"
+  ],
+  "tiktok": "Luftkampf ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Luftkampf ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.7,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cresta56",
+  "credit": "Clip: cresta56 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

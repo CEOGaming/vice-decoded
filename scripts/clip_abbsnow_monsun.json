@@ -1,0 +1,58 @@
+{
+  "id": "clip_abbsnow_monsun",
+  "source": "https://www.twitch.tv/abbsnow/clip/SnappyBelovedManateeTakeNRG-VhRAXrHtMFeCFpJD",
+  "layout": "fill",
+  "hook": "DURCH DEN MONSUN",
+  "hook_full": true,
+  "title": "Ich muss durch den Monsun #shorts",
+  "description": "Pia ruft an und es wird musikalisch. Original-Clip: abbsnow – https://www.twitch.tv/abbsnow/clip/SnappyBelovedManateeTakeNRG-VhRAXrHtMFeCFpJD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #monsun #deutsch #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "monsun",
+    "deutsch",
+    "lustig"
+  ],
+  "tiktok": "Durch den Monsun 🌧️ #gta6 #gtavi #fyp",
+  "instagram": "Durch den Monsun 🌧️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          15.6,
+          17.6,
+          "Auch durch den Monsun?",
+          "ABBSNOW"
+        ],
+        [
+          17.6,
+          21.1,
+          "Ich muss durch den Monsun!",
+          "ABBSNOW"
+        ],
+        [
+          21.1,
+          23.1,
+          "Hinter die Welt!",
+          "ABBSNOW"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "abbsnow",
+  "credit": "Clip: AbbsNow (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

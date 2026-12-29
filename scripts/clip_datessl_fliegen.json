@@ -1,0 +1,52 @@
+{
+  "id": "clip_datessl_fliegen",
+  "source": "https://www.twitch.tv/datessl/clip/VenomousAmusedRuffOneHand-zWuws5TpW_uETr2R",
+  "layout": "fill",
+  "hook": "ICH KANN FLIEGEN",
+  "hook_full": true,
+  "title": "Ich glaube, ich kann fliegen #shorts",
+  "description": "Vom Dach in die Freiheit. Original-Clip: datessl – https://www.twitch.tv/datessl/clip/VenomousAmusedRuffOneHand-zWuws5TpW_uETr2R\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #dach #sprung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "dach",
+    "sprung",
+    "lustig"
+  ],
+  "tiktok": "Ich kann fliegen 🕊️ #gta6 #gtavi #fyp",
+  "instagram": "Ich kann fliegen 🕊️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.7,
+          6.7,
+          "Was zum...",
+          "DATESSL"
+        ],
+        [
+          9.2,
+          15.3,
+          "Okay, ich glaube, ich kann fliegen!",
+          "DATESSL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "datessl",
+  "credit": "Clip: DatesSL (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

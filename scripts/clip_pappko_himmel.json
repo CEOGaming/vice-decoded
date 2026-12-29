@@ -1,0 +1,76 @@
+{
+  "id": "clip_pappko_himmel",
+  "source": "https://www.twitch.tv/pappko_live/clip/AwkwardSwissHummingbirdBrainSlug-CIl_IvMWE9g6rJqo",
+  "layout": "fill",
+  "hook": "IST DAS DER HIMMEL?",
+  "hook_full": true,
+  "title": "Der Himmel sieht aus wie eine Baustelle #shorts",
+  "description": "Tommy überlebt den Überschlag knapp. Original-Clip: pappko_live – https://www.twitch.tv/pappko_live/clip/AwkwardSwissHummingbirdBrainSlug-CIl_IvMWE9g6rJqo\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #unfall #deutsch #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "unfall",
+    "deutsch",
+    "lustig"
+  ],
+  "tiktok": "Ist das der Himmel? 😇 #gta6 #gtavi #fyp",
+  "instagram": "Ist das der Himmel? 😇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 44.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          5,
+          "Guck mal Tommy, wie schön. Sollen wir hier Urlaub machen?",
+          "PAPPKO"
+        ],
+        [
+          10,
+          11,
+          "Okay, Probleme, Tommy.",
+          "PAPPKO"
+        ],
+        [
+          23.2,
+          25.2,
+          "Lebe ich noch, oder ist das der Himmel?",
+          "PAPPKO"
+        ],
+        [
+          28.2,
+          29.2,
+          "Tommy, lebst du noch?",
+          "PAPPKO"
+        ],
+        [
+          34.2,
+          35.2,
+          "Ist das der Himmel?",
+          "PAPPKO"
+        ],
+        [
+          35.2,
+          41.2,
+          "Der Himmel sieht aus wie eine deutsche Autobahn. Nur Baustelle.",
+          "PAPPKO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pappko_live",
+  "credit": "Clip: pappko_live (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

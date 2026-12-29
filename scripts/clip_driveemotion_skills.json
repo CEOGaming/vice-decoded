@@ -1,0 +1,39 @@
+{
+  "id": "clip_driveemotion_skills",
+  "source": "https://www.twitch.tv/driveemotion/clip/GleamingAlertLemurWholeWheat-XWdIfvYfjNyGidLR",
+  "layout": "fill",
+  "hook": "FAHRKÜNSTE",
+  "hook_full": true,
+  "title": "Saubere Fahrkünste #shorts",
+  "description": "Alles läuft gut, bis zur letzten Kurve. Original-Clip: driveemotion – https://www.twitch.tv/driveemotion/clip/GleamingAlertLemurWholeWheat-XWdIfvYfjNyGidLR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "deutsch"
+  ],
+  "tiktok": "Fahrkünste 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Fahrkünste 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "driveemotion",
+  "credit": "Clip: driveemotion (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_rpblue_blinker",
+  "source": "https://www.twitch.tv/readyplayerblue_/clip/SmoggyPhilanthropicPuffinNotATK-GP2fJJZ2a1Dk4W6N",
+  "layout": "fill",
+  "hook": "NICHT GEBLINKT",
+  "hook_full": true,
+  "title": "Der perfekte Schulterblick #shorts",
+  "description": "Ein kurzer Blick, dann ist es passiert. Original-Clip: readyplayerblue_ – https://www.twitch.tv/readyplayerblue_/clip/SmoggyPhilanthropicPuffinNotATK-GP2fJJZ2a1Dk4W6N\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Nicht geblinkt 😅 #gta6 #gtavi #fyp",
+  "instagram": "Nicht geblinkt 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 46.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          22,
+          27.5,
+          "Ab zum Flughafen. Oder, Süße?",
+          "READYPLAYERBLUE"
+        ],
+        [
+          27.5,
+          38.3,
+          "Mist! Ich hab nicht geblinkt!",
+          "READYPLAYERBLUE"
+        ],
+        [
+          38.3,
+          45.2,
+          "Meine Schuld. Ich hätte blinken sollen.",
+          "READYPLAYERBLUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "readyplayerblue_",
+  "credit": "Clip: ReadyPlayerBlue_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

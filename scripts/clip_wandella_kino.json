@@ -1,0 +1,52 @@
+{
+  "id": "clip_wandella_kino",
+  "source": "https://www.twitch.tv/wandella/clip/IncredulousRealSlothTooSpicy-dDyf1UA_jdPDIYXg",
+  "layout": "fill",
+  "hook": "KINO-MODUS",
+  "hook_full": true,
+  "title": "Der Kino-Modus funktioniert #shorts",
+  "description": "Mit dem Auto direkt ins Wasser, aber filmreif. Original-Clip: wandella – https://www.twitch.tv/wandella/clip/IncredulousRealSlothTooSpicy-dDyf1UA_jdPDIYXg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kino #auto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kino",
+    "auto",
+    "deutsch"
+  ],
+  "tiktok": "Kino-Modus 🎬 #gta6 #gtavi #fyp",
+  "instagram": "Kino-Modus 🎬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          6,
+          "Kino, stark, ganz stark!",
+          "WANDELLA"
+        ],
+        [
+          12,
+          20,
+          "Hat gut funktioniert.",
+          "WANDELLA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "wandella",
+  "credit": "Clip: Wandella (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

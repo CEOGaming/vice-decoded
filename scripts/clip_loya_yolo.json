@@ -1,0 +1,64 @@
+{
+  "id": "clip_loya_yolo",
+  "source": "https://www.twitch.tv/loya/clip/PerfectBlazingThymeJebaited-WdgoUh5p24chRubV",
+  "layout": "fill",
+  "hook": "YOLO",
+  "hook_full": true,
+  "title": "Einfach mal YOLO #shorts",
+  "description": "Auf dem Motorrad gegen die Leitplanke. Original-Clip: loya – https://www.twitch.tv/loya/clip/PerfectBlazingThymeJebaited-WdgoUh5p24chRubV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #fail #yolo",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "fail",
+    "yolo"
+  ],
+  "tiktok": "YOLO 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "YOLO 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1,
+          "Alles gut.",
+          "LOYA"
+        ],
+        [
+          2,
+          3,
+          "Ich bin an Land.",
+          "LOYA"
+        ],
+        [
+          3,
+          4,
+          "Sie haben uns gefunden.",
+          "LOYA"
+        ],
+        [
+          4,
+          10,
+          "Werd sie los.",
+          "LOYA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "loya",
+  "credit": "Clip: Loya (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

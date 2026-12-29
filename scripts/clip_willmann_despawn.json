@@ -1,0 +1,82 @@
+{
+  "id": "clip_willmann_despawn",
+  "source": "https://www.twitch.tv/willmannlive/clip/HealthyWimpyCarabeefTBTacoRight-TZcJi_xqg1u8VJXH",
+  "layout": "fill",
+  "hook": "WO IST DER HIN?",
+  "hook_full": true,
+  "title": "Der Wagen ist einfach weg #shorts",
+  "description": "Kein Unfall, trotzdem verschwunden. Original-Clip: willmannlive – https://www.twitch.tv/willmannlive/clip/HealthyWimpyCarabeefTBTacoRight-TZcJi_xqg1u8VJXH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #despawn #auto #deutsch",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "despawn",
+    "auto",
+    "deutsch"
+  ],
+  "tiktok": "Wo ist der hin? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist der hin? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          5.7,
+          "Was?",
+          "WILLMANN"
+        ],
+        [
+          6.7,
+          7.7,
+          "Alter...",
+          "WILLMANN"
+        ],
+        [
+          7.7,
+          12.1,
+          "Wieso ist der despawnt?",
+          "WILLMANN"
+        ],
+        [
+          14.1,
+          16.1,
+          "Wir haben keinen Unfall gemacht.",
+          "WILLMANN"
+        ],
+        [
+          16.1,
+          19.8,
+          "Ähm, Scam?",
+          "WILLMANN"
+        ],
+        [
+          22.8,
+          24.8,
+          "Wieso ist der weg?",
+          "WILLMANN"
+        ],
+        [
+          26.8,
+          28.8,
+          "Weggebeamt, ja.",
+          "WILLMANN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "willmannlive",
+  "credit": "Clip: willmannlive (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

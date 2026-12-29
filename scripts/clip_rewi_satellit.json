@@ -1,0 +1,46 @@
+{
+  "id": "clip_rewi_satellit",
+  "source": "https://www.twitch.tv/rewinside/clip/NiceEagerWombatChefFrank-LmaogHE-DhOG4Ti5",
+  "layout": "fill",
+  "hook": "EIN BRENNENDER SATELLIT",
+  "hook_full": true,
+  "title": "Rewi findet einen brennenden Satelliten #shorts",
+  "description": "Mitten in der Nacht brennt da etwas im Gras. Original-Clip: rewinside – https://www.twitch.tv/rewinside/clip/NiceEagerWombatChefFrank-LmaogHE-DhOG4Ti5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #satellit #deutsch #geheimnis",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "satellit",
+    "deutsch",
+    "geheimnis"
+  ],
+  "tiktok": "Ein brennender Satellit 🛰️ #gta6 #gtavi #fyp",
+  "instagram": "Ein brennender Satellit 🛰️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 49.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          46.6,
+          48.6,
+          "Das ist die Blackbox.",
+          "REWINSIDE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "rewinside",
+  "credit": "Clip: rewinside (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

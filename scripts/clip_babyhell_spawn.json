@@ -1,0 +1,58 @@
+{
+  "id": "clip_babyhell_spawn",
+  "source": "https://www.twitch.tv/babyhellraiser/clip/EphemeralInnocentCrabPanicVis-U5uBQl3qrm1eRi49",
+  "layout": "fill",
+  "hook": "ALLES SPAWNT VOR MIR",
+  "hook_full": true,
+  "title": "Alles spawnt mir in den Weg #shorts",
+  "description": "Immer genau dort, wo man fährt. Original-Clip: babyhellraiser – https://www.twitch.tv/babyhellraiser/clip/EphemeralInnocentCrabPanicVis-U5uBQl3qrm1eRi49\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #spawn #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "spawn",
+    "lustig"
+  ],
+  "tiktok": "Alles spawnt vor mir 🙄 #gta6 #gtavi #fyp",
+  "instagram": "Alles spawnt vor mir 🙄\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.6,
+          "Alles spawnt mir einfach in den Weg.",
+          "BABYHELLRAISER"
+        ],
+        [
+          6.2,
+          7.2,
+          "Ich glaube, ich sterbe.",
+          "BABYHELLRAISER"
+        ],
+        [
+          20.6,
+          21.4,
+          "Oh.",
+          "BABYHELLRAISER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "babyhellraiser",
+  "credit": "Clip: BabyHellraiser (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

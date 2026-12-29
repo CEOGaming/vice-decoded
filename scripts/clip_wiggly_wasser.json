@@ -1,0 +1,39 @@
+{
+  "id": "clip_wiggly_wasser",
+  "source": "https://www.twitch.tv/wigglyboots/clip/InexpensiveRealMetalTF2John-bxndrzkhfmd1_F3O",
+  "layout": "fill",
+  "hook": "BOND-REIF",
+  "hook_full": true,
+  "title": "Eine Verfolgung wie bei Bond #shorts",
+  "description": "Mit dem Auto direkt in den Kanal. Original-Clip: wigglyboots – https://www.twitch.tv/wigglyboots/clip/InexpensiveRealMetalTF2John-bxndrzkhfmd1_F3O\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #verfolgung #auto #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "verfolgung",
+    "auto",
+    "wasser"
+  ],
+  "tiktok": "Bond-reif 🚗💦 #gta6 #gtavi #fyp",
+  "instagram": "Bond-reif 🚗💦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 7.1,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "wigglyboots",
+  "credit": "Clip: wigglyboots (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

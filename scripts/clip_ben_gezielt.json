@@ -1,0 +1,46 @@
+{
+  "id": "clip_ben_gezielt",
+  "source": "https://www.twitch.tv/english_ben/clip/KnottyBraveCaribouOneHand-CWTyH3reJPLiVopq",
+  "layout": "fill",
+  "hook": "DAS WAR GEZIELT",
+  "hook_full": true,
+  "title": "Das war voll gezielt #shorts",
+  "description": "Vom Motorrad geholt, ohne Grund. Original-Clip: english_ben – https://www.twitch.tv/english_ben/clip/KnottyBraveCaribouOneHand-CWTyH3reJPLiVopq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Das war gezielt 😤 #gta6 #gtavi #fyp",
+  "instagram": "Das war gezielt 😤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.8,
+          15.1,
+          "Das war gezielt! Ich war nicht mal in deiner Nähe!",
+          "ENGLISH_BEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "english_ben",
+  "credit": "Clip: English_Ben (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

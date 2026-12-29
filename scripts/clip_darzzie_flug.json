@@ -1,0 +1,64 @@
+{
+  "id": "clip_darzzie_flug",
+  "source": "https://www.twitch.tv/darzzie/clip/HorribleTriumphantBeaverTBCheesePull-kQ5PlHDHnsvhYzzT",
+  "layout": "fill",
+  "hook": "WIESO FLIEGT SIE?",
+  "hook_full": true,
+  "title": "Wieso fliegt sie so? #shorts",
+  "description": "Vom Quad direkt ins Gebüsch. Original-Clip: darzzie – https://www.twitch.tv/darzzie/clip/HorribleTriumphantBeaverTBCheesePull-kQ5PlHDHnsvhYzzT\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #quad #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "quad",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Wieso fliegt sie? 😂 #gta6 #gtavi #fyp",
+  "instagram": "Wieso fliegt sie? 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          2.8,
+          "Oh komm, im Ernst?",
+          "DARZZIE"
+        ],
+        [
+          2.8,
+          3.8,
+          "Was?",
+          "DARZZIE"
+        ],
+        [
+          3.8,
+          15.5,
+          "Wir haben's, wir haben's!",
+          "DARZZIE"
+        ],
+        [
+          15.5,
+          16.5,
+          "Komm schon.",
+          "DARZZIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "darzzie",
+  "credit": "Clip: darzzie (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_mayhexx_glitch",
+  "source": "https://www.twitch.tv/mayhexxvt/clip/ThoughtfulKindPizzaEleGiggle-NMuj80mkUcOCGxDF",
+  "layout": "fill",
+  "hook": "UNTER DEM BOOT",
+  "hook_full": true,
+  "title": "Ein Glitch unter dem Boot #shorts",
+  "description": "Das Geld ist weg, der Fisch auch. Original-Clip: mayhexxvt – https://www.twitch.tv/mayhexxvt/clip/ThoughtfulKindPizzaEleGiggle-NMuj80mkUcOCGxDF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #glitch #wasser #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "glitch",
+    "wasser",
+    "lustig"
+  ],
+  "tiktok": "Unter dem Boot 🐟 #gta6 #gtavi #fyp",
+  "instagram": "Unter dem Boot 🐟\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          8.6,
+          "Wir haben das Geld verloren, außer es liegt hier unten.",
+          "MAYHEXX"
+        ],
+        [
+          15.6,
+          18,
+          "Haben wir das Spiel echt verbuggt?",
+          "MAYHEXX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mayhexxvt",
+  "credit": "Clip: MayhexxVT (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_loya_blinker",
+  "source": "https://www.twitch.tv/loya/clip/PlumpDullMarrowKappaRoss-yZRuxB3zoQsWqJsZ",
+  "layout": "fill",
+  "hook": "BLINKER BENUTZEN!",
+  "hook_full": true,
+  "title": "Benutz deinen Blinker! #shorts",
+  "description": "Ein Autofahrer ohne Blinker an der Mautstelle. Original-Clip: loya – https://www.twitch.tv/loya/clip/PlumpDullMarrowKappaRoss-yZRuxB3zoQsWqJsZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #blinker #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "blinker",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Blinker benutzen! 🚦 #gta6 #gtavi #fyp",
+  "instagram": "Blinker benutzen! 🚦\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 10.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.6,
+          7.6,
+          "BENUTZ DEINEN BLINKER!",
+          "LOYA"
+        ],
+        [
+          7.6,
+          9.1,
+          "Bestimmt ein BMW-Fahrer.",
+          "LOYA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "loya",
+  "credit": "Clip: Loya (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

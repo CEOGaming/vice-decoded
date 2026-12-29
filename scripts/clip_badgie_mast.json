@@ -1,0 +1,46 @@
+{
+  "id": "clip_badgie_mast",
+  "source": "https://www.twitch.tv/badgievt/clip/FunAdventurousVelociraptorMingLee-9hLPnCLbo_JV9jBN",
+  "layout": "fill",
+  "hook": "WER STELLT DA EINEN MAST HIN?",
+  "hook_full": true,
+  "title": "Wer hat den Mast da hingestellt? #shorts",
+  "description": "Ein Mast, der vorher sicher nicht da war. Original-Clip: badgievt – https://www.twitch.tv/badgievt/clip/FunAdventurousVelociraptorMingLee-9hLPnCLbo_JV9jBN\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Wer stellt da einen Mast hin? 🤨 #gta6 #gtavi #fyp",
+  "instagram": "Wer stellt da einen Mast hin? 🤨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 8.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          8.5,
+          "Irgendwer hat den Mast da hingestellt.",
+          "BADGIEVT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "badgievt",
+  "credit": "Clip: BadgieVT (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

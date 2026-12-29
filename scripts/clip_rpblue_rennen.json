@@ -1,0 +1,64 @@
+{
+  "id": "clip_rpblue_rennen",
+  "source": "https://www.twitch.tv/readyplayerblue_/clip/DeliciousPhilanthropicGiraffeBCouch-I3S8Z-xOEtIeltrg",
+  "layout": "fill",
+  "hook": "RENN!",
+  "hook_full": true,
+  "title": "Renn, einfach renn #shorts",
+  "description": "Wer schreit da eigentlich? Original-Clip: readyplayerblue_ – https://www.twitch.tv/readyplayerblue_/clip/DeliciousPhilanthropicGiraffeBCouch-I3S8Z-xOEtIeltrg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #rennen #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "rennen",
+    "lustig"
+  ],
+  "tiktok": "Renn! 🏃 #gta6 #gtavi #fyp",
+  "instagram": "Renn! 🏃\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          2.6,
+          "Wer schreit mich da an?",
+          "READYPLAYERBLUE"
+        ],
+        [
+          4.6,
+          11,
+          "Ich renne!",
+          "READYPLAYERBLUE"
+        ],
+        [
+          12,
+          13,
+          "Renn!",
+          "READYPLAYERBLUE"
+        ],
+        [
+          15,
+          16,
+          "Oh mein Gott!",
+          "READYPLAYERBLUE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "readyplayerblue_",
+  "credit": "Clip: ReadyPlayerBlue_ (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

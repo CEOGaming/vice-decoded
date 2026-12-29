@@ -1,0 +1,46 @@
+{
+  "id": "clip_shrimplylex_flamingo",
+  "source": "https://www.twitch.tv/shrimplylex/clip/OddEmpathicJuiceOMGScoots-GDEkt00_a8_ByBFz",
+  "layout": "fill",
+  "hook": "EIN FLAMINGO!",
+  "hook_full": true,
+  "title": "Schau mal, ein Flamingo #shorts",
+  "description": "Mitten in der Stadt steht ein Flamingo. Original-Clip: shrimplylex – https://www.twitch.tv/shrimplylex/clip/OddEmpathicJuiceOMGScoots-GDEkt00_a8_ByBFz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flamingo #tiere #vicecity",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flamingo",
+    "tiere",
+    "vicecity"
+  ],
+  "tiktok": "Ein Flamingo! 🦩 #gta6 #gtavi #fyp",
+  "instagram": "Ein Flamingo! 🦩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Schau mal, ein Flamingo!",
+          "SHRIMPLYLEX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "shrimplylex",
+  "credit": "Clip: ShrimplyLex (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

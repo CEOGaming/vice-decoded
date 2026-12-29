@@ -1,0 +1,76 @@
+{
+  "id": "clip_mrman_frontflip",
+  "source": "https://www.twitch.tv/mr_man_77/clip/FunColdNeanderthalTriHard-fZUx7CggP83msaoQ",
+  "layout": "fill",
+  "hook": "FRONTFLIP!",
+  "hook_full": true,
+  "title": "Der Frontflip über die Rampe #shorts",
+  "description": "Erst cool, dann nicht mehr so cool. Original-Clip: mr_man_77 – https://www.twitch.tv/mr_man_77/clip/FunColdNeanderthalTriHard-fZUx7CggP83msaoQ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #frontflip #motorrad #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "frontflip",
+    "motorrad",
+    "stunt"
+  ],
+  "tiktok": "Frontflip! 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Frontflip! 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.2,
+          4.2,
+          "Mach einen Frontflip hier.",
+          "MR_MAN"
+        ],
+        [
+          4.2,
+          6.2,
+          "Frontflip, Frontflip.",
+          "MR_MAN"
+        ],
+        [
+          6.2,
+          11.5,
+          "Ihh.",
+          "MR_MAN"
+        ],
+        [
+          11.5,
+          13.5,
+          "Lande ihn!",
+          "MR_MAN"
+        ],
+        [
+          13.5,
+          17.5,
+          "Und weg durch die Seitenstraßen.",
+          "MR_MAN"
+        ],
+        [
+          17.5,
+          19.5,
+          "Los geht's.",
+          "MR_MAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "mr_man_77",
+  "credit": "Clip: mr_man_77 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
