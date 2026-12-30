@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.5,
+      "text": "Oh ! La clé de jambé tout !"
+    },
+    {
+      "start": 28.8,
+      "end": 30.3,
+      "text": "Oh ! Dans le rideau !"
+    },
+    {
+      "start": 30.8,
+      "end": 31.8,
+      "text": "Madame !"
+    },
+    {
+      "start": 35.3,
+      "end": 35.8,
+      "text": "OK !"
+    },
+    {
+      "start": 41.4,
+      "end": 44.9,
+      "text": "Oh !"
+    },
+    {
+      "start": 46.4,
+      "end": 47.9,
+      "text": "J'ai mis de l'eau !"
+    },
+    {
+      "start": 48.4,
+      "end": 52.7,
+      "text": "OK !"
+    },
+    {
+      "start": 53.7,
+      "end": 55.7,
+      "text": "Oh ! J'ai une bonne chose !"
+    },
+    {
+      "start": 56.7,
+      "end": 58.2,
+      "text": "Je suis la police !"
+    },
+    {
+      "start": 58.7,
+      "end": 59.7,
+      "text": "Ah ! Putain !"
+    }
+  ]
+}

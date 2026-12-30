@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 5.7,
+      "text": "Die wurde angefangen. Ich?"
+    },
+    {
+      "start": 5.7,
+      "end": 8.7,
+      "text": "Oder angefangen?"
+    },
+    {
+      "start": 8.7,
+      "end": 11.7,
+      "text": "Scheiss."
+    }
+  ]
+}
