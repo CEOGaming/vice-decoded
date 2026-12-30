@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 24.7,
+      "text": "T'es sûr ? T'as quel défi là ?"
+    },
+    {
+      "start": 24.7,
+      "end": 28.5,
+      "text": "Trois, euh, gagné trois trucs de billards"
+    },
+    {
+      "start": 28.5,
+      "end": 34.1,
+      "text": "ont trois billards différents, en perte ni abandonnée"
+    },
+    {
+      "start": 34.1,
+      "end": 48.9,
+      "text": "Non, c'est moi qui suis parti"
+    }
+  ]
+}

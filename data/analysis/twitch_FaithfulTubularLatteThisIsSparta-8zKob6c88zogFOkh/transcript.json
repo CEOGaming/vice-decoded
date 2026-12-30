@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "You guys holding on?"
+    },
+    {
+      "start": 5.0,
+      "end": 8.4,
+      "text": "Chris doesn't connect!"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Faster, go faster!"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "You want him to get away?"
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "I flipped the truck over."
+    },
+    {
+      "start": 14.4,
+      "end": 32.0,
+      "text": "Wait, what's going on with the bike?"
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "text": "Bitch, stay on it!"
+    }
+  ]
+}

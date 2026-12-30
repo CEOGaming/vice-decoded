@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "No huyemos en helicópteros de nuevo, güey."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "¿Que no es de la Argetea?"
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "De momento lo he usado... 8.5."
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "De momento."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Ahora un 10. Ah, de cachetna."
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "text": "¡Por eso, bro!"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Era broma, era broma, perdón."
+    }
+  ]
+}

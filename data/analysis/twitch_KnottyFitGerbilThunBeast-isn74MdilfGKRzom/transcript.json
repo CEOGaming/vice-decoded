@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.9,
+      "text": "Do I press circle to go? I'm too..."
+    },
+    {
+      "start": 5.0,
+      "end": 15.0,
+      "text": "They're safe. You're doing amazing, sweetie. God, I've never been so stressed."
+    },
+    {
+      "start": 15.7,
+      "end": 26.4,
+      "text": "We did it. We did it all for that collectible. Yay! Oh my god!"
+    }
+  ]
+}

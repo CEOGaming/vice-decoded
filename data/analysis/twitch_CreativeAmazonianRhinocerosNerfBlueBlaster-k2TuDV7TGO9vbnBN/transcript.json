@@ -1,0 +1,15 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Ah, la vera!"
+    },
+    {
+      "start": 5.5,
+      "end": 10.4,
+      "text": "Mamma mia, c'è un cocodrillo che bella!"
+    }
+  ]
+}

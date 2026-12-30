@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "All right, let's empty those registers."
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Get on the ground right now!"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "Don't do anything stupid."
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Drop your weapon. Come on."
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "Don't try anything."
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Now! Now!"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "You wanna be dumb? You're so dumb!"
+    },
+    {
+      "start": 19.5,
+      "end": 21.5,
+      "text": "Don't make me use this."
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Just focus on the picture."
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Now!"
+    }
+  ]
+}

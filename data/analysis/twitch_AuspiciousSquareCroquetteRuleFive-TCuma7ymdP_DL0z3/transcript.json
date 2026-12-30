@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "part of the pack too."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Don't get too comfortable."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Lift your wounds, fix your..."
+    }
+  ]
+}

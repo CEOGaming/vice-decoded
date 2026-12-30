@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Uh, he gets kinda blocked."
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "Damn."
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "Did you spawn here?"
+    },
+    {
+      "start": 9.9,
+      "end": 12.9,
+      "text": "This could hypothetically block me in a particularly bad way."
+    },
+    {
+      "start": 12.9,
+      "end": 16.4,
+      "text": "I left the guy behinds?"
+    },
+    {
+      "start": 17.4,
+      "end": 18.4,
+      "text": "What? Who?"
+    },
+    {
+      "start": 18.4,
+      "end": 27.3,
+      "text": "Well, I guess we're confirming right now if we can leave someone behind."
+    }
+  ]
+}

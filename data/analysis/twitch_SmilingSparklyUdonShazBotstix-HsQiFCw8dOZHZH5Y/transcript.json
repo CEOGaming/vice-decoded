@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 7.1,
+      "end": 36.2,
+      "text": "Oh, I need word here."
+    },
+    {
+      "start": 36.2,
+      "end": 44.5,
+      "text": "Oh, okay, I guess."
+    },
+    {
+      "start": 44.5,
+      "end": 47.7,
+      "text": "Yeah, I'm just fucking firming this shit now."
+    },
+    {
+      "start": 47.7,
+      "end": 55.6,
+      "text": "Okay, just spamming, firming it."
+    }
+  ]
+}

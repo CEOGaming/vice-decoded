@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 5.0,
+      "text": "Olala, olala, olala ils sont en train de me niquer la voiture"
+    },
+    {
+      "start": 12.2,
+      "end": 15.6,
+      "text": "Ils sont en train de me la niquer et ça fait deux fois et ils me font ça"
+    },
+    {
+      "start": 15.9,
+      "end": 21.2,
+      "text": "Eh je te promets ça fait deux fois je prends cette voiture et deux fois les gens ils me rendent dedans"
+    },
+    {
+      "start": 21.6,
+      "end": 25.8,
+      "text": "deux fois les gens ils me rendent dedans c'est un truc d'eau je l'ai l'impression ils font exprès c'est pas tard"
+    },
+    {
+      "start": 26.2,
+      "end": 30.7,
+      "text": "je vais aller ici à 500 mètres"
+    },
+    {
+      "start": 31.4,
+      "end": 42.3,
+      "text": "c'est des enfoirés je te jure c'est des enfoirés je peux même pas la conduire je peux même pas la conduire"
+    },
+    {
+      "start": 42.3,
+      "end": 48.9,
+      "text": "elle va exposer il voulait pas que tu te voilà à l'exposer à la je viens de le dire elle va exposer"
+    },
+    {
+      "start": 50.0,
+      "end": 56.7,
+      "text": "c'est des gros enfoirés je te promets ça fait deux fois tout à l'heure j'en ai pris une il m'en fait la même chose il m'en fait la"
+    },
+    {
+      "start": 56.7,
+      "end": 58.7,
+      "text": "même chose"
+    }
+  ]
+}

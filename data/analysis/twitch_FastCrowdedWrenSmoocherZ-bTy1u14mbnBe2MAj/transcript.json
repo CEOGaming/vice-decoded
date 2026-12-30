@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Not safe."
+    },
+    {
+      "start": 1.8,
+      "end": 4.0,
+      "text": "Said once Diddy get out of jail,"
+    },
+    {
+      "start": 4.0,
+      "end": 5.1,
+      "text": "do you want me to give him a call"
+    },
+    {
+      "start": 5.1,
+      "end": 6.8,
+      "text": "to invite you to another Diddy party?"
+    },
+    {
+      "start": 6.8,
+      "end": 9.8,
+      "text": "Yes, yes, I go to a Diddy party."
+    }
+  ]
+}

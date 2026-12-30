@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Okay."
+    },
+    {
+      "start": 10.6,
+      "end": 15.6,
+      "text": "Okie zero one two nine zero one cent don't forget to feed Dolores."
+    },
+    {
+      "start": 15.6,
+      "end": 19.6,
+      "text": "Bruh, I think Dolores is no longer in the picture with us."
+    },
+    {
+      "start": 19.6,
+      "end": 26.2,
+      "text": "I don't think Dolores is with us anymore."
+    }
+  ]
+}

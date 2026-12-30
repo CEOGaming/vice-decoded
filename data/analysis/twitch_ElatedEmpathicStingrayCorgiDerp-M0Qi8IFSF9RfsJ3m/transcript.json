@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 9.2,
+      "text": "Oh, I can decide I gotta kill you"
+    },
+    {
+      "start": 16.2,
+      "end": 25.6,
+      "text": "We got all we needed right guess he's not talking now, huh? All right. Let's back up"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Hey, can I have some of that chick?"
+    },
+    {
+      "start": 28.9,
+      "end": 45.4,
+      "text": "Hurts, okay. All right"
+    },
+    {
+      "start": 50.4,
+      "end": 52.4,
+      "text": "She say anyway"
+    }
+  ]
+}

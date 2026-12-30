@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Is there something near me?"
+    },
+    {
+      "start": 2.8,
+      "end": 4.8,
+      "text": "Is there something in here?"
+    },
+    {
+      "start": 5.5,
+      "end": 9.5,
+      "text": "Like how do I, what do I do? What do I do? What do I do? What do I do? What do I do?"
+    },
+    {
+      "start": 9.5,
+      "end": 14.1,
+      "text": "Yo, Bongo."
+    },
+    {
+      "start": 14.1,
+      "end": 17.6,
+      "text": "Oh, Bongo! Yo, thank you for the gift!"
+    },
+    {
+      "start": 18.3,
+      "end": 20.3,
+      "text": "Thank you for the gift!"
+    },
+    {
+      "start": 20.3,
+      "end": 23.8,
+      "text": "It's time to say I appreciate it."
+    },
+    {
+      "start": 23.8,
+      "end": 27.6,
+      "text": "Yo, how do I destroy this John?"
+    },
+    {
+      "start": 28.9,
+      "end": 30.9,
+      "text": "Can I just shoot the-"
+    }
+  ]
+}

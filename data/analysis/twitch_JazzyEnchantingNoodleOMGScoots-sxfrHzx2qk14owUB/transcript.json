@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 5.8,
+      "text": "There's a garage sale that's it"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "Cool I have look thank you. Oh"
+    },
+    {
+      "start": 13.7,
+      "end": 18.4,
+      "text": "You know what I'm actually good. Thank you very much. Have a great day"
+    },
+    {
+      "start": 19.7,
+      "end": 21.7,
+      "text": "Enjoy"
+    },
+    {
+      "start": 26.1,
+      "end": 28.8,
+      "text": "Okay, now I think somebody has fucked on it, why would you say that?"
+    }
+  ]
+}

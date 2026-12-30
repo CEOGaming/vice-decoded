@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "Rex, you've got enough problems already."
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Fuck it, forget the civilian, man!"
+    },
+    {
+      "start": 5.2,
+      "end": 6.5,
+      "text": "We gotta get this safe open!"
+    },
+    {
+      "start": 6.5,
+      "end": 9.1,
+      "text": "Shut the fuck up, Jesus Christ!"
+    },
+    {
+      "start": 12.1,
+      "end": 13.7,
+      "text": "Didn't read the warning label, huh?"
+    },
+    {
+      "start": 14.0,
+      "end": 15.0,
+      "text": "I'll go soon."
+    },
+    {
+      "start": 15.2,
+      "end": 21.0,
+      "text": "It's a sort of subcontinent war."
+    },
+    {
+      "start": 21.4,
+      "end": 24.0,
+      "text": "Can you believe my grandson started calling me Auella?"
+    },
+    {
+      "start": 24.2,
+      "end": 54.2,
+      "text": "All combinations, you got a crowbar."
+    },
+    {
+      "start": 54.5,
+      "end": 55.9,
+      "text": "Lock the door and help me out."
+    }
+  ]
+}

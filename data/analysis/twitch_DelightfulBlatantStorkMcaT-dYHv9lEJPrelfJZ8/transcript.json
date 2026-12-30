@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.9,
+      "text": "You know, just a little thing here, a little thing there."
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "What's a little thing here and a little thing there?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "At the end of the day, you know?"
+    }
+  ]
+}

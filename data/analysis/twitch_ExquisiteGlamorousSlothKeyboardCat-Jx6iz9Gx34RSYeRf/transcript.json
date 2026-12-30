@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 3.7,
+      "text": "Uh, not yet, Lydia."
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Just give me one sec."
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "Give me one second."
+    },
+    {
+      "start": 7.7,
+      "end": 25.6,
+      "text": "This question is fucking yapping in my ear about landing."
+    },
+    {
+      "start": 25.6,
+      "end": 28.6,
+      "text": "Just give me a fucking moment."
+    }
+  ]
+}

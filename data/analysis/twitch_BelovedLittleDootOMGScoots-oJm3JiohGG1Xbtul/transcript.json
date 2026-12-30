@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 5.1,
+      "text": "He's a bad boy."
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "I don't remember how to touch him."
+    },
+    {
+      "start": 7.1,
+      "end": 8.1,
+      "text": "Oh, fuck!"
+    },
+    {
+      "start": 8.1,
+      "end": 12.5,
+      "text": "No, that was not the cookie."
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "That was-"
+    }
+  ]
+}

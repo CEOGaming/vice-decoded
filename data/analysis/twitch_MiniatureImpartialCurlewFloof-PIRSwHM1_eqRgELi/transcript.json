@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Don't look at my car right now"
+    },
+    {
+      "start": 10.7,
+      "end": 22.0,
+      "text": "And I'm still gonna fucking win this race watch. Hey Siri, where's my PlayStation remote?"
+    },
+    {
+      "start": 23.4,
+      "end": 29.7,
+      "text": "Yeah"
+    },
+    {
+      "start": 56.6,
+      "end": 58.6,
+      "text": "Oh"
+    }
+  ]
+}

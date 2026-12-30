@@ -1,30 +1,35 @@
 {
-  "language": "en",
+  "language": "ko",
   "segments": [
     {
       "start": 0.1,
       "end": 2.1,
-      "text": "from a squash girl"
+      "text": "루엘씨 다시!"
     },
     {
       "start": 2.1,
-      "end": 5.1,
-      "text": "today we just found a damn guy from a squash girl"
+      "end": 3.2,
+      "text": "시작맘!"
     },
     {
-      "start": 5.1,
-      "end": 7.1,
-      "text": "suck my fucking nuts"
+      "start": 3.2,
+      "end": 4.3,
+      "text": "포기!"
     },
     {
-      "start": 7.1,
-      "end": 9.1,
-      "text": "what the hell is that guy saying"
+      "start": 4.3,
+      "end": 5.5,
+      "text": "루엘씨 다시!"
     },
     {
-      "start": 10.1,
-      "end": 13.1,
-      "text": "suck my fucking nuts"
+      "start": 5.5,
+      "end": 6.8,
+      "text": "시작맘!"
+    },
+    {
+      "start": 6.8,
+      "end": 8.0,
+      "text": "포기!"
     }
   ]
 }

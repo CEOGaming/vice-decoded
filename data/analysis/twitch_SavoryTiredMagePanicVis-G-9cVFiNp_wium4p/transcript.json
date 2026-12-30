@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Get away from stuff"
+    },
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "Bro, you think I'm trying to get a clip"
+    },
+    {
+      "start": 12.7,
+      "end": 15.7,
+      "text": "Hey, bro, thank y'all so much for coming to a live stream y'all. I'm"
+    },
+    {
+      "start": 17.0,
+      "end": 18.9,
+      "text": "That's a wrap"
+    },
+    {
+      "start": 18.9,
+      "end": 24.2,
+      "text": "Appreciate everything. See y'all in the next live stream. We out of here. Probably be today or tomorrow"
+    },
+    {
+      "start": 24.9,
+      "end": 26.9,
+      "text": "Give me"
+    }
+  ]
+}

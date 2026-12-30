@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "I know Lucy ain't gonna miss out on seeing my spot"
+    },
+    {
+      "start": 2.2,
+      "end": 4.4,
+      "text": "cause it's been a long day."
+    },
+    {
+      "start": 4.4,
+      "end": 6.0,
+      "text": "Okay, we'll see you soon, bro."
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "This is her took on it."
+    }
+  ]
+}

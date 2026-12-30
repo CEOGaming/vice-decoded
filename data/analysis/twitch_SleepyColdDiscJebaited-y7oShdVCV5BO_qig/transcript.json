@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "Give it to me!"
+    },
+    {
+      "start": 7.2,
+      "end": 10.4,
+      "text": "No song!"
+    }
+  ]
+}

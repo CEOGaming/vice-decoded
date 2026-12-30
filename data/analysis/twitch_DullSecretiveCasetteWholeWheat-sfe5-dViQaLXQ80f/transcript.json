@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "¿Cuáles trastornos te faltan?"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Ninguno"
+    },
+    {
+      "start": 6.0,
+      "end": 12.8,
+      "text": "osea porque no tengo a ninguno"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "Osea me faltan todos"
+    }
+  ]
+}

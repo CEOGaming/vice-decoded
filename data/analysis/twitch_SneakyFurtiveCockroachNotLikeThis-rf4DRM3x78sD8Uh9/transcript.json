@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 3.3,
+      "text": "Yeah, no, don't do that"
+    },
+    {
+      "start": 17.6,
+      "end": 42.9,
+      "text": "You're done"
+    }
+  ]
+}

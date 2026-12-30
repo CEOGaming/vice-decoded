@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "Can't hear nothing"
+    },
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Okay, let me go over here"
+    },
+    {
+      "start": 6.9,
+      "end": 10.8,
+      "text": "Hey, don't worry about me Kapo. Don't worry about me"
+    },
+    {
+      "start": 12.1,
+      "end": 16.6,
+      "text": "Don't worry about me. Uh, did you just park your plane in front of all my stuff?"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Wait, you're wasn't jumping!"
+    },
+    {
+      "start": 20.3,
+      "end": 26.9,
+      "text": "Oh my gosh, I'm dead. I'm dead. Put a parachute out. Oh my gosh, what the hell did they freaking invent jumping planes?"
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Yo, this game..."
+    }
+  ]
+}

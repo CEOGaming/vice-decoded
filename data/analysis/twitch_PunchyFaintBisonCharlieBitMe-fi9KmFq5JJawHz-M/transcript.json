@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "just came"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "yeeeeee"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "give me your keys"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "give me your keys"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "what about the key"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "i parked it like this way"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "oh shiiit"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "nah get me out of here bro"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "i just smashed your keys"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "no way"
+    },
+    {
+      "start": 20.0,
+      "end": 24.6,
+      "text": "nah get me out of here bro"
+    },
+    {
+      "start": 24.6,
+      "end": 26.6,
+      "text": "these keys mine"
+    },
+    {
+      "start": 26.6,
+      "end": 28.6,
+      "text": "nah these keys mine"
+    }
+  ]
+}
