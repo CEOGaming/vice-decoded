@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 9.0,
+      "text": "There you go, I'll send you a picture of the next batch. It's gonna be something and hey"
+    },
+    {
+      "start": 9.7,
+      "end": 11.8,
+      "text": "You want to bury come back any time?"
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "I'll leave him out right here"
+    },
+    {
+      "start": 15.6,
+      "end": 21.6,
+      "text": "Thanks, Kyle"
+    },
+    {
+      "start": 23.0,
+      "end": 27.9,
+      "text": "Do it"
+    }
+  ]
+}

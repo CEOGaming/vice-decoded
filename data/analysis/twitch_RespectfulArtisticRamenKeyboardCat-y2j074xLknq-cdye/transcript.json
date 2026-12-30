@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "Oh wait, he's on the phone."
+    },
+    {
+      "start": 5.1,
+      "end": 13.4,
+      "text": "What?"
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "God, he's sprinting."
+    },
+    {
+      "start": 14.4,
+      "end": 15.4,
+      "text": "Dark, what do I do?"
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "Dark!"
+    },
+    {
+      "start": 16.4,
+      "end": 18.4,
+      "text": "Dark, what do I do again?"
+    },
+    {
+      "start": 18.4,
+      "end": 19.4,
+      "text": "Dark!"
+    },
+    {
+      "start": 19.4,
+      "end": 24.3,
+      "text": "I got Donny's pistol."
+    },
+    {
+      "start": 24.3,
+      "end": 31.4,
+      "text": "What do I do?"
+    },
+    {
+      "start": 31.4,
+      "end": 33.4,
+      "text": "Oh, weird."
+    }
+  ]
+}

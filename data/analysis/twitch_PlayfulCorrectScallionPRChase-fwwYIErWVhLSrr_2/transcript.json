@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "text": "Oh fuck"
+    },
+    {
+      "start": 3.5,
+      "end": 5.0,
+      "text": "Turkey is delicious though? I agree"
+    },
+    {
+      "start": 5.0,
+      "end": 7.5,
+      "text": "I love deli turkey, deli turkey is really good"
+    },
+    {
+      "start": 8.5,
+      "end": 12.0,
+      "text": "Donate it, see I would donate it if I didn't already like eat some of it"
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "Like it's already open"
+    },
+    {
+      "start": 14.5,
+      "end": 16.5,
+      "text": "I feel like I don't really want to donate it when it's already open"
+    },
+    {
+      "start": 16.5,
+      "end": 17.5,
+      "text": "That feels wrong"
+    },
+    {
+      "start": 17.5,
+      "end": 18.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 22.4,
+      "end": 24.9,
+      "text": "Oh, how did you know I want to go for a swim?"
+    },
+    {
+      "start": 24.9,
+      "end": 26.4,
+      "text": "Oh, thank you"
+    },
+    {
+      "start": 26.4,
+      "end": 27.9,
+      "text": "Thank you"
+    }
+  ]
+}

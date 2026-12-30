@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I would have stars. Ooh."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "What's going on here?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "You can't touch me!"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Hey, stop! Get down from there now!"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "I won't go anywhere!"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "I won't go anywhere!"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "You come any closer!"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "I'll fly!"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Here I go!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Fuck the stars!"
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "What is this?"
+    }
+  ]
+}
