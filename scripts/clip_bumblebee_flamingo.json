@@ -1,0 +1,82 @@
+{
+  "id": "clip_bumblebee_flamingo",
+  "source": "https://www.twitch.tv/bumblebee_38/clip/AnimatedSpoopyHummingbirdWOOP-D6QD4o5Rcveyuk0a",
+  "layout": "fill",
+  "hook": "VERHAFTET WEGEN FLAMINGO",
+  "hook_full": true,
+  "title": "Verhaftet wegen einem Flamingo #shorts",
+  "description": "Eigentlich wollte er den Flamingo nur mitnehmen. Original-Clip: Bumblebee – https://www.twitch.tv/bumblebee_38/clip/AnimatedSpoopyHummingbirdWOOP-D6QD4o5Rcveyuk0a\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flamingo #tiere #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flamingo",
+    "tiere",
+    "lustig"
+  ],
+  "tiktok": "Verhaftet wegen Flamingo 🦩 #gta6 #gtavi #fyp",
+  "instagram": "Verhaftet wegen Flamingo 🦩\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 57.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          2.4,
+          "Cool.",
+          "BUMBLEBEE"
+        ],
+        [
+          2.7,
+          5,
+          "Bist richtig cool, Flamingo.",
+          "BUMBLEBEE"
+        ],
+        [
+          5.2,
+          8,
+          "Wirklich.",
+          "BUMBLEBEE"
+        ],
+        [
+          12.6,
+          13.8,
+          "Kann ich den festhalten?",
+          "BUMBLEBEE"
+        ],
+        [
+          13.9,
+          14.9,
+          "Nee, ne?",
+          "BUMBLEBEE"
+        ],
+        [
+          15.9,
+          17.5,
+          "Flamingo, komm!",
+          "BUMBLEBEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bumblebee",
+  "credit": "Clip: Bumblebee_38 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.7,
+      0.86,
+      0.3,
+      0.13
+    ]
+  ]
+}

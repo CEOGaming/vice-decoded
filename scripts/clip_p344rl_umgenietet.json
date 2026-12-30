@@ -1,0 +1,70 @@
+{
+  "id": "clip_p344rl_umgenietet",
+  "source": "https://www.twitch.tv/p344rl/clip/SleepyCoweringCakeOSfrog-Rh-IVHrjSdyc-lg-",
+  "layout": "fill",
+  "hook": "DAS MUSS GEKLIPPT WERDEN",
+  "hook_full": true,
+  "title": "Jason wird einfach umgenietet #shorts",
+  "description": "Einmal kurz nicht aufgepasst, schon liegt Jason da. Original-Clip: P344RL – https://www.twitch.tv/p344rl/clip/SleepyCoweringCakeOSfrog-Rh-IVHrjSdyc-lg-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Das muss geklippt werden 😱 #gta6 #gtavi #fyp",
+  "instagram": "Das muss geklippt werden 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.6,
+          6,
+          "Hallo, hallo, hallo? Hörst du mich?",
+          "P344RL"
+        ],
+        [
+          7.1,
+          10,
+          "Oh, oh mein Gott!",
+          "P344RL"
+        ],
+        [
+          10.1,
+          12,
+          "Hey! Hast du es gesehen?",
+          "P344RL"
+        ],
+        [
+          12.1,
+          16,
+          "Nee, warte. Oh mein Gott, das muss geklippt werden!",
+          "P344RL"
+        ],
+        [
+          17.1,
+          21,
+          "Oh mein Gott, Jason wurde total umgenietet.",
+          "P344RL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "P344RL",
+  "credit": "Clip: P344RL (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

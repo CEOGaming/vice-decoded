@@ -1,0 +1,64 @@
+{
+  "id": "clip_grinch_zug",
+  "source": "https://www.twitch.tv/grinch8727/clip/CoweringSleepySalamanderAMPEnergy-WAnPcVFEm2l4xp55",
+  "layout": "fill",
+  "hook": "FOLGE DEM ZUG, CJ!",
+  "hook_full": true,
+  "title": "Folge dem verdammten Zug, CJ! #shorts",
+  "description": "San-Andreas-Gefühle auf den Gleisen von Leonida. Original-Clip: Grinch – https://www.twitch.tv/grinch8727/clip/CoweringSleepySalamanderAMPEnergy-WAnPcVFEm2l4xp55\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zug #sanandreas #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zug",
+    "sanandreas",
+    "lustig"
+  ],
+  "tiktok": "Folge dem Zug, CJ! 🚂 #gta6 #gtavi #fyp",
+  "instagram": "Folge dem Zug, CJ! 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          8.1,
+          11.5,
+          "CJ, folge dem verdammten Zug!",
+          "GRINCH"
+        ],
+        [
+          17.4,
+          20.5,
+          "Okay, so viel dazu.",
+          "GRINCH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Grinch",
+  "credit": "Clip: grinch8727 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.4,
+      0,
+      0.2,
+      0.12
+    ],
+    [
+      0,
+      0.88,
+      0.24,
+      0.12
+    ]
+  ]
+}

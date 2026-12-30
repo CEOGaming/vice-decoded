@@ -1,0 +1,94 @@
+{
+  "id": "clip_blindwave_jason",
+  "source": "https://www.twitch.tv/blindwave/clip/SaltyHeartlessYogurtBrainSlug--Ea5ID_eUSpPPSQ5",
+  "layout": "fill",
+  "hook": "WO KOMMT JASON DENN HER?",
+  "hook_full": true,
+  "title": "Habt ihr Jason fliegen sehen? #shorts",
+  "description": "Eben noch am Auto, plötzlich ganz woanders. Original-Clip: BlindWave – https://www.twitch.tv/blindwave/clip/SaltyHeartlessYogurtBrainSlug--Ea5ID_eUSpPPSQ5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #bug #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "bug",
+    "lustig"
+  ],
+  "tiktok": "Wo kommt Jason denn her? 😂 #gta6 #gtavi #fyp",
+  "instagram": "Wo kommt Jason denn her? 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 36.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.9,
+          "Können wir die Ladeklappe aufmachen?",
+          "BLINDWAVE"
+        ],
+        [
+          2,
+          3.9,
+          "Guck dir das an.",
+          "BLINDWAVE"
+        ],
+        [
+          4,
+          6,
+          "Sechs Plätze.",
+          "BLINDWAVE"
+        ],
+        [
+          9.5,
+          11.8,
+          "Was zum Teufel? Wie bist du da rübergekommen?",
+          "BLINDWAVE"
+        ],
+        [
+          18,
+          22.5,
+          "Und dann verstauen wir die hier.",
+          "BLINDWAVE"
+        ],
+        [
+          26,
+          27.9,
+          "Die lassen wir einfach offen.",
+          "BLINDWAVE"
+        ],
+        [
+          28,
+          31.6,
+          "Los, rauben wir die Bank aus.",
+          "BLINDWAVE"
+        ],
+        [
+          31.7,
+          33.6,
+          "Habt ihr Jason fliegen sehen?",
+          "BLINDWAVE"
+        ],
+        [
+          33.7,
+          36,
+          "Was war da los?",
+          "BLINDWAVE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "BlindWave",
+  "credit": "Clip: BlindWave (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

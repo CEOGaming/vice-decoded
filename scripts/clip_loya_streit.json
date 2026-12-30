@@ -1,0 +1,64 @@
+{
+  "id": "clip_loya_streit",
+  "source": "https://www.twitch.tv/loya/clip/AthleticIncredulousFriseeChefFrank-qpfadkPP4ahq6jMf",
+  "layout": "fill",
+  "hook": "KEIN STREIT IM CHAT!",
+  "hook_full": true,
+  "title": "Wer streitet, wird erschossen #shorts",
+  "description": "So sorgt eine Streamerin für Ruhe im Chat. Original-Clip: Loya – https://www.twitch.tv/loya/clip/AthleticIncredulousFriseeChefFrank-qpfadkPP4ahq6jMf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #chat #streamer #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "chat",
+    "streamer",
+    "lustig"
+  ],
+  "tiktok": "Kein Streit im Chat! 😂 #gta6 #gtavi #fyp",
+  "instagram": "Kein Streit im Chat! 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 2,
+      "end": 23.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6.4,
+          "Warum streitet ihr euch in meinem Chat?",
+          "LOYA"
+        ],
+        [
+          6.5,
+          9.2,
+          "Noch eine Nachricht und ich erschieß euch, okay?",
+          "LOYA"
+        ],
+        [
+          9.5,
+          14,
+          "Seid Freunde! Umarmt euch, sofort!",
+          "LOYA"
+        ],
+        [
+          14.1,
+          18.4,
+          "Gebt eurem Kumpel einfach einen Kuss.",
+          "LOYA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Loya",
+  "credit": "Clip: Loya (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

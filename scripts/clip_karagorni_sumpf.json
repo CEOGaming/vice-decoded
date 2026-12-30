@@ -1,0 +1,76 @@
+{
+  "id": "clip_karagorni_sumpf",
+  "source": "https://www.twitch.tv/karagorni/clip/MotionlessVivaciousDinosaurKAPOW-kbQ9QftCJPLCH-K4",
+  "layout": "fill",
+  "hook": "GAMING-GOTT WILL CLIPS",
+  "hook_full": true,
+  "title": "Mit dem Laster mitten in den Sumpf #shorts",
+  "description": "Der Laster säuft im Krokodil-Gebiet ab. Original-Clip: Karagorni – https://www.twitch.tv/karagorni/clip/MotionlessVivaciousDinosaurKAPOW-kbQ9QftCJPLCH-K4\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #krokodil #sumpf #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "krokodil",
+    "sumpf",
+    "lustig"
+  ],
+  "tiktok": "Gaming-Gott will Clips 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Gaming-Gott will Clips 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          13,
+          22,
+          "Oh! Aber Chat, ich sag's ja:",
+          "KARAGORNI"
+        ],
+        [
+          22.1,
+          32,
+          "Der Gaming-Gott will, dass ich Clips erstelle!",
+          "KARAGORNI"
+        ],
+        [
+          35.2,
+          42,
+          "Motor auch kaputt!",
+          "KARAGORNI"
+        ],
+        [
+          51.8,
+          57.3,
+          "Ey Chat, habt ihr das gesehen?",
+          "KARAGORNI"
+        ],
+        [
+          57.4,
+          59.4,
+          "Ja, das hab ich gesehen.",
+          "KARAGORNI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Karagorni",
+  "credit": "Clip: Karagorni (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.79,
+      0.5,
+      0.21,
+      0.5
+    ]
+  ]
+}

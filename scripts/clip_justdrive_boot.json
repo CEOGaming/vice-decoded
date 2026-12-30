@@ -1,0 +1,64 @@
+{
+  "id": "clip_justdrive_boot",
+  "source": "https://www.twitch.tv/justdrive123/clip/DiligentBlazingRabbitChocolateRain-xl-F-kUD2ILDyVTG",
+  "layout": "fill",
+  "hook": "WER STEUERT DIESES BOOT?",
+  "hook_full": true,
+  "title": "Wer steuert dieses Boot? #shorts",
+  "description": "Dieses Boot rammt alles, was im Weg ist. Original-Clip: justdrive – https://www.twitch.tv/justdrive123/clip/DiligentBlazingRabbitChocolateRain-xl-F-kUD2ILDyVTG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Wer steuert dieses Boot? 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Wer steuert dieses Boot? 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.9,
+          "Guck dir das an! Das passt nicht mal unter der Brücke durch.",
+          "JUSTDRIVE"
+        ],
+        [
+          4,
+          6.3,
+          "Das fährt gleich in deren Boote rein.",
+          "JUSTDRIVE"
+        ],
+        [
+          6.4,
+          12,
+          "Oh, guck, gleich rammt es das andere Boot!",
+          "JUSTDRIVE"
+        ],
+        [
+          23,
+          29.5,
+          "Was zum Teufel? Habt ihr das gesehen?",
+          "JUSTDRIVE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "justdrive",
+  "credit": "Clip: justdrive123 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

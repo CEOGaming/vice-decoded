@@ -1,0 +1,76 @@
+{
+  "id": "clip_flouh_getraenk",
+  "source": "https://www.twitch.tv/flouhlp/clip/PlayfulEvilOctopusYouDontSay-05Na7SgAKCwdgjMZ",
+  "layout": "fill",
+  "hook": "WER NENNT SO EIN GETRÄNK?",
+  "hook_full": true,
+  "title": "Warum heißt das Getränk so? #shorts",
+  "description": "Deutsche Namen in Leonida sind schon speziell. Original-Clip: FlouhLP – https://www.twitch.tv/flouhlp/clip/PlayfulEvilOctopusYouDontSay-05Na7SgAKCwdgjMZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #easteregg #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "easteregg",
+    "lustig"
+  ],
+  "tiktok": "Wer nennt so ein Getränk? 😂 #gta6 #gtavi #fyp",
+  "instagram": "Wer nennt so ein Getränk? 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.4,
+          "Hatschi!",
+          "FLOUHLP"
+        ],
+        [
+          6.1,
+          12,
+          "Allein schon, was die sich dabei gedacht haben, wie die das Getränk nennen, ne?",
+          "FLOUHLP"
+        ],
+        [
+          13.6,
+          16.9,
+          "Warum macht GTA das mit deutschen Namen?",
+          "FLOUHLP"
+        ],
+        [
+          17,
+          19,
+          "Hatschi!",
+          "FLOUHLP"
+        ],
+        [
+          21.8,
+          24.5,
+          "Oh, shit!",
+          "FLOUHLP"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "FlouhLP",
+  "credit": "Clip: FlouhLP (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.25,
+      0,
+      0.65,
+      0.035
+    ]
+  ]
+}

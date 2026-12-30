@@ -1,0 +1,64 @@
+{
+  "id": "clip_ueber_eigenes_auto",
+  "source": "https://www.twitch.tv/uebergaming/clip/GorgeousMildAlbatrossChocolateRain-LHzcU9mA7lZ1b0uS",
+  "layout": "fill",
+  "hook": "EIGENES AUTO GEKNACKT",
+  "hook_full": true,
+  "title": "Er bricht sein eigenes Auto auf #shorts",
+  "description": "Manchmal ist man sich selbst der schlimmste Dieb. Original-Clip: UeberGaming – https://www.twitch.tv/uebergaming/clip/GorgeousMildAlbatrossChocolateRain-LHzcU9mA7lZ1b0uS\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Eigenes Auto geknackt 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Eigenes Auto geknackt 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1.9,
+          "Danke, danke.",
+          "UEBERGAMING"
+        ],
+        [
+          2,
+          3.5,
+          "Hä?",
+          "UEBERGAMING"
+        ],
+        [
+          6,
+          13.3,
+          "Ich hab grad mein eigenes Auto aufgebrochen, Chat.",
+          "UEBERGAMING"
+        ],
+        [
+          13.4,
+          18,
+          "Geil, Alter.",
+          "UEBERGAMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "UeberGaming",
+  "credit": "Clip: UeberGaming (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

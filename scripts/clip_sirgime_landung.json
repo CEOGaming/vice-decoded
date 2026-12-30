@@ -1,0 +1,52 @@
+{
+  "id": "clip_sirgime_landung",
+  "source": "https://www.twitch.tv/sirgime/clip/ShyZealousNarwhalAliens-_7z_bYLuiBqPLeGa",
+  "layout": "fill",
+  "hook": "SO LANDET EIN PROFI",
+  "hook_full": true,
+  "title": "So landet ein echter Profi #shorts",
+  "description": "Große Worte, sehr kurze Landung. Original-Clip: SirGime – https://www.twitch.tv/sirgime/clip/ShyZealousNarwhalAliens-_7z_bYLuiBqPLeGa\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "So landet ein Profi 🪂 #gta6 #gtavi #fyp",
+  "instagram": "So landet ein Profi 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.6,
+          8,
+          "Das Allerwichtigste: Du musst wissen, wie man reinfliegt.",
+          "SIRGIME"
+        ],
+        [
+          8.1,
+          12.5,
+          "Genau wie auf Rebirth Island, Baby!",
+          "SIRGIME"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "SirGime",
+  "credit": "Clip: SirGime (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

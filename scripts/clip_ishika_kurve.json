@@ -1,0 +1,64 @@
+{
+  "id": "clip_ishika_kurve",
+  "source": "https://www.twitch.tv/ishika/clip/PerfectNiceSalsifyJebaited-wBE2H33Y6dNdovc2",
+  "layout": "fill",
+  "hook": "GUCKT EUCH DIE KURVE AN",
+  "hook_full": true,
+  "title": "Guckt euch diese Kurve an! #shorts",
+  "description": "Eine Woche nicht gefahren, das merkt man. Original-Clip: Ishika – https://www.twitch.tv/ishika/clip/PerfectNiceSalsifyJebaited-wBE2H33Y6dNdovc2\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Guckt euch die Kurve an 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Guckt euch die Kurve an 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3,
+      "end": 34,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.2,
+          10.1,
+          "Ich bin seit einer Woche nicht gefahren. Lass mich kurz warm werden.",
+          "ISHIKA"
+        ],
+        [
+          10.2,
+          12.1,
+          "Guckt euch die Kurve an, Leute!",
+          "ISHIKA"
+        ],
+        [
+          12.2,
+          15,
+          "Habt ihr gesehen?",
+          "ISHIKA"
+        ],
+        [
+          24,
+          28,
+          "Ah, wir haben Jason umgebracht.",
+          "ISHIKA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ishika",
+  "credit": "Clip: Ishika (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

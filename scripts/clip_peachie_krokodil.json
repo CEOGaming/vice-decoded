@@ -1,0 +1,58 @@
+{
+  "id": "clip_peachie_krokodil",
+  "source": "https://www.twitch.tv/peachie_xx/clip/LitigiousBovineDurianAliens-b8AShu8eAxlBUKf9",
+  "layout": "fill",
+  "hook": "ICH HAB ES GEWUSST!",
+  "hook_full": true,
+  "title": "Ich hab es gewusst! #shorts",
+  "description": "Neben dem alten Pool lauert schon jemand. Original-Clip: Peachie – https://www.twitch.tv/peachie_xx/clip/LitigiousBovineDurianAliens-b8AShu8eAxlBUKf9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #krokodil #tiere #schock",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "krokodil",
+    "tiere",
+    "schock"
+  ],
+  "tiktok": "Ich hab es gewusst! 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab es gewusst! 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 21,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          10.5,
+          "Frisst das jetzt meine Mama?",
+          "PEACHIE"
+        ],
+        [
+          13,
+          17.5,
+          "Ich wusste es! Ich wusste es!",
+          "PEACHIE"
+        ],
+        [
+          17.7,
+          21,
+          "Ich hab's verdammt noch mal gewusst!",
+          "PEACHIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Peachie",
+  "credit": "Clip: Peachie_xx (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

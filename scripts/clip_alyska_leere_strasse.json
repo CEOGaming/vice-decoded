@@ -1,0 +1,58 @@
+{
+  "id": "clip_alyska_leere_strasse",
+  "source": "https://www.twitch.tv/alyska/clip/BumblingHealthyAlpacaDendiFace-HdXsiw7RtEFGCktZ",
+  "layout": "fill",
+  "hook": "WAS SOLL SCHON PASSIEREN?",
+  "hook_full": true,
+  "title": "Solange die Straßen leer sind... #shorts",
+  "description": "Ein Satz, der in GTA nie gut ausgeht. Original-Clip: Alyska – https://www.twitch.tv/alyska/clip/BumblingHealthyAlpacaDendiFace-HdXsiw7RtEFGCktZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Was soll schon passieren? 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Was soll schon passieren? 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.4,
+          8.5,
+          "Solange die Straßen leer sind, ist alles gut!",
+          "ALYSKA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Alyska",
+  "credit": "Clip: Alyska (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.95,
+      0.16,
+      0.05
+    ],
+    [
+      0.88,
+      0.95,
+      0.12,
+      0.05
+    ]
+  ]
+}
