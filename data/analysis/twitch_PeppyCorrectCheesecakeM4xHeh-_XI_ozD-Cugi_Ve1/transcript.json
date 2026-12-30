@@ -1,0 +1,15 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 10.4,
+      "end": 11.4,
+      "text": "Oha!"
+    },
+    {
+      "start": 11.7,
+      "end": 22.6,
+      "text": "Girin olur şeyi!"
+    }
+  ]
+}

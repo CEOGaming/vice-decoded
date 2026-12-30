@@ -1,0 +1,20 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.2,
+      "text": "Podobne."
+    },
+    {
+      "start": 5.2,
+      "end": 13.8,
+      "text": "Podobne."
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Proszę am, podobne."
+    }
+  ]
+}

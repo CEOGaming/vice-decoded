@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7,
+      "text": "Oh, die ist bei Action für 1 Euro."
+    },
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "Nein, nein, die sind teuer."
+    },
+    {
+      "start": 4.7,
+      "end": 7.6,
+      "text": "Die ist voll Idiot, weißt du, wie teuer sowas ist?"
+    },
+    {
+      "start": 7.6,
+      "end": 10.5,
+      "text": "Ja, ja, okay, da gucken wir mal, wer besser rastet."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "Oh, 2, oh, 2, okay."
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "Ja, ja, ja, okay, da gucken wir mal, wer besser rastet."
+    },
+    {
+      "start": 14.5,
+      "end": 16.5,
+      "text": "Oh mein Gott."
+    },
+    {
+      "start": 16.5,
+      "end": 20.5,
+      "text": "Das Mont Blanc, Mont Blanc, Kucki Schreiber sind unnormal teuer."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Ja, ja, 378 Euro."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Walla, ich schluste das."
+    }
+  ]
+}

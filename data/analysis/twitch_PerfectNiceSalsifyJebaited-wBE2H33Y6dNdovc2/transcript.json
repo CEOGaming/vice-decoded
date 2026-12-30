@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 10.2,
+      "text": "Es que hace la semana que no conduzco. Dejame que me calienta un poco y lleverás como no me he hecho con una vez."
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "Mira que curva, mira que curva, gente."
+    },
+    {
+      "start": 12.2,
+      "end": 16.9,
+      "text": "¿Has visto?"
+    },
+    {
+      "start": 16.9,
+      "end": 40.6,
+      "text": "Ah, hemos matado a Jason."
+    }
+  ]
+}

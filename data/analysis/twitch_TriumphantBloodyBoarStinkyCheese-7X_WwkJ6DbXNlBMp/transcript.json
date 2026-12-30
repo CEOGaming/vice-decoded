@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "No sé cuáles vas a dar"
+    },
+    {
+      "start": 24.1,
+      "end": 26.6,
+      "text": "Esta canción es perfecta para cantarla en la ducha"
+    },
+    {
+      "start": 26.6,
+      "end": 29.6,
+      "text": "Especialmente si es un dúo, un trío o un cuarteto"
+    }
+  ]
+}

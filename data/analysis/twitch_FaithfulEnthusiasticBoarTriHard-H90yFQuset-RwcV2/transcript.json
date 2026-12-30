@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "Was ist das?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Ein Boy!"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Brass passt doch um nicht mal da genau."
+    },
+    {
+      "start": 8.3,
+      "end": 11.8,
+      "text": "Och!"
+    },
+    {
+      "start": 11.8,
+      "end": 13.8,
+      "text": "Mal weiter, was ist das?"
+    },
+    {
+      "start": 13.8,
+      "end": 15.8,
+      "text": "Was ist das?"
+    },
+    {
+      "start": 15.8,
+      "end": 17.8,
+      "text": "Was ist das?"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Was ist das?"
+    },
+    {
+      "start": 19.8,
+      "end": 25.6,
+      "text": "Oh mein Gott!"
+    }
+  ]
+}

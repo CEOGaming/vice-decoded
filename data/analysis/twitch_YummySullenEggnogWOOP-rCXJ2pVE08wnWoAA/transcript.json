@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Hang on, hang on, hang on."
+    },
+    {
+      "start": 3.0,
+      "end": 11.9,
+      "text": "We're going to do a hammer only run."
+    },
+    {
+      "start": 11.9,
+      "end": 20.4,
+      "text": "What button?"
+    },
+    {
+      "start": 20.4,
+      "end": 21.4,
+      "text": "Where's my hammer?"
+    },
+    {
+      "start": 21.4,
+      "end": 22.4,
+      "text": "Oh no, my hammer!"
+    },
+    {
+      "start": 22.4,
+      "end": 23.4,
+      "text": "That's right."
+    },
+    {
+      "start": 23.4,
+      "end": 26.2,
+      "text": "Where'd you go?"
+    },
+    {
+      "start": 26.2,
+      "end": 27.2,
+      "text": "Where'd you go?"
+    },
+    {
+      "start": 27.2,
+      "end": 29.7,
+      "text": "I mean..."
+    }
+  ]
+}

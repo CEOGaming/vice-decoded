@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Oh, yes!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Jesus."
+    },
+    {
+      "start": 12.0,
+      "end": 13.0,
+      "text": "So much loot!"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Oh my god, a hat!"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Oh no!"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Oh, that's a horrible..."
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Oh, sunglasses!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Yeah!"
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Oh, yeah!"
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "There we go."
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Oh, I'm gonna get in."
+    }
+  ]
+}

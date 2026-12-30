@@ -1,0 +1,35 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 6.7,
+      "end": 7.7,
+      "text": "Bu mu?"
+    },
+    {
+      "start": 8.6,
+      "end": 10.3,
+      "text": "Mutlisance Müzik."
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "Yaptım."
+    },
+    {
+      "start": 16.1,
+      "end": 17.8,
+      "text": "Ama geri açacağım sana."
+    },
+    {
+      "start": 23.0,
+      "end": 24.8,
+      "text": "Oh shiiiit."
+    },
+    {
+      "start": 28.5,
+      "end": 30.3,
+      "text": "Kanka burayı karakterle desin."
+    }
+  ]
+}

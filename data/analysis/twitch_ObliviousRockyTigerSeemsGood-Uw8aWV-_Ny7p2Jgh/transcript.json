@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "You shut the fuck up!"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "You shut the fuck up!"
+    },
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Open this goddamn door!"
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "Shit!"
+    }
+  ]
+}

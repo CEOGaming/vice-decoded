@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "6 Wörter. 6 Wörter."
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Tschüss."
+    },
+    {
+      "start": 16.2,
+      "end": 18.2,
+      "text": "Der Bruder ist jetzt schlecht einfach."
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Alle richtig gute Zeichen."
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "Hey Bruder, ich hab alles aus der Dust geschrien."
+    }
+  ]
+}

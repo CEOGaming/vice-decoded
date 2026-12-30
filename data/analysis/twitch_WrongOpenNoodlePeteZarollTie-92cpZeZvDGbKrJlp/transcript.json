@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 9.2,
+      "text": "Oh go down the ladder we're gonna take a swim. Eww!"
+    },
+    {
+      "start": 9.2,
+      "end": 16.2,
+      "text": "Whoa! Yeah!"
+    },
+    {
+      "start": 16.2,
+      "end": 23.5,
+      "text": "I thought this would be like pristine water."
+    },
+    {
+      "start": 23.5,
+      "end": 26.5,
+      "text": "Oh god, do you think the manatees are out here?"
+    }
+  ]
+}

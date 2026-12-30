@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Danke, danke."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Hä?"
+    },
+    {
+      "start": 6.0,
+      "end": 13.4,
+      "text": "Ich hab grad mein eigenes Auto aufgebrochen, Chat."
+    },
+    {
+      "start": 13.4,
+      "end": 29.5,
+      "text": "Geil, Alter."
+    }
+  ]
+}

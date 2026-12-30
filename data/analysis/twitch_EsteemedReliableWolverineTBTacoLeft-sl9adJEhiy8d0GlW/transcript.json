@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 11.3,
+      "text": "You need to go to a gas station and you need to try to keep it"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "That was not me, that was not me"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Did you see that? That was not me"
+    },
+    {
+      "start": 15.3,
+      "end": 20.3,
+      "text": "Kakin? Kakin? Focus"
+    },
+    {
+      "start": 20.3,
+      "end": 22.3,
+      "text": "He's burning me in here"
+    },
+    {
+      "start": 22.3,
+      "end": 24.3,
+      "text": "We don't make..."
+    }
+  ]
+}

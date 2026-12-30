@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 17.7,
+      "text": "All right, man. Oh my god. Oh my god. Yo"
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "bro, what?"
+    },
+    {
+      "start": 20.9,
+      "end": 23.7,
+      "text": "Bro, oh my god, man"
+    },
+    {
+      "start": 24.8,
+      "end": 26.3,
+      "text": "Yo"
+    },
+    {
+      "start": 26.3,
+      "end": 29.0,
+      "text": "Bro, no mames. Yes, that's all"
+    },
+    {
+      "start": 30.6,
+      "end": 32.6,
+      "text": "Yo, bro"
+    },
+    {
+      "start": 33.8,
+      "end": 36.0,
+      "text": "Yo, bro, what?"
+    }
+  ]
+}

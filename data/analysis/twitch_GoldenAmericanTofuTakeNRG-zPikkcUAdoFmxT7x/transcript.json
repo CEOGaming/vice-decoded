@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "King, welcome in."
+    },
+    {
+      "start": 3.8,
+      "end": 5.4,
+      "text": "Getting banned again?"
+    },
+    {
+      "start": 5.4,
+      "end": 9.2,
+      "text": "Yeah, if I missed two more classes within 30 days in a year."
+    },
+    {
+      "start": 14.5,
+      "end": 16.9,
+      "text": "I was tired, okay."
+    },
+    {
+      "start": 16.9,
+      "end": 24.5,
+      "text": "I didn't fall asleep till like 2 a.m."
+    },
+    {
+      "start": 24.5,
+      "end": 26.0,
+      "text": "What I need to do is like,"
+    },
+    {
+      "start": 26.0,
+      "end": 28.9,
+      "text": "get out my gym wear the night before,"
+    },
+    {
+      "start": 28.9,
+      "end": 30.5,
+      "text": "so I don't have to like try and..."
+    }
+  ]
+}

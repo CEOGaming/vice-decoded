@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "on le contrôle"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "on ne peut pas laisser de la mienne"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "voilà"
+    },
+    {
+      "start": 6.0,
+      "end": 10.5,
+      "text": "OUH"
+    },
+    {
+      "start": 10.5,
+      "end": 16.7,
+      "text": "HAHAHAHA"
+    }
+  ]
+}

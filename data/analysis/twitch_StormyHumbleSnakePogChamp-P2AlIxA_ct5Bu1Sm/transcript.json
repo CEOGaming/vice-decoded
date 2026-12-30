@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.0,
+      "text": "We're going for the trade flip on this one, oh shit."
+    },
+    {
+      "start": 4.0,
+      "end": 10.0,
+      "text": "Look out below buddy, I see you in the parking lot bud."
+    },
+    {
+      "start": 10.3,
+      "end": 12.3,
+      "text": "Ooooo."
+    },
+    {
+      "start": 12.3,
+      "end": 26.8,
+      "text": "Hahahaha."
+    }
+  ]
+}

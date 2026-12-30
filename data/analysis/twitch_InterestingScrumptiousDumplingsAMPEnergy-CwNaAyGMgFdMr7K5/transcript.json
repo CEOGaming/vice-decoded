@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'll try again later. Goodbye."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Nice bit of Jason, you like it?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "You might be the only one."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 6.0,
+      "text": "Siarnia! Smerpopolist! Uciekamy stąd! Szybko J. stąd!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "Smerpopolistaz dojechało!"
+    }
+  ]
+}

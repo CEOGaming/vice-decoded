@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 7.1,
+      "text": "Shit shit they tell me the money's there. No money, bro"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "juicy"
+    },
+    {
+      "start": 11.9,
+      "end": 17.1,
+      "text": "Excuse me sir this area is restricted sir. What is the"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "No"
+    },
+    {
+      "start": 20.1,
+      "end": 26.7,
+      "text": "Daniel stupid motherfucker"
+    }
+  ]
+}

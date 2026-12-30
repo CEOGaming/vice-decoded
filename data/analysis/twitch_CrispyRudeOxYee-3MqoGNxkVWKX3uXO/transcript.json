@@ -3,18 +3,23 @@
   "segments": [
     {
       "start": 0.9,
-      "end": 8.1,
-      "text": "I mean, it's cool you can see the character model so close but I'm gonna crash and die. I can't see. Oh my god"
+      "end": 5.1,
+      "text": "I mean, it's cool that you can see the character model so close, but I'm gonna crash and die."
     },
     {
-      "start": 8.1,
-      "end": 11.4,
-      "text": "I don't know where I'm going. I don't know where I'm going. This is so confusing."
+      "start": 5.1,
+      "end": 8.9,
+      "text": "I can't see- Oh my god, I don't know where I'm going."
     },
     {
-      "start": 11.4,
+      "start": 8.9,
+      "end": 10.4,
+      "text": "I don't know where I'm going."
+    },
+    {
+      "start": 10.4,
       "end": 12.4,
-      "text": "Ah!"
+      "text": "This is so confusing."
     },
     {
       "start": 12.4,
@@ -24,12 +29,17 @@
     {
       "start": 13.4,
       "end": 17.7,
-      "text": "Mangro's one."
+      "text": "Man, Grosweiler."
     },
     {
       "start": 20.7,
-      "end": 23.7,
-      "text": "True, true, true. I wonder if we can take your shirt off."
+      "end": 21.7,
+      "text": "True, true, true."
+    },
+    {
+      "start": 21.7,
+      "end": 24.7,
+      "text": "I wonder if we can take your shirt off."
     }
   ]
 }

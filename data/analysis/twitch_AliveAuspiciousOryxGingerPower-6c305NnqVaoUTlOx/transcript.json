@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Oh, oh"
+    },
+    {
+      "start": 4.1,
+      "end": 6.1,
+      "text": "Oh boy. Oh"
+    },
+    {
+      "start": 8.3,
+      "end": 9.9,
+      "text": "Oh"
+    },
+    {
+      "start": 9.9,
+      "end": 15.8,
+      "text": "Oh, oh Jason. Oh boy Jason. Oh god Jason. Oh god. Is that gonna get me in trouble?"
+    },
+    {
+      "start": 15.8,
+      "end": 19.5,
+      "text": "I didn't control that Jason did that, right? So it can't be me that gets in trouble for that, right?"
+    },
+    {
+      "start": 19.9,
+      "end": 24.3,
+      "text": "You have a question what you got? What you got? What you got? What's your question?"
+    },
+    {
+      "start": 25.3,
+      "end": 29.9,
+      "text": "My time's dead is kind of give you a nice nut tap that it you know hear my"
+    }
+  ]
+}

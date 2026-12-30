@@ -1,0 +1,60 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "text": "Was jetzt?"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Was ist das?"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Komm mal, letztes Weg, komm mal."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Den dritten, der."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Geht mal auf den dritten Weg."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Sorry, Daddy."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Ihr nehmt nur was."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Alles?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Bruder, das Safe war schwer."
+    },
+    {
+      "start": 18.0,
+      "end": 21.0,
+      "text": "Kann nichts wert sein."
+    },
+    {
+      "start": 21.0,
+      "end": 25.0,
+      "text": "Ich will sehen, wer das für 50 Euro kauft, weil..."
+    }
+  ]
+}

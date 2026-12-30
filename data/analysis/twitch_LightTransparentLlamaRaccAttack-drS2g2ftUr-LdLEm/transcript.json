@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "WASH YOUR HANDS!"
+    },
+    {
+      "start": 3.7,
+      "end": 8.2,
+      "text": "Frotodonated $2. Please can I have a few trimmings of Yorma's Tash?"
+    },
+    {
+      "start": 8.3,
+      "end": 15.2,
+      "text": "If not, that's okay. I guess Brown. Please bring back the Dono Montage XOXO. Love you, Nikki Poo Poo Poo Bear."
+    },
+    {
+      "start": 16.1,
+      "end": 19.0,
+      "text": "Do I hear a new product for the AR-12 store?"
+    },
+    {
+      "start": 19.5,
+      "end": 33.1,
+      "text": "All right, let's switch over to Jason. Let's do our next myth with Jason."
+    },
+    {
+      "start": 34.1,
+      "end": 36.4,
+      "text": "Lucía can go recover from all the running."
+    }
+  ]
+}

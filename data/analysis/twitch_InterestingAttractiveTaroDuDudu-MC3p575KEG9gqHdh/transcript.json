@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Merci les gars, vous croyez en moi, merci les gars"
+    },
+    {
+      "start": 2.9,
+      "end": 5.0,
+      "text": "Vous avez dit je vais le taper Coco à"
+    },
+    {
+      "start": 5.8,
+      "end": 9.1,
+      "text": "à Fifa, c'est sûr."
+    },
+    {
+      "start": 9.1,
+      "end": 13.4,
+      "text": "Les gars, samedi 11h30 j'ai un match contre Coco sur Fifa, un contre un. Celui qui perd offre un maillot."
+    }
+  ]
+}

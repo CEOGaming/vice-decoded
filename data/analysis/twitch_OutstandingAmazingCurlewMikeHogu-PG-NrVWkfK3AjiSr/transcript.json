@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Die Universität ist da berühmt, was labert er für einen Bulldog?"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Oha!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Oh, das ist Deutschland, der Geier."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Das ist wirklich Deutschland."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Das ist Deutschland, das ist Deutschland."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Ist das Zocker in Julia?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Das ist Transil, das ist ein Typ eigentlich."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Oh, halt, sei doch dein..."
+    }
+  ]
+}

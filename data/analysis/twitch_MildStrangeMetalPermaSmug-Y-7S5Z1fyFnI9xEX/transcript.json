@@ -1,0 +1,105 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ich glaube, es war richtig."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Was?"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Ich glaube..."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Ich glaube..."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Ich glaube, es war richtig."
+    },
+    {
+      "start": 9.0,
+      "end": 10.0,
+      "text": "Das passt."
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "Ah, es ist nicht alles gold, was glänzt."
+    },
+    {
+      "start": 23.0,
+      "end": 24.0,
+      "text": "Was hab ich denn gesagt?"
+    },
+    {
+      "start": 24.0,
+      "end": 25.0,
+      "text": "Was hab ich denn gesagt?"
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "text": "Ja..."
+    },
+    {
+      "start": 28.0,
+      "end": 29.0,
+      "text": "Ja..."
+    },
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "text": "Ja..."
+    },
+    {
+      "start": 32.0,
+      "end": 33.0,
+      "text": "Ja..."
+    },
+    {
+      "start": 35.5,
+      "end": 36.5,
+      "text": "Ja..."
+    },
+    {
+      "start": 36.5,
+      "end": 37.5,
+      "text": "Ja..."
+    },
+    {
+      "start": 37.5,
+      "end": 38.5,
+      "text": "Ja..."
+    },
+    {
+      "start": 39.5,
+      "end": 44.2,
+      "text": "Was hab ich denn gesagt?"
+    },
+    {
+      "start": 44.2,
+      "end": 45.2,
+      "text": "Alles andere, nur das nicht."
+    },
+    {
+      "start": 45.2,
+      "end": 47.2,
+      "text": "Was hab ich denn noch mal gesagt?"
+    },
+    {
+      "start": 48.2,
+      "end": 50.2,
+      "text": "Ja, das ist richtig gesagt."
+    }
+  ]
+}

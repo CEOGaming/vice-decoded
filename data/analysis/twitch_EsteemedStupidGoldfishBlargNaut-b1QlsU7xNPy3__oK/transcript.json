@@ -9,7 +9,7 @@
     {
       "start": 2.0,
       "end": 4.0,
-      "text": "Die Runden? Ich mach 10, oder?"
+      "text": "Die Runden? Ich mach 10 oder?"
     },
     {
       "start": 4.0,
@@ -24,12 +24,12 @@
     {
       "start": 8.0,
       "end": 12.2,
-      "text": "Mach 10, Leder."
+      "text": "Mach 10."
     },
     {
-      "start": 12.2,
+      "start": 15.2,
       "end": 17.2,
-      "text": "Bruder, hören wir mal, wenn die Katze die ganze Zeit."
+      "text": "Bruder, hör mal, wenn du kratzt die ganze Zeit."
     },
     {
       "start": 17.2,
@@ -44,7 +44,7 @@
     {
       "start": 28.8,
       "end": 30.8,
-      "text": "Ich hab mich gar nicht so genannt, ne."
+      "text": "Ich hab mich gar nicht so genannt, ne?"
     }
   ]
 }

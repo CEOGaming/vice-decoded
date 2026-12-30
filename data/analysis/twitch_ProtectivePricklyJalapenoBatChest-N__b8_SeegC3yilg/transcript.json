@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.7,
+      "text": "Schön, was Sie sich dabei gedacht haben, wie Sie das, wie Sie das getränkt nennen, ne?"
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "Warum macht GTA das?"
+    },
+    {
+      "start": 8.7,
+      "end": 14.1,
+      "text": "Mit deutschen Namen."
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "Bässel!"
+    },
+    {
+      "start": 15.1,
+      "end": 24.4,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 24.4,
+      "end": 25.4,
+      "text": "Ja."
+    }
+  ]
+}

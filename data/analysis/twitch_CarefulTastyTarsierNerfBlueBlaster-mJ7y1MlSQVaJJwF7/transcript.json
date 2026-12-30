@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 2.6,
+      "text": "Oh, it's such an honor!"
+    },
+    {
+      "start": 2.6,
+      "end": 8.6,
+      "text": "Okay, now I can see it now."
+    },
+    {
+      "start": 8.6,
+      "end": 14.3,
+      "text": "Uh, tech, money, thank you for the follow."
+    },
+    {
+      "start": 14.3,
+      "end": 24.7,
+      "text": "Uh, myloves, uh, shadow, thank you for the follow."
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "Big Timmy Tuff, thank you for the follow."
+    }
+  ]
+}

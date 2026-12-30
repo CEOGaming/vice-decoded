@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Allô?"
+    },
+    {
+      "start": 2.7,
+      "end": 6.9,
+      "text": "Je euh... Allô?"
+    },
+    {
+      "start": 6.9,
+      "end": 9.0,
+      "text": "Et vraiment, ils votent Trump."
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Ils votent Rn d'américain."
+    },
+    {
+      "start": 13.8,
+      "end": 16.2,
+      "text": "Dis pas ça claque là, vous vous encore me trompez ?"
+    },
+    {
+      "start": 17.5,
+      "end": 19.5,
+      "text": "Après, moi, bon..."
+    },
+    {
+      "start": 20.9,
+      "end": 24.3,
+      "text": "Si c'était Jason à la place de Bardela, je voterais Rn aussi. Allô?"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Ha ha ha !"
+    },
+    {
+      "start": 26.3,
+      "end": 28.3,
+      "text": "Ah c'est beau."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "yo salvo a la sei"
+    },
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "perfecto"
+    },
+    {
+      "start": 5.1,
+      "end": 15.5,
+      "text": "vaya en locura"
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "como a volado"
+    }
+  ]
+}

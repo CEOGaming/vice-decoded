@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "So both fly us uniforms, I thought they were pretty cool."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Here's where I crash, I need to be careful."
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "A rudder, rudder, rudder."
+    },
+    {
+      "start": 24.6,
+      "end": 25.6,
+      "text": "See, easy shots."
+    },
+    {
+      "start": 26.6,
+      "end": 29.6,
+      "text": "The one to the right do I need to do it now or later?"
+    }
+  ]
+}

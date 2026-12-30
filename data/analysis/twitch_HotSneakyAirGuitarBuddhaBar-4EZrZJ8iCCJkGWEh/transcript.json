@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Bon allez"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Qu'est ce qu'il nous fait mon petit Jason"
+    },
+    {
+      "start": 8.5,
+      "end": 23.2,
+      "text": "Il a la plage. C'est pas possible Jason mais qu'est ce qu'il est question mais il y a rien qui va là"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "il y a rien qui va"
+    },
+    {
+      "start": 26.0,
+      "end": 28.0,
+      "text": "c'est vraiment lui"
+    }
+  ]
+}

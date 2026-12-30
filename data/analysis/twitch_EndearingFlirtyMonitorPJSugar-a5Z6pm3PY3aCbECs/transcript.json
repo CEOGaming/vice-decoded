@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "You can't see me"
+    },
+    {
+      "start": 4.2,
+      "end": 8.9,
+      "text": "I am but a ghost"
+    },
+    {
+      "start": 17.1,
+      "end": 21.1,
+      "text": "You can't see me I'm disappearing from sight"
+    },
+    {
+      "start": 29.5,
+      "end": 32.5,
+      "text": "Oh no! Oh no!"
+    }
+  ]
+}

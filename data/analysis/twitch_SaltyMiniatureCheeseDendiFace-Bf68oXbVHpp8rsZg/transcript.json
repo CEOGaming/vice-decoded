@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.3,
+      "end": 21.1,
+      "text": "Et voilà, on se barre, on se barre, on se barre, on se barre !"
+    },
+    {
+      "start": 42.5,
+      "end": 43.5,
+      "text": "Easy !"
+    },
+    {
+      "start": 43.5,
+      "end": 52.1,
+      "text": "Alors, l'AG était très très bon !"
+    },
+    {
+      "start": 52.1,
+      "end": 59.0,
+      "text": "Comment la ramasser ?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Ich hab keine Kraft mehr los."
+    },
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "Ich hab keine Kraft mehr."
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "Doch einen noch."
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Ein bloß aufgehend, was bist du für eine Versage?"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Oh, warte mal."
+    },
+    {
+      "start": 12.4,
+      "end": 14.4,
+      "text": "Okay."
+    }
+  ]
+}

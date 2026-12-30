@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Wait, that looks fun."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 9.0,
+      "end": 13.6,
+      "text": "Oh!"
+    },
+    {
+      "start": 13.6,
+      "end": 16.1,
+      "text": "Um..."
+    }
+  ]
+}
