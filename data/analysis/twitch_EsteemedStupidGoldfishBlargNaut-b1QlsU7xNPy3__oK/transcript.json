@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Warum heisst ich Uli Bremen?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Die Runden? Ich mach 10, oder?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Ja, ja, mach 10, mach 10, mach 10."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Joke ein, Maximum Runden."
+    },
+    {
+      "start": 8.0,
+      "end": 12.2,
+      "text": "Mach 10, Leder."
+    },
+    {
+      "start": 12.2,
+      "end": 17.2,
+      "text": "Bruder, hören wir mal, wenn die Katze die ganze Zeit."
+    },
+    {
+      "start": 17.2,
+      "end": 19.2,
+      "text": "Nein."
+    },
+    {
+      "start": 19.2,
+      "end": 28.8,
+      "text": "Tschüss, Bruder."
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Ich hab mich gar nicht so genannt, ne."
+    }
+  ]
+}

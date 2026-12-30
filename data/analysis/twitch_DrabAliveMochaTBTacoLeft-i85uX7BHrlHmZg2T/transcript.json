@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 8.2,
+      "text": "Look at that, that's just like 10 grand for a buy-in."
+    },
+    {
+      "start": 8.2,
+      "end": 13.3,
+      "text": "These were the banks, though."
+    },
+    {
+      "start": 13.3,
+      "end": 16.0,
+      "text": "What the fuck was that?"
+    }
+  ]
+}

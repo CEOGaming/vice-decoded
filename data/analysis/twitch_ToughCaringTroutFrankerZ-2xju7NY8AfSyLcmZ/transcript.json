@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 4.8,
+      "text": "Les pasquettes ?"
+    },
+    {
+      "start": 4.8,
+      "end": 16.5,
+      "text": "Putain y'a pas le pasquette là"
+    },
+    {
+      "start": 16.5,
+      "end": 18.5,
+      "text": "Y'a où les pasquettes ?"
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "J'aurais rien quoi Lucie"
+    }
+  ]
+}

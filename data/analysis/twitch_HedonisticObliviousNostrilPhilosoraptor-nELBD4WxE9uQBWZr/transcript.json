@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I haven't even gone there."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Oh, hey."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Uh..."
+    },
+    {
+      "start": 6.0,
+      "end": 16.5,
+      "text": "Get off my..."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Nah."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "They didn't wanna."
+    },
+    {
+      "start": 24.5,
+      "end": 28.5,
+      "text": "Left me no choice."
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "And... nice hat."
+    }
+  ]
+}

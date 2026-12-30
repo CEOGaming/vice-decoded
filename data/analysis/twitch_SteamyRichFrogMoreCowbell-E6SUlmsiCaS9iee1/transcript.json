@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.3,
+      "text": "Bank account. Yeah."
+    },
+    {
+      "start": 3.4,
+      "end": 3.7,
+      "text": "What?"
+    },
+    {
+      "start": 13.3,
+      "end": 15.2,
+      "text": "Hey, you see what this guy said?"
+    },
+    {
+      "start": 15.2,
+      "end": 17.1,
+      "text": "He just gave me all your money."
+    },
+    {
+      "start": 18.2,
+      "end": 18.9,
+      "text": "What if I say no?"
+    },
+    {
+      "start": 40.9,
+      "end": 42.0,
+      "text": "Fucking stop."
+    },
+    {
+      "start": 43.7,
+      "end": 46.9,
+      "text": "Fuck."
+    },
+    {
+      "start": 46.9,
+      "end": 48.7,
+      "text": "Geez, I'm taking your revolver, too."
+    },
+    {
+      "start": 50.4,
+      "end": 59.1,
+      "text": "Fucking idiot."
+    },
+    {
+      "start": 59.1,
+      "end": 59.9,
+      "text": "Can I drop this?"
+    }
+  ]
+}

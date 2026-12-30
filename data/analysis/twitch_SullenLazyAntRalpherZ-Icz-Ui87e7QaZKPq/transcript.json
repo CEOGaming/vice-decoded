@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Want to come in too"
+    },
+    {
+      "start": 6.3,
+      "end": 10.1,
+      "text": "Ain't no no no no bullshit something flew by and I don't know what it was"
+    },
+    {
+      "start": 10.1,
+      "end": 13.5,
+      "text": "I don't know if it was a person or what but something just went by the screen fast"
+    },
+    {
+      "start": 13.5,
+      "end": 15.9,
+      "text": "And I don't know what that was I missed it"
+    },
+    {
+      "start": 17.3,
+      "end": 22.4,
+      "text": "Need a clip on now. I don't even know what that was. I missed it for sure. I don't have a bike over here"
+    },
+    {
+      "start": 22.8,
+      "end": 26.2,
+      "text": "Where does most of them come from this mine?"
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "reserve parking"
+    }
+  ]
+}

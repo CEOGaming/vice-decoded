@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 8.1,
+      "text": "I mean, it's cool you can see the character model so close but I'm gonna crash and die. I can't see. Oh my god"
+    },
+    {
+      "start": 8.1,
+      "end": 11.4,
+      "text": "I don't know where I'm going. I don't know where I'm going. This is so confusing."
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "Ah!"
+    },
+    {
+      "start": 12.4,
+      "end": 13.4,
+      "text": "Oh."
+    },
+    {
+      "start": 13.4,
+      "end": 17.7,
+      "text": "Mangro's one."
+    },
+    {
+      "start": 20.7,
+      "end": 23.7,
+      "text": "True, true, true. I wonder if we can take your shirt off."
+    }
+  ]
+}
