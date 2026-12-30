@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.6,
+      "text": "Do you want to listen to some music?"
+    },
+    {
+      "start": 1.8,
+      "end": 2.8,
+      "text": "Hell yeah!"
+    },
+    {
+      "start": 4.2,
+      "end": 5.8,
+      "text": "He'll wear himself out."
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Wow, that was convenient."
+    },
+    {
+      "start": 11.9,
+      "end": 14.4,
+      "text": "I did not have the brakes to make that stop."
+    },
+    {
+      "start": 17.9,
+      "end": 18.9,
+      "text": "Holy shit."
+    }
+  ]
+}
