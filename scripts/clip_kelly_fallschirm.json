@@ -1,0 +1,46 @@
+{
+  "id": "clip_kelly_fallschirm",
+  "source": "https://www.twitch.tv/kellysvillage/clip/BoldTenuousMochaKreygasm-oc2ysDyZsdArw3Sk",
+  "layout": "fill",
+  "hook": "UND ICH HAB'S GESCHAFFT",
+  "hook_full": true,
+  "title": "Fallschirmsprung vom Hochhaus #shorts",
+  "description": "Ein Moment der Stille für die Landung. Original-Clip: kellysvillage – https://www.twitch.tv/kellysvillage/clip/BoldTenuousMochaKreygasm-oc2ysDyZsdArw3Sk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #sprung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "sprung",
+    "lustig"
+  ],
+  "tiktok": "Und ich hab's geschafft 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Und ich hab's geschafft 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6.3,
+          "Und ich hab's geschafft.",
+          "KELLY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kellysvillage",
+  "credit": "Clip: kellysvillage (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

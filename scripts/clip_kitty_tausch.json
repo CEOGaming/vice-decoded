@@ -1,0 +1,46 @@
+{
+  "id": "clip_kitty_tausch",
+  "source": "https://www.twitch.tv/kittyrawr/clip/DepressedFlaccidWaffleTheTarFu-D2NpXom0J-Luo42z",
+  "layout": "fill",
+  "hook": "FAIRER TAUSCH",
+  "hook_full": true,
+  "title": "Ein fairer kleiner Tausch #shorts",
+  "description": "Auto gegen Auto, ganz unkompliziert. Original-Clip: kittyrawr – https://www.twitch.tv/kittyrawr/clip/DepressedFlaccidWaffleTheTarFu-D2NpXom0J-Luo42z\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #lustig #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "lustig",
+    "lucia"
+  ],
+  "tiktok": "Fairer Tausch 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Fairer Tausch 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          5.5,
+          "Ein netter, fairer Tausch.",
+          "KITTYRAWR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kittyrawr",
+  "credit": "Clip: kittyrawr (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

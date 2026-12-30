@@ -1,0 +1,39 @@
+{
+  "id": "clip_jtuck_drift",
+  "source": "https://www.twitch.tv/jtuck803/clip/PuzzledObservantAubergineImGlitch-InCtexrkNJDN6uyI",
+  "layout": "fill",
+  "hook": "LUCIA, PASS AUF!",
+  "hook_full": true,
+  "title": "Lucia, pass auf! #shorts",
+  "description": "Drift über die Tankstelle. Original-Clip: jtuck803 – https://www.twitch.tv/jtuck803/clip/PuzzledObservantAubergineImGlitch-InCtexrkNJDN6uyI\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #drift #auto #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "drift",
+    "auto",
+    "lucia"
+  ],
+  "tiktok": "Lucia, pass auf! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Lucia, pass auf! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jtuck803",
+  "credit": "Clip: jtuck803 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

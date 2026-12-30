@@ -1,0 +1,46 @@
+{
+  "id": "clip_nezba_ausgerutscht",
+  "source": "https://www.twitch.tv/nezba/clip/PatientUglyMelonKappaClaus-qC4z46D4lS_s3m7w",
+  "layout": "fill",
+  "hook": "SIE IST AUSGERUTSCHT",
+  "hook_full": true,
+  "title": "Sie ist einfach ausgerutscht #shorts",
+  "description": "Ein Schritt zu weit auf dem Gerüst. Original-Clip: nezba – https://www.twitch.tv/nezba/clip/PatientUglyMelonKappaClaus-qC4z46D4lS_s3m7w\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #sturz #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "sturz",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Sie ist ausgerutscht 😬 #gta6 #gtavi #fyp",
+  "instagram": "Sie ist ausgerutscht 😬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          12,
+          "Schneller, Jason! Warum bin ich vor dem Sprung gestorben?",
+          "NEZBA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nezba",
+  "credit": "Clip: nezba (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

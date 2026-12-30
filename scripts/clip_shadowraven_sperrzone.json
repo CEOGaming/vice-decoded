@@ -1,0 +1,46 @@
+{
+  "id": "clip_shadowraven_sperrzone",
+  "source": "https://www.twitch.tv/shadowraven85/clip/EmpathicEntertainingCheeseTriHard-zoPYIikg2aizqIJp",
+  "layout": "fill",
+  "hook": "SPERRGEBIET",
+  "hook_full": true,
+  "title": "Dieses Gebiet ist gesperrt #shorts",
+  "description": "Mit der Geldtasche auf der Flucht. Original-Clip: shadowraven85 – https://www.twitch.tv/shadowraven85/clip/EmpathicEntertainingCheeseTriHard-zoPYIikg2aizqIJp\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #geld #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "geld",
+    "lustig"
+  ],
+  "tiktok": "Sperrgebiet 🚫 #gta6 #gtavi #fyp",
+  "instagram": "Sperrgebiet 🚫\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.3,
+          4.3,
+          "Was ist das?",
+          "SHADOWRAVEN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "shadowraven85",
+  "credit": "Clip: shadowraven85 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

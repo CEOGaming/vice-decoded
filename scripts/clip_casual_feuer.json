@@ -1,0 +1,46 @@
+{
+  "id": "clip_casual_feuer",
+  "source": "https://www.twitch.tv/casual_gayming/clip/GoodSmilingMilkBabyRage--iKHuylE0U_3u_ns",
+  "layout": "fill",
+  "hook": "MEIN AUTO BRENNT!",
+  "hook_full": true,
+  "title": "Mein Auto brennt! #shorts",
+  "description": "Panik am Straßenrand. Original-Clip: casual_gayming – https://www.twitch.tv/casual_gayming/clip/GoodSmilingMilkBabyRage--iKHuylE0U_3u_ns\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #feuer #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "feuer",
+    "lustig"
+  ],
+  "tiktok": "Mein Auto brennt! 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Mein Auto brennt! 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 16,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          10,
+          "Mein Auto brennt! Mein Auto brennt! Oh mein Gott!",
+          "CASUAL_GAYMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "casual_gayming",
+  "credit": "Clip: casual_gayming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_steph_was_ist_das",
+  "source": "https://www.twitch.tv/earthtosteph/clip/ArborealHandsomePheasantKAPOW-quXT3kiw2HKLULUz",
+  "layout": "fill",
+  "hook": "WAS IST DAS?",
+  "hook_full": true,
+  "title": "Was ist das denn? #shorts",
+  "description": "Neugier wird sofort bestraft. Original-Clip: earthtosteph – https://www.twitch.tv/earthtosteph/clip/ArborealHandsomePheasantKAPOW-quXT3kiw2HKLULUz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #wasted #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "wasted",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Was ist das? 🤔 #gta6 #gtavi #fyp",
+  "instagram": "Was ist das? 🤔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 37.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          1,
+          "Was ist das?",
+          "STEPH"
+        ],
+        [
+          1,
+          2,
+          "Oh!",
+          "STEPH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "earthtosteph",
+  "credit": "Clip: earthtosteph (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

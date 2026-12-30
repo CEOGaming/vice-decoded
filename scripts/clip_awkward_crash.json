@@ -1,0 +1,46 @@
+{
+  "id": "clip_awkward_crash",
+  "source": "https://www.twitch.tv/awkward_vegas/clip/SingleRudePuppyDogFace-6kXR-XsgvU0uuqKe",
+  "layout": "fill",
+  "hook": "ICH HAB EIN AUTO GETROFFEN",
+  "hook_full": true,
+  "title": "Coole Bruchlandung, Lucia #shorts",
+  "description": "Vom Motorrad direkt auf die Motorhaube. Original-Clip: awkward_vegas – https://www.twitch.tv/awkward_vegas/clip/SingleRudePuppyDogFace-6kXR-XsgvU0uuqKe\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #crash #lucia",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "crash",
+    "lucia"
+  ],
+  "tiktok": "Ich hab ein Auto getroffen 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Ich hab ein Auto getroffen 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          11.9,
+          16.7,
+          "Ich rase! Oh, ich hab ein Auto getroffen. Oh mein Gott.",
+          "AWKWARD_VEGAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "awkward_vegas",
+  "credit": "Clip: awkward_vegas (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

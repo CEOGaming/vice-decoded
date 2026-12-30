@@ -1,0 +1,52 @@
+{
+  "id": "clip_olivia_batman",
+  "source": "https://www.twitch.tv/oliviahughes17/clip/SmallLittleGazelleSoonerLater-If0iv5Xpm9vqhEJ_",
+  "layout": "fill",
+  "hook": "DAS BATMAN-AUTO",
+  "hook_full": true,
+  "title": "Das Batman-Auto geklaut #shorts",
+  "description": "Wer am längsten überlegt, kriegt das beste Auto. Original-Clip: oliviahughes17 – https://www.twitch.tv/oliviahughes17/clip/SmallLittleGazelleSoonerLater-If0iv5Xpm9vqhEJ_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #klauen #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "klauen",
+    "lustig"
+  ],
+  "tiktok": "Das Batman-Auto 🦇 #gta6 #gtavi #fyp",
+  "instagram": "Das Batman-Auto 🦇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          17.3,
+          "Oh mein Gott, ich wollte nur entscheiden, welches Auto ich klaue.",
+          "OLIVIA"
+        ],
+        [
+          17.3,
+          30,
+          "Und dann hab ich das Batman-Auto bekommen.",
+          "OLIVIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "oliviahughes17",
+  "credit": "Clip: oliviahughes17 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

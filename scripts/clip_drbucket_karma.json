@@ -1,0 +1,39 @@
+{
+  "id": "clip_drbucket_karma",
+  "source": "https://www.twitch.tv/drbuckethat/clip/HedonisticThoughtfulVelociraptorNotATK-3dH2DfeyOuAfaWa7",
+  "layout": "fill",
+  "hook": "KARMA",
+  "hook_full": true,
+  "title": "Das Karma schlägt zurück #shorts",
+  "description": "Erst rammen, dann gerammt werden. Original-Clip: drbuckethat – https://www.twitch.tv/drbuckethat/clip/HedonisticThoughtfulVelociraptorNotATK-3dH2DfeyOuAfaWa7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #karma #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "karma",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Karma 💥 #gta6 #gtavi #fyp",
+  "instagram": "Karma 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.4,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "drbuckethat",
+  "credit": "Clip: drbuckethat (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

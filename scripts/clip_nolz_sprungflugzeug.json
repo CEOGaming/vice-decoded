@@ -1,0 +1,70 @@
+{
+  "id": "clip_nolz_sprungflugzeug",
+  "source": "https://www.twitch.tv/nolzwanted/clip/GrossOnerousCourgettePupper-xH4hkUoB254a6ECB",
+  "layout": "fill",
+  "hook": "SPRINGENDE FLUGZEUGE?",
+  "hook_full": true,
+  "title": "Wer hat springende Flugzeuge erfunden? #shorts",
+  "description": "Ein Flugzeug parkt mitten auf seinem Zeug. Original-Clip: nolzwanted – https://www.twitch.tv/nolzwanted/clip/GrossOnerousCourgettePupper-xH4hkUoB254a6ECB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Springende Flugzeuge? ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Springende Flugzeuge? ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.9,
+          10.8,
+          "Keine Sorge um mich, Kapo.",
+          "NOLZ"
+        ],
+        [
+          12.1,
+          16.6,
+          "Hast du dein Flugzeug vor mein ganzes Zeug geparkt?",
+          "NOLZ"
+        ],
+        [
+          17.6,
+          19.6,
+          "Moment, das springt ja!",
+          "NOLZ"
+        ],
+        [
+          20.3,
+          26.9,
+          "Ich bin tot. Wer hat bitte springende Flugzeuge erfunden?",
+          "NOLZ"
+        ],
+        [
+          27.9,
+          29.9,
+          "Dieses Spiel...",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "nolzwanted",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

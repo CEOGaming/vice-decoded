@@ -1,0 +1,46 @@
+{
+  "id": "clip_millennial_warte",
+  "source": "https://www.twitch.tv/millennial88dad/clip/CrazyHilariousCiderPastaThat-5CJnxz0sQjqZaX_h",
+  "layout": "fill",
+  "hook": "WARTE HIER",
+  "hook_full": true,
+  "title": "Warte genau hier #shorts",
+  "description": "Kurz aussteigen, alles bereit machen. Original-Clip: millennial88dad – https://www.twitch.tv/millennial88dad/clip/CrazyHilariousCiderPastaThat-5CJnxz0sQjqZaX_h\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #lucia #vicecity",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "lucia",
+    "vicecity"
+  ],
+  "tiktok": "Warte hier 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Warte hier 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 17.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          8.8,
+          10.8,
+          "Warte genau hier. Okay.",
+          "MILLENNIAL88DAD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "millennial88dad",
+  "credit": "Clip: millennial88dad (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_pieface_wackelig",
+  "source": "https://www.twitch.tv/pieface23/clip/NaiveSweetWaspWoofer-DWkfLj3oR-SQYhXF",
+  "layout": "fill",
+  "hook": "DAS IST MEIN NAME",
+  "hook_full": true,
+  "title": "Ein schönes, aber wackliges Auto #shorts",
+  "description": "Schick, aber es fährt sich furchtbar. Original-Clip: pieface23 – https://www.twitch.tv/pieface23/clip/NaiveSweetWaspWoofer-DWkfLj3oR-SQYhXF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fahren #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fahren",
+    "lustig"
+  ],
+  "tiktok": "Das ist mein Name 😄 #gta6 #gtavi #fyp",
+  "instagram": "Das ist mein Name 😄\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.2,
+          4,
+          "Schönes Auto, aber sehr wacklig.",
+          "PIEFACE"
+        ],
+        [
+          4.6,
+          12.4,
+          "Es fährt sich nicht gut.",
+          "PIEFACE"
+        ],
+        [
+          15.5,
+          19.8,
+          "Und wir sind frei. Radio an!",
+          "PIEFACE"
+        ],
+        [
+          22.6,
+          24.6,
+          "Es kommt, Jason.",
+          "PIEFACE"
+        ],
+        [
+          24.6,
+          26.6,
+          "Oh, das ist ja mein Name.",
+          "PIEFACE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "pieface23",
+  "credit": "Clip: pieface23 (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

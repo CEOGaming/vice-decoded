@@ -1,0 +1,52 @@
+{
+  "id": "clip_cinna_mechanik",
+  "source": "https://www.twitch.tv/cinna/clip/CuriousHungryMeatloafBrainSlug-iDDVv7o0YPcO36cy",
+  "layout": "fill",
+  "hook": "DAS IST DIE MECHANIK",
+  "hook_full": true,
+  "title": "Das liegt an der Mechanik #shorts",
+  "description": "Im echten Leben wäre das eher schwierig. Original-Clip: cinna – https://www.twitch.tv/cinna/clip/CuriousHungryMeatloafBrainSlug-iDDVv7o0YPcO36cy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #crash #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "crash",
+    "lustig"
+  ],
+  "tiktok": "Das ist die Mechanik 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Das ist die Mechanik 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3,
+          "Im echten Leben solltest du so nicht fahren.",
+          "CINNA"
+        ],
+        [
+          3,
+          6,
+          "Aber im Spiel ist es die Mechanik, nicht ich.",
+          "CINNA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "cinna",
+  "credit": "Clip: Cinna (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "clip_juans_banane",
+  "source": "https://www.twitch.tv/juansguarnizo/clip/TallDeliciousCrabHeyGuys--Zhn8xE8yhIgqzEm",
+  "layout": "fill",
+  "hook": "ÜBERFALL MIT BANANE",
+  "hook_full": true,
+  "title": "Ein Überfall mit einer Banane #shorts",
+  "description": "Der Kassierer ist wenig beeindruckt. Original-Clip: juansguarnizo – https://www.twitch.tv/juansguarnizo/clip/TallDeliciousCrabHeyGuys--Zhn8xE8yhIgqzEm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #banane #laden #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "banane",
+    "laden",
+    "lustig"
+  ],
+  "tiktok": "Überfall mit Banane 🍌 #gta6 #gtavi #fyp",
+  "instagram": "Überfall mit Banane 🍌\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 53.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Nein. Nein.",
+          "JUANSGUARNIZO"
+        ],
+        [
+          4,
+          7,
+          "Er überfällt den Laden mit einer Banane.",
+          "JUANSGUARNIZO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "juansguarnizo",
+  "credit": "Clip: juansguarnizo (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_peter_kamera",
+  "source": "https://www.twitch.tv/peter/clip/KathishLuckyAntBudBlast-hqq31WhxYBwmLdnv",
+  "layout": "fill",
+  "hook": "MEINE LIEBLINGS-KAMERA",
+  "hook_full": true,
+  "title": "Petes Lieblings-Kamerawinkel #shorts",
+  "description": "Filmreif auf dem Motorrad. Original-Clip: peter – https://www.twitch.tv/peter/clip/KathishLuckyAntBudBlast-hqq31WhxYBwmLdnv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #kamera #cinematic",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "kamera",
+    "cinematic"
+  ],
+  "tiktok": "Meine Lieblings-Kamera 🎥 #gta6 #gtavi #fyp",
+  "instagram": "Meine Lieblings-Kamera 🎥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          6.6,
+          "Dieser Winkel ist der schwerste.",
+          "PETER"
+        ],
+        [
+          8.1,
+          12.1,
+          "Das ist mein Lieblingswinkel.",
+          "PETER"
+        ],
+        [
+          19,
+          23.9,
+          "Fast wäre ich gestorben.",
+          "PETER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "peter",
+  "credit": "Clip: peter (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}

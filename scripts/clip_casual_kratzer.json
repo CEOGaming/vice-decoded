@@ -1,0 +1,52 @@
+{
+  "id": "clip_casual_kratzer",
+  "source": "https://www.twitch.tv/casual_gayming/clip/SecretiveThirstyAxeOneHand-cZTZtj82u8TjT_Jz",
+  "layout": "fill",
+  "hook": "NUR EIN KRATZER",
+  "hook_full": true,
+  "title": "Nur ein Kratzer #shorts",
+  "description": "Motorrad gegen Truck. Original-Clip: casual_gayming – https://www.twitch.tv/casual_gayming/clip/SecretiveThirstyAxeOneHand-cZTZtj82u8TjT_Jz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Nur ein Kratzer 🩹 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein Kratzer 🩹\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19,
+      "focus": 0.5,
+      "subs": [
+        [
+          8.1,
+          10.1,
+          "Oh nein!",
+          "CASUAL_GAYMING"
+        ],
+        [
+          10.1,
+          19,
+          "Ich kann nicht! Ich kann nicht!",
+          "CASUAL_GAYMING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "casual_gayming",
+  "credit": "Clip: casual_gayming (Twitch)",
+  "mask": [
+    [
+      0.3,
+      0.86,
+      0.4,
+      0.12
+    ]
+  ]
+}
