@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Once you become in a higher class, you betray everyone who helped you, like Paul and Dune."
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Exactly."
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Exactly."
+    },
+    {
+      "start": 6.0,
+      "end": 14.0,
+      "text": "Do I have to wait for another call from Andy?"
+    },
+    {
+      "start": 14.0,
+      "end": 27.9,
+      "text": "Twitch, clip that, skydive, put that into Claude."
+    },
+    {
+      "start": 27.9,
+      "end": 29.9,
+      "text": "Claude, make that video again."
+    }
+  ]
+}

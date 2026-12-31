@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "text": "What a nice day. Oh my god, yeah"
+    },
+    {
+      "start": 20.6,
+      "end": 23.5,
+      "text": "Yo, did we scrap a bitch? Oh my god. Oh"
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "Yeah, yeah"
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Okay"
+    }
+  ]
+}

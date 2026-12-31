@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Wo bleibt da der Skill? Fahre ich mich."
+    },
+    {
+      "start": 5.3,
+      "end": 7.3,
+      "text": "Du hälst Timmy im Keller?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Das hat Schille heute schon rausgefunden."
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Gut, jetzt können wir es auch sagen. Ich hab Timmy beim..."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.7,
+      "end": 6.5,
+      "text": "What the hell, Lucia?"
+    },
+    {
+      "start": 14.6,
+      "end": 19.3,
+      "text": "Oh, hell no."
+    },
+    {
+      "start": 19.3,
+      "end": 38.3,
+      "text": "Is she on the phone?"
+    },
+    {
+      "start": 38.3,
+      "end": 39.7,
+      "text": "I'm not gonna bring it up."
+    },
+    {
+      "start": 41.3,
+      "end": 42.1,
+      "text": "Lucia."
+    }
+  ]
+}

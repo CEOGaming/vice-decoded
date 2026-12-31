@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "text": "GGs guys! GGs, I'm gonna go on the next platform in like an hour. Alright, so I'll see you there."
+    },
+    {
+      "start": 9.0,
+      "end": 12.0,
+      "text": "I'll see you there. Okay, GGs, GGs, GGs."
+    },
+    {
+      "start": 13.0,
+      "end": 16.0,
+      "text": "W-W-W. Bye!"
+    },
+    {
+      "start": 18.0,
+      "end": 19.0,
+      "text": "Bye!"
+    },
+    {
+      "start": 23.3,
+      "end": 29.3,
+      "text": "Good night. Good night. I'll see you guys on the next platform in about..."
+    }
+  ]
+}

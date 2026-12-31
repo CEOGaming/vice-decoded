@@ -9,7 +9,7 @@
     {
       "start": 7.2,
       "end": 11.4,
-      "text": "It doesn't look like he's a shlubby lead in a 90s movie now"
+      "text": "Doesn't look like he's a shlubby lead in a 90s movie now"
     },
     {
       "start": 12.1,
@@ -19,7 +19,7 @@
     {
       "start": 13.6,
       "end": 15.6,
-      "text": "and give him a"
+      "text": "And give him a"
     },
     {
       "start": 15.8,
@@ -38,11 +38,16 @@
     },
     {
       "start": 24.6,
-      "end": 27.6,
-      "text": "Let's go with the gold and then"
+      "end": 26.6,
+      "text": "Let's go with the gold"
     },
     {
-      "start": 28.6,
+      "start": 26.8,
+      "end": 28.8,
+      "text": "and then"
+    },
+    {
+      "start": 29.0,
       "end": 31.4,
       "text": "Get a nice Cuban link bracelet"
     },
@@ -69,7 +74,7 @@
     {
       "start": 51.6,
       "end": 59.5,
-      "text": "Yo, hey, I got you a job. Okay. Hello. Another job. Feels like I'm working about six of them right now. Yeah"
+      "text": "Yo, hey, I got you a job. Okay. Hello other job feels like I'm working about six of them right now. Yeah"
     }
   ]
 }

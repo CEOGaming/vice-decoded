@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.4,
+      "text": "We're not going fast enough"
+    },
+    {
+      "start": 4.2,
+      "end": 9.0,
+      "text": "Son of a bitch"
+    },
+    {
+      "start": 9.0,
+      "end": 19.2,
+      "text": "Engine destroyed fuck this thing in wow"
+    },
+    {
+      "start": 19.7,
+      "end": 23.3,
+      "text": "Nothing is dead"
+    },
+    {
+      "start": 23.3,
+      "end": 26.8,
+      "text": "That was the quickest I've ever seen a vehicle be destroyed"
+    }
+  ]
+}

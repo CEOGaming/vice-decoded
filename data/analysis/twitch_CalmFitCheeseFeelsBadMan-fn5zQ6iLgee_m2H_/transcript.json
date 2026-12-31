@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.3,
+      "end": 8.7,
+      "text": "Hey, Jay, you want to try out the new mattress? It's a two-person job"
+    },
+    {
+      "start": 13.8,
+      "end": 29.9,
+      "text": "She ain't tell me twice. I am coming to you. Let's go big-ass upon"
+    },
+    {
+      "start": 36.3,
+      "end": 42.4,
+      "text": "Okay, that's pretty good. You should probably do some tests. Oh, yeah"
+    },
+    {
+      "start": 43.2,
+      "end": 45.2,
+      "text": "Gotta make sure it's worth all the money"
+    },
+    {
+      "start": 52.8,
+      "end": 60.0,
+      "text": "There you go guys. I think we wanted"
+    }
+  ]
+}

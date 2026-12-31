@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 6.9,
+      "text": "Here close everything else. Oh"
+    },
+    {
+      "start": 12.8,
+      "end": 19.7,
+      "text": "Okay, um a new card or a new cable for it"
+    },
+    {
+      "start": 20.4,
+      "end": 22.4,
+      "text": "True, maybe it's that"
+    },
+    {
+      "start": 22.9,
+      "end": 25.5,
+      "text": "See CPUs at 33"
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "Okay"
+    }
+  ]
+}

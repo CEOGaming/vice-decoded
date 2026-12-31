@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ah, don't miss the exit."
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "I did it."
+    },
+    {
+      "start": 7.9,
+      "end": 26.7,
+      "text": "It's fine, bro. It's fine."
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "It's fine."
+    },
+    {
+      "start": 34.5,
+      "end": 46.3,
+      "text": "Thanks for the five gift, dude!"
+    },
+    {
+      "start": 46.3,
+      "end": 48.3,
+      "text": "Dinkasan, take me..."
+    },
+    {
+      "start": 48.3,
+      "end": 49.3,
+      "text": "What?!"
+    }
+  ]
+}

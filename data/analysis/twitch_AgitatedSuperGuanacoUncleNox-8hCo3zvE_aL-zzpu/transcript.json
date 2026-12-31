@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "I don't know what to do with this one."
+    },
+    {
+      "start": 5.2,
+      "end": 46.5,
+      "text": "Yeah, I don't think I can hear shit."
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "text": "Sometime behind."
+    }
+  ]
+}

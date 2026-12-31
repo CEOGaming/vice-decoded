@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.1,
+      "text": "Um roubo tranquilo e laça"
+    },
+    {
+      "start": 3.1,
+      "end": 8.5,
+      "text": "Puta que pariu, tá recalculando a rota né"
+    },
+    {
+      "start": 10.5,
+      "end": 21.1,
+      "text": "Puta merda"
+    },
+    {
+      "start": 21.1,
+      "end": 24.7,
+      "text": "Sei lá, fica piorou"
+    },
+    {
+      "start": 26.7,
+      "end": 28.7,
+      "text": "A cara é ficando milionária, só com um roubo de carro"
+    },
+    {
+      "start": 28.7,
+      "end": 29.7,
+      "text": "Ah, por mim"
+    }
+  ]
+}

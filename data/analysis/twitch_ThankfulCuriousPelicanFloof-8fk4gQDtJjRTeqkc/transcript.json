@@ -1,0 +1,45 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.4,
+      "text": "Nein! Oh Gott, das war drei Ecken."
+    },
+    {
+      "start": 4.4,
+      "end": 16.8,
+      "text": "Warte mal. Shit."
+    },
+    {
+      "start": 16.8,
+      "end": 18.8,
+      "text": "Ich seh schon, ist schon ein Fail."
+    },
+    {
+      "start": 18.8,
+      "end": 20.8,
+      "text": "Leute!"
+    },
+    {
+      "start": 20.8,
+      "end": 23.8,
+      "text": "Oh no, das ist gefährlich."
+    },
+    {
+      "start": 23.8,
+      "end": 27.6,
+      "text": "Egal, ich lebe noch."
+    },
+    {
+      "start": 27.6,
+      "end": 32.9,
+      "text": "Ich lebe noch, Leute."
+    },
+    {
+      "start": 32.9,
+      "end": 35.9,
+      "text": "Das ist die Hauptsache."
+    }
+  ]
+}

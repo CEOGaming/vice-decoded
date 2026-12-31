@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "The truth? I used to love coke, man."
+    },
+    {
+      "start": 3.4,
+      "end": 4.9,
+      "text": "Oh."
+    },
+    {
+      "start": 4.9,
+      "end": 10.9,
+      "text": "Oh."
+    },
+    {
+      "start": 10.9,
+      "end": 15.0,
+      "text": "I mean, wrap my shawl real quick."
+    },
+    {
+      "start": 15.0,
+      "end": 19.9,
+      "text": "OK, that one friend that dropped some random lore,"
+    },
+    {
+      "start": 19.9,
+      "end": 23.2,
+      "text": "big random lore in the middle of the day?"
+    },
+    {
+      "start": 23.2,
+      "end": 23.9,
+      "text": "OK, sure."
+    },
+    {
+      "start": 23.9,
+      "end": 26.1,
+      "text": "Right up, racing to stay out of."
+    }
+  ]
+}

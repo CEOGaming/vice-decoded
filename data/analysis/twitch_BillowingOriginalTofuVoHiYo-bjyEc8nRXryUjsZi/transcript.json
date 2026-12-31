@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 2.1,
+      "text": "What the fuck are you doing?"
+    },
+    {
+      "start": 2.1,
+      "end": 3.5,
+      "text": "I'm driving in a car!"
+    }
+  ]
+}

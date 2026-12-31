@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 7.4,
+      "text": "I'm going really fast. This is really scary. I'm scared."
+    },
+    {
+      "start": 7.4,
+      "end": 8.0,
+      "text": "All right."
+    },
+    {
+      "start": 8.0,
+      "end": 8.6,
+      "text": "I'm sure it'll be fine."
+    },
+    {
+      "start": 10.8,
+      "end": 12.4,
+      "text": "So you can drive, huh?"
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "A little."
+    },
+    {
+      "start": 13.9,
+      "end": 25.5,
+      "text": "Yeah, I can drive."
+    },
+    {
+      "start": 26.4,
+      "end": 28.8,
+      "text": "Why do you ask?"
+    }
+  ]
+}

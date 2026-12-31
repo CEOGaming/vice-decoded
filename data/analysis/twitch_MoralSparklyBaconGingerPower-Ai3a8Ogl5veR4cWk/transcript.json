@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.3,
+      "text": "All right, let's get our guns."
+    },
+    {
+      "start": 5.3,
+      "end": 16.1,
+      "text": "All right, let's get our guns."
+    },
+    {
+      "start": 16.1,
+      "end": 22.2,
+      "text": "All right, I need one with more ammo."
+    },
+    {
+      "start": 22.2,
+      "end": 23.4,
+      "text": "Oh, I think I lost it."
+    },
+    {
+      "start": 24.5,
+      "end": 27.4,
+      "text": "Oh, I'll do an SMG, SMG's nice."
+    },
+    {
+      "start": 27.4,
+      "end": 29.0,
+      "text": "All right, let's kill everyone."
+    }
+  ]
+}

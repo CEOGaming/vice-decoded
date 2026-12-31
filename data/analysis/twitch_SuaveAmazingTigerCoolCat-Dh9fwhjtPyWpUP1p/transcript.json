@@ -8,8 +8,13 @@
     },
     {
       "start": 19.5,
+      "end": 21.4,
+      "text": "That's a lie"
+    },
+    {
+      "start": 21.4,
       "end": 25.0,
-      "text": "That's a lie. Just put this outfit on. I don't feel like dressing you up"
+      "text": "Just put this outfit on I don't feel like dressing you up"
     }
   ]
 }

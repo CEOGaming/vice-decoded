@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 3.9,
+      "text": "Pourquoi tu marches sur la route alors qu'il y a un trottoir ?"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Mais Lucas, arrête !"
+    },
+    {
+      "start": 6.9,
+      "end": 7.9,
+      "text": "C'est bon mais..."
+    },
+    {
+      "start": 7.9,
+      "end": 8.9,
+      "text": "Mais tu veux quoi ?"
+    },
+    {
+      "start": 8.9,
+      "end": 12.9,
+      "text": "Mais non, t'auras une taxis et on n'a pas l'air plus plure, c'est pas moi."
+    },
+    {
+      "start": 12.9,
+      "end": 14.9,
+      "text": "Moi, pas d'honneur ?"
+    },
+    {
+      "start": 14.9,
+      "end": 15.9,
+      "text": "Non, aucun."
+    },
+    {
+      "start": 15.9,
+      "end": 18.9,
+      "text": "Vas-y, passe la conduite, c'est pour ça."
+    },
+    {
+      "start": 20.9,
+      "end": 21.9,
+      "text": "Il t'a déposé ?"
+    },
+    {
+      "start": 21.9,
+      "end": 25.9,
+      "text": "Ah non, j'ai cru qu'il me déposait la forêt de mythique."
+    },
+    {
+      "start": 26.9,
+      "end": 33.6,
+      "text": "Regarde."
+    }
+  ]
+}
