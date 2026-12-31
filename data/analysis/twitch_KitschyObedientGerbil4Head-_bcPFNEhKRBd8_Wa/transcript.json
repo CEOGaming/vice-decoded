@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Drink? Okay, I'll drink. I got, I got water. I will drink water."
+    },
+    {
+      "start": 4.0,
+      "end": 11.2,
+      "text": "Alright. I'm drunk."
+    }
+  ]
+}

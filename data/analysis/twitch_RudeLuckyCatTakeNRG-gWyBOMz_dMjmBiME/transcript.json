@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.2,
+      "text": "Gustavo"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Sorry, let's get some ice cream"
+    },
+    {
+      "start": 8.8,
+      "end": 14.4,
+      "text": "Milky marble, no sleep balls. No milky marble. You love them things. Can I get both?"
+    },
+    {
+      "start": 15.6,
+      "end": 20.1,
+      "text": "Okay, let's not go nuts. Oh, that was nice. Yeah"
+    },
+    {
+      "start": 21.6,
+      "end": 27.1,
+      "text": "Hey, Jay, when we do it, let's be nothing like them. Okay. Oh shit"
+    }
+  ]
+}

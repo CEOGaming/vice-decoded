@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": "Warte mal, warte mal, warte mal. Und die fährt das Wasser, ich fressen mir die Klarlunge."
+    },
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "So kann ich nicht was Wasser lafen."
+    },
+    {
+      "start": 5.2,
+      "end": 6.7,
+      "text": "Ach, guck mal, nee!"
+    },
+    {
+      "start": 6.7,
+      "end": 8.2,
+      "text": "Steh geblieben ist sie."
+    },
+    {
+      "start": 8.2,
+      "end": 9.7,
+      "text": "Und ist da Motor?"
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "Und wie geht das?"
+    },
+    {
+      "start": 10.7,
+      "end": 12.1,
+      "text": "Motor kaputtlanger."
+    },
+    {
+      "start": 12.1,
+      "end": 13.4,
+      "text": "Festschmutz zurücklanger."
+    },
+    {
+      "start": 15.4,
+      "end": 17.2,
+      "text": "Und jetzt?"
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "Rieseproblem."
+    }
+  ]
+}

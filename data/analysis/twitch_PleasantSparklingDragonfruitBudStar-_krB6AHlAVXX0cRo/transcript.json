@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Hop hop hop hop hop, qu'est-ce que tu fais, qu'est-ce que tu fais ?"
+    },
+    {
+      "start": 4.3,
+      "end": 17.6,
+      "text": "Il s'est pas volé ta mère."
+    }
+  ]
+}

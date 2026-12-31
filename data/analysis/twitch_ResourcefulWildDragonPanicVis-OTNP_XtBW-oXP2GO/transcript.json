@@ -1,0 +1,30 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.6,
+      "text": "Vem aí, né! Mano, os cara tá bem na cola, mano!"
+    },
+    {
+      "start": 5.6,
+      "end": 9.6,
+      "text": "Nossa, ele vai passar eu! Sai, devolha!"
+    },
+    {
+      "start": 9.6,
+      "end": 21.1,
+      "text": "Nossa, véi! Meu Deus do céu!"
+    },
+    {
+      "start": 21.1,
+      "end": 26.1,
+      "text": "Nossa, foi sem querer, mano! Ah, mas fazer o quê?"
+    },
+    {
+      "start": 26.1,
+      "end": 28.1,
+      "text": "Eu tô em primeiro de novo, mano!"
+    }
+  ]
+}

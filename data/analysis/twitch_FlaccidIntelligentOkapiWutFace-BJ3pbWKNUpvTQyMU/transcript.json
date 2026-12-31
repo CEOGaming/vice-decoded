@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.8,
+      "text": "Fuck me!"
+    },
+    {
+      "start": 2.8,
+      "end": 7.7,
+      "text": "Move it!"
+    },
+    {
+      "start": 7.7,
+      "end": 13.9,
+      "text": "Dammit!"
+    }
+  ]
+}

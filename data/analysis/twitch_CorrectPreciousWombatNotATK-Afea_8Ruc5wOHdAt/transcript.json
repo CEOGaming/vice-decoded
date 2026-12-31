@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Il est quel heure ? Si on s'annonce la mission, les 20h30, c'est bon, c'est bon."
+    },
+    {
+      "start": 5.3,
+      "end": 10.2,
+      "text": "Je veux un maximum d'Himaut, Dunk, s'il vous plaît, pour me motiver."
+    },
+    {
+      "start": 11.2,
+      "end": 15.1,
+      "text": "Je veux des Himauts ou de Dunk, je ne commence pas à tant que j'ai pas vu Dunk apparaître."
+    },
+    {
+      "start": 15.6,
+      "end": 19.5,
+      "text": "Voilà, il y en a déjà un, deux, trois."
+    },
+    {
+      "start": 20.6,
+      "end": 24.0,
+      "text": "Allez, allez, c'est parti. J'ai vu Dunk, My Baby."
+    },
+    {
+      "start": 24.4,
+      "end": 29.5,
+      "text": "Pour ceux qui sont nouveaux, je vous rappelle qu'il y a un petit truc avec Dunk."
+    },
+    {
+      "start": 29.5,
+      "end": 30.6,
+      "text": "Regardez."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Ich habe lange gesagt, dass es ein riesiges Problem ist."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Ich habe meine Kreditkarte erzählt, ich habe alles vergessen."
+    },
+    {
+      "start": 5.0,
+      "end": 8.0,
+      "text": "Man kriegt das hier lange."
+    },
+    {
+      "start": 8.0,
+      "end": 11.0,
+      "text": "Wir machen das. Achtung, holt ihr mal raus."
+    },
+    {
+      "start": 11.0,
+      "end": 15.0,
+      "text": "Ich habe die Karte verloren."
+    },
+    {
+      "start": 15.0,
+      "end": 20.0,
+      "text": "Es geht nicht raus."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Schwere Geburt lange."
+    }
+  ]
+}

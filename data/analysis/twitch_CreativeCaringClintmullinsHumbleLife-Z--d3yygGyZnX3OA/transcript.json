@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "c'est fou quand même"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "pourquoi le...ah voilà"
+    },
+    {
+      "start": 11.2,
+      "end": 14.2,
+      "text": "pourquoi le jeu veut me faire mentir"
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "il y a un bâtard quoi"
+    },
+    {
+      "start": 16.2,
+      "end": 19.2,
+      "text": "voilà le tuto pour remplacer sa jeep"
+    },
+    {
+      "start": 19.2,
+      "end": 26.3,
+      "text": "vous êtes avec Jason c'est quand même mieux"
+    },
+    {
+      "start": 26.3,
+      "end": 29.3,
+      "text": "parce qu'il y a plein de trucs à récupérer"
+    }
+  ]
+}

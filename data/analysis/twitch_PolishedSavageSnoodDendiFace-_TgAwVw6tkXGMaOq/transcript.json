@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Look at you, look at you, huh?"
+    },
+    {
+      "start": 6.0,
+      "end": 8.7,
+      "text": "Over my door?"
+    },
+    {
+      "start": 9.7,
+      "end": 10.7,
+      "text": "Look at you."
+    },
+    {
+      "start": 10.7,
+      "end": 17.5,
+      "text": "Who's next?"
+    }
+  ]
+}

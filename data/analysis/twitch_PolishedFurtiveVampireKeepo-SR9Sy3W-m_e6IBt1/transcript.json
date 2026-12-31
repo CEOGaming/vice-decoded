@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.4,
+      "text": "Alors, tiens, allez hop !"
+    },
+    {
+      "start": 11.4,
+      "end": 19.4,
+      "text": "Oh ! Alors je voulais juste éviter moi à la balle !"
+    },
+    {
+      "start": 19.4,
+      "end": 29.4,
+      "text": "Oh ! Oh ! Oh ! Oh !"
+    },
+    {
+      "start": 29.4,
+      "end": 31.4,
+      "text": "Oh ! Oh !"
+    }
+  ]
+}

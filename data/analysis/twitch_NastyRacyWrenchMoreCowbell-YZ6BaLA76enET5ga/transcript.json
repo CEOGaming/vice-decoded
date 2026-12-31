@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Qu'est-ce qu'il lui arrive encore ?"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Oh merde !"
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "On va..."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "C'est moi qui piqué sa voiture."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Attends, ça fait genre..."
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "J'ai reconnu le gavre."
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Merde, faut pas que je me garde là."
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Il va me la voler."
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "T'as pas eu cette scène ?"
+    },
+    {
+      "start": 31.0,
+      "end": 38.6,
+      "text": "Non, elle est pas là, mais j'ai laissé la porte ouverte et je me l'écaille."
+    },
+    {
+      "start": 38.6,
+      "end": 40.6,
+      "text": "Oh ! Il me l'a volé !"
+    },
+    {
+      "start": 40.6,
+      "end": 42.6,
+      "text": "Oh, le pourri, regarde !"
+    },
+    {
+      "start": 42.6,
+      "end": 44.6,
+      "text": "Oh, l'enculé !"
+    }
+  ]
+}

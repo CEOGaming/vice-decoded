@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Avec une bagnole aussi défoncée, ça va être très compliqué."
+    },
+    {
+      "start": 22.0,
+      "end": 25.2,
+      "text": "Bon, je sais pas si je dois dire je suis caché ou..."
+    },
+    {
+      "start": 25.2,
+      "end": 28.2,
+      "text": "Je sais pas en fait, je sais pas si je dois dire je suis bien caché ou pas, je sais pas."
+    }
+  ]
+}

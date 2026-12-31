@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Yo, if you fuckin' with the dimes, put your middle fingers up right now."
+    },
+    {
+      "start": 2.8,
+      "end": 4.8,
+      "text": "The dimes is in the building."
+    },
+    {
+      "start": 4.8,
+      "end": 22.1,
+      "text": "Yo, yo, yo, I heard that the fight shakes the nigga."
+    },
+    {
+      "start": 22.1,
+      "end": 28.6,
+      "text": "Stretch it, swap spit, stop these second toes, nigga."
+    },
+    {
+      "start": 28.6,
+      "end": 30.6,
+      "text": "Fuck this boon, nigga."
+    }
+  ]
+}

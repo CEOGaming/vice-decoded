@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 18.5,
+      "text": "aterrizando el despegue de la planeación"
+    },
+    {
+      "start": 18.5,
+      "end": 22.5,
+      "text": "ahí y me voy a morir"
+    },
+    {
+      "start": 22.5,
+      "end": 27.5,
+      "text": "mira ahí quedó"
+    },
+    {
+      "start": 27.5,
+      "end": 31.5,
+      "text": "muy facilito"
+    }
+  ]
+}

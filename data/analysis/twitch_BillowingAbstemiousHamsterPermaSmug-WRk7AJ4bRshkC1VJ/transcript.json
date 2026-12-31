@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "In Ludwigshafen war ich in einem Restaurant."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Da war einer, der wollte Flaschen angreifen."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Und er hat an der Flasche geplant."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Er sagte ganz ehrlich, da habe ich schon vorgeklagt, was machen Sie da?"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Da habe ich gesagt, ich habe ein Porto Neue."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Da habe ich gesagt, man, hast du eine Renne du hast."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "Und er meinte, guck mal, du stehst auf Porto, Lunge."
+    }
+  ]
+}
