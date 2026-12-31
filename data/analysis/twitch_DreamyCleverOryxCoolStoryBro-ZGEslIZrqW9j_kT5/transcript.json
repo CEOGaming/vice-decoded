@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 32.5,
+      "text": "Bro, this ain't got, I mean, oh, now why did y'all say don't crash?"
+    },
+    {
+      "start": 32.5,
+      "end": 39.0,
+      "text": "I had to reset, I had to reset, I had to reset, bro."
+    },
+    {
+      "start": 39.0,
+      "end": 47.2,
+      "text": "Stop talking about crashing, bro."
+    },
+    {
+      "start": 47.2,
+      "end": 53.0,
+      "text": "Oh, we're high, we're high."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "real cat, right?"
+    },
+    {
+      "start": 2.4,
+      "end": 5.9,
+      "text": "The real cat with his cute little eyes all shut tight"
+    },
+    {
+      "start": 5.9,
+      "end": 11.1,
+      "text": "and his little cat mouth going like, mmm, mmm."
+    },
+    {
+      "start": 11.1,
+      "end": 12.1,
+      "text": "Wait, let me try it."
+    },
+    {
+      "start": 12.1,
+      "end": 17.4,
+      "text": "We have cat mouth!"
+    },
+    {
+      "start": 17.4,
+      "end": 18.4,
+      "text": "What cat mouth?"
+    }
+  ]
+}

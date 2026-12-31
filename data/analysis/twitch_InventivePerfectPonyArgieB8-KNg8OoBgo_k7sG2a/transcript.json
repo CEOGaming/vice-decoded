@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "You"
+    },
+    {
+      "start": 4.0,
+      "end": 9.2,
+      "text": "I guess I messed up the mission. No come back. I wanted to meet your wife"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Come on"
+    },
+    {
+      "start": 18.5,
+      "end": 23.3,
+      "text": "No mission"
+    },
+    {
+      "start": 26.5,
+      "end": 33.7,
+      "text": "Jackass, maybe if I just get in a car he'll come with me"
+    },
+    {
+      "start": 36.2,
+      "end": 41.1,
+      "text": "Come on man, don't be like that calm down"
+    },
+    {
+      "start": 41.1,
+      "end": 56.5,
+      "text": "Come on dude, where are you going dude?"
+    }
+  ]
+}

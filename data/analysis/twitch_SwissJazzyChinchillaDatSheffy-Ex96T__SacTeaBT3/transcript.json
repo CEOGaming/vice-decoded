@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Listen to yourself"
+    },
+    {
+      "start": 6.4,
+      "end": 17.6,
+      "text": "Oh god, I'm on fire"
+    },
+    {
+      "start": 19.2,
+      "end": 27.1,
+      "text": "That's right, bro, I just picked up my car bro. I just picked up my fucking car. I just mixed it up. No"
+    },
+    {
+      "start": 28.1,
+      "end": 35.3,
+      "text": "Yeah, yeah, oh my god, Mike. My tank's looking gas. No. Oh"
+    },
+    {
+      "start": 36.7,
+      "end": 38.9,
+      "text": "No, get out get out. No"
+    }
+  ]
+}

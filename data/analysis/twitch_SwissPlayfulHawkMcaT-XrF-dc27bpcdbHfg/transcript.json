@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Up there! Up there! Perfect!"
+    },
+    {
+      "start": 3.3,
+      "end": 6.3,
+      "text": "How did this guy survive that? You know what I mean? It's like..."
+    }
+  ]
+}

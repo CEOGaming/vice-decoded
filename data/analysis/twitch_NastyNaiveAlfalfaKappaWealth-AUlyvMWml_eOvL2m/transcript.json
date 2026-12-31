@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.6,
+      "text": "I'm chillin' here for a minute."
+    },
+    {
+      "start": 1.6,
+      "end": 16.3,
+      "text": "Okay."
+    },
+    {
+      "start": 16.3,
+      "end": 17.3,
+      "text": "Well, grace of the ass."
+    },
+    {
+      "start": 17.3,
+      "end": 26.7,
+      "text": "How?"
+    },
+    {
+      "start": 26.7,
+      "end": 27.2,
+      "text": "Yeah."
+    }
+  ]
+}

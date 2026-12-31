@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Come on, Jason. Where's Jason? Oops, my bad."
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Does Jason know how to ride a bicycle?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Oh, my God."
+    },
+    {
+      "start": 28.3,
+      "end": 29.3,
+      "text": "Oh, my..."
+    }
+  ]
+}

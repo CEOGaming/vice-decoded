@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "text": "This is bullshit."
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "This is bullshit."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "And now we're stuck."
+    },
+    {
+      "start": 12.5,
+      "end": 14.5,
+      "text": "We're not, though."
+    },
+    {
+      "start": 14.5,
+      "end": 21.3,
+      "text": "I'm the fuck away!"
+    },
+    {
+      "start": 21.3,
+      "end": 23.3,
+      "text": "Did someone just go flying?"
+    },
+    {
+      "start": 23.3,
+      "end": 25.3,
+      "text": "Well, let's see how this goes."
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "Get another cop here!"
+    },
+    {
+      "start": 27.3,
+      "end": 38.0,
+      "text": "Where'd the car go?"
+    },
+    {
+      "start": 38.0,
+      "end": 45.3,
+      "text": "Where'd the cop car go?"
+    },
+    {
+      "start": 45.3,
+      "end": 48.9,
+      "text": "Three stars."
+    }
+  ]
+}

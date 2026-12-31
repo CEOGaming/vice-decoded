@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 12.9,
+      "text": "There's a bear. There's a bear? Where did it go? Wait, what is happening? What just happened?"
+    },
+    {
+      "start": 12.9,
+      "end": 23.8,
+      "text": "Where did it go? I'm sorry. What just happened? There was a bear and there's not a bear now?"
+    },
+    {
+      "start": 23.8,
+      "end": 33.8,
+      "text": "Where did the bear go? Is it living in here? Hello? What? Did anyone else see the bear?"
+    },
+    {
+      "start": 33.8,
+      "end": 44.5,
+      "text": "Okay, I guess we don't have to worry about the bear anymore. Great."
+    },
+    {
+      "start": 44.5,
+      "end": 53.5,
+      "text": "Hold my hand. I'm scared. Hold my hand. Come here. Hold my hand. What are you doing? Come here."
+    },
+    {
+      "start": 53.5,
+      "end": 59.5,
+      "text": "Jason! Oh my God!"
+    }
+  ]
+}

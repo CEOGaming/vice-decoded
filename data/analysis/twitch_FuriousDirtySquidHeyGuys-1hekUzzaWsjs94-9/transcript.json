@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.7,
+      "end": 12.8,
+      "text": "Just a scratch it's okay just popping out in the front"
+    },
+    {
+      "start": 17.6,
+      "end": 20.7,
+      "text": "Okay, once again that guy was very dramatic there is no"
+    },
+    {
+      "start": 43.4,
+      "end": 47.5,
+      "text": "I'm not doing this for the bit"
+    },
+    {
+      "start": 48.8,
+      "end": 53.4,
+      "text": "I'm just trying to go fast sure, but I really am trying to drive well"
+    },
+    {
+      "start": 57.9,
+      "end": 59.9,
+      "text": "Excuse me, I got places to be"
+    }
+  ]
+}

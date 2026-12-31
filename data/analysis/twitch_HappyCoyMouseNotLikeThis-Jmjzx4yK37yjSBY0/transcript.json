@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.7,
+      "end": 5.7,
+      "text": "I'm starting shooting!"
+    },
+    {
+      "start": 5.7,
+      "end": 6.7,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 6.7,
+      "end": 28.0,
+      "text": "Hippin' to me!"
+    },
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "text": "What the fuck is happening?"
+    }
+  ]
+}

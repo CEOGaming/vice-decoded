@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 11.6,
+      "text": "Hello, I'll be right out. Okay. Oh my gosh to be patient"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "I'm sorry"
+    },
+    {
+      "start": 17.0,
+      "end": 23.8,
+      "text": "Let me lock in can we not open it Jason hurry up"
+    },
+    {
+      "start": 25.4,
+      "end": 29.7,
+      "text": "We really can't do anything anymore. Damn just"
+    }
+  ]
+}

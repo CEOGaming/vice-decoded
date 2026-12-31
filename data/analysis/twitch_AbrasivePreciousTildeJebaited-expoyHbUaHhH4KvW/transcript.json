@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "This is not gonna be good"
+    },
+    {
+      "start": 3.5,
+      "end": 6.3,
+      "text": "Something lives in this something lives in this"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Okay, let's keep going"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Something lives in this"
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Yep, what did I freaking tell you?"
+    }
+  ]
+}

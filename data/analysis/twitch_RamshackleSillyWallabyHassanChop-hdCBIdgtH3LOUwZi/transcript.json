@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "Hello, hello guys"
+    },
+    {
+      "start": 4.2,
+      "end": 15.1,
+      "text": "What happened to the chap? It's not appearing on the screen. Are you kidding me? I was like not a technical problem again"
+    },
+    {
+      "start": 16.5,
+      "end": 19.1,
+      "text": "Hi, my friends. Welcome. What go?"
+    },
+    {
+      "start": 20.0,
+      "end": 22.9,
+      "text": "happy New Year's Eve or"
+    },
+    {
+      "start": 24.0,
+      "end": 26.1,
+      "text": "Is that tomorrow New Year's Eve actually?"
+    },
+    {
+      "start": 27.3,
+      "end": 30.5,
+      "text": "Can you call the 30th New Year's Eve or is that Eve Eve?"
+    },
+    {
+      "start": 31.3,
+      "end": 33.0,
+      "text": "you know"
+    },
+    {
+      "start": 33.0,
+      "end": 34.8,
+      "text": "potato potato"
+    },
+    {
+      "start": 35.7,
+      "end": 39.4,
+      "text": "How's everyone? Oh my god, you guys know I'm blind"
+    },
+    {
+      "start": 40.1,
+      "end": 45.0,
+      "text": "I know fears. Hi, CTC. Hi, Max. I miss your rager"
+    },
+    {
+      "start": 46.3,
+      "end": 53.7,
+      "text": "Hi, PB. Hi, everyone. How's everyone doing? Did you guys miss me? Look at this little hinata hinata"
+    },
+    {
+      "start": 55.6,
+      "end": 59.9,
+      "text": "We don't really see her but I tried to add a little touch"
+    }
+  ]
+}

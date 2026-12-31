@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 6.0,
+      "text": "Can I just hit people with a baton that won't kill them, right? You'll just knock them out"
+    },
+    {
+      "start": 6.8,
+      "end": 8.8,
+      "text": "fast"
+    },
+    {
+      "start": 9.1,
+      "end": 20.7,
+      "text": "You let's test it. Oh, I meant, sorry. Okay, that did not go the way"
+    },
+    {
+      "start": 25.0,
+      "end": 27.5,
+      "text": "That was unexpected"
+    }
+  ]
+}

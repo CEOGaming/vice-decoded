@@ -1,0 +1,50 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Vamo, bicho!"
+    },
+    {
+      "start": 3.6,
+      "end": 4.6,
+      "text": "Vamo, vai me empurrar, pô."
+    },
+    {
+      "start": 8.2,
+      "end": 10.5,
+      "text": "Vai cair comigo, cara. Se eu cair, tu cair."
+    },
+    {
+      "start": 37.3,
+      "end": 38.6,
+      "text": "Tu morreu, acho que morreu, né?"
+    },
+    {
+      "start": 39.0,
+      "end": 42.2,
+      "text": "Que morreu!"
+    },
+    {
+      "start": 45.2,
+      "end": 46.8,
+      "text": "Não sei, vai que ilusão bebeu."
+    },
+    {
+      "start": 47.8,
+      "end": 49.1,
+      "text": "Meu Deus!"
+    },
+    {
+      "start": 49.3,
+      "end": 49.9,
+      "text": "Ah!"
+    },
+    {
+      "start": 50.4,
+      "end": 60.0,
+      "text": "Tu quebrou a..."
+    }
+  ]
+}
