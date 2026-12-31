@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "in this cat thing."
+    },
+    {
+      "start": 3.7,
+      "end": 4.7,
+      "text": "A lot of raccoons."
+    },
+    {
+      "start": 4.7,
+      "end": 5.6,
+      "text": "Ah!"
+    },
+    {
+      "start": 5.6,
+      "end": 6.4,
+      "text": "Ah!"
+    },
+    {
+      "start": 6.4,
+      "end": 7.2,
+      "text": "Ah!"
+    }
+  ]
+}

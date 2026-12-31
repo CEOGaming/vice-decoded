@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 9.9,
+      "text": "There's that let's do it before you"
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Hello, let me try it too, buddy"
+    },
+    {
+      "start": 21.7,
+      "end": 23.8,
+      "text": "Hey, look at the music"
+    }
+  ]
+}
