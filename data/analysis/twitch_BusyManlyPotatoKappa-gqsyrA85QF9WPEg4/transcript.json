@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 8.0,
+      "text": "Woh, was ist mit euch?"
+    },
+    {
+      "start": 8.0,
+      "end": 17.7,
+      "text": "Ihr habt euch geküsst ihr Wunder?"
+    },
+    {
+      "start": 17.7,
+      "end": 24.5,
+      "text": "Glorianor Dog"
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "text": "Ich hab sie bei irgendwas gestört"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Das tut mir sowas von leid"
+    }
+  ]
+}

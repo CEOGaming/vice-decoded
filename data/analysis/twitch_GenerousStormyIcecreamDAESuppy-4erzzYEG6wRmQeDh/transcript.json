@@ -1,0 +1,60 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 6.8,
+      "text": "Toi tu 5 balles le piage"
+    },
+    {
+      "start": 8.2,
+      "end": 18.1,
+      "text": "T'es malinsérée"
+    },
+    {
+      "start": 18.1,
+      "end": 19.4,
+      "text": "Je suis malinsérée de quoi ?"
+    },
+    {
+      "start": 19.4,
+      "end": 20.9,
+      "text": "Ils savent pas conduire"
+    },
+    {
+      "start": 22.0,
+      "end": 23.5,
+      "text": "Ils savent pas conduire c'est pas moi"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Ils savent pas conduire c'est pas ma fouet"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Ben j'ai perdu ça qu'ils savent pas conduire"
+    },
+    {
+      "start": 27.5,
+      "end": 30.2,
+      "text": "C'est dingue"
+    },
+    {
+      "start": 30.2,
+      "end": 32.2,
+      "text": "C'est dingue ce jeu en fait"
+    },
+    {
+      "start": 32.2,
+      "end": 34.2,
+      "text": "J'ai perdu ça que j'ai perdu ma moto"
+    },
+    {
+      "start": 34.2,
+      "end": 36.2,
+      "text": "J'ai tout perdu"
+    }
+  ]
+}

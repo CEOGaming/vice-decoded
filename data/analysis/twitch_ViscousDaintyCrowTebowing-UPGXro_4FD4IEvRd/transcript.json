@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Dude I can't even see the end!"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Brother!"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Oh shit!"
+    },
+    {
+      "start": 17.3,
+      "end": 23.8,
+      "text": "Bro!"
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 25.8,
+      "end": 27.8,
+      "text": "Ohhhh!"
+    },
+    {
+      "start": 27.8,
+      "end": 29.8,
+      "text": "Oh no my god!"
+    },
+    {
+      "start": 29.8,
+      "end": 31.8,
+      "text": "Oh my god!"
+    }
+  ]
+}

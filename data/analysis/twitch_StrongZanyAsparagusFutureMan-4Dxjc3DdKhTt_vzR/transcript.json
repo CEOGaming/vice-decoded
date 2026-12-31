@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 9.3,
+      "text": "Did you see that?"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Is there anything I can do?"
+    },
+    {
+      "start": 11.3,
+      "end": 14.3,
+      "text": "You know what? Yeah! Bring me my car!"
+    },
+    {
+      "start": 14.3,
+      "end": 18.3,
+      "text": "Yeah. Okay. Just wait here. Okay?"
+    },
+    {
+      "start": 18.3,
+      "end": 23.8,
+      "text": "Right here? Where else am I gonna go?"
+    },
+    {
+      "start": 23.8,
+      "end": 25.8,
+      "text": "I already left."
+    },
+    {
+      "start": 25.8,
+      "end": 32.3,
+      "text": "I'm so confused, guys. Hi, Pyro."
+    },
+    {
+      "start": 32.3,
+      "end": 37.3,
+      "text": "I'm so confused. Like, why is there UFO and GTA?"
+    },
+    {
+      "start": 37.3,
+      "end": 39.3,
+      "text": "Like, what?"
+    },
+    {
+      "start": 39.3,
+      "end": 45.1,
+      "text": "I came to just meet average American woman?"
+    },
+    {
+      "start": 45.1,
+      "end": 47.1,
+      "text": "What does that mean?"
+    },
+    {
+      "start": 47.1,
+      "end": 50.1,
+      "text": "What's going on? I don't know."
+    },
+    {
+      "start": 50.1,
+      "end": 55.3,
+      "text": "The truth is out. Okay, I got a truth."
+    },
+    {
+      "start": 55.3,
+      "end": 60.5,
+      "text": "Wait, what?"
+    }
+  ]
+}
