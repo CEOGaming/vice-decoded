@@ -1,0 +1,82 @@
+{
+  "id": "clip_willmann_war_ich_das",
+  "source": "https://www.twitch.tv/willmannlive/clip/TacitGiantRutabagaYee-U0q35CX91tK5NwPn",
+  "layout": "fill",
+  "hook": "WAR ICH DAS?",
+  "hook_full": true,
+  "title": "Oh mein Gott, war ich das? #shorts",
+  "description": "Gerade erst angekommen und schon Chaos im Sumpf. Original-Clip: Willmann – https://www.twitch.tv/willmannlive/clip/TacitGiantRutabagaYee-U0q35CX91tK5NwPn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #krokodil #tiere #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "krokodil",
+    "tiere",
+    "lustig"
+  ],
+  "tiktok": "Oh mein Gott, war ich das? 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Oh mein Gott, war ich das? 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 11,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          13.4,
+          19.5,
+          "Oh mein Gott, war ich das? Oh nein!",
+          "WILLMANN"
+        ],
+        [
+          19.6,
+          26.9,
+          "Nein, ich will nicht aussteigen!",
+          "WILLMANN"
+        ],
+        [
+          27.9,
+          33,
+          "Ich bin gerade erst angekommen und habe direkt eins gekillt, oder was?",
+          "WILLMANN"
+        ],
+        [
+          36.9,
+          42,
+          "Hier sind gar keine. Bin ich falsch, Leute?",
+          "WILLMANN"
+        ],
+        [
+          45.9,
+          52,
+          "Danke für den Support hier, Leute, ne? Das hat sich kaputt gemacht.",
+          "WILLMANN"
+        ],
+        [
+          58,
+          60,
+          "Das war schon so.",
+          "WILLMANN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Willmann",
+  "credit": "Clip: willmannlive (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.24,
+      0.33,
+      0.09
+    ]
+  ]
+}

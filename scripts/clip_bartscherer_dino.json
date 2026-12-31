@@ -1,0 +1,88 @@
+{
+  "id": "clip_bartscherer_dino",
+  "source": "https://www.twitch.tv/bartscherer/clip/NiceSeductivePicklesHotPokket-LiL1ZdnJTrVDYGLK",
+  "layout": "fill",
+  "hook": "WAS IST DA DRIN?",
+  "hook_full": true,
+  "title": "Kopf ab, und was ist drin? #shorts",
+  "description": "Er hatte auf einen riesigen Schatz gehofft. Original-Clip: Bartscherer – https://www.twitch.tv/bartscherer/clip/NiceSeductivePicklesHotPokket-LiL1ZdnJTrVDYGLK\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #schatz #dialekt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "schatz",
+    "dialekt",
+    "lustig"
+  ],
+  "tiktok": "Kopf ab, und was ist drin? 🐸 #gta6 #gtavi #fyp",
+  "instagram": "Kopf ab, und was ist drin? 🐸\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.4,
+          "Ich hab gedacht, mit dir kann man irgendwas machen.",
+          "BARTSCHERER"
+        ],
+        [
+          3.6,
+          5.3,
+          "Oh, Kopf weggetreten.",
+          "BARTSCHERER"
+        ],
+        [
+          5.4,
+          7.8,
+          "Ist da was drin, Longa?",
+          "BARTSCHERER"
+        ],
+        [
+          8.1,
+          9.2,
+          "Müll ist drin, Longa.",
+          "BARTSCHERER"
+        ],
+        [
+          9.3,
+          14,
+          "Ich dachte, man findet jetzt Diamanten, Smaragde, einen riesigen Schatz!",
+          "BARTSCHERER"
+        ],
+        [
+          14.1,
+          15.9,
+          "Nichts war drin, Longa.",
+          "BARTSCHERER"
+        ],
+        [
+          16,
+          20.1,
+          "Da war nichts in dem Dinosaurier, Longa.",
+          "BARTSCHERER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bartscherer",
+  "credit": "Clip: BARTSCHERER (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.7,
+      0.48,
+      0.3,
+      0.07
+    ]
+  ]
+}

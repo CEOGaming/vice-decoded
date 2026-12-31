@@ -1,0 +1,70 @@
+{
+  "id": "clip_yusi_gepaeckzug",
+  "source": "https://www.twitch.tv/juicyyusi/clip/ViscousDaintyCrowTebowing-UPGXro_4FD4IEvRd",
+  "layout": "fill",
+  "hook": "WIE LANG IST DER BITTE?",
+  "hook_full": true,
+  "title": "Der längste Gepäckzug der Welt #shorts",
+  "description": "Am Flughafen einfach alle Wagen angehängt. Original-Clip: Yusi – https://www.twitch.tv/juicyyusi/clip/ViscousDaintyCrowTebowing-UPGXro_4FD4IEvRd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flughafen #rekord #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flughafen",
+    "rekord",
+    "lustig"
+  ],
+  "tiktok": "Der längste Gepäckzug der Welt 🧳 #gta6 #gtavi #fyp",
+  "instagram": "Der längste Gepäckzug der Welt 🧳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          11.3,
+          13.2,
+          "Alter, ich seh nicht mal das Ende!",
+          "YUSI"
+        ],
+        [
+          13.3,
+          16,
+          "Bruder!",
+          "YUSI"
+        ],
+        [
+          23.8,
+          28,
+          "Oh mein Gott!",
+          "YUSI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Yusi",
+  "credit": "Clip: JuicyYusi (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.8,
+      0.58,
+      0.2,
+      0.26
+    ],
+    [
+      0.82,
+      0.21,
+      0.18,
+      0.08
+    ]
+  ]
+}

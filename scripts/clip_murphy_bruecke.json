@@ -1,0 +1,56 @@
+{
+  "id": "clip_murphy_bruecke",
+  "source": "https://www.twitch.tv/twotonemurphy/clip/SuccessfulPoorPassionfruitKappaPride-1XeYB5FOJFLnWbSk",
+  "layout": "fill",
+  "hook": "DABEI SAH ES SO GUT AUS",
+  "hook_full": true,
+  "title": "Dabei sah es so gut aus! #shorts",
+  "description": "Mit dem Hubschrauber unter der Brücke durch. Original-Clip: Murphy – https://www.twitch.tv/twotonemurphy/clip/SuccessfulPoorPassionfruitKappaPride-1XeYB5FOJFLnWbSk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hubschrauber #bruecke #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hubschrauber",
+    "bruecke",
+    "fail"
+  ],
+  "tiktok": "Dabei sah es so gut aus! 🚁 #gta6 #gtavi #fyp",
+  "instagram": "Dabei sah es so gut aus! 🚁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 39.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          14.2,
+          17.5,
+          "Ja! Nein! Keine Zeit mehr!",
+          "MURPHY"
+        ],
+        [
+          17.6,
+          22,
+          "Ich hab die Brücke getroffen!",
+          "MURPHY"
+        ],
+        [
+          23.3,
+          27,
+          "Dabei sah es so gut aus!",
+          "MURPHY"
+        ],
+        [
+          28.4,
+          32,
+          "Und das hat ewig gedauert!",
+          "MURPHY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Murphy",
+  "credit": "Clip: twotonemurphy (Twitch)"
+}

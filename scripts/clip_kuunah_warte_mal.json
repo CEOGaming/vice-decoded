@@ -1,0 +1,76 @@
+{
+  "id": "clip_kuunah_warte_mal",
+  "source": "https://www.twitch.tv/kuunah/clip/CheerfulSmilingCamelTebowing-XOls5ZCetYFwNGYc",
+  "layout": "fill",
+  "hook": "OH, WARTE MAL...",
+  "hook_full": true,
+  "title": "Oh, warte mal... #shorts",
+  "description": "Der Sprung war perfekt. Eigentlich. Original-Clip: Kuunah – https://www.twitch.tv/kuunah/clip/CheerfulSmilingCamelTebowing-XOls5ZCetYFwNGYc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #sprung #unfall",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "sprung",
+    "unfall"
+  ],
+  "tiktok": "Oh, warte mal... 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Oh, warte mal... 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          3.4,
+          "Wie komme ich hier raus?",
+          "KUUNAH"
+        ],
+        [
+          3.5,
+          8,
+          "Nein, ich bin rausgekommen, übrigens.",
+          "KUUNAH"
+        ],
+        [
+          8.7,
+          11.8,
+          "Oh, warte mal, warte mal!",
+          "KUUNAH"
+        ],
+        [
+          12.1,
+          15,
+          "Macht das, um mich zu nerven!",
+          "KUUNAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kuunah",
+  "credit": "Clip: Kuunah (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.76,
+      0.21,
+      0.24
+    ],
+    [
+      0.87,
+      0.94,
+      0.13,
+      0.06
+    ]
+  ]
+}

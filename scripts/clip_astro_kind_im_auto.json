@@ -1,0 +1,44 @@
+{
+  "id": "clip_astro_kind_im_auto",
+  "source": "https://www.twitch.tv/astroandluigi/clip/GiftedAffluentDiamondCharlietheUnicorn-Fnl2BWpP_8xXlKxh",
+  "layout": "fill",
+  "hook": "WER SITZT DA HINTEN?",
+  "hook_full": true,
+  "title": "Da sitzt ein Kind in meinem Auto #shorts",
+  "description": "Erst die Explosion, dann der falsche Wagen. Original-Clip: Astro – https://www.twitch.tv/astroandluigi/clip/GiftedAffluentDiamondCharlietheUnicorn-Fnl2BWpP_8xXlKxh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #explosion #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "explosion",
+    "lustig"
+  ],
+  "tiktok": "Da sitzt ein Kind in meinem Auto 💥 #gta6 #gtavi #fyp",
+  "instagram": "Da sitzt ein Kind in meinem Auto 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 46,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          3,
+          "Hey, Leute!",
+          "ASTRO"
+        ],
+        [
+          38.5,
+          42,
+          "Da sitzt irgendein Kind in meinem Auto!",
+          "ASTRO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Astro",
+  "credit": "Clip: astroandluigi (Twitch)"
+}

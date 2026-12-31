@@ -1,0 +1,46 @@
+{
+  "id": "clip_tanis_escooter",
+  "source": "https://www.twitch.tv/tanisb/clip/FamousSeductiveFungusHumbleLife-jx7MgmfcoiR0LM-5",
+  "layout": "fill",
+  "hook": "HAT KEINER GESEHEN",
+  "hook_full": true,
+  "title": "Hat keiner gesehen! #shorts",
+  "description": "E-Scooter fahren ist schwerer als gedacht. Original-Clip: Tanis – https://www.twitch.tv/tanisb/clip/FamousSeductiveFungusHumbleLife-jx7MgmfcoiR0LM-5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #escooter #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "escooter",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Hat keiner gesehen! 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Hat keiner gesehen! 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 9,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.8,
+          6,
+          "Hat keiner gesehen.",
+          "TANIS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Tanis",
+  "credit": "Clip: TanisB (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

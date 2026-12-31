@@ -1,0 +1,64 @@
+{
+  "id": "clip_justin_seggel",
+  "source": "https://www.twitch.tv/justinjvy/clip/PlayfulFancyBeanAMPEnergyCherry-eZ19SxwnhYet-zgf",
+  "layout": "fill",
+  "hook": "EY, DU SEGGEL!",
+  "hook_full": true,
+  "title": "Ey, du Seggel! #shorts",
+  "description": "Mitten auf der Autobahn aussteigen: keine gute Idee. Original-Clip: Justin – https://www.twitch.tv/justinjvy/clip/PlayfulFancyBeanAMPEnergyCherry-eZ19SxwnhYet-zgf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #autobahn #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "autobahn",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Ey, du Seggel! 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Ey, du Seggel! 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 31.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Keine Spuren.",
+          "JUSTIN"
+        ],
+        [
+          4,
+          6,
+          "Ey, du Seggel!",
+          "JUSTIN"
+        ],
+        [
+          9.5,
+          11.5,
+          "Jetzt wollen wir …",
+          "JUSTIN"
+        ],
+        [
+          12.5,
+          14,
+          "Au!",
+          "JUSTIN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Justin",
+  "credit": "Clip: justinjvy (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

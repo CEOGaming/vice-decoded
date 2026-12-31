@@ -1,0 +1,45 @@
+{
+  "id": "clip_danny_kratzer",
+  "source": "https://www.twitch.tv/dannynymous/clip/NastyBlitheCasetteRlyTho-nPBe3U7uMoLfSKtf",
+  "layout": "fill",
+  "hook": "NUR EIN LEICHTER KRATZER",
+  "hook_full": true,
+  "title": "Nur ein leichter Kratzer #shorts",
+  "description": "Entspannte Fahrt über den Highway, bis es kracht. Original-Clip: Danny – https://www.twitch.tv/dannynymous/clip/NastyBlitheCasetteRlyTho-nPBe3U7uMoLfSKtf\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Nur ein leichter Kratzer 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Nur ein leichter Kratzer 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Danny",
+  "credit": "Clip: dannynymous (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.76,
+      0.62,
+      0.24,
+      0.07
+    ]
+  ]
+}

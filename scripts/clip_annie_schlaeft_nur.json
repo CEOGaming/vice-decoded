@@ -1,0 +1,56 @@
+{
+  "id": "clip_annie_schlaeft_nur",
+  "source": "https://www.twitch.tv/anniebingbing/clip/ResilientCallousPrariedogNononoCat-cj8ZdrWzI5M85PDV",
+  "layout": "fill",
+  "hook": "DER SCHLÄFT NUR",
+  "hook_full": true,
+  "title": "Der schläft nur, versprochen #shorts",
+  "description": "Ihr Plan ist fast perfekt. Original-Clip: Annie – https://www.twitch.tv/anniebingbing/clip/ResilientCallousPrariedogNononoCat-cj8ZdrWzI5M85PDV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Der schläft nur, versprochen 😴 #gta6 #gtavi #fyp",
+  "instagram": "Der schläft nur, versprochen 😴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          3.5,
+          "Okay, wo tu ich den jetzt hin?",
+          "ANNIE"
+        ],
+        [
+          3.6,
+          6.2,
+          "Hat wer eine Mülltonne gesehen?",
+          "ANNIE"
+        ],
+        [
+          6.3,
+          17,
+          "Oder ich lass es so aussehen, als würde er schlafen.",
+          "ANNIE"
+        ],
+        [
+          17.1,
+          19.8,
+          "Perfekt!",
+          "ANNIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Annie",
+  "credit": "Clip: anniebingbing (Twitch)"
+}

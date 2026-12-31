@@ -1,0 +1,76 @@
+{
+  "id": "clip_milli_autopilot",
+  "source": "https://www.twitch.tv/millimiklive/clip/InspiringCharmingDunlinDancingBanana-5OZkVfa0Bv3ICfnA",
+  "layout": "fill",
+  "hook": "GTA 6 HAT AUTOPILOT?",
+  "hook_full": true,
+  "title": "Das Auto fährt von allein #shorts",
+  "description": "So sieht der Autopilot im Kinomodus aus. Original-Clip: Milli – https://www.twitch.tv/millimiklive/clip/InspiringCharmingDunlinDancingBanana-5OZkVfa0Bv3ICfnA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #autopilot #kinomodus #tipp",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "autopilot",
+    "kinomodus",
+    "tipp"
+  ],
+  "tiktok": "Das Auto fährt von allein 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Das Auto fährt von allein 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 31.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.7,
+          4.6,
+          "Ist das Autopilot? Der fährt echt langsam.",
+          "MILLI"
+        ],
+        [
+          4.7,
+          7,
+          "Kinomodus starten.",
+          "MILLI"
+        ],
+        [
+          12.9,
+          16,
+          "Oh, Autopilot! Woah!",
+          "MILLI"
+        ],
+        [
+          21.3,
+          26.5,
+          "Das ist irgendwie schön, die ganze Landschaft.",
+          "MILLI"
+        ],
+        [
+          27,
+          31,
+          "Aber jetzt fährst du nur noch zwei Meilen pro Stunde.",
+          "MILLI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Milli",
+  "credit": "Clip: MilliMikLive (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.26,
+      0.31,
+      0.27
+    ]
+  ]
+}

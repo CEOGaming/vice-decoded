@@ -1,0 +1,64 @@
+{
+  "id": "clip_jaybroski_npc_fahrer",
+  "source": "https://www.twitch.tv/jaybroski/clip/BadRelentlessSharkFreakinStinkin-8Unf5A5LT_y15EcX",
+  "layout": "fill",
+  "hook": "NPCS AM STEUER",
+  "hook_full": true,
+  "title": "Diese NPCs sind völlig irre #shorts",
+  "description": "Wer hat denen den Führerschein gegeben? Original-Clip: Jay – https://www.twitch.tv/jaybroski/clip/BadRelentlessSharkFreakinStinkin-8Unf5A5LT_y15EcX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Diese NPCs sind völlig irre 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Diese NPCs sind völlig irre 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          4,
+          6,
+          "Na, was geht, Blue?",
+          "JAY"
+        ],
+        [
+          17.7,
+          21,
+          "Ich sterbe gleich!",
+          "JAY"
+        ],
+        [
+          21.9,
+          25,
+          "Bringt mich doch gleich um!",
+          "JAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jay",
+  "credit": "Clip: JayBroski (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.7,
+      0.22,
+      0.09
+    ]
+  ]
+}

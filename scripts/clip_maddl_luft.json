@@ -1,0 +1,46 @@
+{
+  "id": "clip_maddl_luft",
+  "source": "https://www.twitch.tv/maddldaddl/clip/FastHotNuggetsTBTacoLeft-aIzOC6wOW3R37t7g",
+  "layout": "fill",
+  "hook": "WAS HAST DU GELADEN?",
+  "hook_full": true,
+  "title": "Maddl geht in die Luft #shorts",
+  "description": "Eine ganz normale Lieferung über die Baustelle. Original-Clip: Maddl – https://www.twitch.tv/maddldaddl/clip/FastHotNuggetsTBTacoLeft-aIzOC6wOW3R37t7g\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #explosion #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "explosion",
+    "lustig"
+  ],
+  "tiktok": "Maddl geht in die Luft 💥 #gta6 #gtavi #fyp",
+  "instagram": "Maddl geht in die Luft 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 3.5,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          13.5,
+          15.5,
+          "Ich glaube aber, das ist sehr…",
+          "MADDL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Maddl",
+  "credit": "Clip: MaddlDaddl (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

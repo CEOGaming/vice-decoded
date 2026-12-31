@@ -1,0 +1,45 @@
+{
+  "id": "clip_maxi_krabbe",
+  "source": "https://www.twitch.tv/maxiliecuy/clip/ClearOpenKaleRedCoat-rVFs7wjfS5tfmWhc",
+  "layout": "fill",
+  "hook": "MR. KRABS WAR IM GYM",
+  "hook_full": true,
+  "title": "Mr. Krabs war im Gym #shorts",
+  "description": "Diese Krabbe hat eindeutig trainiert. Original-Clip: Maxi – https://www.twitch.tv/maxiliecuy/clip/ClearOpenKaleRedCoat-rVFs7wjfS5tfmWhc\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #krabbe #tiere #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "krabbe",
+    "tiere",
+    "lustig"
+  ],
+  "tiktok": "Mr. Krabs war im Gym 🦀 #gta6 #gtavi #fyp",
+  "instagram": "Mr. Krabs war im Gym 🦀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Maxi",
+  "credit": "Clip: maxiliecuy (Twitch)",
+  "mask": [
+    [
+      0.75,
+      0.58,
+      0.25,
+      0.15
+    ],
+    [
+      0.84,
+      0.82,
+      0.16,
+      0.18
+    ]
+  ]
+}

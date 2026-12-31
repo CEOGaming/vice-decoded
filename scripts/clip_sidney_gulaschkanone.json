@@ -1,0 +1,46 @@
+{
+  "id": "clip_sidney_gulaschkanone",
+  "source": "https://www.twitch.tv/sidneysmt/clip/StupidThirstySalamanderTriHard-Sg1KxKp7i1NFHHww",
+  "layout": "fill",
+  "hook": "OH MEIN GOTT!",
+  "hook_full": true,
+  "title": "Gulaschkanone voraus #shorts",
+  "description": "Achtet auf die Kreuzung. Original-Clip: Sidney – https://www.twitch.tv/sidneysmt/clip/StupidThirstySalamanderTriHard-Sg1KxKp7i1NFHHww\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #verkehr #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "verkehr",
+    "lustig"
+  ],
+  "tiktok": "Gulaschkanone voraus 😳 #gta6 #gtavi #fyp",
+  "instagram": "Gulaschkanone voraus 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.8,
+          9.5,
+          "Oh mein Gott!",
+          "SIDNEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Sidney",
+  "credit": "Clip: sidneysmt (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

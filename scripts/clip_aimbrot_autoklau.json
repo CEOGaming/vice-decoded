@@ -1,0 +1,112 @@
+{
+  "id": "clip_aimbrot_autoklau",
+  "source": "https://www.twitch.tv/aimbrot/clip/ElegantDignifiedMacaroniSwiftRage-KxFGLqHn17ADZP5e",
+  "layout": "fill",
+  "hook": "WO IST MEIN AUTO?",
+  "hook_full": true,
+  "title": "Wo zur Hölle ist mein Auto? #shorts",
+  "description": "Frisch getunt und keine Minute später schon Ärger. Original-Clip: Aimbrot – https://www.twitch.tv/aimbrot/clip/ElegantDignifiedMacaroniSwiftRage-KxFGLqHn17ADZP5e\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #diebstahl #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "diebstahl",
+    "lustig"
+  ],
+  "tiktok": "Wo zur Hölle ist mein Auto? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wo zur Hölle ist mein Auto? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          19.3,
+          21,
+          "Oh, shit!",
+          "AIMBROT"
+        ],
+        [
+          23.6,
+          25,
+          "Hey!",
+          "AIMBROT"
+        ],
+        [
+          30.1,
+          32,
+          "Hallo? Nee, nee!",
+          "AIMBROT"
+        ],
+        [
+          35.6,
+          37.7,
+          "Das ist jetzt nicht passiert!",
+          "AIMBROT"
+        ],
+        [
+          37.8,
+          39.4,
+          "Die will mich verarschen!",
+          "AIMBROT"
+        ],
+        [
+          39.5,
+          42.3,
+          "Warte mal, ist Jason noch drin?",
+          "AIMBROT"
+        ],
+        [
+          42.4,
+          44.3,
+          "Nee!",
+          "AIMBROT"
+        ],
+        [
+          44.4,
+          47.5,
+          "Scheiße, mein Auto!",
+          "AIMBROT"
+        ],
+        [
+          48,
+          50.5,
+          "Stopp, das kann nicht passiert sein!",
+          "AIMBROT"
+        ],
+        [
+          50.6,
+          54,
+          "Nein, nein, nein! Ist das jetzt für immer weg?",
+          "AIMBROT"
+        ],
+        [
+          55.4,
+          58,
+          "Nein, nein, nein, nein!",
+          "AIMBROT"
+        ],
+        [
+          58.2,
+          60,
+          "Wo zur Hölle ist mein Auto?",
+          "AIMBROT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Aimbrot",
+  "credit": "Clip: aimbrot (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}
