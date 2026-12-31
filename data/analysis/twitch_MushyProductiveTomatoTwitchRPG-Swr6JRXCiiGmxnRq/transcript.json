@@ -1,0 +1,45 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "Ah, je sais pas si."
+    },
+    {
+      "start": 11.4,
+      "end": 12.1,
+      "text": "C'est lui ?"
+    },
+    {
+      "start": 13.3,
+      "end": 14.3,
+      "text": "Mais oui, c'est lui ?"
+    },
+    {
+      "start": 14.7,
+      "end": 15.3,
+      "text": "Et ici."
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Attends, je suis perdu, c'est quel ?"
+    },
+    {
+      "start": 21.9,
+      "end": 23.4,
+      "text": "Il vient de se faire bouffer sa grand-mère."
+    },
+    {
+      "start": 27.2,
+      "end": 27.7,
+      "text": "Oui !"
+    },
+    {
+      "start": 27.7,
+      "end": 28.7,
+      "text": "Vas-y, bat toi !"
+    }
+  ]
+}

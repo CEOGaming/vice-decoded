@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Bon c'est parti"
+    },
+    {
+      "start": 2.3,
+      "end": 4.3,
+      "text": "à main je suis de mauvais côté"
+    },
+    {
+      "start": 4.3,
+      "end": 10.5,
+      "text": "pas je me prenne aussi l'hélico"
+    },
+    {
+      "start": 10.5,
+      "end": 11.5,
+      "text": "ok"
+    },
+    {
+      "start": 11.5,
+      "end": 20.5,
+      "text": "je suis pas mal là"
+    },
+    {
+      "start": 20.5,
+      "end": 21.5,
+      "text": "je suis pas mal"
+    },
+    {
+      "start": 21.5,
+      "end": 23.5,
+      "text": "nickel"
+    },
+    {
+      "start": 23.5,
+      "end": 28.2,
+      "text": "premier coup"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "c'est bon, nickel"
+    }
+  ]
+}

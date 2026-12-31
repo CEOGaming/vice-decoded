@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Heu, hop, hop."
+    },
+    {
+      "start": 4.9,
+      "end": 13.8,
+      "text": "Ok, il m'a fait mal."
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "J'avais pas vu."
+    },
+    {
+      "start": 14.8,
+      "end": 20.8,
+      "text": "Bah voilà, nickel."
+    },
+    {
+      "start": 20.8,
+      "end": 27.0,
+      "text": "Encore mon braquel."
+    }
+  ]
+}

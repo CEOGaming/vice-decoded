@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 3.4,
+      "end": 6.4,
+      "text": "Oh, die kommt hier hin und dann sieht man die Schnee."
+    },
+    {
+      "start": 7.4,
+      "end": 8.4,
+      "text": "Hi!"
+    },
+    {
+      "start": 8.4,
+      "end": 13.0,
+      "text": "Hier sind von dem Waldeck, der hat die eingelegt."
+    },
+    {
+      "start": 13.0,
+      "end": 19.0,
+      "text": "Oh Dambi, wie kann man so bierig sein?"
+    },
+    {
+      "start": 19.0,
+      "end": 20.0,
+      "text": "Ja?"
+    },
+    {
+      "start": 20.0,
+      "end": 29.7,
+      "text": "Alter!"
+    }
+  ]
+}

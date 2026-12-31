@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 3.4,
+      "end": 5.4,
+      "text": "Hallo?"
+    },
+    {
+      "start": 5.4,
+      "end": 9.4,
+      "text": "Hallo, excuse me."
+    },
+    {
+      "start": 29.6,
+      "end": 31.6,
+      "text": "Omi ist mad, so."
+    },
+    {
+      "start": 35.2,
+      "end": 37.2,
+      "text": "Sorry, oh no."
+    }
+  ]
+}

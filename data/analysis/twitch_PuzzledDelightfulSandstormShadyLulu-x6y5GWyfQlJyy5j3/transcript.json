@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.9,
+      "text": "... la la la la la la la la la..."
+    },
+    {
+      "start": 8.9,
+      "end": 12.6,
+      "text": "Acurrucadito, sueste en los pollitos..."
+    },
+    {
+      "start": 12.6,
+      "end": 14.9,
+      "text": "...pollitos, hasta el otro día."
+    },
+    {
+      "start": 14.9,
+      "end": 22.6,
+      "text": "Torres de Ctrl."
+    },
+    {
+      "start": 22.6,
+      "end": 25.9,
+      "text": "Aprilzando próximo..."
+    },
+    {
+      "start": 25.9,
+      "end": 29.7,
+      "text": "Aterrizaje"
+    }
+  ]
+}

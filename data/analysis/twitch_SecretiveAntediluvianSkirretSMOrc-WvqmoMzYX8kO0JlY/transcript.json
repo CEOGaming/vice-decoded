@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "Il est traumatisé monsieur, il a juste nettoyé les toilettes."
+    },
+    {
+      "start": 3.0,
+      "end": 8.0,
+      "text": "Il faut le laisser exprimer son traumatisme."
+    },
+    {
+      "start": 8.0,
+      "end": 15.5,
+      "text": "D'accord, pardonnez-moi de mes opportunations."
+    },
+    {
+      "start": 15.5,
+      "end": 17.5,
+      "text": "Après il a raison, il doit parler de ce qu'il veut."
+    },
+    {
+      "start": 17.5,
+      "end": 20.5,
+      "text": "Il est traumatisé, il avait besoin d'en parler."
+    },
+    {
+      "start": 20.5,
+      "end": 25.8,
+      "text": "Je suis d'accord. Et il faut faire quoi d'autre ?"
+    },
+    {
+      "start": 25.8,
+      "end": 29.8,
+      "text": "J'ai fait 10 minutes de cachot, j'ai fait les toilettes."
+    },
+    {
+      "start": 29.8,
+      "end": 31.8,
+      "text": "Et dans la toilette, ça s'est mal pensé."
+    },
+    {
+      "start": 31.8,
+      "end": 35.8,
+      "text": "Du coup, il m'a dit ce que je m'appelle quénette la mouille."
+    },
+    {
+      "start": 35.8,
+      "end": 37.8,
+      "text": "Ah, ça vous fait rigoler."
+    }
+  ]
+}

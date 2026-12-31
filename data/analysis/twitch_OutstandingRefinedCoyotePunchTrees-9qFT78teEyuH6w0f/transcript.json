@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ah, il faut l'aider, hein. Elle va être contente."
+    },
+    {
+      "start": 8.8,
+      "end": 9.6,
+      "text": "Qu'est-ce qu'elle a dit ?"
+    },
+    {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Kiss my..."
+    },
+    {
+      "start": 10.6,
+      "end": 12.0,
+      "text": "Elle a dit d'embrasser son..."
+    },
+    {
+      "start": 12.0,
+      "end": 13.2,
+      "text": "Qu'est-ce qu'elle a dit ?"
+    },
+    {
+      "start": 13.2,
+      "end": 14.8,
+      "text": "Elle a bien dit ce que j'ai entendu !"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "J'ai même pas vu marqué, mais j'ai compris !"
+    },
+    {
+      "start": 17.8,
+      "end": 19.8,
+      "text": "Mais j'aimerais bien ! J'aimerais bien !"
+    },
+    {
+      "start": 21.0,
+      "end": 21.8,
+      "text": "Ah !"
+    }
+  ]
+}

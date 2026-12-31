@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 4.3,
+      "text": "Nombre no nombre no nombre no nombre no"
+    },
+    {
+      "start": 5.7,
+      "end": 23.1,
+      "text": "Me gana el coche acabado aquí me da igual ha sido cine ha sido cine"
+    },
+    {
+      "start": 26.0,
+      "end": 29.6,
+      "text": "Ha sido cine como le hemos robado la carrera tío"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.6,
+      "text": "Du musst doch hier oben hier reinkommen!"
+    },
+    {
+      "start": 3.6,
+      "end": 6.9,
+      "text": "Sagt er er."
+    },
+    {
+      "start": 6.9,
+      "end": 23.6,
+      "text": "Schneide. Hier, guck mal."
+    },
+    {
+      "start": 23.6,
+      "end": 25.6,
+      "text": "Bin schon drin."
+    }
+  ]
+}

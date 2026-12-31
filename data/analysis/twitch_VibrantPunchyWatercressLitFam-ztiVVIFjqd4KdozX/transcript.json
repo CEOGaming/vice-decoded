@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "Where do you sell your pants at?"
+    },
+    {
+      "start": 1.7,
+      "end": 2.8,
+      "text": "Oh, there's the board shorts."
+    },
+    {
+      "start": 3.8,
+      "end": 4.9,
+      "text": "It's giveaway time!"
+    },
+    {
+      "start": 5.2,
+      "end": 6.9,
+      "text": "Giveaway time!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.0,
+      "text": "Alright, I got you."
+    },
+    {
+      "start": 8.3,
+      "end": 9.8,
+      "text": "Oh yeah, that's beautiful."
+    },
+    {
+      "start": 12.4,
+      "end": 15.9,
+      "text": "Alright, Chad, we're giving away another copy of Grand Theft Auto 6"
+    },
+    {
+      "start": 15.9,
+      "end": 18.7,
+      "text": "on the PlayStation or Xbox, depending on which one you play."
+    },
+    {
+      "start": 18.7,
+      "end": 19.5,
+      "text": "You can choose."
+    },
+    {
+      "start": 19.6,
+      "end": 20.7,
+      "text": "This one goes to Twitch Chat."
+    },
+    {
+      "start": 20.7,
+      "end": 22.2,
+      "text": "If you want to win, all you got to do"
+    },
+    {
+      "start": 22.6,
+      "end": 23.7,
+      "text": "is type in"
+    }
+  ]
+}

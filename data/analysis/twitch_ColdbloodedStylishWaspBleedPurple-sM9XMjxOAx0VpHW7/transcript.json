@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Geht raus, mein Lieber. Dankeschön für die angeheftete Nachricht."
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Wie geile Sau."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Bester Mod, sag ich dir, wie es ist."
+    },
+    {
+      "start": 7.0,
+      "end": 21.5,
+      "text": "Oh, zum Geier bin ich hier."
+    },
+    {
+      "start": 21.5,
+      "end": 27.2,
+      "text": "Hä? Ist das so ein Güterbahnhof oder was?"
+    },
+    {
+      "start": 28.2,
+      "end": 29.2,
+      "text": "Tatsache."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 4.1,
+      "text": "Merci Claire, trop lent, trop lent !"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "Ça c'est un truc que la merde !"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Ah c'est ça, c'est ça, comme on compte."
+    },
+    {
+      "start": 12.1,
+      "end": 39.6,
+      "text": "Allez, on y va, on y va, on y va, on y va, on y va, on y va, on y va, on y va, on y va, on y va, on y va, on y va !"
+    }
+  ]
+}

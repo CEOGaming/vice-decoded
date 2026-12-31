@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 4.0,
+      "text": "De rien Céline, de rien Céline, il n'y a pas de soucis Céline, je sais que tu l'attendais."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Je sais que tu l'attendais."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Je sais, de rien, de rien."
+    }
+  ]
+}

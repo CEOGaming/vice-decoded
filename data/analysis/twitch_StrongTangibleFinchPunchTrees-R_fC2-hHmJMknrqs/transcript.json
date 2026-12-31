@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "Allez c'est bon, on va attiquer le mode vénère."
+    },
+    {
+      "start": 7.4,
+      "end": 9.4,
+      "text": "C'est parti ! C'est parti, c'est parti !"
+    },
+    {
+      "start": 10.4,
+      "end": 12.4,
+      "text": "Qu'est-ce qu'il fait ? Qu'est-ce qu'il fait ? C'est pas le moment de mettre ça là."
+    },
+    {
+      "start": 12.4,
+      "end": 20.5,
+      "text": "Hé ! Il est où là ? Ils sont à coudre."
+    },
+    {
+      "start": 21.5,
+      "end": 24.5,
+      "text": "Il est où ? Il est là-bas ! Il est là-bas !"
+    }
+  ]
+}

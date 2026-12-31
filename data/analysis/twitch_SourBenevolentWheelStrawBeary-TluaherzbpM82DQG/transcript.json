@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 12.5,
+      "text": "el coche está casca"
+    },
+    {
+      "start": 12.5,
+      "end": 21.5,
+      "text": "a lo mejor no pierden más confianza con él"
+    },
+    {
+      "start": 21.5,
+      "end": 24.5,
+      "text": "hacer más misiones para desbloquear al hijo"
+    }
+  ]
+}

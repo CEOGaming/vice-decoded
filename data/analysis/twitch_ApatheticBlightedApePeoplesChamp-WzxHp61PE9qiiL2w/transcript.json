@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I'm not going to"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'm not going to"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "I'm not going to"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "I'm not going to"
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Danny"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Eddie Fiend"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Eddie Fiend"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Fiend"
+    },
+    {
+      "start": 16.0,
+      "end": 26.4,
+      "text": "Fiend"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "Banger come on now"
+    }
+  ]
+}

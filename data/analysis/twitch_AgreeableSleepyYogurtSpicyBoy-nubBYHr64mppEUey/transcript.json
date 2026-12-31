@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "You come any closer. I'll fly."
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "text": "Here I go!"
+    },
+    {
+      "start": 12.5,
+      "end": 13.5,
+      "text": "Thanks, dude."
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "What's wrong with you?"
+    },
+    {
+      "start": 15.5,
+      "end": 18.5,
+      "text": "I don't think I can feel my face."
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "text": "Don't worry, we'll get you to the dead already."
+    },
+    {
+      "start": 20.5,
+      "end": 23.5,
+      "text": "I don't even know you people. Hey, where are we going?"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Hey, tell me where we're going."
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Can you just stay back, please?"
+    },
+    {
+      "start": 27.5,
+      "end": 30.5,
+      "text": "There's a magical place, lots of chocolate."
+    },
+    {
+      "start": 31.5,
+      "end": 33.5,
+      "text": "What kind of chocolate is this guy on?"
+    },
+    {
+      "start": 33.5,
+      "end": 35.5,
+      "text": "Whatever happened to a meteorite by now?"
+    },
+    {
+      "start": 35.5,
+      "end": 38.5,
+      "text": "Yeah, they're gonna have fun taking this guy's prints."
+    },
+    {
+      "start": 38.5,
+      "end": 42.5,
+      "text": "Oh man, can you imagine? Jesus Christ."
+    },
+    {
+      "start": 42.5,
+      "end": 45.5,
+      "text": "Dispatch, suspect is in custody."
+    }
+  ]
+}

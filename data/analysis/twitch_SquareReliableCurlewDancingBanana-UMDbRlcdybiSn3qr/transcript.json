@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "And then I'll go back."
+    },
+    {
+      "start": 2.0,
+      "end": 6.5,
+      "text": "I'm not gonna die today."
+    },
+    {
+      "start": 6.5,
+      "end": 10.1,
+      "text": "I'm not gonna die today!"
+    },
+    {
+      "start": 10.1,
+      "end": 13.6,
+      "text": "Someone click that."
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "Someone please click that."
+    }
+  ]
+}

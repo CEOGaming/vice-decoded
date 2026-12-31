@@ -1,0 +1,80 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Happy New Year from Poland! Happy New Year!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Yes!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "All right."
+    },
+    {
+      "start": 6.0,
+      "end": 8.1,
+      "text": "Okay. Happy New Year from Australia!"
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "Happy New Year, guys!"
+    },
+    {
+      "start": 10.1,
+      "end": 12.1,
+      "text": "Oh, sorry, sorry, sorry, sorry!"
+    },
+    {
+      "start": 12.1,
+      "end": 20.7,
+      "text": "No, no, no!"
+    },
+    {
+      "start": 20.7,
+      "end": 22.7,
+      "text": "Why just freaking minus"
+    },
+    {
+      "start": 22.7,
+      "end": 24.7,
+      "text": "$136, I guess?"
+    },
+    {
+      "start": 24.7,
+      "end": 26.7,
+      "text": "$100? Okay."
+    },
+    {
+      "start": 26.7,
+      "end": 29.9,
+      "text": "I pressed triangle too early."
+    },
+    {
+      "start": 29.9,
+      "end": 33.9,
+      "text": "Don't you just love"
+    },
+    {
+      "start": 33.9,
+      "end": 35.9,
+      "text": "wasting money for no reason?"
+    },
+    {
+      "start": 35.9,
+      "end": 37.9,
+      "text": "It's my favorite thing."
+    },
+    {
+      "start": 37.9,
+      "end": 39.9,
+      "text": "Happy New Year!"
+    }
+  ]
+}

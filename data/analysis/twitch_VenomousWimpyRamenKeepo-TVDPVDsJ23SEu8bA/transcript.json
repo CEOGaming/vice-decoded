@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.8,
+      "end": 9.8,
+      "text": "There it goes!"
+    },
+    {
+      "start": 9.8,
+      "end": 10.8,
+      "text": "Come on! Let's bounce!"
+    },
+    {
+      "start": 10.8,
+      "end": 12.8,
+      "text": "Okay, security's backed up."
+    },
+    {
+      "start": 12.8,
+      "end": 14.8,
+      "text": "Quick, push it and let's go!"
+    }
+  ]
+}

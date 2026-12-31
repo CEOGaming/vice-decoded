@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Oh, speed this thing up!"
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Put your foot down!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Get out of the way!"
+    }
+  ]
+}

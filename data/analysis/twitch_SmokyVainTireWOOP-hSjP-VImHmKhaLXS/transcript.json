@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.3,
+      "end": 6.3,
+      "text": "Oh no, I've just hit the... Oh no, I just hit the place."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Not again!"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Burn on the bleeding!"
+    }
+  ]
+}

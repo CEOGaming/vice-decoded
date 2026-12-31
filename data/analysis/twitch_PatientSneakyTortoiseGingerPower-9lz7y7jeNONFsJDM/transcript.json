@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Fun. Get on the scooter."
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Just get on the scooter."
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Come on, Descent."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Descent, I don't want you on my scooter. Get your own."
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "Exactly."
+    },
+    {
+      "start": 11.0,
+      "end": 14.8,
+      "text": "Oh no."
+    },
+    {
+      "start": 14.8,
+      "end": 17.8,
+      "text": "No, no, no, no, no, no. I'm not your perpetrator."
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "No, I'm not your perpet-"
+    },
+    {
+      "start": 18.8,
+      "end": 19.8,
+      "text": "No!"
+    }
+  ]
+}

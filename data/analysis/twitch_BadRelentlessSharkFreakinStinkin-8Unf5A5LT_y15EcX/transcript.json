@@ -3,13 +3,33 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 9.4,
-      "text": "Patti sub blue. I like"
+      "end": 4.4,
+      "text": "C. Patty?"
     },
     {
-      "start": 18.3,
-      "end": 23.6,
-      "text": "To kill me"
+      "start": 4.4,
+      "end": 9.0,
+      "text": "Sup, blue?"
+    },
+    {
+      "start": 9.0,
+      "end": 12.7,
+      "text": "I ain't lie."
+    },
+    {
+      "start": 12.7,
+      "end": 17.7,
+      "text": "Crazy bitch!"
+    },
+    {
+      "start": 17.7,
+      "end": 21.9,
+      "text": "I'm about to die."
+    },
+    {
+      "start": 21.9,
+      "end": 22.8,
+      "text": "Kill me!"
     }
   ]
 }
