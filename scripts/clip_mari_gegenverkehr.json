@@ -1,0 +1,70 @@
+{
+  "id": "clip_mari_gegenverkehr",
+  "source": "https://www.twitch.tv/mari/clip/PeppyLivelyHerringDancingBaby-1n7Cm9HFIJFkcTnM",
+  "layout": "fill",
+  "hook": "WER MACHT DENN SOWAS?",
+  "hook_full": true,
+  "title": "Wer macht denn sowas? #shorts",
+  "description": "Der Gegenverkehr lenkt einfach voll rein. Original-Clip: Mari – https://www.twitch.tv/mari/clip/PeppyLivelyHerringDancingBaby-1n7Cm9HFIJFkcTnM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Wer macht denn sowas? 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Wer macht denn sowas? 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 6,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          12.6,
+          14,
+          "Ja, ich glaub, ich hab alles.",
+          "MARI"
+        ],
+        [
+          14.1,
+          18,
+          "Fühlt sich aber nicht nach genug an.",
+          "MARI"
+        ],
+        [
+          24,
+          26.7,
+          "Meine Güte, wer macht denn sowas?",
+          "MARI"
+        ],
+        [
+          26.8,
+          29.5,
+          "Du siehst, da kommt einer, und lenkst rein?",
+          "MARI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Mari",
+  "credit": "Clip: MARI (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.7,
+      0,
+      0.3,
+      0.11
+    ]
+  ]
+}

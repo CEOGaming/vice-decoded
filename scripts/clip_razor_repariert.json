@@ -1,0 +1,70 @@
+{
+  "id": "clip_razor_repariert",
+  "source": "https://www.twitch.tv/razor_horn17/clip/SwissJazzyChinchillaDatSheffy-Ex96T__SacTeaBT3",
+  "layout": "fill",
+  "hook": "GERADE ERST REPARIERT!",
+  "hook_full": true,
+  "title": "Ich hab das Auto gerade erst repariert! #shorts",
+  "description": "Dieses Auto hatte keine Chance. Original-Clip: Razor – https://www.twitch.tv/razor_horn17/clip/SwissJazzyChinchillaDatSheffy-Ex96T__SacTeaBT3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #explosion #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "explosion",
+    "lustig"
+  ],
+  "tiktok": "Gerade erst repariert! 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Gerade erst repariert! 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 5,
+      "end": 52,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.4,
+          11,
+          "Oh Gott, ich brenne!",
+          "RAZOR"
+        ],
+        [
+          19.2,
+          27,
+          "Ich hab das Auto gerade erst repariert, Bruder! Nein!",
+          "RAZOR"
+        ],
+        [
+          28.1,
+          35.2,
+          "Oh mein Gott, mein Tank läuft aus! Nein!",
+          "RAZOR"
+        ],
+        [
+          36.7,
+          40,
+          "Nein, raus hier, raus hier!",
+          "RAZOR"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Razor",
+  "credit": "Clip: razor_horn17 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.76,
+      0.48,
+      0.24,
+      0.52
+    ]
+  ]
+}

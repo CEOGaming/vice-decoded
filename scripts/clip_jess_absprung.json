@@ -1,0 +1,82 @@
+{
+  "id": "clip_jess_absprung",
+  "source": "https://www.twitch.tv/jesscapricorn/clip/GrotesqueReliableMomNerfRedBlaster-BNmE3idJMRU7WJQM",
+  "layout": "fill",
+  "hook": "SPRING ODER SEI FEIGE",
+  "hook_full": true,
+  "title": "Sie ist nicht gesprungen! #shorts",
+  "description": "Der große Sprung von der Plattform klappt nicht ganz. Original-Clip: Jess – https://www.twitch.tv/jesscapricorn/clip/GrotesqueReliableMomNerfRedBlaster-BNmE3idJMRU7WJQM\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Spring oder sei feige 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Spring oder sei feige 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 37.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.4,
+          "Leute, seid ihr bereit? Ich spring jetzt runter!",
+          "JESS"
+        ],
+        [
+          3.5,
+          8,
+          "Von der Hubschrauber-Plattform, mein ich.",
+          "JESS"
+        ],
+        [
+          10.1,
+          14,
+          "Nein! Was bin ich, ein Feigling?",
+          "JESS"
+        ],
+        [
+          28.9,
+          31.8,
+          "Sie ist nicht gesprungen!",
+          "JESS"
+        ],
+        [
+          31.9,
+          35,
+          "Ich hab die Taste gehämmert und bin gerannt!",
+          "JESS"
+        ],
+        [
+          35.1,
+          37.4,
+          "Warum ist sie nicht gesprungen?",
+          "JESS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jess",
+  "credit": "Clip: JessCapricorn (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.76,
+      0.64,
+      0.24,
+      0.13
+    ]
+  ]
+}

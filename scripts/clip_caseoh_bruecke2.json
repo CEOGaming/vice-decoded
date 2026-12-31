@@ -1,0 +1,70 @@
+{
+  "id": "clip_caseoh_bruecke2",
+  "source": "https://www.twitch.tv/caseoh_/clip/EsteemedTolerantDinosaurMVGame-0JYQebMCcutHj-3_",
+  "layout": "fill",
+  "hook": "DAS WEITWURF-SPIEL",
+  "hook_full": true,
+  "title": "Wir werfen Zeug von der Brücke #shorts",
+  "description": "CaseOh hat sich ein neues Spiel ausgedacht. Original-Clip: CaseOh – https://www.twitch.tv/caseoh_/clip/EsteemedTolerantDinosaurMVGame-0JYQebMCcutHj-3_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #caseoh #bruecke #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "caseoh",
+    "bruecke",
+    "lustig"
+  ],
+  "tiktok": "Das Weitwurf-Spiel 😂 #gta6 #gtavi #fyp",
+  "instagram": "Das Weitwurf-Spiel 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 8,
+      "end": 52.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.9,
+          17,
+          "Chillt mal, Leute, da kommt wer!",
+          "CASEOH"
+        ],
+        [
+          24.4,
+          27.8,
+          "Ach, das Spiel spielt ihr nicht?",
+          "CASEOH"
+        ],
+        [
+          27.9,
+          36,
+          "Dann spielen wir: Wir werfen Zeug von der Brücke!",
+          "CASEOH"
+        ],
+        [
+          36.1,
+          41.2,
+          "Los geht's. Bobby, bist du bereit?",
+          "CASEOH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CaseOh",
+  "credit": "Clip: caseoh_ (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0,
+      0.22,
+      0.1
+    ]
+  ]
+}

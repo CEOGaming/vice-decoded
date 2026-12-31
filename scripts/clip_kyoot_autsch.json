@@ -1,0 +1,64 @@
+{
+  "id": "clip_kyoot_autsch",
+  "source": "https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE",
+  "layout": "fill",
+  "hook": "LEG DICH NICHT MIT DEM AN",
+  "hook_full": true,
+  "title": "Leg dich nicht mit dem an #shorts",
+  "description": "Große Klappe, und dann tut es weh. Original-Clip: kyootbot – https://www.twitch.tv/kyootbot/clip/CallousEagerChinchillaPMSTwin-eYncB6nzOcOH41RE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tiere #kampf #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tiere",
+    "kampf",
+    "lustig"
+  ],
+  "tiktok": "Leg dich nicht mit dem an 😅 #gta6 #gtavi #fyp",
+  "instagram": "Leg dich nicht mit dem an 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.5,
+          6.4,
+          "Ich bring dich um!",
+          "KYOOTBOT"
+        ],
+        [
+          6.5,
+          9.8,
+          "Warte, ich kann das nicht schlagen?",
+          "KYOOTBOT"
+        ],
+        [
+          10,
+          14,
+          "Au, au, au, au!",
+          "KYOOTBOT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "kyootbot",
+  "credit": "Clip: kyootbot (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.74,
+      0,
+      0.26,
+      0.19
+    ]
+  ]
+}

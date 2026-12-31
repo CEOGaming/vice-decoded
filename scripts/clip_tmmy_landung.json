@@ -1,0 +1,58 @@
+{
+  "id": "clip_tmmy_landung",
+  "source": "https://www.twitch.tv/tmmytuffknuckles/clip/IgnorantAliveFlyRickroll-L_nuh3XpQwWquyQd",
+  "layout": "fill",
+  "hook": "WAS FÜR EINE LANDUNG!",
+  "hook_full": true,
+  "title": "Was für eine Landung! #shorts",
+  "description": "Einmal über die Autobahn und sauber wieder runter. Original-Clip: tmmytuffknuckles – https://www.twitch.tv/tmmytuffknuckles/clip/IgnorantAliveFlyRickroll-L_nuh3XpQwWquyQd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #auto #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "auto",
+    "sprung"
+  ],
+  "tiktok": "Was für eine Landung! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Was für eine Landung! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          11.9,
+          14,
+          "Oh, was für eine tolle Landung!",
+          "TMMY"
+        ],
+        [
+          14.9,
+          16.8,
+          "Wie schön!",
+          "TMMY"
+        ],
+        [
+          16.9,
+          19,
+          "Das war traumhaft.",
+          "TMMY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "tmmytuffknuckles",
+  "credit": "Clip: tmmytuffknuckles (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

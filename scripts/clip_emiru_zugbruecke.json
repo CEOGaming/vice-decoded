@@ -1,0 +1,64 @@
+{
+  "id": "clip_emiru_zugbruecke",
+  "source": "https://www.twitch.tv/emiru/clip/CalmBashfulHippoLeeroyJenkins-pOsjEAGt5mqGvJDs",
+  "layout": "fill",
+  "hook": "KEINE BRÜCKE? KEIN PROBLEM",
+  "hook_full": true,
+  "title": "Mit Vollgas über die Zugbrücke #shorts",
+  "description": "Auf der Flucht über die offene Brücke. Original-Clip: Emiru – https://www.twitch.tv/emiru/clip/CalmBashfulHippoLeeroyJenkins-pOsjEAGt5mqGvJDs\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #bruecke #verfolgung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "bruecke",
+    "verfolgung"
+  ],
+  "tiktok": "Keine Brücke? Kein Problem 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Keine Brücke? Kein Problem 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 38.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.5,
+          "Sind die das hinter uns? Wer?",
+          "EMIRU"
+        ],
+        [
+          3.6,
+          8.9,
+          "Schnell, abschütteln! Oh, oh, Jesus!",
+          "EMIRU"
+        ],
+        [
+          11.2,
+          13.5,
+          "Oh!",
+          "EMIRU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Emiru",
+  "credit": "Clip: Emiru (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.93,
+      0.44,
+      0.07
+    ],
+    [
+      0.72,
+      0,
+      0.28,
+      0.24
+    ]
+  ]
+}

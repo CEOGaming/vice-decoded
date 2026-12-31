@@ -1,0 +1,64 @@
+{
+  "id": "clip_leigh_schubser",
+  "source": "https://www.twitch.tv/leighxp/clip/KawaiiSneakyDeerMikeHogu-jM8pz-hkAB-hJh_X",
+  "layout": "fill",
+  "hook": "SORRY, LUCIA!",
+  "hook_full": true,
+  "title": "Jason schubst Lucia einfach weg #shorts",
+  "description": "Eigentlich wollte er nur vorbei. Original-Clip: Leigh – https://www.twitch.tv/leighxp/clip/KawaiiSneakyDeerMikeHogu-jM8pz-hkAB-hJh_X\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jason #lucia #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jason",
+    "lucia",
+    "lustig"
+  ],
+  "tiktok": "Sorry, Lucia! 😅 #gta6 #gtavi #fyp",
+  "instagram": "Sorry, Lucia! 😅\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.5,
+          3.2,
+          "Oh, hey, Lucia. Ich geh dann mal.",
+          "LEIGH"
+        ],
+        [
+          3.3,
+          6,
+          "Oh, er hat sie geschubst!",
+          "LEIGH"
+        ],
+        [
+          11,
+          15.3,
+          "Tut mir so leid. Oh mein Gott, alles okay?",
+          "LEIGH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Leigh",
+  "credit": "Clip: LeighXP (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.7,
+      0.2,
+      0.17
+    ]
+  ]
+}

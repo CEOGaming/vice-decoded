@@ -1,0 +1,64 @@
+{
+  "id": "clip_knz_fahrrad",
+  "source": "https://www.twitch.tv/knzplay/clip/ExuberantBlushingWoodcockDuDudu-7UTdDKVjhz3a3iuv",
+  "layout": "fill",
+  "hook": "KANN JASON FAHRRAD FAHREN?",
+  "hook_full": true,
+  "title": "Kann Jason überhaupt Fahrrad fahren? #shorts",
+  "description": "Eine entspannte Radtour am Wasser. Original-Clip: knzplay – https://www.twitch.tv/knzplay/clip/ExuberantBlushingWoodcockDuDudu-7UTdDKVjhz3a3iuv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fahrrad #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fahrrad",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Kann Jason Fahrrad fahren? 🚲 #gta6 #gtavi #fyp",
+  "instagram": "Kann Jason Fahrrad fahren? 🚲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.2,
+          "Komm schon, Jason. Wo ist Jason? Ups, mein Fehler.",
+          "KNZPLAY"
+        ],
+        [
+          7.3,
+          9.5,
+          "Kann Jason überhaupt Fahrrad fahren?",
+          "KNZPLAY"
+        ],
+        [
+          12,
+          14.5,
+          "Oh mein Gott!",
+          "KNZPLAY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "knzplay",
+  "credit": "Clip: knzplay (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.34,
+      0.27,
+      0.16
+    ]
+  ]
+}

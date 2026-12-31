@@ -1,0 +1,76 @@
+{
+  "id": "clip_alyek_roller",
+  "source": "https://www.twitch.tv/alyek/clip/HardPlainClintShazBotstix-TBn44u0zaIY2ZrIP",
+  "layout": "fill",
+  "hook": "WO KAM DER DENN HER?",
+  "hook_full": true,
+  "title": "Der kam aus dem Nichts! #shorts",
+  "description": "Der Scooter-Bro taucht direkt neben ihr auf. Original-Clip: Alyek – https://www.twitch.tv/alyek/clip/HardPlainClintShazBotstix-TBn44u0zaIY2ZrIP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #npc #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "npc",
+    "schreck"
+  ],
+  "tiktok": "Wo kam der denn her? 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Wo kam der denn her? 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 2,
+      "end": 34.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.1,
+          6.2,
+          "Oh mein Gott!",
+          "ALYEK"
+        ],
+        [
+          7.1,
+          15.9,
+          "Leute, der Scooter-Bro stand direkt neben mir!",
+          "ALYEK"
+        ],
+        [
+          16,
+          20.5,
+          "Der kam aus dem Nichts! Ich dachte, der fährt mich um.",
+          "ALYEK"
+        ],
+        [
+          21.6,
+          25,
+          "Oh mein Gott, ich kann nicht mehr mit diesem Spiel.",
+          "ALYEK"
+        ],
+        [
+          25.1,
+          29.8,
+          "Mein Geld ist noch da drin!",
+          "ALYEK"
+        ],
+        [
+          31.6,
+          34,
+          "Warte, was?",
+          "ALYEK"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Alyek",
+  "credit": "Clip: Alyek (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

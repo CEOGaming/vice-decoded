@@ -1,0 +1,52 @@
+{
+  "id": "clip_jiiibi_brian",
+  "source": "https://www.twitch.tv/jiiibitv/clip/MistyConsiderateHabaneroCoolStoryBro-7cS9Ab4HBr2m-8ca",
+  "layout": "fill",
+  "hook": "BRIAN, EINSTEIGEN BITTE!",
+  "hook_full": true,
+  "title": "Brian, einsteigen bitte! #shorts",
+  "description": "Einer liegt neben dem Auto statt drin. Original-Clip: jiiibi – https://www.twitch.tv/jiiibitv/clip/MistyConsiderateHabaneroCoolStoryBro-7cS9Ab4HBr2m-8ca\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Brian, einsteigen bitte! 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Brian, einsteigen bitte! 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.5,
+          9.4,
+          "Nein! Einsteigen, bitte!",
+          "JIIIBI"
+        ],
+        [
+          12.4,
+          14.4,
+          "Ja, wirklich!",
+          "JIIIBI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "jiiibi",
+  "credit": "Clip: jiiibiTV (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "clip_gabby_baer",
+  "source": "https://www.twitch.tv/gabbykayy/clip/ExpensiveResoluteClipsdadWTRuck-F6B2Y891BBAQ77a7",
+  "layout": "fill",
+  "hook": "WO IST DER BÄR HIN?",
+  "hook_full": true,
+  "title": "Wo ist der Bär hin? #shorts",
+  "description": "Da war doch gerade noch ein Bär! Original-Clip: Gabby – https://www.twitch.tv/gabbykayy/clip/ExpensiveResoluteClipsdadWTRuck-F6B2Y891BBAQ77a7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #baer #tiere #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "baer",
+    "tiere",
+    "lustig"
+  ],
+  "tiktok": "Wo ist der Bär hin? 🐻 #gta6 #gtavi #fyp",
+  "instagram": "Wo ist der Bär hin? 🐻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Da ist ein Bär. Da ist ein Bär?",
+          "GABBY"
+        ],
+        [
+          4.1,
+          12.8,
+          "Wo ist er hin? Was ist hier gerade passiert?",
+          "GABBY"
+        ],
+        [
+          12.9,
+          23.7,
+          "Da war ein Bär, und jetzt ist da kein Bär mehr?",
+          "GABBY"
+        ],
+        [
+          23.8,
+          33.7,
+          "Lebt der hier drin? Hallo? Hat noch wer den Bären gesehen?",
+          "GABBY"
+        ],
+        [
+          33.8,
+          44.4,
+          "Okay, um den Bären müssen wir uns wohl keine Sorgen mehr machen. Super.",
+          "GABBY"
+        ],
+        [
+          44.5,
+          53.4,
+          "Halt meine Hand, ich hab Angst! Komm her!",
+          "GABBY"
+        ],
+        [
+          53.5,
+          59,
+          "Jason! Oh mein Gott!",
+          "GABBY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Gabby",
+  "credit": "Clip: GabbyKayy (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.965,
+      1,
+      0.035
+    ],
+    [
+      0.8,
+      0,
+      0.2,
+      0.29
+    ]
+  ]
+}

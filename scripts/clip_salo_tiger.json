@@ -1,0 +1,64 @@
+{
+  "id": "clip_salo_tiger",
+  "source": "https://www.twitch.tv/salomelons/clip/GeniusRoughMooseMoreCowbell-QEbVs369ka4MrIhg",
+  "layout": "fill",
+  "hook": "SCHON WIEDER GEFRESSEN",
+  "hook_full": true,
+  "title": "Schon wieder vom Tiger gefressen #shorts",
+  "description": "Auf dem Boot wartet eine sehr große Katze. Original-Clip: Salomelons – https://www.twitch.tv/salomelons/clip/GeniusRoughMooseMoreCowbell-QEbVs369ka4MrIhg\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tiger #tiere #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tiger",
+    "tiere",
+    "wasted"
+  ],
+  "tiktok": "Schon wieder gefressen 🐯 #gta6 #gtavi #fyp",
+  "instagram": "Schon wieder gefressen 🐯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.2,
+          10,
+          "Oh!",
+          "SALO"
+        ],
+        [
+          11.3,
+          14.8,
+          "Das zählt nicht als Schimpfwort, Leute!",
+          "SALO"
+        ],
+        [
+          15.8,
+          19.4,
+          "Ich wurde schon wieder gefressen. Das zweite Mal im Stream!",
+          "SALO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Salomelons",
+  "credit": "Clip: salomelons (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0,
+      1,
+      0.12
+    ]
+  ]
+}

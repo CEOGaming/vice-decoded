@@ -1,0 +1,88 @@
+{
+  "id": "clip_vinesauce_kran",
+  "source": "https://www.twitch.tv/vinesauce/clip/DreamyEnthusiasticPepperoniTBTacoRight-1A2omhJLw1_mT4II",
+  "layout": "fill",
+  "hook": "IST DA WER GEFLOGEN?",
+  "hook_full": true,
+  "title": "Ist da gerade wer weggeflogen? #shorts",
+  "description": "Mit dem Hubsteiger gegen den Rest der Welt. Original-Clip: Vinny – https://www.twitch.tv/vinesauce/clip/DreamyEnthusiasticPepperoniTBTacoRight-1A2omhJLw1_mT4II\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kran #polizei #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kran",
+    "polizei",
+    "lustig"
+  ],
+  "tiktok": "Ist da wer geflogen? 😂 #gta6 #gtavi #fyp",
+  "instagram": "Ist da wer geflogen? 😂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 53.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          6.5,
+          10.4,
+          "Das ist doch Mist!",
+          "VINNY"
+        ],
+        [
+          10.5,
+          14.4,
+          "Und jetzt stecken wir fest. Oder auch nicht!",
+          "VINNY"
+        ],
+        [
+          21.3,
+          23.2,
+          "Ist da gerade wer weggeflogen?",
+          "VINNY"
+        ],
+        [
+          23.3,
+          25.2,
+          "Mal sehen, wie das läuft.",
+          "VINNY"
+        ],
+        [
+          25.3,
+          27.2,
+          "Holt noch einen Polizisten her!",
+          "VINNY"
+        ],
+        [
+          27.3,
+          31,
+          "Wo ist das Auto hin?",
+          "VINNY"
+        ],
+        [
+          38,
+          42,
+          "Wo ist das Polizeiauto hin?",
+          "VINNY"
+        ],
+        [
+          45.3,
+          48.5,
+          "Drei Sterne.",
+          "VINNY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vinny",
+  "credit": "Clip: Vinesauce (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

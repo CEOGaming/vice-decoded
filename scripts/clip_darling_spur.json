@@ -1,0 +1,52 @@
+{
+  "id": "clip_darling_spur",
+  "source": "https://www.twitch.tv/shesdarling/clip/GracefulPeppyBubbleteaCeilingCat-6xA7AM4mL_kE_sxD",
+  "layout": "fill",
+  "hook": "SPURWECHSEL EXTREM",
+  "hook_full": true,
+  "title": "Wie wechselt man hier die Straße? #shorts",
+  "description": "Ein Spurwechsel der besonderen Art. Original-Clip: Darling – https://www.twitch.tv/shesdarling/clip/GracefulPeppyBubbleteaCeilingCat-6xA7AM4mL_kE_sxD\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #stunt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "stunt",
+    "lustig"
+  ],
+  "tiktok": "Spurwechsel extrem 🚙 #gta6 #gtavi #fyp",
+  "instagram": "Spurwechsel extrem 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          8.4,
+          10.5,
+          "Was zum Teufel?",
+          "DARLING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Darling",
+  "credit": "Clip: ShesDarling (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.76,
+      0.22,
+      0.24,
+      0.16
+    ]
+  ]
+}
