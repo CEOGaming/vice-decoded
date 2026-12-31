@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 18.7,
+      "text": "The truth is out. Okay, I got a truth. Wait, what? Did we get taken? Did we get taken?"
+    },
+    {
+      "start": 42.7,
+      "end": 44.7,
+      "text": "Three days?"
+    },
+    {
+      "start": 48.4,
+      "end": 55.4,
+      "text": "Honestly, it's a pretty crazy story. I'm gonna get myself together then when I see you we'll"
+    },
+    {
+      "start": 55.4,
+      "end": 59.4,
+      "text": "get a drink. I'll tell you all about it, okay?"
+    },
+    {
+      "start": 59.4,
+      "end": 60.4,
+      "text": "Okay."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.5,
+      "text": "That's the best option around here."
+    },
+    {
+      "start": 4.5,
+      "end": 6.0,
+      "text": "Hey!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Whoa!"
+    },
+    {
+      "start": 7.0,
+      "end": 7.9,
+      "text": "Whoa!"
+    },
+    {
+      "start": 7.9,
+      "end": 11.8,
+      "text": "Whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa, whoa."
+    }
+  ]
+}
