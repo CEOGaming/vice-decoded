@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Oh, it's really not, but, you know what I'm saying, it's each his own."
+    },
+    {
+      "start": 7.7,
+      "end": 8.7,
+      "text": "Oh."
+    },
+    {
+      "start": 8.7,
+      "end": 12.1,
+      "text": "You don't like it?"
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "What?"
+    }
+  ]
+}

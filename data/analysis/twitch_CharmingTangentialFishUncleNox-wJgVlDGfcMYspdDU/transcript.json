@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.7,
+      "text": "Don't I me? I'm just playing UPS driver. It's totally riveting gameplay. We got going on over here delivering packages"
+    },
+    {
+      "start": 5.7,
+      "end": 9.8,
+      "text": "Oh, this guy's really excited for this. Oh"
+    },
+    {
+      "start": 11.6,
+      "end": 15.8,
+      "text": "My god, sir, I need to take a picture"
+    },
+    {
+      "start": 15.8,
+      "end": 20.8,
+      "text": "I gotta get a photo for delivery"
+    },
+    {
+      "start": 33.6,
+      "end": 35.6,
+      "text": "Yay, happy New Year's everyone"
+    },
+    {
+      "start": 38.6,
+      "end": 47.5,
+      "text": "Oh boy"
+    }
+  ]
+}

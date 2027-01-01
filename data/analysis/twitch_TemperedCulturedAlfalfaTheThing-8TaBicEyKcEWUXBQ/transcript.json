@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 4.6,
+      "text": "You're damn right. I'm athletic. What's this? Oh?"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "Go on"
+    },
+    {
+      "start": 10.5,
+      "end": 13.8,
+      "text": "Wait, they're probably on that side. Oh my god, they're probably on that side"
+    },
+    {
+      "start": 35.3,
+      "end": 37.3,
+      "text": "Golly"
+    },
+    {
+      "start": 38.2,
+      "end": 46.2,
+      "text": "It all happened so fast. Holy crap. What happened to him who beats your ass Jason?"
+    },
+    {
+      "start": 46.6,
+      "end": 49.6,
+      "text": "Why do you look worse than me? I fell off a fucking building"
+    },
+    {
+      "start": 49.6,
+      "end": 52.6,
+      "text": "You have to do the whole mission over again"
+    }
+  ]
+}

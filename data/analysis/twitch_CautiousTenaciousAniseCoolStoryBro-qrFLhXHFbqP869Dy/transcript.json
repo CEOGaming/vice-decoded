@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.1,
+      "text": "I've done a lot of crazy things, but I've never done anything this crazy."
+    },
+    {
+      "start": 5.1,
+      "end": 10.9,
+      "text": "So, here I go, off this, and I'm out."
+    },
+    {
+      "start": 10.9,
+      "end": 16.1,
+      "text": "Oh my gosh, am I going to land?"
+    },
+    {
+      "start": 16.1,
+      "end": 17.6,
+      "text": "Am I going to fall?"
+    },
+    {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Okay, I finally felt the bite."
+    },
+    {
+      "start": 19.6,
+      "end": 23.3,
+      "text": "You did take a bottle to figure out a fallout, but I did it."
+    },
+    {
+      "start": 23.3,
+      "end": 23.7,
+      "text": "I did it."
+    }
+  ]
+}

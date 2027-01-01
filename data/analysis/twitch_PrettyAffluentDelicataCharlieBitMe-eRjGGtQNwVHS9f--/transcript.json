@@ -1,0 +1,25 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 9.0,
+      "text": "ça va, on va faire le si, il n'y a pas fait d'un si le gars, je suis payé moi pour faire le si, mais moi il m'arrête à une fois le micro, on va faire le..."
+    },
+    {
+      "start": 9.0,
+      "end": 20.0,
+      "text": "on va faire un petit clip avec ça, là."
+    },
+    {
+      "start": 20.0,
+      "end": 25.1,
+      "text": "on va me donner du..."
+    },
+    {
+      "start": 25.1,
+      "end": 29.4,
+      "text": "il t'arrête sans plage?"
+    }
+  ]
+}

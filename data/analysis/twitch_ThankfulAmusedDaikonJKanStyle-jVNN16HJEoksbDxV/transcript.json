@@ -1,0 +1,35 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eu acho que isso vai me animar."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Torque de roupa também."
+    },
+    {
+      "start": 4.0,
+      "end": 7.2,
+      "text": "Tava pronto. Gente, minha mãe fez um..."
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Oh!"
+    },
+    {
+      "start": 9.2,
+      "end": 18.4,
+      "text": "Não, para que foi carninha, fi."
+    },
+    {
+      "start": 18.4,
+      "end": 25.3,
+      "text": "Patrícia!"
+    }
+  ]
+}

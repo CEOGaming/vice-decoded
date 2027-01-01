@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 7.7,
+      "text": "Open it. Open it. Open it. Open that motherfucker up, nigga."
+    },
+    {
+      "start": 7.7,
+      "end": 9.2,
+      "text": "Open that motherfucker up, nigga."
+    },
+    {
+      "start": 9.2,
+      "end": 12.2,
+      "text": "Hey, 20, hey, 2027? I'm living a life like GT7."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "I mean, GT6. I'm in GT6."
+    },
+    {
+      "start": 14.2,
+      "end": 19.6,
+      "text": "City."
+    },
+    {
+      "start": 20.6,
+      "end": 22.1,
+      "text": "What are you doing in the city?"
+    },
+    {
+      "start": 22.1,
+      "end": 28.8,
+      "text": "You shut up, nigga."
+    }
+  ]
+}

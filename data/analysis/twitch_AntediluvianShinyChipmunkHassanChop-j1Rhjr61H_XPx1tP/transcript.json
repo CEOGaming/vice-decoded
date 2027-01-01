@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 23.5,
+      "text": "Can you stop this one?"
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "It really wasn't your time."
+    },
+    {
+      "start": 25.5,
+      "end": 26.5,
+      "text": "Nice."
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "He hurt the cat."
+    },
+    {
+      "start": 28.5,
+      "end": 29.5,
+      "text": "He did not."
+    }
+  ]
+}

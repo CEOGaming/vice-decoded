@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "What the hell are you doing here?"
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "Shut up!"
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "Move!"
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Get out!"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "Get out!"
+    },
+    {
+      "start": 7.2,
+      "end": 8.2,
+      "text": "Now!"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "He's gonna get pissed."
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "He's pissed."
+    },
+    {
+      "start": 12.2,
+      "end": 14.2,
+      "text": "I'll beat your old ass."
+    },
+    {
+      "start": 14.2,
+      "end": 16.2,
+      "text": "You got a death wish or something?"
+    },
+    {
+      "start": 16.2,
+      "end": 22.1,
+      "text": "Look it up!"
+    },
+    {
+      "start": 22.1,
+      "end": 26.4,
+      "text": "Bro, then go back to your country."
+    },
+    {
+      "start": 26.4,
+      "end": 27.4,
+      "text": "What?"
+    }
+  ]
+}

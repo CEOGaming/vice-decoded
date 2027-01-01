@@ -3,13 +3,38 @@
   "segments": [
     {
       "start": 0.0,
-      "end": 20.7,
-      "text": "nothing my peach can we push this thing oh it's heavy we'll see help me help me"
+      "end": 3.5,
+      "text": "Nothing."
     },
     {
-      "start": 20.7,
-      "end": 27.4,
-      "text": "well that's a shame"
+      "start": 3.5,
+      "end": 4.5,
+      "text": "My peach!"
+    },
+    {
+      "start": 4.5,
+      "end": 10.7,
+      "text": "Can we push this thing?"
+    },
+    {
+      "start": 10.7,
+      "end": 11.7,
+      "text": "Oh, it's heavy."
+    },
+    {
+      "start": 11.7,
+      "end": 17.4,
+      "text": "Oh, see, help me."
+    },
+    {
+      "start": 17.4,
+      "end": 20.6,
+      "text": "Help me."
+    },
+    {
+      "start": 20.6,
+      "end": 24.9,
+      "text": "Well, that's a shame."
     }
   ]
 }

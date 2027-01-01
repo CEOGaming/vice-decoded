@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.1,
+      "text": "You want to snuggle that note? No way"
+    },
+    {
+      "start": 5.6,
+      "end": 12.2,
+      "text": "No way, dude, you don't you don't want to snuggle that"
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "There's no way dude"
+    },
+    {
+      "start": 17.6,
+      "end": 22.3,
+      "text": "No, that's not French. That is not friendship. That tiger is not friendship"
+    },
+    {
+      "start": 25.7,
+      "end": 35.8,
+      "text": "That tiger is not a friend. You don't want to you don't want to eff with that"
+    },
+    {
+      "start": 41.2,
+      "end": 46.9,
+      "text": "That is not a friend that is"
+    }
+  ]
+}

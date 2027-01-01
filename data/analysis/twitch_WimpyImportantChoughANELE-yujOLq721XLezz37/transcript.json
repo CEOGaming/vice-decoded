@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.0,
+      "text": "what the heck wait where's our chicken dance hello hello where's our chicken"
+    },
+    {
+      "start": 11.0,
+      "end": 18.1,
+      "text": "dance can you guys hear it first phase to the chicken dance I don't think we can"
+    },
+    {
+      "start": 18.1,
+      "end": 21.3,
+      "text": "I don't think you guys can hear it second phase to the chicken dance okay"
+    },
+    {
+      "start": 21.3,
+      "end": 26.1,
+      "text": "I'm gonna do the chicken dance it quietly third phase to the chicken dance"
+    },
+    {
+      "start": 26.1,
+      "end": 31.8,
+      "text": "or a triggerler chicken"
+    }
+  ]
+}

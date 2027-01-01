@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "Okay, where the fuck is the kitty litter?"
+    },
+    {
+      "start": 2.4,
+      "end": 3.4,
+      "text": "Hey, hey, okay!"
+    },
+    {
+      "start": 3.4,
+      "end": 4.4,
+      "text": "Oh!"
+    },
+    {
+      "start": 4.4,
+      "end": 20.4,
+      "text": "We're okay?"
+    },
+    {
+      "start": 21.4,
+      "end": 25.1,
+      "text": "Let's put those away."
+    },
+    {
+      "start": 25.1,
+      "end": 27.1,
+      "text": "It's near Bubba Grand Coffee."
+    }
+  ]
+}

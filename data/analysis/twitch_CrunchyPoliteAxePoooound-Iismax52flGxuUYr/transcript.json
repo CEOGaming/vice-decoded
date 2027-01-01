@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 16.4,
+      "text": "I'ma put a sticky bomb on the other side of that door before he locks me out."
+    },
+    {
+      "start": 16.4,
+      "end": 18.1,
+      "text": "For science!"
+    },
+    {
+      "start": 18.1,
+      "end": 27.7,
+      "text": "Yes, for science."
+    },
+    {
+      "start": 27.7,
+      "end": 35.9,
+      "text": "I want to see what happens if they thought about this outcome for this mission."
+    },
+    {
+      "start": 35.9,
+      "end": 47.1,
+      "text": "I'm pretty sure there's just an end mission if he dies, but I gotta know."
+    },
+    {
+      "start": 47.1,
+      "end": 48.5,
+      "text": "I gotta know."
+    },
+    {
+      "start": 48.5,
+      "end": 50.4,
+      "text": "As a game designer, I need to know."
+    }
+  ]
+}

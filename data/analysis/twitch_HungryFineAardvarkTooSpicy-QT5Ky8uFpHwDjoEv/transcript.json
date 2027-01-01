@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "Yeah"
+    },
+    {
+      "start": 5.7,
+      "end": 26.1,
+      "text": "Now let's try"
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "How about to balloon"
+    },
+    {
+      "start": 30.9,
+      "end": 36.0,
+      "text": "Stable yo tinsin is that right?"
+    }
+  ]
+}

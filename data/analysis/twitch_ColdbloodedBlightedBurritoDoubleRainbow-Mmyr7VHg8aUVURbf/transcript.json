@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 4.0,
+      "text": "There's been something happening today where a cou-"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "WHAT?!"
+    }
+  ]
+}
