@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.7,
+      "text": "Feel like I already messed up. Perhaps my success lies elsewhere. Ah much better a fresh start"
+    },
+    {
+      "start": 6.7,
+      "end": 9.4,
+      "text": "I should learn from my past mistakes. Oh"
+    },
+    {
+      "start": 10.6,
+      "end": 13.4,
+      "text": "You know what second thoughts? I think I understand"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Perhaps my newfound environment"
+    },
+    {
+      "start": 30.2,
+      "end": 32.2,
+      "text": "You"
+    }
+  ]
+}

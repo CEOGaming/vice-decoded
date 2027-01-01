@@ -1,0 +1,55 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.9,
+      "text": "Et pourquoi pas qu'il soit plein... Merde."
+    },
+    {
+      "start": 2.9,
+      "end": 6.3,
+      "text": "Qu'il soit plein..."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Ah, on s'est changé tout. Qui en plus ?"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "Merci scooter bros, c'était un bon..."
+    },
+    {
+      "start": 14.3,
+      "end": 17.7,
+      "text": "C'est con quoi."
+    },
+    {
+      "start": 17.7,
+      "end": 30.2,
+      "text": "Sinon que si l'ivreur là que vous m'envoyez pour livrer ma voiture ?"
+    },
+    {
+      "start": 31.2,
+      "end": 33.2,
+      "text": "Après je m'étonne qu'elle soit toujours cassée."
+    },
+    {
+      "start": 34.2,
+      "end": 35.2,
+      "text": "Mon dieu."
+    },
+    {
+      "start": 35.2,
+      "end": 39.6,
+      "text": "Mais il fuit."
+    },
+    {
+      "start": 39.6,
+      "end": 42.6,
+      "text": "Mais il repasse sans son scooter ?"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Jo!"
+    },
+    {
+      "start": 4.9,
+      "end": 5.9,
+      "text": "Jo!"
+    },
+    {
+      "start": 5.9,
+      "end": 6.9,
+      "text": "Jo!"
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "Sie schießt die Reise!"
+    },
+    {
+      "start": 13.9,
+      "end": 17.6,
+      "text": "Lucia, wie machen wir's?"
+    },
+    {
+      "start": 17.6,
+      "end": 20.6,
+      "text": "Decker, Lucia, was bist du so?"
+    },
+    {
+      "start": 20.6,
+      "end": 24.6,
+      "text": "Tigger, jetzt können wir uns im Nike-Store nicht mehr blicken lassen!"
+    },
+    {
+      "start": 24.6,
+      "end": 27.6,
+      "text": "Tigger, sie knallt einfach los!"
+    },
+    {
+      "start": 28.6,
+      "end": 29.6,
+      "text": "Danke, Mami!"
+    }
+  ]
+}

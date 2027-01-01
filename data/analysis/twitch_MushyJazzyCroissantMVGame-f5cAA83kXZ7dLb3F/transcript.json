@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.7,
+      "end": 4.7,
+      "text": "What do you need that for?"
+    },
+    {
+      "start": 7.7,
+      "end": 10.7,
+      "text": "Wait until 1st of January?"
+    },
+    {
+      "start": 10.7,
+      "end": 14.1,
+      "text": "Mix you rich?"
+    },
+    {
+      "start": 36.0,
+      "end": 41.7,
+      "text": "You know what we're gonna do?"
+    },
+    {
+      "start": 41.7,
+      "end": 43.7,
+      "text": "We're gonna order a ride."
+    }
+  ]
+}

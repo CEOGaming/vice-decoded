@@ -1,0 +1,15 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Oh!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "Acht gesünder'n Chip!"
+    }
+  ]
+}

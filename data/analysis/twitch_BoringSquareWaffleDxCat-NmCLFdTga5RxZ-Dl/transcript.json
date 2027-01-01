@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Geil, schöner Rauchreistil."
+    },
+    {
+      "start": 2.3,
+      "end": 8.0,
+      "text": "Holy shit, ein neues See noch."
+    },
+    {
+      "start": 8.0,
+      "end": 12.4,
+      "text": "Crazy."
+    },
+    {
+      "start": 12.4,
+      "end": 18.9,
+      "text": "Dafür einen geilen Rauchreistil noch dazu."
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "Das beste Nacht eures Lebens."
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Da sage ich euch."
+    }
+  ]
+}

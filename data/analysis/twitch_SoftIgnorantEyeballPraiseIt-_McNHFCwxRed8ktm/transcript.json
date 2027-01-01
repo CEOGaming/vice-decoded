@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 2.7,
+      "text": "Don't move."
+    },
+    {
+      "start": 2.7,
+      "end": 5.6,
+      "text": "Turn around."
+    },
+    {
+      "start": 5.6,
+      "end": 11.2,
+      "text": "I can do what you want."
+    },
+    {
+      "start": 11.2,
+      "end": 11.7,
+      "text": "I don't..."
+    },
+    {
+      "start": 11.7,
+      "end": 12.2,
+      "text": "That's it."
+    },
+    {
+      "start": 12.2,
+      "end": 12.7,
+      "text": "I'm serious."
+    }
+  ]
+}

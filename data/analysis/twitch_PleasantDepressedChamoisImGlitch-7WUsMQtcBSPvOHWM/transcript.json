@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "OH SHIT!"
+    },
+    {
+      "start": 2.0,
+      "end": 5.5,
+      "text": "OH SHIT!"
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "I didn't, I didn't at all, I didn't at all"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "He's fucking, he's smashing me"
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "text": "He's literally smashing me"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "I'm disabled I think"
+    },
+    {
+      "start": 13.5,
+      "end": 15.5,
+      "text": "I'm disabled!"
+    }
+  ]
+}

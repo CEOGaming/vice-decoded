@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 6.0,
+      "text": "Ich habe einfach Sixpack gemacht, oder als ich heute Morgen aufgewacht bin."
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Ich mache Deck hoch, oder?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Da kam einfach Schwefelgase."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Mein Vogel war noch hier am Chillen."
+    },
+    {
+      "start": 13.0,
+      "end": 17.0,
+      "text": "Ich habe mit dem zusammengepennt, morgens, damit er nicht so alleine ist."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Weil er hing einfach falsch rum."
+    },
+    {
+      "start": 20.0,
+      "end": 22.0,
+      "text": "Der war einfach Fledermaus."
+    }
+  ]
+}

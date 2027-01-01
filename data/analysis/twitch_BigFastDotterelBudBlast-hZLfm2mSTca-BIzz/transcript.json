@@ -1,0 +1,30 @@
+{
+  "language": "ro",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "Astăzi este bine, mâine să îmbătăm"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Ha, nu, fericit, păi nu puteți să-l terminăm"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Patul minge, bălal!"
+    },
+    {
+      "start": 18.9,
+      "end": 19.9,
+      "text": "Hai ca la toată asma"
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Am la toată asma!"
+    }
+  ]
+}

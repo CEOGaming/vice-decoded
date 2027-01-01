@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "Hey"
+    },
+    {
+      "start": 2.4,
+      "end": 4.7,
+      "text": "Yeah, I'll wait kill you to be friendly"
+    },
+    {
+      "start": 5.3,
+      "end": 10.2,
+      "text": "What the fuck? You're always this sensitive. I don't like you. Oh, yeah, shaking in my shorts"
+    },
+    {
+      "start": 23.1,
+      "end": 24.3,
+      "text": "Motherfucker"
+    },
+    {
+      "start": 24.3,
+      "end": 37.5,
+      "text": "What do you guys know? It's not that violent. I could have been so much worse"
+    },
+    {
+      "start": 38.0,
+      "end": 42.3,
+      "text": "The fuck he do he was mean to me"
+    }
+  ]
+}

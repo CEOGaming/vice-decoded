@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 5.1,
+      "text": "Kill me!"
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "You know what? Kill me!"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Just kill me!"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Kill me!"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "Kill me!"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "That's what you wanted!"
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": "That's what you wanted!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 3.2,
+      "text": "I just called them, Dina, so..."
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Valentine, so... Oh shit, oh shit!"
+    },
+    {
+      "start": 7.7,
+      "end": 11.2,
+      "text": "I don't know what the hell you're waiting for at light, buddy. You got a freaking line back on you."
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Oh, shit. This guy's jamming."
+    },
+    {
+      "start": 17.3,
+      "end": 24.1,
+      "text": "You knocked over the hoods."
+    },
+    {
+      "start": 24.1,
+      "end": 29.1,
+      "text": "Just because of that, you deserve it too, brother."
+    }
+  ]
+}

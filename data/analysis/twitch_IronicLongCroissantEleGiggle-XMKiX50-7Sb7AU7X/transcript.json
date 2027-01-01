@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Ow!"
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Lucky location for support."
+    },
+    {
+      "start": 8.5,
+      "end": 10.5,
+      "text": "Roger, on the way."
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "text": "I hurt my ears."
+    },
+    {
+      "start": 12.5,
+      "end": 29.2,
+      "text": "Eat that, bitch."
+    }
+  ]
+}

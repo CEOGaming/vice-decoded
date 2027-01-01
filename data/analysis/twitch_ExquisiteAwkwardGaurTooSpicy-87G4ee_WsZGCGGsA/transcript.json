@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.5,
+      "text": "Some work, too, maybe. Well, yeah"
+    },
+    {
+      "start": 3.6,
+      "end": 6.3,
+      "text": "Bro, is anybody sober in this town?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.6,
+      "text": "There's a shop inside. I mean, my god!"
+    },
+    {
+      "start": 9.2,
+      "end": 16.2,
+      "text": "Find a ride that's- Is there a single sober person in here? Just bring it there. Tell her I set you. Thanks."
+    },
+    {
+      "start": 16.2,
+      "end": 20.1,
+      "text": "You need a ride back to the motel in the meantime? At least I could do after-"
+    }
+  ]
+}

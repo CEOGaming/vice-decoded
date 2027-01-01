@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.3,
+      "text": "How's it going ladies?"
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "Get the fuck out!"
+    },
+    {
+      "start": 6.3,
+      "end": 41.6,
+      "text": "Get chokeslammed."
+    },
+    {
+      "start": 41.6,
+      "end": 43.6,
+      "text": "That's all, period!"
+    }
+  ]
+}

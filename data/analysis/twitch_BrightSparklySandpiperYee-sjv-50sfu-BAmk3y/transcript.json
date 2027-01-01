@@ -1,0 +1,75 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "So, man muss was hier dings angeht."
+    },
+    {
+      "start": 3.1,
+      "end": 4.1,
+      "text": "Jogi."
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "text": "Ja, das ist richtig cool."
+    },
+    {
+      "start": 7.1,
+      "end": 8.1,
+      "text": "Hallo, mein Lieben."
+    },
+    {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Was geht?"
+    },
+    {
+      "start": 10.1,
+      "end": 11.1,
+      "text": "Hier war ich jetzt gut."
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Hier war ich jetzt alles in Ordnung."
+    },
+    {
+      "start": 15.8,
+      "end": 16.8,
+      "text": "Ja, ihr?"
+    },
+    {
+      "start": 16.8,
+      "end": 17.8,
+      "text": "Alles gut bei euch?"
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "Guten Abend."
+    },
+    {
+      "start": 19.8,
+      "end": 20.8,
+      "text": "Guten Abend, alter."
+    },
+    {
+      "start": 20.8,
+      "end": 21.8,
+      "text": "Wie geht's euch?"
+    },
+    {
+      "start": 22.8,
+      "end": 23.8,
+      "text": "Alles gut, alter."
+    },
+    {
+      "start": 23.8,
+      "end": 24.8,
+      "text": "Ich muss mal kurz die Heizung anmachen."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.4,
+      "text": "I don't know what to do with this."
+    },
+    {
+      "start": 2.4,
+      "end": 4.4,
+      "text": "I'm gonna die."
+    },
+    {
+      "start": 4.4,
+      "end": 6.4,
+      "text": "2 fights, 2 fights."
+    },
+    {
+      "start": 21.8,
+      "end": 25.3,
+      "text": "Oh, that was a nice one."
+    },
+    {
+      "start": 25.3,
+      "end": 29.5,
+      "text": "That was an epic fail."
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "text": "EVE!"
+    }
+  ]
+}

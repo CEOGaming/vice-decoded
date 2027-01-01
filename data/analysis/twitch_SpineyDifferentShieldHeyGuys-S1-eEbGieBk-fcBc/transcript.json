@@ -1,0 +1,75 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I don't know."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Check on Jason."
+    },
+    {
+      "start": 4.0,
+      "end": 7.0,
+      "text": "Where's Jason? Why you lying on the ground?"
+    },
+    {
+      "start": 7.0,
+      "end": 9.0,
+      "text": "Why you lying?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Lying on the ground."
+    },
+    {
+      "start": 11.0,
+      "end": 13.0,
+      "text": "Let's take some of this."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "To take some of this."
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Who's shooting? Oh."
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "Shoot you on the knee."
+    },
+    {
+      "start": 21.0,
+      "end": 23.0,
+      "text": "You two, two times,"
+    },
+    {
+      "start": 23.0,
+      "end": 25.0,
+      "text": "and another three."
+    },
+    {
+      "start": 25.0,
+      "end": 27.0,
+      "text": "Oh, oh, oh."
+    },
+    {
+      "start": 27.0,
+      "end": 29.0,
+      "text": "Damn."
+    }
+  ]
+}

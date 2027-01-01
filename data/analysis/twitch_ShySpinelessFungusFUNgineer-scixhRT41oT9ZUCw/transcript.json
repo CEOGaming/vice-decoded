@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 4.3,
+      "text": "C'est la voiture des Lone Musk."
+    },
+    {
+      "start": 4.3,
+      "end": 6.3,
+      "text": "J'ai fait un 3-6."
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "Incroyable."
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "J'adore cette voiture."
+    },
+    {
+      "start": 10.3,
+      "end": 29.0,
+      "text": "En toute seule."
+    },
+    {
+      "start": 29.0,
+      "end": 31.0,
+      "text": "Cette voiture en fait."
+    }
+  ]
+}

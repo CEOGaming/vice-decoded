@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "to drive."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "You don't mind driving, right?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "You don't mind driving, right?"
+    },
+    {
+      "start": 6.0,
+      "end": 18.3,
+      "text": "Oh my god! That cat just ate a bird!"
+    },
+    {
+      "start": 18.3,
+      "end": 23.7,
+      "text": "I've never seen wildlife like that in this game."
+    }
+  ]
+}
