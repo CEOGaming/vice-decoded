@@ -1,0 +1,76 @@
+{
+  "id": "clip_isaa_jason_boot",
+  "source": "https://www.twitch.tv/isaa/clip/KitschyModernButterflyNomNom-QEMPpKHDXPaTynvj",
+  "layout": "fill",
+  "hook": "TYPISCH JASON",
+  "hook_full": true,
+  "title": "Typisch Jason #shorts",
+  "description": "Fluchtfahrt mit dem Boot, und Jason hat es nicht eilig. Original-Clip: Isaa – https://www.twitch.tv/isaa/clip/KitschyModernButterflyNomNom-QEMPpKHDXPaTynvj\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #boot #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "boot",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Typisch Jason 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Typisch Jason 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 53.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.8,
+          4,
+          "Lass dir ruhig Zeit. Wir haben es ja nicht eilig.",
+          "ISAA"
+        ],
+        [
+          10.5,
+          15.5,
+          "Lass dir Zeit. Ist ja nicht so…",
+          "ISAA"
+        ],
+        [
+          15.6,
+          19,
+          "Beeil dich! Wo will der hin?",
+          "ISAA"
+        ],
+        [
+          24.4,
+          26.3,
+          "Warum hast du das gemacht?",
+          "ISAA"
+        ],
+        [
+          26.4,
+          28.3,
+          "Was ist dein Problem, Alter?",
+          "ISAA"
+        ],
+        [
+          50.1,
+          53.3,
+          "Er wollte halt schwimmen. Unbedingt.",
+          "ISAA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Isaa",
+  "credit": "Clip: isaa (Twitch)",
+  "mask": [
+    [
+      0.76,
+      0,
+      0.24,
+      0.48
+    ]
+  ]
+}

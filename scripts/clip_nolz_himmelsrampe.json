@@ -1,0 +1,94 @@
+{
+  "id": "clip_nolz_himmelsrampe",
+  "source": "https://www.twitch.tv/nolzwanted/clip/HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C",
+  "layout": "fill",
+  "hook": "SCHAFFT ER DIE LANDUNG?",
+  "hook_full": true,
+  "title": "Der Erste, der das schafft? #shorts",
+  "description": "Zwei Rampen über den Wolken und ein Motorrad. Original-Clip: Nolz – https://www.twitch.tv/nolzwanted/clip/HyperSilkyMagpieJebaited-BDlc9LJw6XXMDW6C\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #sprung",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "sprung"
+  ],
+  "tiktok": "Der Erste, der das schafft? 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Der Erste, der das schafft? 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 45.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2.1,
+          "Das wird lustig.",
+          "NOLZ"
+        ],
+        [
+          2.2,
+          8.1,
+          "Wenn ich auf der anderen lande, bin ich der glücklichste Mensch der Welt.",
+          "NOLZ"
+        ],
+        [
+          9.2,
+          11.5,
+          "Und das ist nicht mal übertrieben.",
+          "NOLZ"
+        ],
+        [
+          12.3,
+          16.5,
+          "Ich bin wahrscheinlich der Erste, der das macht.",
+          "NOLZ"
+        ],
+        [
+          17.8,
+          23.5,
+          "Oh mein Gott, los geht's, ich fliege!",
+          "NOLZ"
+        ],
+        [
+          24.6,
+          27,
+          "Schaffen wir es rüber?",
+          "NOLZ"
+        ],
+        [
+          29,
+          36.2,
+          "Ja! Oh mein Gott, geschafft! Noch mal, komm schon!",
+          "NOLZ"
+        ],
+        [
+          37.2,
+          41.5,
+          "Landen wir das auch? Wir landen das!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nolz",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.6,
+      0.22,
+      0.1
+    ]
+  ]
+}

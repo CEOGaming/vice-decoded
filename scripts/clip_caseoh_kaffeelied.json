@@ -1,0 +1,70 @@
+{
+  "id": "clip_caseoh_kaffeelied",
+  "source": "https://www.twitch.tv/caseoh_/clip/PiercingFilthyCatM4xHeh-LxEutFNMNFY0mVv_",
+  "layout": "fill",
+  "hook": "DAS KAFFEE-LIED",
+  "hook_full": true,
+  "title": "CaseOh singt das Kaffee-Lied #shorts",
+  "description": "Ein Lied für alle, die an Neujahr zu lange wach waren. Original-Clip: CaseOh – https://www.twitch.tv/caseoh_/clip/PiercingFilthyCatM4xHeh-LxEutFNMNFY0mVv_\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #caseoh #song #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "caseoh",
+    "song",
+    "lustig"
+  ],
+  "tiktok": "CaseOh singt das Kaffee-Lied ☕ #gta6 #gtavi #fyp",
+  "instagram": "CaseOh singt das Kaffee-Lied ☕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 40.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          8,
+          "Bleib nicht zu lange wach, geh nicht ins Bett,",
+          "CASEOH"
+        ],
+        [
+          8.1,
+          15,
+          "mach dir 'nen Kaffee, der macht dich fit!",
+          "CASEOH"
+        ],
+        [
+          15.1,
+          22,
+          "Bleib nicht zu lange wach, geh nicht ins Bett…",
+          "CASEOH"
+        ],
+        [
+          22.1,
+          33.4,
+          "Mach dir 'nen… Mist, Abfahrt verpasst! Mach dir 'nen Kaffee…",
+          "CASEOH"
+        ],
+        [
+          34.4,
+          37,
+          "Steig aus dem Auto aus!",
+          "CASEOH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "CaseOh",
+  "credit": "Clip: caseoh_ (Twitch)",
+  "mask": [
+    [
+      0,
+      0,
+      0.35,
+      0.12
+    ]
+  ]
+}

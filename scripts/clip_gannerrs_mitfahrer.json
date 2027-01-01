@@ -1,0 +1,56 @@
+{
+  "id": "clip_gannerrs_mitfahrer",
+  "source": "https://www.twitch.tv/gannerrs/clip/AverageRoundChowderHeyGuys-ICs0f3_ipWRxzOmh",
+  "layout": "fill",
+  "hook": "DER POLIZIST FÄHRT MIT",
+  "hook_full": true,
+  "title": "Dieser Polizist gibt nicht auf #shorts",
+  "description": "Festnahme bei voller Fahrt. Original-Clip: Gannerrs – https://www.twitch.tv/gannerrs/clip/AverageRoundChowderHeyGuys-ICs0f3_ipWRxzOmh\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #polizei #verfolgung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "polizei",
+    "verfolgung",
+    "lustig"
+  ],
+  "tiktok": "Dieser Polizist gibt nicht auf 🚓 #gta6 #gtavi #fyp",
+  "instagram": "Dieser Polizist gibt nicht auf 🚓\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Stopp!",
+          "POLIZEI"
+        ],
+        [
+          4.1,
+          6,
+          "Hände hoch!",
+          "POLIZEI"
+        ],
+        [
+          7,
+          10.3,
+          "Wehr dich nicht, Mann!",
+          "POLIZEI"
+        ],
+        [
+          10.4,
+          14,
+          "Stopp! Stopp!",
+          "POLIZEI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Gannerrs",
+  "credit": "Clip: Gannerrs (Twitch)"
+}

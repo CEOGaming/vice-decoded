@@ -1,0 +1,52 @@
+{
+  "id": "clip_braduigi_karma",
+  "source": "https://www.twitch.tv/braduigi/clip/UnusualDarkWoodcockShadyLulu-w3V7mUfnLF8q4lqF",
+  "layout": "fill",
+  "hook": "IM KOPF LIEF ES BESSER",
+  "hook_full": true,
+  "title": "In meinem Kopf lief das besser #shorts",
+  "description": "Kurz mal zeigen, was der Wagen kann. Original-Clip: Braduigi – https://www.twitch.tv/braduigi/clip/UnusualDarkWoodcockShadyLulu-w3V7mUfnLF8q4lqF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #karma #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "karma",
+    "lustig"
+  ],
+  "tiktok": "In meinem Kopf lief das besser 🚙 #gta6 #gtavi #fyp",
+  "instagram": "In meinem Kopf lief das besser 🚙\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          20,
+          23,
+          "Das war ganz schön viel.",
+          "BRADUIGI"
+        ],
+        [
+          23.9,
+          29.1,
+          "In meinem Kopf lief das viel, viel besser.",
+          "BRADUIGI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Braduigi",
+  "credit": "Clip: braduigi (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

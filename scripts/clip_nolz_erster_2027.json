@@ -1,0 +1,64 @@
+{
+  "id": "clip_nolz_erster_2027",
+  "source": "https://www.twitch.tv/nolzwanted/clip/BombasticAggressiveWallabyLitFam-ocP9uAnIh--UPPuv",
+  "layout": "fill",
+  "hook": "REKORD IM NEUEN JAHR",
+  "hook_full": true,
+  "title": "Der Erste, den es 2027 erwischt #shorts",
+  "description": "Frohes neues Jahr aus Vice City! Original-Clip: Nolz – https://www.twitch.tv/nolzwanted/clip/BombasticAggressiveWallabyLitFam-ocP9uAnIh--UPPuv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #neujahr #2027 #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "neujahr",
+    "2027",
+    "stunt"
+  ],
+  "tiktok": "Der Erste, den es 2027 erwischt 🎆 #gta6 #gtavi #fyp",
+  "instagram": "Der Erste, den es 2027 erwischt 🎆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 12.5,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          12.8,
+          15.5,
+          "Warte, wo ist es hin? Los geht's!",
+          "NOLZ"
+        ],
+        [
+          15.6,
+          19.8,
+          "Lass mich das treffen. Oh, wir fliegen!",
+          "NOLZ"
+        ],
+        [
+          23.3,
+          30,
+          "Es ist 2027, und ich bin der Erste, der 2027 in GTA 6 stirbt!",
+          "NOLZ"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nolz",
+  "credit": "Clip: NolzWanted (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.6,
+      0.22,
+      0.1
+    ]
+  ]
+}

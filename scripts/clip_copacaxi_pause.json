@@ -1,0 +1,64 @@
+{
+  "id": "clip_copacaxi_pause",
+  "source": "https://www.twitch.tv/copacaxi/clip/HappyNiceSushiItsBoshyTime-8D0xSWXXhmu4Ymeb",
+  "layout": "fill",
+  "hook": "ICH BRAUCH KURZ PAUSE",
+  "hook_full": true,
+  "title": "Plötzlich musste sie dringend weg #shorts",
+  "description": "Nachts auf der Landstraße kommt etwas auf sie zu. Original-Clip: Copacaxi – https://www.twitch.tv/copacaxi/clip/HappyNiceSushiItsBoshyTime-8D0xSWXXhmu4Ymeb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #schreck #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "schreck",
+    "lustig"
+  ],
+  "tiktok": "Plötzlich musste sie dringend weg 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Plötzlich musste sie dringend weg 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.2,
+          4.8,
+          "Wir fahren ja schon eine ganze Weile…",
+          "COPACAXI"
+        ],
+        [
+          5.6,
+          12,
+          "Wisst ihr was? Ich muss mal. Ich muss mal!",
+          "COPACAXI"
+        ],
+        [
+          12.1,
+          18,
+          "Ich geh jetzt. Ich muss aufs Klo!",
+          "COPACAXI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Copacaxi",
+  "credit": "Clip: Copacaxi (Twitch)",
+  "mask": [
+    [
+      0,
+      0.02,
+      0.3,
+      0.41
+    ],
+    [
+      0,
+      0.82,
+      1,
+      0.18
+    ]
+  ]
+}

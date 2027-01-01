@@ -1,0 +1,70 @@
+{
+  "id": "clip_rhombus_feuer",
+  "source": "https://www.twitch.tv/rhombus_time/clip/JollyArtsyCaterpillarRiPepperonis-C9odmAfZmaTXY522",
+  "layout": "fill",
+  "hook": "NUR KURZ KATZENSTREU HOLEN",
+  "hook_full": true,
+  "title": "Eigentlich wollte er nur Katzenstreu #shorts",
+  "description": "Die Suche nach Katzenstreu gerät außer Kontrolle. Original-Clip: Rhombus – https://www.twitch.tv/rhombus_time/clip/JollyArtsyCaterpillarRiPepperonis-C9odmAfZmaTXY522\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #feuer #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "feuer",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Eigentlich wollte er nur Katzenstreu 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Eigentlich wollte er nur Katzenstreu 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          2.3,
+          "Okay, wo zum Teufel ist das Katzenstreu?",
+          "RHOMBUS"
+        ],
+        [
+          2.4,
+          4.3,
+          "Hey, hey, okay! Oh!",
+          "RHOMBUS"
+        ],
+        [
+          14,
+          18,
+          "Alles gut bei uns?",
+          "RHOMBUS"
+        ],
+        [
+          21.4,
+          25,
+          "Die packen wir mal lieber weg.",
+          "RHOMBUS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Rhombus",
+  "credit": "Clip: Rhombus_Time (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.79,
+      0,
+      0.21,
+      0.42
+    ]
+  ]
+}

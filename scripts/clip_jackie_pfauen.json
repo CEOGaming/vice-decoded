@@ -1,0 +1,64 @@
+{
+  "id": "clip_jackie_pfauen",
+  "source": "https://www.twitch.tv/jackierose/clip/SlipperyDoubtfulFerretPeoplesChamp-M8plmMXCzgAXAkmd",
+  "layout": "fill",
+  "hook": "ALLES STEHEN LASSEN!",
+  "hook_full": true,
+  "title": "Oh mein Gott, Pfauen! #shorts",
+  "description": "Mitten auf der Flucht gibt es plötzlich Wichtigeres. Original-Clip: Jackie – https://www.twitch.tv/jackierose/clip/SlipperyDoubtfulFerretPeoplesChamp-M8plmMXCzgAXAkmd\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #pfau #tiere #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "pfau",
+    "tiere",
+    "lustig"
+  ],
+  "tiktok": "Oh mein Gott, Pfauen! 🦚 #gta6 #gtavi #fyp",
+  "instagram": "Oh mein Gott, Pfauen! 🦚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 13.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.6,
+          5.5,
+          "Oh! Pfauen!",
+          "JACKIE"
+        ],
+        [
+          5.6,
+          7.5,
+          "Jetzt aber mal Moment!",
+          "JACKIE"
+        ],
+        [
+          7.6,
+          12,
+          "Warte, warte, das ist wichtig!",
+          "JACKIE"
+        ],
+        [
+          12.1,
+          13.8,
+          "Oh Gott, nein, Hunde!",
+          "JACKIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jackie",
+  "credit": "Clip: jackierose (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

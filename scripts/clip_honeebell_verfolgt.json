@@ -1,0 +1,76 @@
+{
+  "id": "clip_honeebell_verfolgt",
+  "source": "https://www.twitch.tv/honeebell/clip/BadAwkwardDunlinCharlieBitMe-3VOJo-t1pyb1ODe6",
+  "layout": "fill",
+  "hook": "DIE SIND MIR GEFOLGT?",
+  "hook_full": true,
+  "title": "Was ist denn hier los? #shorts",
+  "description": "Nur schnell einkaufen, und draußen wartet Ärger. Original-Clip: Honeebell – https://www.twitch.tv/honeebell/clip/BadAwkwardDunlinCharlieBitMe-3VOJo-t1pyb1ODe6\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #kampf #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "kampf",
+    "lustig"
+  ],
+  "tiktok": "Was ist denn hier los? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Was ist denn hier los? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.9,
+          9.8,
+          "Was ist denn hier los? Was passiert hier?",
+          "HONEEBELL"
+        ],
+        [
+          9.9,
+          12.5,
+          "Hallo?",
+          "HONEEBELL"
+        ],
+        [
+          18.9,
+          20.8,
+          "Was zum Teufel?",
+          "HONEEBELL"
+        ],
+        [
+          20.9,
+          27,
+          "Die sind mir hierher gefolgt?",
+          "HONEEBELL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Honeebell",
+  "credit": "Clip: Honeebell (Twitch)",
+  "mask": [
+    [
+      0,
+      0.95,
+      0.42,
+      0.05
+    ],
+    [
+      0.76,
+      0,
+      0.24,
+      0.06
+    ],
+    [
+      0.92,
+      0.84,
+      0.08,
+      0.13
+    ]
+  ]
+}

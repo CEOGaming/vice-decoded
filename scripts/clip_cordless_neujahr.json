@@ -1,0 +1,76 @@
+{
+  "id": "clip_cordless_neujahr",
+  "source": "https://www.twitch.tv/cordlessvii/clip/AbstrusePrettiestTruffleLitFam-WPPrgSBK7S20_fXE",
+  "layout": "fill",
+  "hook": "MIT VOLLGAS INS NEUE JAHR",
+  "hook_full": true,
+  "title": "Mit Vollgas ins neue Jahr #shorts",
+  "description": "Punkt Mitternacht durchs Feuerwerk von Vice City. Original-Clip: Cordless – https://www.twitch.tv/cordlessvii/clip/AbstrusePrettiestTruffleLitFam-WPPrgSBK7S20_fXE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #neujahr #feuerwerk #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "neujahr",
+    "feuerwerk",
+    "stunt"
+  ],
+  "tiktok": "Mit Vollgas ins neue Jahr 🎆 #gta6 #gtavi #fyp",
+  "instagram": "Mit Vollgas ins neue Jahr 🎆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 19.5,
+      "end": 59.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          19.5,
+          22,
+          "Frohes neues Jahr!",
+          "CORDLESS"
+        ],
+        [
+          36.7,
+          39,
+          "Oh Gott, ich bin auf jemandem gelandet!",
+          "CORDLESS"
+        ],
+        [
+          46.6,
+          48.6,
+          "Brauchst du etwas Eis?",
+          "CORDLESS"
+        ],
+        [
+          49.8,
+          55.5,
+          "Oh nein, die arme Frau! Und die rufen schon die Polizei.",
+          "CORDLESS"
+        ],
+        [
+          58.4,
+          59.9,
+          "Wir müssen los!",
+          "CORDLESS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Cordless",
+  "credit": "Clip: CordlessVII (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.84,
+      0.42,
+      0.16,
+      0.58
+    ]
+  ]
+}

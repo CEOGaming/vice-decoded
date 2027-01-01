@@ -1,0 +1,82 @@
+{
+  "id": "clip_swampwood_flipflops",
+  "source": "https://www.twitch.tv/swampwoodtv/clip/TriangularSilkyLobsterShazBotstix-QxGOj5ujp0_QVbdx",
+  "layout": "fill",
+  "hook": "AUS DEN FLIPFLOPS GEHAUEN",
+  "hook_full": true,
+  "title": "Den hat es aus den Flipflops gehauen #shorts",
+  "description": "Frohes neues Jahr vom Ocean Drive. Original-Clip: Swampwood – https://www.twitch.tv/swampwoodtv/clip/TriangularSilkyLobsterShazBotstix-QxGOj5ujp0_QVbdx\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #unfall #neujahr",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "unfall",
+    "neujahr"
+  ],
+  "tiktok": "Den hat es aus den Flipflops gehauen 🩴 #gta6 #gtavi #fyp",
+  "instagram": "Den hat es aus den Flipflops gehauen 🩴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          2.3,
+          "Oh, sorry! Pass doch auf deinen Kopf auf.",
+          "SWAMPWOOD"
+        ],
+        [
+          2.4,
+          7.7,
+          "Den hab ich glatt aus seinen Flipflops gehauen!",
+          "SWAMPWOOD"
+        ],
+        [
+          7.8,
+          10.4,
+          "Frohes neues Jahr!",
+          "SWAMPWOOD"
+        ],
+        [
+          10.5,
+          13.2,
+          "Wir düsen! Zoom, zoom, zoom!",
+          "SWAMPWOOD"
+        ],
+        [
+          13.3,
+          18,
+          "Oh, shit! Was zum…?",
+          "SWAMPWOOD"
+        ],
+        [
+          22.1,
+          28,
+          "Guter Flug, Junge! Das tat bestimmt höllisch weh.",
+          "SWAMPWOOD"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Swampwood",
+  "credit": "Clip: SwampwoodTV (Twitch)",
+  "mask": [
+    [
+      0.23,
+      0,
+      0.56,
+      0.15
+    ],
+    [
+      0.74,
+      0.38,
+      0.18,
+      0.07
+    ]
+  ]
+}

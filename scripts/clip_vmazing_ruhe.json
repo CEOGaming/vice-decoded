@@ -1,0 +1,52 @@
+{
+  "id": "clip_vmazing_ruhe",
+  "source": "https://www.twitch.tv/iamvmazing/clip/SpookyTentativeOrcaOneHand-dxhGYMlpgEv3n3eF",
+  "layout": "fill",
+  "hook": "LASS MICH IN RUHE!",
+  "hook_full": true,
+  "title": "Nein! Bitte, lass mich in Ruhe! #shorts",
+  "description": "Lucia ruft immer im falschen Moment an. Original-Clip: Vmazing – https://www.twitch.tv/iamvmazing/clip/SpookyTentativeOrcaOneHand-dxhGYMlpgEv3n3eF\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #anruf #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "anruf",
+    "lustig"
+  ],
+  "tiktok": "Nein! Bitte, lass mich in Ruhe! 📱 #gta6 #gtavi #fyp",
+  "instagram": "Nein! Bitte, lass mich in Ruhe! 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 8,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Nein! Bitte, bitte, lass mich in Ruhe!",
+          "VMAZING"
+        ],
+        [
+          6.1,
+          8,
+          "Halt dein Maul!",
+          "VMAZING"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vmazing",
+  "credit": "Clip: IamVmazing (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}
