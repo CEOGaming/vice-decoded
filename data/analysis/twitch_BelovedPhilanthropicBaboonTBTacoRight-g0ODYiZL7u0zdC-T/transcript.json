@@ -1,0 +1,25 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "Warst der richtig?"
+    },
+    {
+      "start": 22.1,
+      "end": 24.1,
+      "text": "Legst du dich mit der Falt schon an?"
+    },
+    {
+      "start": 24.1,
+      "end": 27.1,
+      "text": "Alter, holy shit!"
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "Wie schnell!"
+    }
+  ]
+}

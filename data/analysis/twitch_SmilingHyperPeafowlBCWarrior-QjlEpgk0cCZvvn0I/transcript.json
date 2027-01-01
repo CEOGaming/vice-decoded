@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 5.7,
+      "text": "You really are a sweetheart getting me this bug."
+    },
+    {
+      "start": 5.7,
+      "end": 11.7,
+      "text": "I knew you had a soft spot for me. I just knew it."
+    },
+    {
+      "start": 11.7,
+      "end": 23.2,
+      "text": "Make a picture for Peggy. We'll see how I feel after our phone call later."
+    }
+  ]
+}

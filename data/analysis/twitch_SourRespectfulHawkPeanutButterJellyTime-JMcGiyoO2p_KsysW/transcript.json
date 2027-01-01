@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 4.4,
+      "text": "Hello hello check check check one two three one two three"
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "text": "Are we on this bitch?"
+    },
+    {
+      "start": 8.3,
+      "end": 10.3,
+      "text": "Hello"
+    }
+  ]
+}

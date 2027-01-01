@@ -3,18 +3,23 @@
   "segments": [
     {
       "start": 2.0,
-      "end": 5.8,
+      "end": 6.0,
       "text": "Oi, you little shithead. You little shit!"
     },
     {
-      "start": 5.8,
+      "start": 6.0,
+      "end": 13.3,
+      "text": "And..."
+    },
+    {
+      "start": 13.3,
       "end": 16.3,
-      "text": "And, oh god, I fucking hate this game, bro."
+      "text": "Oh god, I fucking hate this game, bro."
     },
     {
       "start": 16.3,
       "end": 23.9,
-      "text": "Ah, no, bro, bro!"
+      "text": "Ah, nah, bro, bro!"
     }
   ]
 }

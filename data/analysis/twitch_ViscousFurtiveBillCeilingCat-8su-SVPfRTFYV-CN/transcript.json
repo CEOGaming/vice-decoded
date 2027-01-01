@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "text": "¿Quién es usted?"
+    },
+    {
+      "start": 3.5,
+      "end": 8.5,
+      "text": "Soy don Antonio de Ramos, señor de estas tierras."
+    },
+    {
+      "start": 9.5,
+      "end": 15.5,
+      "text": "He oído de tu belleza y de tu canto, capaz de embrujar hasta los hombres más duros."
+    },
+    {
+      "start": 16.5,
+      "end": 20.5,
+      "text": "Y confieso que he venido a escuchar ese canto con mis propios ojos."
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Es un eco del pasado."
+    },
+    {
+      "start": 31.8,
+      "end": 38.8,
+      "text": "Es así, reí a mi hija, antes de desvanecerse en la niebla de la infancia perdida."
+    },
+    {
+      "start": 39.8,
+      "end": 44.8,
+      "text": "Mi esposa, doña Lucrecia, siempre me decía que olvidar esos sueños era imposible,"
+    },
+    {
+      "start": 45.8,
+      "end": 47.8,
+      "text": "pero al mirarte siento que el cielo me..."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "27"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "2, même 1, un spectateur"
+    },
+    {
+      "start": 9.1,
+      "end": 11.1,
+      "text": "Il vient de voir l'associice"
+    },
+    {
+      "start": 11.1,
+      "end": 13.1,
+      "text": "L'associice de Francis"
+    },
+    {
+      "start": 13.1,
+      "end": 26.5,
+      "text": "Un strike"
+    },
+    {
+      "start": 26.5,
+      "end": 28.5,
+      "text": "Non mais voilà"
+    },
+    {
+      "start": 28.5,
+      "end": 30.5,
+      "text": "Non mais qu'on se le dit, c'était un magnifique"
+    }
+  ]
+}

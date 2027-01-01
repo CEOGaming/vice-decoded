@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "But I don't care about the dog"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "I'm done. Have fun at the park"
+    },
+    {
+      "start": 4.0,
+      "end": 7.3,
+      "text": "The fuck?"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Is it about to have people come out here and get me?"
+    },
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "That motherfucker"
+    },
+    {
+      "start": 11.3,
+      "end": 13.3,
+      "text": "That bitch trapped me up here"
+    },
+    {
+      "start": 13.3,
+      "end": 15.3,
+      "text": "Oh my god"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Oh my god"
+    },
+    {
+      "start": 17.3,
+      "end": 59.1,
+      "text": "What the fuck"
+    },
+    {
+      "start": 59.1,
+      "end": 61.1,
+      "text": "Jason I'm so sorry"
+    }
+  ]
+}

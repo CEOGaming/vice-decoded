@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "You got this."
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "Are you gonna go home?"
+    },
+    {
+      "start": 3.8,
+      "end": 4.8,
+      "text": "Thanks."
+    },
+    {
+      "start": 8.5,
+      "end": 15.3,
+      "text": "Oh my-"
+    },
+    {
+      "start": 15.3,
+      "end": 17.3,
+      "text": "Can they at least hug each other or something?"
+    },
+    {
+      "start": 17.3,
+      "end": 18.5,
+      "text": "Are they going back home?"
+    },
+    {
+      "start": 21.1,
+      "end": 23.3,
+      "text": "Okay, I like this little intermission."
+    },
+    {
+      "start": 26.1,
+      "end": 27.1,
+      "text": "Oh, okay."
+    },
+    {
+      "start": 27.1,
+      "end": 28.3,
+      "text": "Put some money away."
+    }
+  ]
+}

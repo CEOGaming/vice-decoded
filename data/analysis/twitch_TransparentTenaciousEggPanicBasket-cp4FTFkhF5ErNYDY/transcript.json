@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 11.5,
+      "text": "Oh shit. Oh shit. Oh, what just ran right in front of me?"
+    },
+    {
+      "start": 11.5,
+      "end": 13.5,
+      "text": "Crossfire, asshole."
+    },
+    {
+      "start": 13.5,
+      "end": 19.5,
+      "text": "Do we run her over? I say we run her over for escaping."
+    },
+    {
+      "start": 19.5,
+      "end": 23.5,
+      "text": "No, you can't go nowhere. Haha. See what happens."
+    },
+    {
+      "start": 23.5,
+      "end": 38.6,
+      "text": "How are you still alive?"
+    }
+  ]
+}

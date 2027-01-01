@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 5.7,
+      "text": "Oh, das ist eine Brücke. Gut, es gibt doch eine Entschuldigung."
+    },
+    {
+      "start": 5.7,
+      "end": 20.6,
+      "text": "Leute! Leute, das zählt! Das zählt!"
+    },
+    {
+      "start": 20.6,
+      "end": 26.2,
+      "text": "Dieses Flugzeug hat komplett geschildet auf diesem Zug gestanden."
+    }
+  ]
+}

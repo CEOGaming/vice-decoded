@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "et puis toute la patate en."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Il m'a cageé si il me commandait à caler."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Ben oui, toi Chris, ça est dingue."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Ça est dingue bien."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Il rège de ça."
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Non non, mais il rège de ça dans la mienne."
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "Oh gee, I drink tout toi."
+    },
+    {
+      "start": 14.0,
+      "end": 23.5,
+      "text": "C'est vert."
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "text": "Qu'est-ce qu'il y a là?"
+    }
+  ]
+}

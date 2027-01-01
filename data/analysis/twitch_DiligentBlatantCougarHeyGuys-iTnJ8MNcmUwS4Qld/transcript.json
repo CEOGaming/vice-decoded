@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "Y'a rien qui va, hein."
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Comme ça, c'est vous."
+    },
+    {
+      "start": 13.9,
+      "end": 18.7,
+      "text": "Et personne va m'attraper ici, t'en sens ?"
+    }
+  ]
+}

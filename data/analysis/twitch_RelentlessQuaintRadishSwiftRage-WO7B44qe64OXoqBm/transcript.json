@@ -1,0 +1,30 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 12.3,
+      "end": 27.3,
+      "text": "Ça c'est une belle arrivée ça."
+    },
+    {
+      "start": 27.3,
+      "end": 28.3,
+      "text": "Non !"
+    },
+    {
+      "start": 28.3,
+      "end": 31.6,
+      "text": "Non !"
+    },
+    {
+      "start": 31.6,
+      "end": 34.6,
+      "text": "Non mais pourquoi là j'ai le parachute ?"
+    },
+    {
+      "start": 34.6,
+      "end": 38.3,
+      "text": "Mais je suis mort comme une merde."
+    }
+  ]
+}

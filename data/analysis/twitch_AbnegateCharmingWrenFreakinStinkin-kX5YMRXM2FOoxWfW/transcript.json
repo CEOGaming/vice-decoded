@@ -1,0 +1,70 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Got it."
+    },
+    {
+      "start": 1.6,
+      "end": 2.8,
+      "text": "Go, go, go, go, go, go."
+    },
+    {
+      "start": 2.8,
+      "end": 4.0,
+      "text": "Ow."
+    },
+    {
+      "start": 4.0,
+      "end": 14.4,
+      "text": "God, just like the wind."
+    },
+    {
+      "start": 14.4,
+      "end": 26.5,
+      "text": "Oh, baby, oh, baby, oh, baby, oh, baby, oh, baby."
+    },
+    {
+      "start": 26.5,
+      "end": 40.8,
+      "text": "OK, I don't give a damn."
+    },
+    {
+      "start": 40.8,
+      "end": 42.3,
+      "text": "Oh, boy."
+    },
+    {
+      "start": 42.3,
+      "end": 47.3,
+      "text": "OK, we're going to deposit my money and co-pilots."
+    },
+    {
+      "start": 47.3,
+      "end": 48.7,
+      "text": "I don't know if I can do one more mission."
+    },
+    {
+      "start": 48.7,
+      "end": 50.5,
+      "text": "I'm really tired."
+    },
+    {
+      "start": 50.5,
+      "end": 55.0,
+      "text": "My medication's starting to kick in really bad."
+    },
+    {
+      "start": 55.0,
+      "end": 58.2,
+      "text": "Happy New Year, Stokey."
+    },
+    {
+      "start": 58.2,
+      "end": 61.2,
+      "text": "So I instead of way later than I should have."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Choo choo!"
+    },
+    {
+      "start": 1.4,
+      "end": 2.2,
+      "text": "What, that one?"
+    },
+    {
+      "start": 2.2,
+      "end": 3.5,
+      "text": "Choo choo!"
+    },
+    {
+      "start": 3.5,
+      "end": 5.0,
+      "text": "Choo choo! I just snored a-"
+    }
+  ]
+}

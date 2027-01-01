@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "First time ever hitting over 600 viewers on the street."
+    },
+    {
+      "start": 3.5,
+      "end": 5.9,
+      "text": "We've gotten very close many times."
+    },
+    {
+      "start": 5.9,
+      "end": 7.0,
+      "text": "We've never broken that gap."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "And now we're at 622."
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Welcome over, guys."
+    },
+    {
+      "start": 9.0,
+      "end": 10.5,
+      "text": "We appreciate you. We love you."
+    },
+    {
+      "start": 10.5,
+      "end": 11.8,
+      "text": "We want some more of you."
+    }
+  ]
+}

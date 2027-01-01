@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Damn, he got to read a flow on him."
+    },
+    {
+      "start": 3.6,
+      "end": 9.0,
+      "text": "He's gold."
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Hey, that's gold PSR take at."
+    },
+    {
+      "start": 11.0,
+      "end": 15.6,
+      "text": "Dave probably likes it better."
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "Is your mic broken or something, Dave?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 4.4,
+      "text": "Crouch properly this crouch do it slow"
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "Hello, baby, you got it"
+    },
+    {
+      "start": 17.0,
+      "end": 20.4,
+      "text": "I don't know about here though"
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "text": "Shit I made it"
+    }
+  ]
+}

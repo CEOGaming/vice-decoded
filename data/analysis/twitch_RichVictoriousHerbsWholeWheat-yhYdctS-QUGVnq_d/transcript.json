@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "text": "Are you gonna drop it for my height? No!"
+    },
+    {
+      "start": 3.5,
+      "end": 12.0,
+      "text": "Why would you do that?"
+    },
+    {
+      "start": 12.0,
+      "end": 14.0,
+      "text": "No!"
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "I still like-"
+    },
+    {
+      "start": 20.0,
+      "end": 23.0,
+      "text": "Oh, yeah, can we get some more rupees in chat?"
+    },
+    {
+      "start": 27.0,
+      "end": 30.0,
+      "text": "Why? Why would you do that?"
+    }
+  ]
+}

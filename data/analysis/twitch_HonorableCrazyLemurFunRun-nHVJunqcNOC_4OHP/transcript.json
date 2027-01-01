@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 2.9,
+      "text": "Okay, a little basketball. Let's see."
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "text": "That's the one's the last time you play."
+    },
+    {
+      "start": 8.0,
+      "end": 10.1,
+      "text": "High school? You never told me that."
+    },
+    {
+      "start": 10.1,
+      "end": 11.6,
+      "text": "Yeah, let me see."
+    },
+    {
+      "start": 11.6,
+      "end": 12.8,
+      "text": "I got kicked off the team."
+    },
+    {
+      "start": 12.8,
+      "end": 13.8,
+      "text": "Buckets."
+    },
+    {
+      "start": 13.8,
+      "end": 14.8,
+      "text": "Buckets."
+    },
+    {
+      "start": 14.8,
+      "end": 17.4,
+      "text": "That tracks."
+    },
+    {
+      "start": 17.4,
+      "end": 18.4,
+      "text": "Buckets."
+    }
+  ]
+}
