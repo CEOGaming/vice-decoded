@@ -1,0 +1,55 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Only his sweatpants or whatever you want"
+    },
+    {
+      "start": 3.2,
+      "end": 3.7,
+      "text": "Me?"
+    },
+    {
+      "start": 4.1,
+      "end": 6.0,
+      "text": "Oh"
+    },
+    {
+      "start": 10.6,
+      "end": 11.9,
+      "text": "Only cow"
+    },
+    {
+      "start": 13.4,
+      "end": 14.4,
+      "text": "What's happening?"
+    },
+    {
+      "start": 27.8,
+      "end": 29.3,
+      "text": "Damn, is he dead?"
+    },
+    {
+      "start": 42.2,
+      "end": 43.2,
+      "text": "What do you want?"
+    },
+    {
+      "start": 43.4,
+      "end": 45.0,
+      "text": "I'm using bystander!"
+    },
+    {
+      "start": 46.3,
+      "end": 47.7,
+      "text": "You're a- you're a colleague!"
+    },
+    {
+      "start": 47.7,
+      "end": 49.2,
+      "text": "You fucking died!"
+    }
+  ]
+}

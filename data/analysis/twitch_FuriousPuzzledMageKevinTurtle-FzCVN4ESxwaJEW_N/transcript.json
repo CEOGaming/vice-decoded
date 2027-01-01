@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.3,
+      "text": "Maxim, ich bin mir nicht sicher, aber das gefällt mir gar nicht."
+    },
+    {
+      "start": 7.3,
+      "end": 11.5,
+      "text": "Ich hole mir deinen Paypal-Adresse und dann checke ich dir das Geld zurück."
+    },
+    {
+      "start": 11.5,
+      "end": 13.9,
+      "text": "So läuft das nicht, mein Freund."
+    },
+    {
+      "start": 13.9,
+      "end": 17.8,
+      "text": "Nee, Maxim hat für Rennler ein Sub-Geschäft."
+    },
+    {
+      "start": 17.8,
+      "end": 18.8,
+      "text": "Aha!"
+    },
+    {
+      "start": 18.8,
+      "end": 21.7,
+      "text": "Okay, jetzt schenkt sich jeder einfach gegenseitig was."
+    },
+    {
+      "start": 21.7,
+      "end": 22.7,
+      "text": "Okay, kommt!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "She's over."
+    },
+    {
+      "start": 4.0,
+      "end": 11.3,
+      "text": "Fuck you, Jay."
+    },
+    {
+      "start": 11.3,
+      "end": 14.7,
+      "text": "Oh my god."
+    },
+    {
+      "start": 14.7,
+      "end": 23.9,
+      "text": "That damn cup."
+    },
+    {
+      "start": 23.9,
+      "end": 28.3,
+      "text": "Blue, blue, blue, blue."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "It's fine, it's fine, it's fine."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Ehrlich? Haben sie aber was los, man?"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Erzählst du so wenig von deinem Onkel?"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Ich dachte, ich bin der coolste Onkel, man."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Guck ihn an."
+    },
+    {
+      "start": 8.0,
+      "end": 13.0,
+      "text": "Lass mich raten, er hat sich vier Jahre nicht mehr begnassen."
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "Ah, ich verstehe."
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "text": "Das eine Mal, dass ich dir aus Versehen die Nase gebrochen habe,"
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "das sitzt immer noch."
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "Das sitzt immer noch."
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "Das sitzt immer noch."
+    }
+  ]
+}
