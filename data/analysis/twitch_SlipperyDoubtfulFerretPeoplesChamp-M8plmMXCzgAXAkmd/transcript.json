@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "Oh my."
+    },
+    {
+      "start": 4.6,
+      "end": 5.6,
+      "text": "Peacocks!"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Hold the damn phone."
+    },
+    {
+      "start": 7.6,
+      "end": 12.1,
+      "text": "Wait, wait, this is crucial."
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Oh god, no dogs."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 5.0,
+      "text": "We're um"
+    },
+    {
+      "start": 6.6,
+      "end": 17.2,
+      "text": "Okay, y'all we just woke up the couch and Jason are gone. What do we do? I don't know what to do. I"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Don't know who do we call we can't call the police"
+    },
+    {
+      "start": 20.7,
+      "end": 24.9,
+      "text": "This seems bad"
+    },
+    {
+      "start": 25.1,
+      "end": 29.9,
+      "text": "I'm just gonna I'm just gonna ignore it and I'm gonna get smoothie"
+    }
+  ]
+}
