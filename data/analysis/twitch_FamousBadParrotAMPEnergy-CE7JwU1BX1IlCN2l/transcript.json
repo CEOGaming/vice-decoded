@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 4.5,
+      "text": "Ich hoffe, mein Auto wird hochgehoben von einem echten Hurricane im Sp..."
+    },
+    {
+      "start": 4.5,
+      "end": 7.9,
+      "text": "Werde!"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Scheiß Muggeräusch, genau am Ende da..."
+    }
+  ]
+}
