@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 3.8,
+      "text": "Just take your time. We're not in a rush."
+    },
+    {
+      "start": 10.5,
+      "end": 15.6,
+      "text": "Just take your time. We're not."
+    },
+    {
+      "start": 15.6,
+      "end": 19.0,
+      "text": "Hurry up. Where's he going?"
+    },
+    {
+      "start": 19.0,
+      "end": 24.4,
+      "text": "Better call for backup."
+    },
+    {
+      "start": 24.4,
+      "end": 26.4,
+      "text": "What did you do that?"
+    },
+    {
+      "start": 26.4,
+      "end": 28.4,
+      "text": "What is your problem, dude?"
+    },
+    {
+      "start": 28.4,
+      "end": 30.4,
+      "text": "I just want pickles. Stay back."
+    },
+    {
+      "start": 30.4,
+      "end": 32.4,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 34.4,
+      "end": 50.1,
+      "text": "Scooter moment."
+    },
+    {
+      "start": 50.1,
+      "end": 52.1,
+      "text": "He wanted to swim."
+    },
+    {
+      "start": 52.1,
+      "end": 54.1,
+      "text": "Real bad."
+    }
+  ]
+}

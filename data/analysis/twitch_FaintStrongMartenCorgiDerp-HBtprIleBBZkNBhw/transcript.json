@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 13.5,
+      "text": "Aw, you're a big mush, aren't you?"
+    },
+    {
+      "start": 13.5,
+      "end": 20.7,
+      "text": "Fuck you."
+    },
+    {
+      "start": 20.7,
+      "end": 26.2,
+      "text": "Chad, did that get you too, or just me?"
+    },
+    {
+      "start": 26.2,
+      "end": 27.6,
+      "text": "The scream you scrumped?"
+    },
+    {
+      "start": 27.6,
+      "end": 29.3,
+      "text": "I jumped?"
+    },
+    {
+      "start": 29.3,
+      "end": 30.4,
+      "text": "I wonder if I should."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Reference was not caught."
+    },
+    {
+      "start": 3.6,
+      "end": 4.6,
+      "text": "I apologize!"
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Yeah, that's what I say all the time."
+    },
+    {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Hey Lucia, can you hear me?"
+    }
+  ]
+}

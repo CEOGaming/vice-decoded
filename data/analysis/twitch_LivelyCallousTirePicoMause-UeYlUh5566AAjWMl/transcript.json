@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "the car is not there that you have to pick another car has."
+    },
+    {
+      "start": 3.0,
+      "end": 7.5,
+      "text": "Sorry, but like that's what you're gonna have to do. You know what I'm saying?"
+    },
+    {
+      "start": 7.5,
+      "end": 9.5,
+      "text": "How life is how life is."
+    },
+    {
+      "start": 22.4,
+      "end": 30.2,
+      "text": "Wait, how do I get upstairs? Hey, how do I get upstairs?"
+    }
+  ]
+}

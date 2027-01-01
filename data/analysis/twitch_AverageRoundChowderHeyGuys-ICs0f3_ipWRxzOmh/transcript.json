@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.9,
+      "end": 2.0,
+      "text": "We're moving!"
+    },
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "text": "No shit!"
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "text": "Stop!"
+    },
+    {
+      "start": 4.0,
+      "end": 5.0,
+      "text": "Take your fists off the cops!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Hands in the air!"
+    },
+    {
+      "start": 6.0,
+      "end": 7.0,
+      "text": "Get your stupid mouth!"
+    },
+    {
+      "start": 7.0,
+      "end": 10.4,
+      "text": "Don't fight back, man!"
+    },
+    {
+      "start": 10.4,
+      "end": 11.4,
+      "text": "Stop!"
+    },
+    {
+      "start": 11.4,
+      "end": 16.7,
+      "text": "Stop!"
+    }
+  ]
+}

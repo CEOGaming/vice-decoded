@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Oh my gosh."
+    },
+    {
+      "start": 0.8,
+      "end": 2.5,
+      "text": "Oh no, it hit me in the head."
+    },
+    {
+      "start": 2.5,
+      "end": 7.0,
+      "text": "No, stop it, stop it."
+    },
+    {
+      "start": 7.0,
+      "end": 9.5,
+      "text": "Don't do that."
+    },
+    {
+      "start": 9.5,
+      "end": 12.5,
+      "text": "Where am I climbing to?"
+    },
+    {
+      "start": 12.5,
+      "end": 13.4,
+      "text": "Don't let me do that again."
+    },
+    {
+      "start": 13.4,
+      "end": 29.3,
+      "text": "That's kinda fun."
+    },
+    {
+      "start": 29.3,
+      "end": 38.1,
+      "text": "You know what you can't do."
+    },
+    {
+      "start": 38.1,
+      "end": 40.1,
+      "text": "Yeah, that's kinda good."
+    }
+  ]
+}

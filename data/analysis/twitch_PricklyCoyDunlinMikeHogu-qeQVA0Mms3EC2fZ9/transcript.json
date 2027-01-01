@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "You can't do it"
+    },
+    {
+      "start": 4.5,
+      "end": 29.0,
+      "text": "Baby"
+    }
+  ]
+}

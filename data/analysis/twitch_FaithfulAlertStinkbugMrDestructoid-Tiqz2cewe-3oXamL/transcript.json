@@ -1,0 +1,25 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.9,
+      "text": "A música!"
+    },
+    {
+      "start": 3.9,
+      "end": 8.3,
+      "text": "Eu tenho que fazer esse mundo sofrer, véi."
+    },
+    {
+      "start": 8.3,
+      "end": 25.1,
+      "text": "Ensebo né, sou merda."
+    },
+    {
+      "start": 25.1,
+      "end": 33.5,
+      "text": "Atira! Eu vou atirar! Será? Se ele bota a gente todo jogado?"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 2.3,
+      "text": "Oh, my bad, cuz. You should've watched your head."
+    },
+    {
+      "start": 2.3,
+      "end": 7.7,
+      "text": "I knocked that brother clean out of his flip-flops."
+    },
+    {
+      "start": 7.7,
+      "end": 10.5,
+      "text": "Witch! Happy New Year's!"
+    },
+    {
+      "start": 10.5,
+      "end": 13.2,
+      "text": "We zoomin' Zoom, zoom, zoom, zoom."
+    },
+    {
+      "start": 13.2,
+      "end": 22.1,
+      "text": "Oh, shit. Fuckin' what?"
+    },
+    {
+      "start": 22.1,
+      "end": 30.0,
+      "text": "Good fly, boy. I know that hurt like a motherfucker."
+    }
+  ]
+}

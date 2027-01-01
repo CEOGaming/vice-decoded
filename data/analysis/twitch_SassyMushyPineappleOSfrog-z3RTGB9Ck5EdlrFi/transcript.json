@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "I guess we're on the team"
+    },
+    {
+      "start": 14.4,
+      "end": 20.5,
+      "text": "Okay, why do they give Jason a fancy outfit, but not Lucia"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I don't like sheets that look like that."
+    },
+    {
+      "start": 5.9,
+      "end": 7.9,
+      "text": "What is happening here?"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "What is happening?"
+    },
+    {
+      "start": 9.9,
+      "end": 18.9,
+      "text": "Hello?"
+    },
+    {
+      "start": 18.9,
+      "end": 20.9,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 20.9,
+      "end": 29.7,
+      "text": "They followed me here?"
+    },
+    {
+      "start": 29.7,
+      "end": 31.7,
+      "text": "Is this part of the-"
+    }
+  ]
+}

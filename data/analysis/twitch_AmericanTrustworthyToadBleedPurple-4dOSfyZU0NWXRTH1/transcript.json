@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "Quoi ? Le moustique a senti que le bar a ouvert deux jours plus tôt ce mois-ci."
+    },
+    {
+      "start": 19.3,
+      "end": 22.0,
+      "text": "Putain mais c'est pas possible ce type !"
+    }
+  ]
+}

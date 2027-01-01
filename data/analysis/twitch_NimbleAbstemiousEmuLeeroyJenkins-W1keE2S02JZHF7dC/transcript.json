@@ -1,0 +1,45 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "Cómo va a abrir el piso?"
+    },
+    {
+      "start": 2.1,
+      "end": 4.1,
+      "text": "¿Está sucia la bestia?"
+    },
+    {
+      "start": 4.1,
+      "end": 8.2,
+      "text": "Ya, un poco."
+    },
+    {
+      "start": 8.2,
+      "end": 9.2,
+      "text": "¿Ha aparcao?"
+    },
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "text": "Ya, ya, ya, ya, ya."
+    },
+    {
+      "start": 11.2,
+      "end": 13.2,
+      "text": "Tengo que hacer el clíbe de eso."
+    },
+    {
+      "start": 14.2,
+      "end": 15.2,
+      "text": "¿Qué has hecho?"
+    },
+    {
+      "start": 15.2,
+      "end": 16.2,
+      "text": "Tení que verlo."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.4,
+      "text": "it's a beautiful ramp so beautiful"
+    },
+    {
+      "start": 6.2,
+      "end": 8.7,
+      "text": "well i ain't no trespasser what do the cops talk about"
+    },
+    {
+      "start": 9.4,
+      "end": 18.1,
+      "text": "i ain't trespassing my life dangerously but i was dangerous about this come on"
+    },
+    {
+      "start": 18.8,
+      "end": 20.7,
+      "text": "i mean professionally"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 5.5,
+      "text": "Eh, j'me excuse."
+    },
+    {
+      "start": 5.6,
+      "end": 20.9,
+      "text": "Vous savez comment les trucs d'horreur, ça m'est fait."
+    }
+  ]
+}

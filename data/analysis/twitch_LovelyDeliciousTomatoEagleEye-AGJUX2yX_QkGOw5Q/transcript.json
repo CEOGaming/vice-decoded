@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Y'a un autre qui veut perdre la tête !"
+    },
+    {
+      "start": 3.6,
+      "end": 7.3,
+      "text": "Tiens !"
+    },
+    {
+      "start": 7.3,
+      "end": 9.3,
+      "text": "Je sais cure, on sait jamais !"
+    },
+    {
+      "start": 9.3,
+      "end": 10.3,
+      "text": "Grenade !"
+    },
+    {
+      "start": 10.3,
+      "end": 15.8,
+      "text": "Oh !"
+    },
+    {
+      "start": 15.8,
+      "end": 24.3,
+      "text": "Le jeu est bien fait."
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "Le jeu est bien fait."
+    },
+    {
+      "start": 27.3,
+      "end": 28.3,
+      "text": "Le jeu est bien fait."
+    },
+    {
+      "start": 28.3,
+      "end": 30.3,
+      "text": "Moi, tu sais quoi, je vais même vous dire..."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "What Eric"
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "text": "What"
+    },
+    {
+      "start": 43.1,
+      "end": 45.1,
+      "text": "Oh, we gotta make something go bald"
+    },
+    {
+      "start": 47.0,
+      "end": 54.0,
+      "text": "Hey, baby, can I kiss you? Hey, you look like you're an AI game last night"
+    },
+    {
+      "start": 54.0,
+      "end": 59.9,
+      "text": "What the fuck bro, why you sneak up on?"
+    }
+  ]
+}
