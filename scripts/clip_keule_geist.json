@@ -1,0 +1,46 @@
+{
+  "id": "clip_keule_geist",
+  "source": "https://www.twitch.tv/commander__keule/clip/RelatedHotPigCharlieBitMe-qDaEIEECYKf9B_fe",
+  "layout": "fill",
+  "hook": "DA SITZT EIN GEIST DRIN",
+  "hook_full": true,
+  "title": "Der Geist im brennenden Auto #shorts",
+  "description": "Aus dem brennenden Auto ruft jemand um Hilfe, aber es ist leer. Original-Clip: Keule – https://www.twitch.tv/commander__keule/clip/RelatedHotPigCharlieBitMe-qDaEIEECYKf9B_fe\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #geist #easteregg #mystery",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "geist",
+    "easteregg",
+    "mystery"
+  ],
+  "tiktok": "Der Geist im brennenden Auto 👻 #gta6 #gtavi #fyp",
+  "instagram": "Der Geist im brennenden Auto 👻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 56.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          32.4,
+          36,
+          "Oh mein Gott, das ist der Geist wieder!",
+          "KEULE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Keule",
+  "credit": "Clip: Commander__Keule (Twitch)",
+  "mask": [
+    [
+      0,
+      0.06,
+      0.23,
+      0.53
+    ]
+  ]
+}

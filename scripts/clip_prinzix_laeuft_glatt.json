@@ -1,0 +1,38 @@
+{
+  "id": "clip_prinzix_laeuft_glatt",
+  "source": "https://www.twitch.tv/prinzix/clip/SassySwissMageNononoCat-wDegpIogVzF2ctJ0",
+  "layout": "fill",
+  "hook": "LÄUFT TOTAL GLATT",
+  "hook_full": true,
+  "title": "Läuft total glatt #shorts",
+  "description": "Das Navi sagt geradeaus, also fährt er geradeaus. Original-Clip: Prinzix – https://www.twitch.tv/prinzix/clip/SassySwissMageNononoCat-wDegpIogVzF2ctJ0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #wasser #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "wasser",
+    "lustig"
+  ],
+  "tiktok": "Läuft total glatt 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Läuft total glatt 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.4,
+          4.5,
+          "Läuft total glatt.",
+          "PRINZIX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Prinzix",
+  "credit": "Clip: Prinzix (Twitch)"
+}

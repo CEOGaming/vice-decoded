@@ -1,0 +1,76 @@
+{
+  "id": "clip_tails_schwarzfahrer",
+  "source": "https://www.twitch.tv/tailsgamingtv/clip/LazyDarlingDurianBrokeBack-Uk_Ww4iM3YM_A_gV",
+  "layout": "fill",
+  "hook": "DER GRÖSSTE SCHWARZFAHRER",
+  "hook_full": true,
+  "title": "Mit dem Flugzeug auf dem Zug gelandet #shorts",
+  "description": "Diese Landung muss einfach zählen. Original-Clip: Tails – https://www.twitch.tv/tailsgamingtv/clip/LazyDarlingDurianBrokeBack-Uk_Ww4iM3YM_A_gV\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #zug #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "zug",
+    "stunt"
+  ],
+  "tiktok": "Mit dem Flugzeug auf dem Zug gelandet 🚂 #gta6 #gtavi #fyp",
+  "instagram": "Mit dem Flugzeug auf dem Zug gelandet 🚂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.9,
+          5.6,
+          "Oh, das ist eine Brücke. Gut, es gibt doch eine Entschuldigung.",
+          "TAILS"
+        ],
+        [
+          5.7,
+          14,
+          "Leute! Leute, das zählt! Das zählt!",
+          "TAILS"
+        ],
+        [
+          20.6,
+          26.2,
+          "Dieses Flugzeug hat komplett auf diesem Zug gestanden!",
+          "TAILS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Tails",
+  "credit": "Clip: TailsGamingTV (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.34,
+      0.15,
+      0.36
+    ],
+    [
+      0.82,
+      0.2,
+      0.18,
+      0.13
+    ],
+    [
+      0.85,
+      0.57,
+      0.15,
+      0.14
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clip_zyro_anhaenger",
+  "source": "https://www.twitch.tv/zyro/clip/OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw",
+  "layout": "fill",
+  "hook": "IST DER JETZT KAPUTT?",
+  "hook_full": true,
+  "title": "Der Anhänger hat es nicht überlebt #shorts",
+  "description": "Mit Anhänger über Rot, was soll schon passieren? Original-Clip: Zyro – https://www.twitch.tv/zyro/clip/OptimisticCleverBaguetteAliens-QOYm5uvJoJftz1Zw\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #anhaenger #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "anhaenger",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Der Anhänger hat es nicht überlebt 🛻 #gta6 #gtavi #fyp",
+  "instagram": "Der Anhänger hat es nicht überlebt 🛻\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 55.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          6.3,
+          "Los, los, los! Fahr über Rot, fahr über Rot!",
+          "ZYRO"
+        ],
+        [
+          9,
+          13,
+          "Ich lieb es, den so rumzuschleudern!",
+          "ZYRO"
+        ],
+        [
+          30,
+          34,
+          "Oh nein.",
+          "ZYRO"
+        ],
+        [
+          43,
+          47,
+          "Ist der hin? Der ist hin, oder?",
+          "ZYRO"
+        ],
+        [
+          49,
+          55.1,
+          "Sag nicht, wir müssen jetzt zurück…",
+          "ZYRO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Zyro",
+  "credit": "Clip: Zyro (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

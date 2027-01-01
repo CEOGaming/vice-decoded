@@ -1,0 +1,64 @@
+{
+  "id": "clip_budibros_wheelie",
+  "source": "https://www.twitch.tv/budibros/clip/LivelyTardyPlumageEleGiggle-XnsGiwt2yXExjU5c",
+  "layout": "fill",
+  "hook": "ICH MACH EIN WHEELIE",
+  "hook_full": true,
+  "title": "Mit dem Scooter über das Auto #shorts",
+  "description": "Erst der Wheelie, dann kommt ein Auto quer. Original-Clip: Budi – https://www.twitch.tv/budibros/clip/LivelyTardyPlumageEleGiggle-XnsGiwt2yXExjU5c\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #scooter #stunt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "scooter",
+    "stunt",
+    "lustig"
+  ],
+  "tiktok": "Mit dem Scooter über das Auto 🛴 #gta6 #gtavi #fyp",
+  "instagram": "Mit dem Scooter über das Auto 🛴\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 16.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          3.8,
+          "Okay, ich mach ein Wheelie.",
+          "BUDI"
+        ],
+        [
+          3.9,
+          7,
+          "Nein, bleib hier!",
+          "BUDI"
+        ],
+        [
+          8,
+          11,
+          "Scheiße! Jetzt, jetzt, jetzt!",
+          "BUDI"
+        ],
+        [
+          11.1,
+          16,
+          "Oh, Alter, ich bin drübergerutscht! Krass!",
+          "BUDI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Budi",
+  "credit": "Clip: budibros (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

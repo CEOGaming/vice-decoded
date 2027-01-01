@@ -1,0 +1,45 @@
+{
+  "id": "clip_jynxzi_bootstour",
+  "source": "https://www.twitch.tv/jynxzi/clip/HotSaltyCroquetteDBstyle-BPvvKB6KWmqQUTQl",
+  "layout": "fill",
+  "hook": "DER PERFEKTE AUSFLUG",
+  "hook_full": true,
+  "title": "Jynxzi macht eine Bootstour #shorts",
+  "description": "Im Smoking durch den Sumpf. Original-Clip: Jynxzi – https://www.twitch.tv/jynxzi/clip/HotSaltyCroquetteDBstyle-BPvvKB6KWmqQUTQl\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jynxzi #boot #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jynxzi",
+    "boot",
+    "lustig"
+  ],
+  "tiktok": "Jynxzi macht eine Bootstour 🚤 #gta6 #gtavi #fyp",
+  "instagram": "Jynxzi macht eine Bootstour 🚤\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 18.4,
+      "focus": 0.5,
+      "subs": []
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jynxzi",
+  "credit": "Clip: Jynxzi (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.76,
+      0,
+      0.24,
+      0.17
+    ]
+  ]
+}

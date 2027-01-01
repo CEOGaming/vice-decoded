@@ -1,0 +1,76 @@
+{
+  "id": "clip_jptv_nike_store",
+  "source": "https://www.twitch.tv/jptv_97/clip/GiantPatientHabaneroArgieB8-yPuCHtbdRUNq8LZG",
+  "layout": "fill",
+  "hook": "LUCIA KNALLT EINFACH LOS",
+  "hook_full": true,
+  "title": "Lucia, was bist du denn so? #shorts",
+  "description": "Er wollte nur in Ruhe in den Laden. Original-Clip: JP – https://www.twitch.tv/jptv_97/clip/GiantPatientHabaneroArgieB8-yPuCHtbdRUNq8LZG\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lucia #jason #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lucia",
+    "jason",
+    "lustig"
+  ],
+  "tiktok": "Lucia, was bist du denn so? 😳 #gta6 #gtavi #fyp",
+  "instagram": "Lucia, was bist du denn so? 😳\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.9,
+          6.8,
+          "Jo! Jo! Jo!",
+          "JP"
+        ],
+        [
+          13.9,
+          17.5,
+          "Lucia, wie machen wir's?",
+          "JP"
+        ],
+        [
+          17.6,
+          20.5,
+          "Digga, Lucia, was bist du so?",
+          "JP"
+        ],
+        [
+          20.6,
+          24.5,
+          "Digga, jetzt können wir uns im Nike-Store nicht mehr blicken lassen!",
+          "JP"
+        ],
+        [
+          24.6,
+          27.6,
+          "Digga, sie knallt einfach los!",
+          "JP"
+        ],
+        [
+          28.6,
+          29.6,
+          "Danke, Mami!",
+          "JP"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "JP",
+  "credit": "Clip: jPTV_97 (Twitch)",
+  "mask": [
+    [
+      0.82,
+      0.49,
+      0.18,
+      0.51
+    ]
+  ]
+}

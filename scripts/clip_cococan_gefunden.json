@@ -1,0 +1,82 @@
+{
+  "id": "clip_cococan_gefunden",
+  "source": "https://www.twitch.tv/cococan17/clip/GeniusNimbleShrimpBIRB-b2WbHJjBGDqXqW4y",
+  "layout": "fill",
+  "hook": "GUCK MAL, WAS ICH HAB!",
+  "hook_full": true,
+  "title": "Guck mal, was ich gefunden hab! #shorts",
+  "description": "Manche Türen lässt man lieber zu. Original-Clip: Coco – https://www.twitch.tv/cococan17/clip/GeniusNimbleShrimpBIRB-b2WbHJjBGDqXqW4y\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fail #schreck #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fail",
+    "schreck",
+    "lustig"
+  ],
+  "tiktok": "Guck mal, was ich gefunden hab! 🚪 #gta6 #gtavi #fyp",
+  "instagram": "Guck mal, was ich gefunden hab! 🚪\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.9,
+          "Oh, guck mal, Leute, was ich hier gefunden hab!",
+          "COCO"
+        ],
+        [
+          3,
+          6.7,
+          "Oh nein, nein, nein, ich geh wieder! Oh scheiße, okay, Leute.",
+          "COCO"
+        ],
+        [
+          6.8,
+          9.7,
+          "Ich wollte eigentlich… Es ist mit mir durchgegangen.",
+          "COCO"
+        ],
+        [
+          9.8,
+          13.7,
+          "Wir reißen uns jetzt zusammen. Okay, wir gehen jetzt noch mal rein.",
+          "COCO"
+        ],
+        [
+          13.8,
+          16.7,
+          "Also jetzt reicht's aber auch. Ich weiß.",
+          "COCO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Coco",
+  "credit": "Clip: cococan17 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.25,
+      0,
+      0.75,
+      0.06
+    ],
+    [
+      0.74,
+      0.57,
+      0.13,
+      0.2
+    ]
+  ]
+}

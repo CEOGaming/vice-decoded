@@ -1,0 +1,70 @@
+{
+  "id": "clip_honeebell_tiger",
+  "source": "https://www.twitch.tv/honeebell/clip/LitigiousCloudySaladKappaWealth-l9gAf0g4B3Taxul-",
+  "layout": "fill",
+  "hook": "WAS IST IN DEM VAN?",
+  "hook_full": true,
+  "title": "Mach niemals diesen Van auf #shorts",
+  "description": "Zwei Männer brauchen Hilfe mit ihrer Ladung. Original-Clip: Honeebell – https://www.twitch.tv/honeebell/clip/LitigiousCloudySaladKappaWealth-l9gAf0g4B3Taxul-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tiger #tiere #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tiger",
+    "tiere",
+    "schreck"
+  ],
+  "tiktok": "Mach niemals diesen Van auf 🐯 #gta6 #gtavi #fyp",
+  "instagram": "Mach niemals diesen Van auf 🐯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 60,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Hey Leute, wie können wir helfen?",
+          "HONEEBELL"
+        ],
+        [
+          4.1,
+          6,
+          "Hey, packst du kurz mit an?",
+          "MANN"
+        ],
+        [
+          6.1,
+          9.2,
+          "Ja, klar, klar!",
+          "HONEEBELL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Honeebell",
+  "credit": "Clip: Honeebell (Twitch)",
+  "mask": [
+    [
+      0,
+      0.955,
+      0.42,
+      0.045
+    ],
+    [
+      0.77,
+      0,
+      0.23,
+      0.07
+    ],
+    [
+      0.92,
+      0.84,
+      0.08,
+      0.13
+    ]
+  ]
+}

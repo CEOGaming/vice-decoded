@@ -1,0 +1,94 @@
+{
+  "id": "clip_honeebell_alligator",
+  "source": "https://www.twitch.tv/honeebell/clip/WanderingDirtyWeaselDancingBanana-MUseo-0GKDAMcb1s",
+  "layout": "fill",
+  "hook": "DER WAR STÄRKER",
+  "hook_full": true,
+  "title": "Ringkampf mit dem Alligator #shorts",
+  "description": "Der letzte Alligator war leichter. Original-Clip: Honeebell – https://www.twitch.tv/honeebell/clip/WanderingDirtyWeaselDancingBanana-MUseo-0GKDAMcb1s\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #alligator #tiere #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "alligator",
+    "tiere",
+    "wasted"
+  ],
+  "tiktok": "Ringkampf mit dem Alligator 🐊 #gta6 #gtavi #fyp",
+  "instagram": "Ringkampf mit dem Alligator 🐊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 52,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Wir müssen zurück zur Straße.",
+          "HONEEBELL"
+        ],
+        [
+          28.1,
+          32.7,
+          "Das gibt's doch nicht! Niemals!",
+          "HONEEBELL"
+        ],
+        [
+          32.8,
+          37.9,
+          "Der war stärker als der, gegen den ich gekämpft hab.",
+          "HONEEBELL"
+        ],
+        [
+          38,
+          39.5,
+          "Der hat sich gewehrt!",
+          "HONEEBELL"
+        ],
+        [
+          39.6,
+          41,
+          "Was ist gerade passiert?",
+          "HONEEBELL"
+        ],
+        [
+          41.1,
+          44,
+          "Bin ich tot? Ist das der Himmel?",
+          "HONEEBELL"
+        ],
+        [
+          44.8,
+          50,
+          "Was ist passiert?",
+          "HONEEBELL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Honeebell",
+  "credit": "Clip: Honeebell (Twitch)",
+  "mask": [
+    [
+      0,
+      0.955,
+      0.42,
+      0.045
+    ],
+    [
+      0.77,
+      0,
+      0.23,
+      0.07
+    ],
+    [
+      0.92,
+      0.84,
+      0.08,
+      0.13
+    ]
+  ]
+}

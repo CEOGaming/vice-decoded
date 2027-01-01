@@ -1,0 +1,64 @@
+{
+  "id": "clip_lucas_landung",
+  "source": "https://www.twitch.tv/lucas_dkblt/clip/RelentlessQuaintRadishSwiftRage-WO7B44qe64OXoqBm",
+  "layout": "fill",
+  "hook": "EINE SCHÖNE LANDUNG",
+  "hook_full": true,
+  "title": "Das wäre eine schöne Landung gewesen #shorts",
+  "description": "Alles unter Kontrolle, bis kurz vor dem Boden. Original-Clip: Lucas – https://www.twitch.tv/lucas_dkblt/clip/RelentlessQuaintRadishSwiftRage-WO7B44qe64OXoqBm\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #wasted #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "wasted",
+    "lustig"
+  ],
+  "tiktok": "Das wäre eine schöne Landung gewesen 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Das wäre eine schöne Landung gewesen 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 39,
+      "focus": 0.5,
+      "subs": [
+        [
+          12.3,
+          19,
+          "Na, das ist doch mal eine schöne Landung.",
+          "LUCAS"
+        ],
+        [
+          25,
+          31.5,
+          "Nein! Nein!",
+          "LUCAS"
+        ],
+        [
+          31.6,
+          34.5,
+          "Warum hab ich denn jetzt den Fallschirm?",
+          "LUCAS"
+        ],
+        [
+          34.6,
+          38.3,
+          "Ich bin gestorben wie ein Trottel!",
+          "LUCAS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Lucas",
+  "credit": "Clip: Lucas_DKBLT (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

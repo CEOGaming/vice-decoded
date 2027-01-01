@@ -1,0 +1,64 @@
+{
+  "id": "clip_aimcs_rennen",
+  "source": "https://www.twitch.tv/aimcs_/clip/KindHumbleCroissantLitty-DpPU2ljOjPwpydx5",
+  "layout": "fill",
+  "hook": "BRAUCH KEIN SCHNELLES AUTO",
+  "hook_full": true,
+  "title": "Ich brauch kein schnelles Auto #shorts",
+  "description": "Ohne Nitro im Straßenrennen, aber mit viel Mut. Original-Clip: Aimcs – https://www.twitch.tv/aimcs_/clip/KindHumbleCroissantLitty-DpPU2ljOjPwpydx5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Ich brauch kein schnelles Auto 🏁 #gta6 #gtavi #fyp",
+  "instagram": "Ich brauch kein schnelles Auto 🏁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 25.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.3,
+          4,
+          "Ich brauch kein schnelles Auto.",
+          "AIMCS"
+        ],
+        [
+          4.1,
+          9,
+          "Ich hab kein Nitro. Das ist nicht ideal.",
+          "AIMCS"
+        ],
+        [
+          10.5,
+          15,
+          "Oh, shit! Oh, shit, oh, shit!",
+          "AIMCS"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Aimcs",
+  "credit": "Clip: aiMcs_ (Twitch)",
+  "mask": [
+    [
+      0,
+      0.92,
+      0.25,
+      0.08
+    ],
+    [
+      0.76,
+      0.93,
+      0.24,
+      0.07
+    ]
+  ]
+}

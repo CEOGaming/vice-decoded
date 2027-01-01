@@ -1,0 +1,76 @@
+{
+  "id": "clip_flipper_knopf",
+  "source": "https://www.twitch.tv/flipperflaps/clip/NeighborlyObeseSardineJebaited-AfuRB6iNA6LaxKHr",
+  "layout": "fill",
+  "hook": "WAS MACHT DIESER KNOPF?",
+  "hook_full": true,
+  "title": "Was macht dieser Knopf? #shorts",
+  "description": "Plötzlich löst sich die ganze Welt auf. Original-Clip: Flipper – https://www.twitch.tv/flipperflaps/clip/NeighborlyObeseSardineJebaited-AfuRB6iNA6LaxKHr\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #glitch #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "glitch",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Was macht dieser Knopf? 🔘 #gta6 #gtavi #fyp",
+  "instagram": "Was macht dieser Knopf? 🔘\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.4,
+          7,
+          "Oh, fuck!",
+          "FLIPPER"
+        ],
+        [
+          8.6,
+          11,
+          "Genau so hab ich mir das vorgestellt.",
+          "FLIPPER"
+        ],
+        [
+          18.5,
+          23.1,
+          "Heilige Scheiße, mein Auto ist noch ganz!",
+          "FLIPPER"
+        ],
+        [
+          25,
+          28.8,
+          "Das war viel harmloser, als ich dachte.",
+          "FLIPPER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Flipper",
+  "credit": "Clip: FlipperFlaps (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.22,
+      0,
+      0.64,
+      0.1
+    ],
+    [
+      0.79,
+      0.52,
+      0.21,
+      0.24
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "clip_kaizzax_schuld",
+  "source": "https://www.twitch.tv/kaizzaxbriinagaming/clip/AveragePlainNuggetsMoreCowbell-tJ_PNxVq6aFKRV9B",
+  "layout": "fill",
+  "hook": "NICHT MEINE SCHULD!",
+  "hook_full": true,
+  "title": "Das war absolut nicht meine Schuld! #shorts",
+  "description": "Schuld oder keine Schuld? Entscheidet selbst. Original-Clip: Kaizzax – https://www.twitch.tv/kaizzaxbriinagaming/clip/AveragePlainNuggetsMoreCowbell-tJ_PNxVq6aFKRV9B\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Das war absolut nicht meine Schuld! 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Das war absolut nicht meine Schuld! 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 1.5,
+      "end": 30.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          8.9,
+          "Hä, woher?",
+          "KAIZZAX"
+        ],
+        [
+          9,
+          9.9,
+          "Was zur…",
+          "KAIZZAX"
+        ],
+        [
+          10,
+          18.4,
+          "Aber, aber, aber, aber…",
+          "KAIZZAX"
+        ],
+        [
+          18.5,
+          23.5,
+          "Das war jetzt nicht meine Schuld!",
+          "KAIZZAX"
+        ],
+        [
+          23.6,
+          29.1,
+          "Das war absolut nicht meine Schuld, Leute!",
+          "KAIZZAX"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kaizzax",
+  "credit": "Clip: KaizzaxBriiNaGaming (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.86,
+      0.24,
+      0.14
+    ]
+  ]
+}

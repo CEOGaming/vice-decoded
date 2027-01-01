@@ -1,0 +1,82 @@
+{
+  "id": "clip_malinska_porsche",
+  "source": "https://www.twitch.tv/malinskaa/clip/SolidFancyLeopardItsBoshyTime-FxzHHTaDTz9LRGCv",
+  "layout": "fill",
+  "hook": "ICH MACH DOCH NIX!",
+  "hook_full": true,
+  "title": "Sie lobt den Autopiloten, und dann das #shorts",
+  "description": "Beim Fahren essen und reden: eine super Funktion. Eigentlich. Original-Clip: Malinska – https://www.twitch.tv/malinskaa/clip/SolidFancyLeopardItsBoshyTime-FxzHHTaDTz9LRGCv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #porsche #autopilot #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "porsche",
+    "autopilot",
+    "lustig"
+  ],
+  "tiktok": "Sie lobt den Autopiloten, und dann das 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Sie lobt den Autopiloten, und dann das 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          3.4,
+          "Das ist echt die beste Funktion, ne?",
+          "MALINSKA"
+        ],
+        [
+          3.7,
+          7.5,
+          "Ich mach das Auto nicht kaputt, werde hingefahren und kann essen und reden.",
+          "MALINSKA"
+        ],
+        [
+          13,
+          15.8,
+          "Never mind.",
+          "MALINSKA"
+        ],
+        [
+          16.2,
+          19.4,
+          "Hab nichts gesagt. Die hat sich das bei mir abgeguckt.",
+          "MALINSKA"
+        ],
+        [
+          21.2,
+          23.1,
+          "Ihr seht, ich mach nix.",
+          "MALINSKA"
+        ],
+        [
+          23.2,
+          27.5,
+          "Was passiert da?",
+          "MALINSKA"
+        ],
+        [
+          27.6,
+          29.6,
+          "Was passiert da?",
+          "MALINSKA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Malinska",
+  "credit": "Clip: malinskaa (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

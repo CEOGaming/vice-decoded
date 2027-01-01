@@ -1,0 +1,64 @@
+{
+  "id": "clip_kowinjo_goldmedaille",
+  "source": "https://www.twitch.tv/kowinjo/clip/PlumpTenaciousLlamaDatBoi-_vBrDVRXgxngTRv-",
+  "layout": "fill",
+  "hook": "GOLD MIT BRUCHLANDUNG",
+  "hook_full": true,
+  "title": "Goldmedaille mit Bruchlandung #shorts",
+  "description": "Erster Platz, aber die B-Note zählt auch. Original-Clip: Kowinjo – https://www.twitch.tv/kowinjo/clip/PlumpTenaciousLlamaDatBoi-_vBrDVRXgxngTRv-\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #rennen #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "rennen",
+    "lustig"
+  ],
+  "tiktok": "Goldmedaille mit Bruchlandung 🥇 #gta6 #gtavi #fyp",
+  "instagram": "Goldmedaille mit Bruchlandung 🥇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          1,
+          4,
+          "Ja, okay.",
+          "KOWINJO"
+        ],
+        [
+          12.5,
+          18,
+          "Das ist natürlich hier mit diesem Monster-Ding…",
+          "KOWINJO"
+        ],
+        [
+          18.1,
+          22.2,
+          "Der Goldlümmel.",
+          "KOWINJO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kowinjo",
+  "credit": "Clip: Kowinjo (Twitch)",
+  "mask": [
+    [
+      0.17,
+      0.9,
+      0.15,
+      0.1
+    ],
+    [
+      0.76,
+      0.3,
+      0.23,
+      0.1
+    ]
+  ]
+}

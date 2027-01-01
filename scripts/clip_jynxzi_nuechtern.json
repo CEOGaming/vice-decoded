@@ -1,0 +1,64 @@
+{
+  "id": "clip_jynxzi_nuechtern",
+  "source": "https://www.twitch.tv/supertf/clip/ExquisiteAwkwardShingleKappaClaus-2z7U4xSRQ-h2sjXz",
+  "layout": "fill",
+  "hook": "IST HIER WER NÜCHTERN?",
+  "hook_full": true,
+  "title": "Ist in dieser Stadt irgendwer nüchtern? #shorts",
+  "description": "Jynxzi sucht eine einzige normale Person. Original-Clip: Jynxzi – https://www.twitch.tv/supertf/clip/ExquisiteAwkwardShingleKappaClaus-2z7U4xSRQ-h2sjXz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jynxzi #npc #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jynxzi",
+    "npc",
+    "lustig"
+  ],
+  "tiktok": "Ist in dieser Stadt irgendwer nüchtern? 🤨 #gta6 #gtavi #fyp",
+  "instagram": "Ist in dieser Stadt irgendwer nüchtern? 🤨\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 20.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.6,
+          6.2,
+          "Bro, ist in dieser Stadt irgendwer nüchtern?",
+          "JYNXZI"
+        ],
+        [
+          6.3,
+          9,
+          "Ich mein, oh mein Gott!",
+          "JYNXZI"
+        ],
+        [
+          9.2,
+          14,
+          "Gibt es hier eine einzige nüchterne Person?",
+          "JYNXZI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jynxzi",
+  "credit": "Clip: Jynxzi (Twitch)",
+  "mask": [
+    [
+      0.2,
+      0.82,
+      0.52,
+      0.16
+    ],
+    [
+      0.68,
+      0,
+      0.32,
+      0.05
+    ]
+  ]
+}

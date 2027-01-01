@@ -1,0 +1,64 @@
+{
+  "id": "clip_aimbrot_lkw",
+  "source": "https://www.twitch.tv/aimbrot/clip/NimbleFamousElephantKevinTurtle-x3dlxoGo65uZhIvn",
+  "layout": "fill",
+  "hook": "WARUM IMMER ICH?",
+  "hook_full": true,
+  "title": "Überfahren vom LKW #shorts",
+  "description": "Nur kurz ausgestiegen, und schon ist Feierabend. Original-Clip: Aimbrot – https://www.twitch.tv/aimbrot/clip/NimbleFamousElephantKevinTurtle-x3dlxoGo65uZhIvn\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Überfahren vom LKW 🚚 #gta6 #gtavi #fyp",
+  "instagram": "Überfahren vom LKW 🚚\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          6,
+          "Was holt ihr das jetzt?",
+          "AIMBROT"
+        ],
+        [
+          6.1,
+          10.5,
+          "Warte mal, ich hab nichts zum Schlagen, ne?",
+          "AIMBROT"
+        ],
+        [
+          17,
+          23,
+          "Ich werde überfahren vom LKW! Warum?",
+          "AIMBROT"
+        ],
+        [
+          24.5,
+          30,
+          "Also wirklich jetzt, warum passiert mir so was?",
+          "AIMBROT"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Aimbrot",
+  "credit": "Clip: aimbrot (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

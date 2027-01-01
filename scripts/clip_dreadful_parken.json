@@ -1,0 +1,50 @@
+{
+  "id": "clip_dreadful_parken",
+  "source": "https://www.twitch.tv/dreadfulbird/clip/WildHeadstrongBoarKeyboardCat-mYQ_b1x74v2mLT4V",
+  "layout": "fill",
+  "hook": "DA DARFST DU NICHT PARKEN",
+  "hook_full": true,
+  "title": "Da kannst du nicht parken! #shorts",
+  "description": "Plötzlich fliegt ein Lastwagen vorbei. Original-Clip: Dreadful – https://www.twitch.tv/dreadfulbird/clip/WildHeadstrongBoarKeyboardCat-mYQ_b1x74v2mLT4V\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #lkw #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "lkw",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Da kannst du nicht parken! 🚛 #gta6 #gtavi #fyp",
+  "instagram": "Da kannst du nicht parken! 🚛\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 27.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          10.5,
+          14.3,
+          "Oh, hi.",
+          "DREADFUL"
+        ],
+        [
+          14.4,
+          18.3,
+          "Oh, shit. Shit.",
+          "DREADFUL"
+        ],
+        [
+          23.7,
+          26,
+          "Ist da jemand?",
+          "DREADFUL"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Dreadful",
+  "credit": "Clip: DreadfulBird (Twitch)"
+}

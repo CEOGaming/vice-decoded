@@ -1,0 +1,58 @@
+{
+  "id": "clip_nitrozao_bruecke",
+  "source": "https://www.twitch.tv/nitrozao/clip/SavoryHardElephantKappa-DFOOrGiPdr9U1Fjy",
+  "layout": "fill",
+  "hook": "PASST ER DA DURCH?",
+  "hook_full": true,
+  "title": "Mit dem Kampfjet unter der Brücke #shorts",
+  "description": "Fünf Sterne, ein Kampfjet und eine sehr enge Brücke. Original-Clip: Nitrozao – https://www.twitch.tv/nitrozao/clip/SavoryHardElephantKappa-DFOOrGiPdr9U1Fjy\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #jet #bruecke #stunt",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "jet",
+    "bruecke",
+    "stunt"
+  ],
+  "tiktok": "Mit dem Kampfjet unter der Brücke ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Mit dem Kampfjet unter der Brücke ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24.4,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          3.5,
+          "Ich komm da durch, ich komm da durch!",
+          "NITROZAO"
+        ],
+        [
+          19,
+          21.3,
+          "Danke, das war's!",
+          "NITROZAO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nitrozao",
+  "credit": "Clip: Nitrozao (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.38,
+      0.11,
+      0.07
+    ]
+  ]
+}
