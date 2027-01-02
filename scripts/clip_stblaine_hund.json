@@ -1,0 +1,82 @@
+{
+  "id": "clip_stblaine_hund",
+  "source": "https://www.twitch.tv/thestblaine/clip/ElatedOutstandingPartridgeMrDestructoid-XNzAQOdTEg_5Frqb",
+  "layout": "fill",
+  "hook": "DAS IST MIR NEU",
+  "hook_full": true,
+  "title": "Der Hund hat gewonnen #shorts",
+  "description": "Am Strand legt er sich mit dem falschen Hund an. Original-Clip: Blaine – https://www.twitch.tv/thestblaine/clip/ElatedOutstandingPartridgeMrDestructoid-XNzAQOdTEg_5Frqb\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hund #tiere #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hund",
+    "tiere",
+    "wasted"
+  ],
+  "tiktok": "Der Hund hat gewonnen 🐕 #gta6 #gtavi #fyp",
+  "instagram": "Der Hund hat gewonnen 🐕\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 45.6,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.4,
+          10,
+          "Oh mein Gott.",
+          "BLAINE"
+        ],
+        [
+          24.3,
+          26.3,
+          "Oh-oh. Oh mein Gott.",
+          "BLAINE"
+        ],
+        [
+          26.3,
+          30,
+          "Der Hund!",
+          "BLAINE"
+        ],
+        [
+          34.3,
+          38.1,
+          "Der Hund hat mich umgebracht!",
+          "BLAINE"
+        ],
+        [
+          38.1,
+          40.1,
+          "Das ist ja mal was Neues.",
+          "BLAINE"
+        ],
+        [
+          40.1,
+          43.1,
+          "Mich hat noch nie ein Hund umgebracht.",
+          "BLAINE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Blaine",
+  "credit": "Clip: TheStBlaine (Twitch)",
+  "mask": [
+    [
+      0,
+      0,
+      0.24,
+      0.08
+    ],
+    [
+      0,
+      0.86,
+      0.2,
+      0.08
+    ]
+  ]
+}

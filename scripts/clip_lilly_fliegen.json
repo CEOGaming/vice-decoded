@@ -1,0 +1,52 @@
+{
+  "id": "clip_lilly_fliegen",
+  "source": "https://www.twitch.tv/lillythechilly/clip/OptimisticHeadstrongTermiteOSkomodo-TMBy7bSC84hm0Xbz",
+  "layout": "fill",
+  "hook": "LILLY LERNT FLIEGEN",
+  "hook_full": true,
+  "title": "Lilly lernt fliegen, aber ohne Flugzeug #shorts",
+  "description": "Der Abstieg vom Fahrzeug war schneller als gedacht. Original-Clip: Lilly – https://www.twitch.tv/lillythechilly/clip/OptimisticHeadstrongTermiteOSkomodo-TMBy7bSC84hm0Xbz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fail #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fail",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Lilly lernt fliegen, aber ohne Flugzeug 🕊️ #gta6 #gtavi #fyp",
+  "instagram": "Lilly lernt fliegen, aber ohne Flugzeug 🕊️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          8,
+          12,
+          "Ich geh zu dir. Erst mal lauf ich ein bisschen.",
+          "LILLY"
+        ],
+        [
+          20.4,
+          22.4,
+          "Oh, ich weiß!",
+          "LILLY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Lilly",
+  "credit": "Clip: LillyTheChilly (Twitch)",
+  "mask": [
+    [
+      0,
+      0,
+      0.2,
+      0.17
+    ]
+  ]
+}

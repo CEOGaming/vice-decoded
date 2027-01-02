@@ -1,0 +1,56 @@
+{
+  "id": "clip_tehgeh_sie_lebt",
+  "source": "https://www.twitch.tv/tehgeh/clip/ApatheticCreativeKimchiDerp-qQWzD1l9BLzmRuLv",
+  "layout": "fill",
+  "hook": "SIE LEBT NOCH!",
+  "hook_full": true,
+  "title": "Sie lebt noch! Also fast #shorts",
+  "description": "Der Sprung war gut, die Wand war besser. Original-Clip: TehGeh – https://www.twitch.tv/tehgeh/clip/ApatheticCreativeKimchiDerp-qQWzD1l9BLzmRuLv\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "lustig"
+  ],
+  "tiktok": "Sie lebt noch! Also fast 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Sie lebt noch! Also fast 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.4,
+          3.5,
+          "Au!",
+          "TEHGEH"
+        ],
+        [
+          10.9,
+          12.9,
+          "Aber sie lebt noch!",
+          "TEHGEH"
+        ],
+        [
+          12.9,
+          15.9,
+          "Jaaa! Sie lebt noch!",
+          "TEHGEH"
+        ],
+        [
+          21.5,
+          23.5,
+          "War schön!",
+          "TEHGEH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "TehGeh",
+  "credit": "Clip: TehGeh (Twitch)"
+}

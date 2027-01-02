@@ -1,0 +1,56 @@
+{
+  "id": "clip_bumblebee_park",
+  "source": "https://www.twitch.tv/tobumblebella/clip/DependableBlazingSaladOptimizePrime-_uPucl7qZNv0EQHz",
+  "layout": "fill",
+  "hook": "ICH GEB MIR DOCH MÜHE",
+  "hook_full": true,
+  "title": "Mit dem Supersportwagen durch den Park #shorts",
+  "description": "Sie gibt sich wirklich Mühe beim Fahren. Original-Clip: Bumblebee – https://www.twitch.tv/tobumblebella/clip/DependableBlazingSaladOptimizePrime-_uPucl7qZNv0EQHz\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #park #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "park",
+    "lustig"
+  ],
+  "tiktok": "Mit dem Supersportwagen durch den Park 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Mit dem Supersportwagen durch den Park 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          5,
+          8,
+          "Ja, ich geb mir Mühe.",
+          "BUMBLEBEE"
+        ],
+        [
+          20.2,
+          22.2,
+          "Ich wollte sie nicht überfahren!",
+          "BUMBLEBEE"
+        ],
+        [
+          22.2,
+          25.2,
+          "Entschuldigung! Motor beschädigt. Toll, das ist ja wundervoll.",
+          "BUMBLEBEE"
+        ],
+        [
+          25.2,
+          30,
+          "Ich hab den Hund umgefahren, oh mein Gott! Nein!",
+          "BUMBLEBEE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Bumblebee",
+  "credit": "Clip: tobumblebella (Twitch)"
+}

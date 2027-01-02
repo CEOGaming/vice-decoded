@@ -1,0 +1,76 @@
+{
+  "id": "clip_peter_werbung",
+  "source": "https://www.twitch.tv/peter/clip/AggressiveMoistOilTBCheesePull-Yz-RQfOnt2ePca9U",
+  "layout": "fill",
+  "hook": "KÜNDIGE DEINEN JOB!",
+  "hook_full": true,
+  "title": "Die beste Werbung für schlechte Stunts #shorts",
+  "description": "Große Ansage, und dann kommt die Brücke. Original-Clip: Peter – https://www.twitch.tv/peter/clip/AggressiveMoistOilTBCheesePull-Yz-RQfOnt2ePca9U\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #stunt #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "stunt",
+    "wasted"
+  ],
+  "tiktok": "Die beste Werbung für schlechte Stunts ✈️ #gta6 #gtavi #fyp",
+  "instagram": "Die beste Werbung für schlechte Stunts ✈️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2,
+          4,
+          "Verkauf dein Haus!",
+          "PETER"
+        ],
+        [
+          4,
+          6,
+          "Kündige deinen Job!",
+          "PETER"
+        ],
+        [
+          6,
+          8.5,
+          "Komm zu AudaCity!",
+          "PETER"
+        ],
+        [
+          10.5,
+          13,
+          "Uns geht's gut!",
+          "PETER"
+        ],
+        [
+          20.5,
+          22.6,
+          "Uns geht's nicht gut.",
+          "PETER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Peter",
+  "credit": "Clip: Peter (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.77,
+      0,
+      0.23,
+      0.42
+    ]
+  ]
+}

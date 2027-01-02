@@ -1,0 +1,52 @@
+{
+  "id": "clip_kai_sieben_sekunden",
+  "source": "https://www.twitch.tv/kaicenat/clip/HonestApatheticHabaneroBlargNaut-7UscD4jXJvynejCq",
+  "layout": "fill",
+  "hook": "NUR NOCH 17 SEKUNDEN",
+  "hook_full": true,
+  "title": "Kai Cenat gegen die Uhr #shorts",
+  "description": "Duell gegen Speed, und die Zeit läuft ab. Original-Clip: Kai – https://www.twitch.tv/kaicenat/clip/HonestApatheticHabaneroBlargNaut-7UscD4jXJvynejCq\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #kaicenat #ishowspeed #challenge",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "kaicenat",
+    "ishowspeed",
+    "challenge"
+  ],
+  "tiktok": "Kai Cenat gegen die Uhr ⏱️ #gta6 #gtavi #fyp",
+  "instagram": "Kai Cenat gegen die Uhr ⏱️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22.7,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4.2,
+          "Was ist passiert? Hat er's geklaut? Niemals!",
+          "KAI"
+        ],
+        [
+          11.3,
+          15.4,
+          "Sieben Sekunden! Fünf, vier…",
+          "KAI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Kai",
+  "credit": "Clip: KaiCenat (Twitch)",
+  "mask": [
+    [
+      0.87,
+      0.17,
+      0.13,
+      0.17
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "clip_inzaynia_rampe",
+  "source": "https://www.twitch.tv/inzaynia/clip/ObliviousDepressedDunlinBlargNaut-9lM5P3021eDt9QhA",
+  "layout": "fill",
+  "hook": "GEILE RAMPE!",
+  "hook_full": true,
+  "title": "Geile Rampe! Nicht ganz so geile Landung #shorts",
+  "description": "Mit dem Motorrad einfach mal über die Rampe. Original-Clip: Inzaynia – https://www.twitch.tv/inzaynia/clip/ObliviousDepressedDunlinBlargNaut-9lM5P3021eDt9QhA\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #motorrad #stunt #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "motorrad",
+    "stunt",
+    "fail"
+  ],
+  "tiktok": "Geile Rampe! Nicht ganz so geile Landung 🏍️ #gta6 #gtavi #fyp",
+  "instagram": "Geile Rampe! Nicht ganz so geile Landung 🏍️\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 26.3,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          5,
+          "Einfach über die Rampe da.",
+          "INZAYNIA"
+        ],
+        [
+          6.9,
+          9.5,
+          "Geil!",
+          "INZAYNIA"
+        ],
+        [
+          11.6,
+          13.8,
+          "Nicht ganz so geil!",
+          "INZAYNIA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Inzaynia",
+  "credit": "Clip: Inzaynia (Twitch)",
+  "mask": [
+    [
+      0.87,
+      0,
+      0.13,
+      0.12
+    ]
+  ]
+}

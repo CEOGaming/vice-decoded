@@ -1,0 +1,58 @@
+{
+  "id": "clip_speed_busted",
+  "source": "https://www.twitch.tv/ishowspeed/clip/MoldyColorfulWaterVoHiYo-TVndocm5oXdBUCs7",
+  "layout": "fill",
+  "hook": "GEH RUNTER VON MIR!",
+  "hook_full": true,
+  "title": "Speed wird verhaftet und rastet aus #shorts",
+  "description": "Die Polizei war einfach schneller. Original-Clip: Speed – https://www.twitch.tv/ishowspeed/clip/MoldyColorfulWaterVoHiYo-TVndocm5oXdBUCs7\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #ishowspeed #speed #polizei",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "ishowspeed",
+    "speed",
+    "polizei"
+  ],
+  "tiktok": "Speed wird verhaftet und rastet aus 🚔 #gta6 #gtavi #fyp",
+  "instagram": "Speed wird verhaftet und rastet aus 🚔\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2.5,
+          "Bro, diese Karre ist so lahm, Bro!",
+          "SPEED"
+        ],
+        [
+          3,
+          5,
+          "Bro, geh verdammt noch mal runter von mir!",
+          "SPEED"
+        ],
+        [
+          5,
+          6.5,
+          "Nein!",
+          "SPEED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Speed",
+  "credit": "Clip: IShowSpeed (Twitch)",
+  "mask": [
+    [
+      0.89,
+      0,
+      0.11,
+      0.24
+    ]
+  ]
+}

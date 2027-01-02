@@ -1,0 +1,58 @@
+{
+  "id": "clip_olifka_zug",
+  "source": "https://www.twitch.tv/nielubie_oliwek/clip/CuriousAstuteLionBCWarrior-PrrhjfHfTwW5LezP",
+  "layout": "fill",
+  "hook": "ICH WILL HIER RAUS!",
+  "hook_full": true,
+  "title": "Falsche Seite zum Aussteigen #shorts",
+  "description": "Die Bahn hält nicht, also öffnet sie selbst die Tür. Original-Clip: Olifka – https://www.twitch.tv/nielubie_oliwek/clip/CuriousAstuteLionBCWarrior-PrrhjfHfTwW5LezP\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zug #fail #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zug",
+    "fail",
+    "lustig"
+  ],
+  "tiktok": "Falsche Seite zum Aussteigen 🚇 #gta6 #gtavi #fyp",
+  "instagram": "Falsche Seite zum Aussteigen 🚇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.1,
+          4.1,
+          "Warum kann ich hier nicht raus?",
+          "OLIFKA"
+        ],
+        [
+          13.5,
+          15.2,
+          "Oh, scheiße!",
+          "OLIFKA"
+        ],
+        [
+          15.2,
+          17.5,
+          "Oh nein!",
+          "OLIFKA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Olifka",
+  "credit": "Clip: nielubie_oliwek (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

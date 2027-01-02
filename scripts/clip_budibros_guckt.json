@@ -1,0 +1,70 @@
+{
+  "id": "clip_budibros_guckt",
+  "source": "https://www.twitch.tv/budibros/clip/AggressiveGloriousTortoiseSeemsGood-oLSKiDpxjigw_kP3",
+  "layout": "fill",
+  "hook": "SIE GUCKT UNS AN!",
+  "hook_full": true,
+  "title": "Der NPC schaut direkt in die Kamera #shorts",
+  "description": "Ein ganz normales Gespräch, bis sie plötzlich zu uns schaut. Original-Clip: Budi – https://www.twitch.tv/budibros/clip/AggressiveGloriousTortoiseSeemsGood-oLSKiDpxjigw_kP3\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #gruselig #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "gruselig",
+    "lustig"
+  ],
+  "tiktok": "Der NPC schaut direkt in die Kamera 👀 #gta6 #gtavi #fyp",
+  "instagram": "Der NPC schaut direkt in die Kamera 👀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Leite uns durch den Schmerz!",
+          "FRAU"
+        ],
+        [
+          2,
+          8.4,
+          "Ja! Ich fühle es!",
+          "FRAU"
+        ],
+        [
+          8.4,
+          10.4,
+          "Du fühlst was?",
+          "BUDI"
+        ],
+        [
+          16,
+          18,
+          "Oh Gott, sie guckt uns an!",
+          "BUDI"
+        ],
+        [
+          18,
+          20.5,
+          "Sie guckt uns an, sie guckt uns an!",
+          "BUDI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Budi",
+  "credit": "Clip: budibros (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.88,
+      0.44,
+      0.1
+    ]
+  ]
+}

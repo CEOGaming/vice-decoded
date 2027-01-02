@@ -1,0 +1,50 @@
+{
+  "id": "clip_dili_container",
+  "source": "https://www.twitch.tv/dili/clip/AlluringBrainyJellyfishKappaWealth-dTAENSAdufRduoND",
+  "layout": "fill",
+  "hook": "KURZ VORM ZIEL!",
+  "hook_full": true,
+  "title": "Bei 94 Prozent ist Schluss #shorts",
+  "description": "Kurz vor dem Ziel stellt sich ein Container in den Weg. Original-Clip: Dili – https://www.twitch.tv/dili/clip/AlluringBrainyJellyfishKappaWealth-dTAENSAdufRduoND\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #rennen #unfall #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "rennen",
+    "unfall",
+    "fail"
+  ],
+  "tiktok": "Bei 94 Prozent ist Schluss 🏁 #gta6 #gtavi #fyp",
+  "instagram": "Bei 94 Prozent ist Schluss 🏁\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 28.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.6,
+          4,
+          "Nein, ihr Lappen!",
+          "DILI"
+        ],
+        [
+          6.5,
+          9.6,
+          "Oh mein Gott! Ihr Scheiß-NPCs!",
+          "DILI"
+        ],
+        [
+          9.6,
+          12.6,
+          "Yo! Oh nein! Was ist das?",
+          "DILI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Dili",
+  "credit": "Clip: Dili (Twitch)"
+}

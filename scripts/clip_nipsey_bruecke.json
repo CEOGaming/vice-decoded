@@ -1,0 +1,64 @@
+{
+  "id": "clip_nipsey_bruecke",
+  "source": "https://www.twitch.tv/nipseyhussle1/clip/HealthyGentleReubenRlyTho-OhDf507BtCL8hg_D",
+  "layout": "fill",
+  "hook": "BRÜCKE OFFEN? EGAL!",
+  "hook_full": true,
+  "title": "Die Brücke ist offen, er fährt trotzdem #shorts",
+  "description": "Salto über die Zugbrücke und einfach weiterfahren. Original-Clip: Nipsey – https://www.twitch.tv/nipseyhussle1/clip/HealthyGentleReubenRlyTho-OhDf507BtCL8hg_D\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #bruecke #stunt #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "bruecke",
+    "stunt",
+    "auto"
+  ],
+  "tiktok": "Die Brücke ist offen, er fährt trotzdem 🌉 #gta6 #gtavi #fyp",
+  "instagram": "Die Brücke ist offen, er fährt trotzdem 🌉\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 16.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.9,
+          3.5,
+          "Oh shit!",
+          "NIPSEY"
+        ],
+        [
+          5.5,
+          8,
+          "Oh, das clippen wir!",
+          "NIPSEY"
+        ],
+        [
+          9.5,
+          12,
+          "Oh shit, oh shit!",
+          "NIPSEY"
+        ],
+        [
+          12,
+          15.6,
+          "Oh ja, der war krank!",
+          "NIPSEY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Nipsey",
+  "credit": "Clip: nipseyhussle1 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}
