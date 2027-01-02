@@ -1,0 +1,52 @@
+{
+  "id": "clip_caio_ausweichen",
+  "source": "https://www.twitch.tv/caiobertobr/clip/OilyBlazingWoodcockDxAbomb-FsoiqtGzOf1DB63k",
+  "layout": "fill",
+  "hook": "WAS SOLL ICH DA MACHEN?",
+  "hook_full": true,
+  "title": "Der hat nicht mal versucht auszuweichen #shorts",
+  "description": "Vollgas auf der Autobahn, und einer zieht rüber. Original-Clip: Caio – https://www.twitch.tv/caiobertobr/clip/OilyBlazingWoodcockDxAbomb-FsoiqtGzOf1DB63k\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #autobahn",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "autobahn"
+  ],
+  "tiktok": "Der hat nicht mal versucht auszuweichen 🚗 #gta6 #gtavi #fyp",
+  "instagram": "Der hat nicht mal versucht auszuweichen 🚗\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 16.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          9,
+          13,
+          "Hier, genau das! Was soll ich denn da machen?",
+          "CAIO"
+        ],
+        [
+          13.2,
+          15.5,
+          "Ach, Mann!",
+          "CAIO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Caio",
+  "credit": "Clip: CaioBertoBR (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

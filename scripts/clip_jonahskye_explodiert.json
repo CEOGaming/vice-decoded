@@ -1,0 +1,52 @@
+{
+  "id": "clip_jonahskye_explodiert",
+  "source": "https://www.twitch.tv/jonahskye/clip/PhilanthropicSplendidDogCoolStoryBob-cGiiAwmwQMGc-faB",
+  "layout": "fill",
+  "hook": "IST DER GERADE EXPLODIERT?",
+  "hook_full": true,
+  "title": "Sein Blick sagt alles #shorts",
+  "description": "Bei der Show am Himmel geht etwas schief. Original-Clip: Jonah – https://www.twitch.tv/jonahskye/clip/PhilanthropicSplendidDogCoolStoryBob-cGiiAwmwQMGc-faB\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #stunt #explosion #reaktion",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "stunt",
+    "explosion",
+    "reaktion"
+  ],
+  "tiktok": "Sein Blick sagt alles 🎆 #gta6 #gtavi #fyp",
+  "instagram": "Sein Blick sagt alles 🎆\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 14.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          7.1,
+          10.4,
+          "Was ist mit dem denn gerade passiert?",
+          "JONAH"
+        ],
+        [
+          12.8,
+          14.5,
+          "Was zur Hölle?",
+          "JONAH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Jonah",
+  "credit": "Clip: jonahskye (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

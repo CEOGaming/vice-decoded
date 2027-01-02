@@ -1,0 +1,76 @@
+{
+  "id": "clip_dondon_feuer",
+  "source": "https://www.twitch.tv/don_don0n1/clip/TriumphantSourHeronTwitchRPG-I1H0hMh14fN-S-En",
+  "layout": "fill",
+  "hook": "ZU FRÜH GEFREUT",
+  "hook_full": true,
+  "title": "Zu früh gefreut: Jetzt brennt die Karre #shorts",
+  "description": "Fast entkommen, dann qualmt es hinten. Original-Clip: Don – https://www.twitch.tv/don_don0n1/clip/TriumphantSourHeronTwitchRPG-I1H0hMh14fN-S-En\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flucht #feuer #auto",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flucht",
+    "feuer",
+    "auto"
+  ],
+  "tiktok": "Zu früh gefreut: Jetzt brennt die Karre 🔥 #gta6 #gtavi #fyp",
+  "instagram": "Zu früh gefreut: Jetzt brennt die Karre 🔥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          7,
+          10,
+          "Oh, wir haben's geschafft!",
+          "DON"
+        ],
+        [
+          13,
+          16,
+          "Oh, Leute…",
+          "DON"
+        ],
+        [
+          16,
+          19,
+          "Los, beweg dich!",
+          "DON"
+        ],
+        [
+          21.5,
+          23.5,
+          "Oh, shit!",
+          "DON"
+        ],
+        [
+          24.2,
+          27,
+          "Das Ding hat sich überschlagen!",
+          "DON"
+        ],
+        [
+          27,
+          30,
+          "Oh, los, los, los!",
+          "DON"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Don",
+  "credit": "Clip: Don_Don0n1 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

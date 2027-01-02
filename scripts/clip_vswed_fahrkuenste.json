@@ -1,0 +1,58 @@
+{
+  "id": "clip_vswed_fahrkuenste",
+  "source": "https://www.twitch.tv/vswed/clip/ApatheticCrypticDragonPeteZaroll-mc66eNJux163TuwH",
+  "layout": "fill",
+  "hook": "MEIN FAHRSTIL IST MAKELLOS",
+  "hook_full": true,
+  "title": "Seine Fahrkünste sind makellos #shorts",
+  "description": "Ein Satz über perfektes Fahren, und dann kommt der Wald. Original-Clip: Vswed – https://www.twitch.tv/vswed/clip/ApatheticCrypticDragonPeteZaroll-mc66eNJux163TuwH\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #buggy #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "buggy",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Seine Fahrkünste sind makellos 🌲 #gta6 #gtavi #fyp",
+  "instagram": "Seine Fahrkünste sind makellos 🌲\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.5,
+          8,
+          "Was hier an zufälligem Blödsinn passieren kann…",
+          "VSWED"
+        ],
+        [
+          8,
+          16,
+          "Meine Fahrkünste sind makellos, Chat!",
+          "VSWED"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Vswed",
+  "credit": "Clip: Vswed (Twitch)",
+  "mask": [
+    [
+      0,
+      0.33,
+      0.18,
+      0.1
+    ],
+    [
+      0.79,
+      0.84,
+      0.21,
+      0.15
+    ]
+  ]
+}

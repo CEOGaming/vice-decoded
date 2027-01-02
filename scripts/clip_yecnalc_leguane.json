@@ -1,0 +1,58 @@
+{
+  "id": "clip_yecnalc_leguane",
+  "source": "https://www.twitch.tv/yecnalc/clip/HealthyCuriousCattleHotPokket-ycpInoD3V4as9Q9m",
+  "layout": "fill",
+  "hook": "VORSICHT, LEGUAN!",
+  "hook_full": true,
+  "title": "Fast einen Leguan überfahren #shorts",
+  "description": "Mit dem Elektromobil durch die Leguan-Siedlung. Original-Clip: Yecnalc – https://www.twitch.tv/yecnalc/clip/HealthyCuriousCattleHotPokket-ycpInoD3V4as9Q9m\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #leguan #tiere #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "leguan",
+    "tiere",
+    "lustig"
+  ],
+  "tiktok": "Fast einen Leguan überfahren 🦎 #gta6 #gtavi #fyp",
+  "instagram": "Fast einen Leguan überfahren 🦎\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 12.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          1.3,
+          5.5,
+          "Da ist ein Leguan! Fast hätte ich einen Leguan überfahren!",
+          "YECNALC"
+        ],
+        [
+          8.2,
+          12,
+          "Und da ist noch einer. Na bitte.",
+          "YECNALC"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Yecnalc",
+  "credit": "Clip: yecnalc (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0,
+      0.34,
+      0.17
+    ]
+  ]
+}

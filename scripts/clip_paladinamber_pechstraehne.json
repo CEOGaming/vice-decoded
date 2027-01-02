@@ -1,0 +1,70 @@
+{
+  "id": "clip_paladinamber_pechstraehne",
+  "source": "https://www.twitch.tv/paladinamber/clip/BitterTransparentPanStoneLightning-sZn5nPqS0nzRrKAE",
+  "layout": "fill",
+  "hook": "ALLES GEHT SCHIEF",
+  "hook_full": true,
+  "title": "So eine Pechsträhne kann man sich nicht ausdenken #shorts",
+  "description": "Erst das Motorrad, dann das Flugzeug. Original-Clip: Amber – https://www.twitch.tv/paladinamber/clip/BitterTransparentPanStoneLightning-sZn5nPqS0nzRrKAE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #fail #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "fail",
+    "wasted"
+  ],
+  "tiktok": "So eine Pechsträhne kann man sich nicht ausdenken 💥 #gta6 #gtavi #fyp",
+  "instagram": "So eine Pechsträhne kann man sich nicht ausdenken 💥\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 34.2,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.1,
+          2,
+          "Ich muss gleich niesen.",
+          "AMBER"
+        ],
+        [
+          8.1,
+          10.5,
+          "Nein, nicht! Oh mein Gott!",
+          "AMBER"
+        ],
+        [
+          20,
+          23,
+          "Ach, scheiß drauf, los geht's!",
+          "AMBER"
+        ],
+        [
+          26,
+          29,
+          "So was kann man sich nicht ausdenken!",
+          "AMBER"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Amber",
+  "credit": "Clip: PaladinAmber (Twitch)",
+  "mask": [
+    [
+      0.965,
+      0,
+      0.035,
+      0.36
+    ],
+    [
+      0.4,
+      0,
+      0.18,
+      0.04
+    ]
+  ]
+}

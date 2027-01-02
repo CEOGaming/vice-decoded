@@ -1,0 +1,70 @@
+{
+  "id": "clip_lateedytie_hai",
+  "source": "https://www.twitch.tv/lateedytie/clip/HelplessProductiveBorkSwiftRage-LlIsXV6NNCQ69kHk",
+  "layout": "fill",
+  "hook": "HABT IHR DAS GESEHEN?",
+  "hook_full": true,
+  "title": "Gemütlich am Steg, und dann das #shorts",
+  "description": "Nur kurz was trinken am Steg. Schaut aufs Wasser! Original-Clip: LateeDytie – https://www.twitch.tv/lateedytie/clip/HelplessProductiveBorkSwiftRage-LlIsXV6NNCQ69kHk\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #hai #tiere #wasser",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "hai",
+    "tiere",
+    "wasser"
+  ],
+  "tiktok": "Gemütlich am Steg, und dann das 🦈 #gta6 #gtavi #fyp",
+  "instagram": "Gemütlich am Steg, und dann das 🦈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          3,
+          10.5,
+          "Hallo? Ja, ich bin mit meinen Freunden hier. Wir machen eine Party.",
+          "LATEEDYTIE"
+        ],
+        [
+          11,
+          14,
+          "Oh, shit!",
+          "LATEEDYTIE"
+        ],
+        [
+          20.2,
+          22.3,
+          "Yo! Habt ihr das gesehen?",
+          "LATEEDYTIE"
+        ],
+        [
+          22.3,
+          25.2,
+          "Das ist der verdammte Weiße Hai, yo!",
+          "LATEEDYTIE"
+        ],
+        [
+          26.2,
+          30,
+          "Oh mein Gott! Ich weiß, dass ihr das gesehen habt!",
+          "LATEEDYTIE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "LateeDytie",
+  "credit": "Clip: LateeDytie (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

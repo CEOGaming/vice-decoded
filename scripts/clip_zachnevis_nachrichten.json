@@ -1,0 +1,76 @@
+{
+  "id": "clip_zachnevis_nachrichten",
+  "source": "https://www.twitch.tv/zachnevis/clip/OilyUnsightlyKangarooGrammarKing-_QtMLa4AIrzTDQm9",
+  "layout": "fill",
+  "hook": "NUR KURZ GELESEN",
+  "hook_full": true,
+  "title": "Das hat er vom Nachrichtenlesen #shorts",
+  "description": "Im Auto den Chat lesen, was soll schon passieren? Original-Clip: Zach – https://www.twitch.tv/zachnevis/clip/OilyUnsightlyKangarooGrammarKing-_QtMLa4AIrzTDQm9\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Das hat er vom Nachrichtenlesen 📱 #gta6 #gtavi #fyp",
+  "instagram": "Das hat er vom Nachrichtenlesen 📱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.2,
+          3.9,
+          "Die Alligator-Kohle gibt's also auch, ohne dass er dir schreibt?",
+          "ZACH"
+        ],
+        [
+          4.7,
+          6.5,
+          "Warte, echt? Dann muss ich ja gar nicht…",
+          "ZACH"
+        ],
+        [
+          13,
+          16.8,
+          "Und das hab ich jetzt davon, dass ich Nachrichten lese!",
+          "ZACH"
+        ],
+        [
+          18,
+          23.5,
+          "Halt die Klappe, halt die Klappe, halt die Klappe!",
+          "ZACH"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Zach",
+  "credit": "Clip: zachnevis (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.72,
+      0.1,
+      0.28,
+      0.37
+    ],
+    [
+      0.74,
+      0.715,
+      0.2,
+      0.075
+    ]
+  ]
+}

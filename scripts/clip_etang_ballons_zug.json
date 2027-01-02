@@ -1,0 +1,70 @@
+{
+  "id": "clip_etang_ballons_zug",
+  "source": "https://www.twitch.tv/etang27/clip/AntsyUninterestedPrariedogSpicyBoy-3x26UrxqEdfiHF38",
+  "layout": "fill",
+  "hook": "FALSCHER WEG, BRO",
+  "hook_full": true,
+  "title": "Mit Luftballons gegen den Zug #shorts",
+  "description": "Auf der Eisenbahnbrücke sollte man nicht aufs Handy schauen. Original-Clip: Ethan – https://www.twitch.tv/etang27/clip/AntsyUninterestedPrariedogSpicyBoy-3x26UrxqEdfiHF38\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #zug #unfall #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "zug",
+    "unfall",
+    "lustig"
+  ],
+  "tiktok": "Mit Luftballons gegen den Zug 🎈 #gta6 #gtavi #fyp",
+  "instagram": "Mit Luftballons gegen den Zug 🎈\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 15.5,
+      "focus": 0.5,
+      "subs": [
+        [
+          5.9,
+          7.3,
+          "Oh, shoot!",
+          "ETHAN"
+        ],
+        [
+          7.3,
+          10.5,
+          "Ich bin gerade voll mit dem Zug zusammengestoßen!",
+          "ETHAN"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ethan",
+  "credit": "Clip: etang27 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.33,
+      0.09
+    ],
+    [
+      0,
+      0.95,
+      0.61,
+      0.05
+    ],
+    [
+      0.4,
+      0.05,
+      0.2,
+      0.06
+    ],
+    [
+      0.62,
+      0,
+      0.38,
+      0.035
+    ]
+  ]
+}

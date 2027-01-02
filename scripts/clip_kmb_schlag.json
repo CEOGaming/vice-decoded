@@ -1,0 +1,82 @@
+{
+  "id": "clip_kmb_schlag",
+  "source": "https://www.twitch.tv/itskmbbish/clip/DeafVastGaragePartyTime-HK6u0nhxeSn58GvZ",
+  "layout": "fill",
+  "hook": "WAS WILL DER TYP?",
+  "hook_full": true,
+  "title": "Dieser NPC schlägt einfach zu #shorts",
+  "description": "Nur kurz aufs Handy geschaut, und plötzlich gibt es Streit. Original-Clip: KMB – https://www.twitch.tv/itskmbbish/clip/DeafVastGaragePartyTime-HK6u0nhxeSn58GvZ\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #streit #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "streit",
+    "lustig"
+  ],
+  "tiktok": "Dieser NPC schlägt einfach zu 👊 #gta6 #gtavi #fyp",
+  "instagram": "Dieser NPC schlägt einfach zu 👊\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 23.8,
+      "focus": 0.5,
+      "subs": [
+        [
+          4.1,
+          6.3,
+          "Ähm, was wollte ich gerade?",
+          "KMB"
+        ],
+        [
+          7.9,
+          9.2,
+          "Oh, was machst du denn da?",
+          "KMB"
+        ],
+        [
+          9.9,
+          11.1,
+          "Yo, ich war am Handy!",
+          "KMB"
+        ],
+        [
+          11.1,
+          12.7,
+          "Hau ihn, Jay! Hau ihn!",
+          "KMB"
+        ],
+        [
+          12.7,
+          14.7,
+          "Nee, so was lass ich mir nicht gefallen!",
+          "KMB"
+        ],
+        [
+          14.7,
+          17.7,
+          "Können wir ihn beide hauen? Auf ihn!",
+          "KMB"
+        ],
+        [
+          20.3,
+          22.5,
+          "Ich wollte nur nach ihm schauen!",
+          "KMB"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "KMB",
+  "credit": "Clip: ITSKMBBISH (Twitch)",
+  "mask": [
+    [
+      0,
+      0.93,
+      0.28,
+      0.07
+    ]
+  ]
+}

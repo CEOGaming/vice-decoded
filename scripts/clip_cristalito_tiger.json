@@ -1,0 +1,58 @@
+{
+  "id": "clip_cristalito_tiger",
+  "source": "https://www.twitch.tv/crist4lito/clip/DifferentSweetYakinikuOpieOP-aQ4LxnIHnoyDu-UE",
+  "layout": "fill",
+  "hook": "NUR SCHNELL EIN FOTO",
+  "hook_full": true,
+  "title": "Ein Foto mit dem Tiger war keine gute Idee #shorts",
+  "description": "Im Hof steht ein Tiger, und er will nur ein Foto. Original-Clip: Cristalito – https://www.twitch.tv/crist4lito/clip/DifferentSweetYakinikuOpieOP-aQ4LxnIHnoyDu-UE\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #tiger #tiere #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "tiger",
+    "tiere",
+    "schreck"
+  ],
+  "tiktok": "Ein Foto mit dem Tiger war keine gute Idee 🐯 #gta6 #gtavi #fyp",
+  "instagram": "Ein Foto mit dem Tiger war keine gute Idee 🐯\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 19.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          4,
+          "Bitte, ich hab Angst!",
+          "CRISTALITO"
+        ],
+        [
+          17.4,
+          18.3,
+          "Hau ab!",
+          "CRISTALITO"
+        ],
+        [
+          18.3,
+          19.1,
+          "Hau alleine ab!",
+          "CRISTALITO"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Cristalito",
+  "credit": "Clip: CRIST4LITO (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

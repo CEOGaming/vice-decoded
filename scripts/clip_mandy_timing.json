@@ -1,0 +1,64 @@
+{
+  "id": "clip_mandy_timing",
+  "source": "https://www.twitch.tv/teawithmandy/clip/AuspiciousFilthyJackalTBTacoLeft-w2OC0vPafUI6n3TX",
+  "layout": "fill",
+  "hook": "DAS PERFEKTE TIMING",
+  "hook_full": true,
+  "title": "Genau im falschen Moment #shorts",
+  "description": "Sie genießt die Fahrt nach Vice City. Ganz kurz. Original-Clip: Mandy – https://www.twitch.tv/teawithmandy/clip/AuspiciousFilthyJackalTBTacoLeft-w2OC0vPafUI6n3TX\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #unfall #timing",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "unfall",
+    "timing"
+  ],
+  "tiktok": "Genau im falschen Moment 😱 #gta6 #gtavi #fyp",
+  "instagram": "Genau im falschen Moment 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          2.7,
+          6,
+          "Ich liebe das Gefühl, in Vice City einzufahren…",
+          "MANDY"
+        ],
+        [
+          20.5,
+          25,
+          "Ich glaub's nicht, dass das direkt passiert ist, nachdem ich das gesagt hab!",
+          "MANDY"
+        ],
+        [
+          26.5,
+          29.5,
+          "Dieses Timing!",
+          "MANDY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Mandy",
+  "credit": "Clip: TeaWithMandy (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0.865,
+      0.42,
+      0.135,
+      0.34
+    ]
+  ]
+}

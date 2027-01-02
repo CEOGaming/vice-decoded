@@ -1,0 +1,46 @@
+{
+  "id": "clip_misshardmode_strassenwut",
+  "source": "https://www.twitch.tv/misshardmode/clip/SmellyFlirtyLampWutFace-2wMmC4bnncI0i0_P",
+  "layout": "fill",
+  "hook": "ALLE SIND HEUTE SAUER",
+  "hook_full": true,
+  "title": "Jeder Fahrer hier hat schlechte Laune #shorts",
+  "description": "Ein Porsche, viel Verkehr und sehr wütende NPCs. Original-Clip: MissHardmode – https://www.twitch.tv/misshardmode/clip/SmellyFlirtyLampWutFace-2wMmC4bnncI0i0_P\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Jeder Fahrer hier hat schlechte Laune 🤬 #gta6 #gtavi #fyp",
+  "instagram": "Jeder Fahrer hier hat schlechte Laune 🤬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 42.1,
+      "focus": 0.5,
+      "subs": [
+        [
+          9.1,
+          11.5,
+          "Ich nehm die Lücke!",
+          "MISSHARDMODE"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "MissHardmode",
+  "credit": "Clip: MissHardmode (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

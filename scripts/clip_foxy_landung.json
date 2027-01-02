@@ -1,0 +1,70 @@
+{
+  "id": "clip_foxy_landung",
+  "source": "https://www.twitch.tv/foxykanae/clip/TolerantSourWallabyM4xHeh-rfmhNBoTnsPDkk-e",
+  "layout": "fill",
+  "hook": "BITTE LANDE GUT!",
+  "hook_full": true,
+  "title": "Warum ist das Auto so gelandet? #shorts",
+  "description": "Vom Highway direkt in die Nachtluft. Original-Clip: Foxy – https://www.twitch.tv/foxykanae/clip/TolerantSourWallabyM4xHeh-rfmhNBoTnsPDkk-e\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #auto #stunt #fail",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "auto",
+    "stunt",
+    "fail"
+  ],
+  "tiktok": "Warum ist das Auto so gelandet? 🚀 #gta6 #gtavi #fyp",
+  "instagram": "Warum ist das Auto so gelandet? 🚀\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 24,
+      "focus": 0.5,
+      "subs": [
+        [
+          3.9,
+          6.5,
+          "Oh, oh, shit!",
+          "FOXY"
+        ],
+        [
+          7.9,
+          8.9,
+          "Oh mein Gott!",
+          "FOXY"
+        ],
+        [
+          8.9,
+          11.5,
+          "Bitte lande gut! Bitte lande gut!",
+          "FOXY"
+        ],
+        [
+          11.8,
+          14,
+          "Oh mein Gott!",
+          "FOXY"
+        ],
+        [
+          18,
+          22,
+          "Jetzt steckt es auch noch fest!",
+          "FOXY"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Foxy",
+  "credit": "Clip: FoxyKanae (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

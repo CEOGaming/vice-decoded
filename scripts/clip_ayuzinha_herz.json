@@ -1,0 +1,76 @@
+{
+  "id": "clip_ayuzinha_herz",
+  "source": "https://www.twitch.tv/ayuzinha23/clip/UgliestSlickSowImGlitch-ZdpA5_BJWxeuX8z0",
+  "layout": "fill",
+  "hook": "OH, MEIN HERZ!",
+  "hook_full": true,
+  "title": "Fast vom Funkturm gefallen #shorts",
+  "description": "Ein falscher Schritt ganz oben auf dem Turm. Original-Clip: Ayu – https://www.twitch.tv/ayuzinha23/clip/UgliestSlickSowImGlitch-ZdpA5_BJWxeuX8z0\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #turm #hoehe #schreck",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "turm",
+    "hoehe",
+    "schreck"
+  ],
+  "tiktok": "Fast vom Funkturm gefallen 😱 #gta6 #gtavi #fyp",
+  "instagram": "Fast vom Funkturm gefallen 😱\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 22,
+      "focus": 0.5,
+      "subs": [
+        [
+          0.8,
+          3.8,
+          "Das muss hier über die Kante gehen, oder?",
+          "AYU"
+        ],
+        [
+          4.8,
+          5.8,
+          "Hoppla!",
+          "AYU"
+        ],
+        [
+          5.8,
+          8.5,
+          "Ah!",
+          "AYU"
+        ],
+        [
+          16.2,
+          19,
+          "Ah, mein Herz!",
+          "AYU"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ayu",
+  "credit": "Clip: ayuzinha23 (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ],
+    [
+      0,
+      0.055,
+      0.26,
+      0.065
+    ],
+    [
+      0.7,
+      0.335,
+      0.3,
+      0.11
+    ]
+  ]
+}

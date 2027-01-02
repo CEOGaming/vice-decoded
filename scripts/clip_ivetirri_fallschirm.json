@@ -1,0 +1,82 @@
+{
+  "id": "clip_ivetirri_fallschirm",
+  "source": "https://www.twitch.tv/ivetirri/clip/SeductiveResoluteLionKappaClaus-c9ydplcctSVjP6kR",
+  "layout": "fill",
+  "hook": "ICH HAB DOCH EINEN SCHIRM",
+  "hook_full": true,
+  "title": "Mit Fallschirm von der Brücke #shorts",
+  "description": "Der Fluchtplan: Fallschirm an und runter von der Brücke. Original-Clip: Ivetirri – https://www.twitch.tv/ivetirri/clip/SeductiveResoluteLionKappaClaus-c9ydplcctSVjP6kR\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #fallschirm #flucht #wasted",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "fallschirm",
+    "flucht",
+    "wasted"
+  ],
+  "tiktok": "Mit Fallschirm von der Brücke 🪂 #gta6 #gtavi #fyp",
+  "instagram": "Mit Fallschirm von der Brücke 🪂\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Los, los, los!",
+          "IVETIRRI"
+        ],
+        [
+          2,
+          7,
+          "Hier lang, hier lang!",
+          "IVETIRRI"
+        ],
+        [
+          7.8,
+          10,
+          "Kann ich einen Fallschirm anlegen?",
+          "IVETIRRI"
+        ],
+        [
+          11.5,
+          13.5,
+          "Wartet kurz, da ist er!",
+          "IVETIRRI"
+        ],
+        [
+          20.8,
+          23.8,
+          "Da hab ich mich verrechnet!",
+          "IVETIRRI"
+        ],
+        [
+          23.8,
+          26.8,
+          "Ich schwör, fast wär ich ins Wasser gefallen!",
+          "IVETIRRI"
+        ],
+        [
+          26.8,
+          29.8,
+          "So knapp! Ich dachte, ich hab's geschafft!",
+          "IVETIRRI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Ivetirri",
+  "credit": "Clip: ivetirri (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.44,
+      0.12
+    ]
+  ]
+}

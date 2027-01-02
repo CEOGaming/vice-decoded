@@ -1,0 +1,76 @@
+{
+  "id": "clip_rara_airlines",
+  "source": "https://www.twitch.tv/rarahsosa_/clip/AgreeableAbstemiousJalapenoTBCheesePull-6yQuAr-pDtb5jWu5",
+  "layout": "fill",
+  "hook": "GELANDET IST GELANDET",
+  "hook_full": true,
+  "title": "Willkommen bei Rara Airlines #shorts",
+  "description": "Er sagte: Lande das Flugzeug. Von schön war nie die Rede. Original-Clip: Rara – https://www.twitch.tv/rarahsosa_/clip/AgreeableAbstemiousJalapenoTBCheesePull-6yQuAr-pDtb5jWu5\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #flugzeug #landung #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "flugzeug",
+    "landung",
+    "lustig"
+  ],
+  "tiktok": "Willkommen bei Rara Airlines 🛬 #gta6 #gtavi #fyp",
+  "instagram": "Willkommen bei Rara Airlines 🛬\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 44.9,
+      "focus": 0.5,
+      "subs": [
+        [
+          18.2,
+          22.5,
+          "Ich hab's gelandet. Ich hab's wirklich gelandet.",
+          "RARA"
+        ],
+        [
+          22.5,
+          28.1,
+          "Er hat gesagt: Lande das Flugzeug. Technisch gesehen hab ich das.",
+          "RARA"
+        ],
+        [
+          28.9,
+          32.5,
+          "Er hat nicht gesagt: Lande es schön oder gut.",
+          "RARA"
+        ],
+        [
+          32.5,
+          38,
+          "Ich hab keine Haftbomben dabei, sonst würd ich das Ding jetzt sprengen.",
+          "RARA"
+        ],
+        [
+          38,
+          41.5,
+          "Aber weißt du was? Ich hab's gelandet! Nicht meine sauberste Landung…",
+          "RARA"
+        ],
+        [
+          41.5,
+          44.9,
+          "…aber ich bin gelandet!",
+          "RARA"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Rara",
+  "credit": "Clip: rarahsosa_ (Twitch)",
+  "mask": [
+    [
+      0.28,
+      0.86,
+      0.39,
+      0.12
+    ]
+  ]
+}

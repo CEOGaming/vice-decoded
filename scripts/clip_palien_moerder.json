@@ -1,0 +1,74 @@
+{
+  "id": "clip_palien_moerder",
+  "source": "https://www.twitch.tv/paliendarko/clip/BlightedGleamingFlyBudStar-BM6kYTeX4ZoeBH7N",
+  "layout": "fill",
+  "hook": "ICH BIN KEIN MÖRDER!",
+  "hook_full": true,
+  "title": "Ich hab doch gar nichts gemacht! #shorts",
+  "description": "Kurz angehalten, und schon ist die Stimmung komisch. Original-Clip: Pali – https://www.twitch.tv/paliendarko/clip/BlightedGleamingFlyBudStar-BM6kYTeX4ZoeBH7N\n\nFan-Kanal, nicht mit Rockstar Games verbunden.\n\n#gta6 #gtavi #gta6deutsch #npc #auto #lustig",
+  "tags": [
+    "gta6",
+    "gtavi",
+    "gta6deutsch",
+    "npc",
+    "auto",
+    "lustig"
+  ],
+  "tiktok": "Ich hab doch gar nichts gemacht! 😇 #gta6 #gtavi #fyp",
+  "instagram": "Ich hab doch gar nichts gemacht! 😇\n\n#gta6 #gtavi #gaming #reels",
+  "beats": [
+    {
+      "original": true,
+      "start": 0,
+      "end": 30,
+      "focus": 0.5,
+      "subs": [
+        [
+          0,
+          2,
+          "Das hier ist mal weg, äh, du Mörder!",
+          "PALI"
+        ],
+        [
+          2,
+          4,
+          "Ich hab doch nichts gemacht!",
+          "PALI"
+        ],
+        [
+          4,
+          6,
+          "Ich bin kein Mörder, nichts gemacht!",
+          "PALI"
+        ],
+        [
+          6,
+          8,
+          "Pali, nein!",
+          "PALI"
+        ],
+        [
+          8.5,
+          10.5,
+          "Was?",
+          "PALI"
+        ],
+        [
+          13.9,
+          15.9,
+          "Meinst du mich?",
+          "PALI"
+        ],
+        [
+          15.9,
+          18,
+          "Ey, Baby!",
+          "PALI"
+        ]
+      ]
+    }
+  ],
+  "style": "prompt",
+  "streamer": "Pali",
+  "credit": "Clip: PalienDarko (Twitch)"
+}
