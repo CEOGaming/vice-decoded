@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.8,
+      "text": "Karen Jason what happens if he fails though? No, let's fail look at the one back there. Will it kill me?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Yeah, it's okay"
+    },
+    {
+      "start": 13.1,
+      "end": 15.1,
+      "text": "Daddy"
+    },
+    {
+      "start": 16.3,
+      "end": 18.3,
+      "text": "Oh my god"
+    },
+    {
+      "start": 23.1,
+      "end": 29.7,
+      "text": "Wait wait run button. I I tried to screenshot"
+    }
+  ]
+}

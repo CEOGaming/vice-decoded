@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "¡Vámonos! ¡Vámonos! ¡Vámonos!"
+    },
+    {
+      "start": 2.0,
+      "end": 7.8,
+      "text": "¡Vámonos por acá! ¡Vámonos por acá!"
+    },
+    {
+      "start": 7.8,
+      "end": 9.8,
+      "text": "¿Me puedo atacar para caídas?"
+    },
+    {
+      "start": 20.8,
+      "end": 23.8,
+      "text": "¡Le calculé mal, chavito!"
+    },
+    {
+      "start": 23.8,
+      "end": 26.8,
+      "text": "¡Curada que casi caía en el agua y vetorros!"
+    },
+    {
+      "start": 26.8,
+      "end": 29.8,
+      "text": "¡Por poquito! ¡Dije ya la libre! ¡Ya me caí con el agua!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 4.6,
+      "text": "puta madre no no no me reporten no me reporten"
+    },
+    {
+      "start": 4.6,
+      "end": 8.6,
+      "text": "estas metiendo el círculo"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "ah es que están asaltando"
+    },
+    {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "no yo soy un piciero entonces"
+    },
+    {
+      "start": 13.6,
+      "end": 15.6,
+      "text": "no se preocupe"
+    },
+    {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "oh esto es malo"
+    }
+  ]
+}

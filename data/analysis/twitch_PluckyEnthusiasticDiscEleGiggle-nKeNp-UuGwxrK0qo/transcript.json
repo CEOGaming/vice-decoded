@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 3.1,
+      "text": "Dice el dicho que es un problema, me voy a dar solución, les voy a dar..."
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "text": "¿Qué?"
+    },
+    {
+      "start": 6.1,
+      "end": 7.1,
+      "text": "¿Qué?"
+    },
+    {
+      "start": 7.1,
+      "end": 9.1,
+      "text": "Marica sacó el micrófono del culo."
+    },
+    {
+      "start": 9.1,
+      "end": 12.1,
+      "text": "No, no, perdón, es que estaba como a tres kilómetros, Marica, perdón."
+    },
+    {
+      "start": 13.1,
+      "end": 14.1,
+      "text": "Ven, ven, me voy hablando."
+    },
+    {
+      "start": 14.1,
+      "end": 16.1,
+      "text": "No ven papá allá, por favor."
+    }
+  ]
+}

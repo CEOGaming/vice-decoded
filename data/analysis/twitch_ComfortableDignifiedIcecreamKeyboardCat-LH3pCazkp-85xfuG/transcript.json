@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "Oh, oh, let go, let go."
+    },
+    {
+      "start": 4.5,
+      "end": 7.3,
+      "text": "Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh,"
+    },
+    {
+      "start": 7.3,
+      "end": 19.8,
+      "text": "let do it."
+    },
+    {
+      "start": 19.8,
+      "end": 20.9,
+      "text": "On to this, Niko."
+    },
+    {
+      "start": 20.9,
+      "end": 22.1,
+      "text": "Yeah, it's right now."
+    }
+  ]
+}

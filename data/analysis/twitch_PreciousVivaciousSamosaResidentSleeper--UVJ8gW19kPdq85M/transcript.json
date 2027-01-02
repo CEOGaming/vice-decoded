@@ -1,0 +1,20 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "ça est ça y est, c'est le jour où j'ai installé le go, aujourd'hui je me marie, j'aloue j'aloue, c'est encore lui, l'hier j'ai fait, j'ai pas dormi"
+    },
+    {
+      "start": 10.0,
+      "end": 19.0,
+      "text": "ça est ça y est, c'est le jour où j'ai, aujourd'hui c'est moi qui me marie, je suis prêt à changer des vies, le destin nous arrive"
+    },
+    {
+      "start": 19.0,
+      "end": 29.0,
+      "text": "c'est ça y est, c'est moi qui me marie, je suis prêt à changer des vies, je suis prêt à changer des vies, je suis prêt à changer des vies, je suis prêt à changer des vies"
+    }
+  ]
+}

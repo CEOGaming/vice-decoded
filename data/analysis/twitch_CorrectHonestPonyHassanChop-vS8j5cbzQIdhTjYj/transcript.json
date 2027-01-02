@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "¡Ya, ya! ¡Ya!"
+    },
+    {
+      "start": 4.0,
+      "end": 11.6,
+      "text": "Lo peor es que ni se van a enterar. ¡Mejor para mí!"
+    },
+    {
+      "start": 11.6,
+      "end": 15.6,
+      "text": "Así no van a tomar café de gratis. ¡Sambreados!"
+    },
+    {
+      "start": 15.6,
+      "end": 20.6,
+      "text": "¡Suscríbete!"
+    },
+    {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "¡Suscríbete!"
+    },
+    {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "¡Suscríbete!"
+    },
+    {
+      "start": 27.6,
+      "end": 31.6,
+      "text": "¡Suscríbete!"
+    }
+  ]
+}

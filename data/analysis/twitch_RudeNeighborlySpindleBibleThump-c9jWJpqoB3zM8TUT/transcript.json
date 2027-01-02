@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 8.8,
+      "text": "Excuse me. Sorry. Excuse me. Excuse me. Just like real life guys. Never get behind the wheel with me. Oh lord"
+    },
+    {
+      "start": 10.9,
+      "end": 24.4,
+      "text": "I'm gonna kill somebody. Oh my god. I thought I killed myself. It's fine. No, we can make it home"
+    },
+    {
+      "start": 25.3,
+      "end": 27.3,
+      "text": "It's fine. We can make it home"
+    },
+    {
+      "start": 27.6,
+      "end": 29.1,
+      "text": "We can make it home"
+    },
+    {
+      "start": 29.1,
+      "end": 31.1,
+      "text": "It's okay"
+    }
+  ]
+}

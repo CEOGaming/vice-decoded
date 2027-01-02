@@ -1,5 +1,5 @@
 {
-  "language": "en",
+  "language": "tr",
   "segments": [
     {
       "start": 1.3,
@@ -8,27 +8,27 @@
     },
     {
       "start": 3.3,
-      "end": 6.8,
-      "text": "Get in reports of a robbery of raw oil on 97."
+      "end": 6.7,
+      "text": "Get in reports of a robbery with raw oil on 97."
     },
     {
-      "start": 6.8,
-      "end": 12.7,
-      "text": "Suspect is medium-built in their 30s."
+      "start": 6.7,
+      "end": 12.6,
+      "text": "Suspect is medium billed in their 30s."
     },
     {
-      "start": 12.7,
-      "end": 15.2,
-      "text": "If you change top of the bandana,"
+      "start": 12.6,
+      "end": 13.6,
+      "text": "All right."
     },
     {
-      "start": 15.2,
-      "end": 17.7,
-      "text": "receiving reports that suspects may be armed."
+      "start": 13.6,
+      "end": 18.0,
+      "text": "If you tank top in the bandana, receiving reports that suspects may be armed."
     },
     {
-      "start": 17.7,
-      "end": 19.7,
+      "start": 18.0,
+      "end": 19.6,
       "text": "Stand by for confirmation."
     }
   ]

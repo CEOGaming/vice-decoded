@@ -1,0 +1,55 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Eu não quero falar."
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Berna tá com a voz do robô do Bolsonaro."
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "De acordo."
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Eu sou o robô do Bolsonaro."
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "text": "Vai no voce meter, bota como é esse ovo."
+    },
+    {
+      "start": 14.0,
+      "end": 16.0,
+      "text": "Fala."
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Alô, alô."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Nossa, eu tô muito robô do Bolsonaro."
+    },
+    {
+      "start": 20.0,
+      "end": 23.4,
+      "text": "Alô."
+    },
+    {
+      "start": 23.4,
+      "end": 25.4,
+      "text": "Passa o botão assim."
+    }
+  ]
+}

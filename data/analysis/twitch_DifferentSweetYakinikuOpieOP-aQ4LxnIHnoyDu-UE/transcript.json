@@ -1,0 +1,20 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": "por favor tengo miedo"
+    },
+    {
+      "start": 17.5,
+      "end": 18.4,
+      "text": "¡Mandate!"
+    },
+    {
+      "start": 18.4,
+      "end": 19.4,
+      "text": "¡Mandate solo!"
+    }
+  ]
+}

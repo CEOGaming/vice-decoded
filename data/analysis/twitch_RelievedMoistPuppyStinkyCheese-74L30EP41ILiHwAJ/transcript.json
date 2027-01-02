@@ -13,57 +13,42 @@
     },
     {
       "start": 5.0,
-      "end": 6.5,
-      "text": "C'est mon mariage c'est pas l'heure"
+      "end": 7.0,
+      "text": "C'est mon mariage c'est pas l'heure, c'est pas l'heure"
     },
     {
-      "start": 6.5,
-      "end": 7.4,
-      "text": "C'est pas l'heure"
-    },
-    {
-      "start": 7.4,
-      "end": 8.8,
+      "start": 7.0,
+      "end": 9.0,
       "text": "Elles vont se faire voir c'est poufias"
     },
     {
-      "start": 8.8,
-      "end": 10.4,
-      "text": "Elles vont se faire voir c'est mon mariage"
+      "start": 9.0,
+      "end": 11.0,
+      "text": "Elles vont se faire voir c'est mon mariage, mon achelel"
     },
     {
-      "start": 10.4,
-      "end": 11.4,
-      "text": "Mon halel"
-    },
-    {
-      "start": 11.4,
-      "end": 12.5,
+      "start": 11.0,
+      "end": 15.7,
       "text": "J'ai le droit quand même"
     },
     {
       "start": 15.7,
       "end": 18.7,
-      "text": "Ouais chèque biba vas-y arrête voilà arrête de faire chauffer devant les gens"
+      "text": "Biba vas-y arrête voilà arrête de faire chauffer devant les gens"
     },
     {
       "start": 18.7,
-      "end": 20.4,
-      "text": "Là on passe un bon moment"
+      "end": 21.7,
+      "text": "On passe un bon moment, on est à la plage"
     },
     {
-      "start": 20.4,
-      "end": 22.9,
-      "text": "On est à la plage on boit en smoothie"
+      "start": 21.7,
+      "end": 24.7,
+      "text": "On boit en smoothie, arrête de faire chauffer, arrête de faire chauffer"
     },
     {
-      "start": 22.9,
-      "end": 24.9,
-      "text": "Arrête de faire chauffer, arrête de faire chauffer"
-    },
-    {
-      "start": 28.5,
-      "end": 29.9,
+      "start": 24.7,
+      "end": 29.7,
       "text": "Et c'est bon je me barre, vas-y t'as un clou"
     }
   ]

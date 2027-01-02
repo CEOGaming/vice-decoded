@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 6.2,
+      "text": "La pétasse, ah oui la pétasse!"
+    },
+    {
+      "start": 6.2,
+      "end": 7.2,
+      "text": "Heeey!"
+    },
+    {
+      "start": 8.2,
+      "end": 11.2,
+      "text": "Ah j'ai raté la sorti!"
+    },
+    {
+      "start": 11.2,
+      "end": 14.2,
+      "text": "C'est le sorti de l'Hero!"
+    },
+    {
+      "start": 14.2,
+      "end": 17.2,
+      "text": "C'est le sorti de la sorti de l'Hero!"
+    },
+    {
+      "start": 17.2,
+      "end": 18.2,
+      "text": "Ah!"
+    },
+    {
+      "start": 18.2,
+      "end": 20.2,
+      "text": "C'est du dégage!"
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Ah!"
+    },
+    {
+      "start": 22.2,
+      "end": 25.2,
+      "text": "Comme le mec sur le périf, qui a reculé!"
+    },
+    {
+      "start": 25.2,
+      "end": 27.2,
+      "text": "C'est le sorti de la périf!"
+    },
+    {
+      "start": 27.2,
+      "end": 28.2,
+      "text": "Et c'est le périf!"
+    },
+    {
+      "start": 28.2,
+      "end": 29.2,
+      "text": "Mais mais mais mais!"
+    },
+    {
+      "start": 29.2,
+      "end": 31.2,
+      "text": "Mais mais c'est le sorti de la sorti de l'Hero!"
+    }
+  ]
+}
