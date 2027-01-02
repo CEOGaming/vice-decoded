@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 3.7,
+      "text": "Mr. Navarro? Can we speak in the house?"
+    },
+    {
+      "start": 3.7,
+      "end": 4.7,
+      "text": "Yes."
+    },
+    {
+      "start": 4.7,
+      "end": 6.7,
+      "text": "I'm sure you can."
+    },
+    {
+      "start": 6.7,
+      "end": 8.7,
+      "text": "OK."
+    },
+    {
+      "start": 8.7,
+      "end": 10.7,
+      "text": "OK, man. It's going to be OK."
+    },
+    {
+      "start": 10.7,
+      "end": 12.7,
+      "text": "We're going to get him back."
+    },
+    {
+      "start": 12.7,
+      "end": 13.7,
+      "text": "OK."
+    },
+    {
+      "start": 13.7,
+      "end": 14.7,
+      "text": "Where have I been?"
+    },
+    {
+      "start": 14.7,
+      "end": 16.7,
+      "text": "All right, so what do we do?"
+    }
+  ]
+}

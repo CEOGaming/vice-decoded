@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "Was ist das? Was ist jetzt mit ihm?"
+    },
+    {
+      "start": 4.6,
+      "end": 8.1,
+      "text": "Wieso läuft er so komisch?"
+    },
+    {
+      "start": 8.1,
+      "end": 10.1,
+      "text": "Oh mein Gott!"
+    }
+  ]
+}

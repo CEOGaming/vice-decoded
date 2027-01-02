@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "This is also making me want a burger."
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "This is the game now guys."
+    },
+    {
+      "start": 8.0,
+      "end": 19.9,
+      "text": "This is it, this is the game."
+    },
+    {
+      "start": 19.9,
+      "end": 23.9,
+      "text": "You guys are just watching me, watching me"
+    },
+    {
+      "start": 23.9,
+      "end": 34.3,
+      "text": "watch the screen. I literally just went business."
+    },
+    {
+      "start": 34.3,
+      "end": 38.3,
+      "text": "I really need a burger. What I need is a burger."
+    },
+    {
+      "start": 38.3,
+      "end": 42.3,
+      "text": "Even though I shouldn't get a burger because it's 3.40 in the morning."
+    }
+  ]
+}

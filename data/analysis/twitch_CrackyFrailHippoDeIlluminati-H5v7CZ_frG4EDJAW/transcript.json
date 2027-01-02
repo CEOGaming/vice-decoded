@@ -48,13 +48,8 @@
     },
     {
       "start": 16.4,
-      "end": 17.2,
-      "text": "I don't see him yet."
-    },
-    {
-      "start": 17.2,
       "end": 19.3,
-      "text": "I hear him, though."
+      "text": "I don't see him yet, I hear him, though."
     },
     {
       "start": 19.3,
@@ -63,13 +58,8 @@
     },
     {
       "start": 19.8,
-      "end": 20.5,
-      "text": "Oh, shit."
-    },
-    {
-      "start": 20.5,
       "end": 21.2,
-      "text": "JD!"
+      "text": "Oh, shit, JD!"
     },
     {
       "start": 21.2,
@@ -79,7 +69,7 @@
     {
       "start": 26.0,
       "end": 29.1,
-      "text": "He hit me one time and he killed him."
+      "text": "He hit me one time, and he killed me."
     }
   ]
 }

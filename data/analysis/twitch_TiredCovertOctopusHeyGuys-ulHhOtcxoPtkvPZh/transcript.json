@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Yeah, everyone got on the highway."
+    },
+    {
+      "start": 2.0,
+      "end": 21.0,
+      "text": "Where's the computer?"
+    },
+    {
+      "start": 21.0,
+      "end": 30.7,
+      "text": "Where's the..."
+    }
+  ]
+}

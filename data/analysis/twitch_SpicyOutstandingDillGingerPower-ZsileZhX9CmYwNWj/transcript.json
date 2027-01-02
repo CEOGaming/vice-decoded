@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 11.4,
+      "text": "Ich brauche das, damit du weißt, wie gefährlich."
+    },
+    {
+      "start": 14.4,
+      "end": 16.4,
+      "text": "Gefährlich!"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "Ist das gemein!"
+    }
+  ]
+}

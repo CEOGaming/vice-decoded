@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "I'm back!"
+    },
+    {
+      "start": 19.4,
+      "end": 27.3,
+      "text": "Assemble!"
+    },
+    {
+      "start": 27.3,
+      "end": 29.3,
+      "text": "We can look into that stuff for Yasmine."
+    },
+    {
+      "start": 29.3,
+      "end": 30.3,
+      "text": "Okay."
+    }
+  ]
+}

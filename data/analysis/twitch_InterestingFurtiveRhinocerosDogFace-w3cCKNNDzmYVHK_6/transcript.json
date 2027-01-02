@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 1.8,
+      "text": "Wie?"
+    },
+    {
+      "start": 1.8,
+      "end": 2.8,
+      "text": "Typ!"
+    },
+    {
+      "start": 2.8,
+      "end": 3.8,
+      "text": "So machten die keinen Spatze."
+    }
+  ]
+}

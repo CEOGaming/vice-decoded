@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 9.4,
+      "text": "Here we go"
+    },
+    {
+      "start": 9.4,
+      "end": 15.8,
+      "text": "I always think I can squeeze through"
+    },
+    {
+      "start": 15.8,
+      "end": 19.8,
+      "text": "I always think I can squeeze through right here"
+    },
+    {
+      "start": 19.8,
+      "end": 22.8,
+      "text": "And then..."
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "Usually I can't"
+    }
+  ]
+}

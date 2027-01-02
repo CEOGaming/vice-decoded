@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Wo sind jetzt die Klamotten von Lucia?"
+    },
+    {
+      "start": 7.2,
+      "end": 20.9,
+      "text": "Läuft gut, ja."
+    },
+    {
+      "start": 20.9,
+      "end": 22.9,
+      "text": "Was ich die Klamotten hinbringen von Lucia?"
+    }
+  ]
+}

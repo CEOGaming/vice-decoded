@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "They make half of what you eat, and it's all lab-grown poison."
+    },
+    {
+      "start": 3.6,
+      "end": 4.5,
+      "text": "Look them up."
+    },
+    {
+      "start": 4.5,
+      "end": 5.6,
+      "text": "I forgot about the ads."
+    },
+    {
+      "start": 5.6,
+      "end": 6.1,
+      "text": "Oop."
+    },
+    {
+      "start": 10.1,
+      "end": 11.5,
+      "text": "Don't mind me, I just jumped out the car."
+    }
+  ]
+}

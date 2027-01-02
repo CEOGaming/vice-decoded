@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "text": "10 out of 10 driver, of course, we always are bro, we always are."
+    },
+    {
+      "start": 3.8,
+      "end": 6.9,
+      "text": "It's on fire."
+    },
+    {
+      "start": 6.9,
+      "end": 11.4,
+      "text": "Gosh, I gotta get out, I gotta get out, I gotta get out, I gotta get out, I gotta get"
+    },
+    {
+      "start": 11.4,
+      "end": 12.4,
+      "text": "out, I gotta get out."
+    },
+    {
+      "start": 12.4,
+      "end": 13.9,
+      "text": "Oh gosh, it's on fire, it's on fire."
+    },
+    {
+      "start": 13.9,
+      "end": 15.4,
+      "text": "Okay, all right, was that necessary?"
+    },
+    {
+      "start": 15.4,
+      "end": 16.4,
+      "text": "Was that freaking necessary?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.9,
+      "text": "I swear to you, I will shoot you right."
+    }
+  ]
+}

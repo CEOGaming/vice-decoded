@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.3,
+      "text": "Me on the ground is my car!"
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "And all this!"
+    },
+    {
+      "start": 16.9,
+      "end": 19.9,
+      "text": "And all this because my own car got stolen."
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "I just got bad reputation."
+    },
+    {
+      "start": 26.5,
+      "end": 27.5,
+      "text": "Insane."
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "text": "I so didn't deserve it."
+    }
+  ]
+}

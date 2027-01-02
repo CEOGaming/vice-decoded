@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "We're coming for us, man!"
+    },
+    {
+      "start": 2.0,
+      "end": 10.2,
+      "text": "Bobby!"
+    },
+    {
+      "start": 10.2,
+      "end": 13.0,
+      "text": "We're going to party!"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "text": "Get back!"
+    },
+    {
+      "start": 15.0,
+      "end": 16.0,
+      "text": "Get all the edges covered!"
+    },
+    {
+      "start": 16.0,
+      "end": 17.0,
+      "text": "Bob-O!"
+    },
+    {
+      "start": 17.0,
+      "end": 18.0,
+      "text": "Bobby!"
+    },
+    {
+      "start": 18.0,
+      "end": 24.1,
+      "text": "I push!"
+    }
+  ]
+}

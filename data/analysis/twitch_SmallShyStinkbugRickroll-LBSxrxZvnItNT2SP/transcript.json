@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 13.3,
+      "end": 18.3,
+      "text": "oh shit"
+    },
+    {
+      "start": 18.3,
+      "end": 22.2,
+      "text": "oh"
+    },
+    {
+      "start": 22.2,
+      "end": 24.2,
+      "text": "oh shit"
+    },
+    {
+      "start": 24.2,
+      "end": 26.2,
+      "text": "oh shit"
+    },
+    {
+      "start": 26.2,
+      "end": 28.2,
+      "text": "yeah that was a bad one"
+    },
+    {
+      "start": 28.2,
+      "end": 30.2,
+      "text": "oh"
+    }
+  ]
+}

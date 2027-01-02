@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "Have a good day, bruh."
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Good night, get out of there."
+    },
+    {
+      "start": 6.2,
+      "end": 51.6,
+      "text": "Oh!"
+    },
+    {
+      "start": 51.6,
+      "end": 56.5,
+      "text": "No, no, no, no, no, no, no, no, no."
+    },
+    {
+      "start": 56.5,
+      "end": 57.5,
+      "text": "I'm dead."
+    }
+  ]
+}

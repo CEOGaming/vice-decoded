@@ -1,0 +1,65 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 2.4,
+      "end": 2.9,
+      "text": "Au!"
+    },
+    {
+      "start": 2.9,
+      "end": 4.9,
+      "text": "Hahahahaha!"
+    },
+    {
+      "start": 4.9,
+      "end": 6.9,
+      "text": "Hahahahaha!"
+    },
+    {
+      "start": 6.9,
+      "end": 8.9,
+      "text": "Hahahahaha!"
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Hahahahaha!"
+    },
+    {
+      "start": 10.9,
+      "end": 12.9,
+      "text": "Aber sie lebt noch!"
+    },
+    {
+      "start": 12.9,
+      "end": 13.9,
+      "text": "Jaaa!"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Sie lebt noch!"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Hahahahaha!"
+    },
+    {
+      "start": 17.9,
+      "end": 19.9,
+      "text": "Die haben so stumpfe eine Wand!"
+    },
+    {
+      "start": 19.9,
+      "end": 21.9,
+      "text": "Hahahahaha!"
+    },
+    {
+      "start": 21.9,
+      "end": 23.9,
+      "text": "War schön!"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 4.2,
+      "text": "What the hell is this?"
+    },
+    {
+      "start": 4.2,
+      "end": 6.2,
+      "text": "Yo, fuck outta there!"
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "Come here now!"
+    },
+    {
+      "start": 10.2,
+      "end": 12.2,
+      "text": "See ya!"
+    }
+  ]
+}

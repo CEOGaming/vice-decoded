@@ -1,0 +1,50 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 4.3,
+      "end": 10.7,
+      "text": "Oh pétain"
+    },
+    {
+      "start": 11.7,
+      "end": 17.5,
+      "text": "Quatre étoiles là bon ça va"
+    },
+    {
+      "start": 19.0,
+      "end": 22.5,
+      "text": "Easy easy easy"
+    },
+    {
+      "start": 23.0,
+      "end": 31.9,
+      "text": "Est ce que vous savez ce qu'on va faire?"
+    },
+    {
+      "start": 31.9,
+      "end": 35.3,
+      "text": "Distrait les flics, descend"
+    },
+    {
+      "start": 35.3,
+      "end": 39.3,
+      "text": "Descend Gronias"
+    },
+    {
+      "start": 39.3,
+      "end": 41.3,
+      "text": "Non mais pas descendant"
+    },
+    {
+      "start": 41.3,
+      "end": 47.0,
+      "text": "Le sac, putain mais tu quelles balance ces sacs"
+    },
+    {
+      "start": 59.1,
+      "end": 61.1,
+      "text": "Easy"
+    }
+  ]
+}

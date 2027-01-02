@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 9.3,
+      "end": 11.3,
+      "text": "Okay, I heard that"
+    },
+    {
+      "start": 11.9,
+      "end": 13.9,
+      "text": "But I can't see what that says"
+    },
+    {
+      "start": 14.4,
+      "end": 22.8,
+      "text": "It's just too small on my screen. I can't see what he's saying. Oh, this is rock-paper-scissors"
+    },
+    {
+      "start": 25.1,
+      "end": 31.0,
+      "text": "You're saying rock. Are you betting fully coins when you're saying rock? Are you?"
+    }
+  ]
+}

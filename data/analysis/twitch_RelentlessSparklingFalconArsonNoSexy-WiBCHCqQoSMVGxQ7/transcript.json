@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 25.2,
+      "text": "He just walked him down."
+    },
+    {
+      "start": 25.2,
+      "end": 28.2,
+      "text": "You know the cops are gonna thank me."
+    },
+    {
+      "start": 28.2,
+      "end": 32.5,
+      "text": "They trapped a lot of buddy here, buddy just."
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Boy ain't going."
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "text": "He ain't going."
+    },
+    {
+      "start": 36.5,
+      "end": 41.1,
+      "text": "Ain't gonna call the police."
+    },
+    {
+      "start": 41.1,
+      "end": 43.1,
+      "text": "I just shot two guys. That's right."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 5.5,
+      "text": "We're acting up for it!"
+    },
+    {
+      "start": 5.5,
+      "end": 16.9,
+      "text": "Okay, so..."
+    },
+    {
+      "start": 16.9,
+      "end": 18.4,
+      "text": "Where do you think I'll go?"
+    },
+    {
+      "start": 18.4,
+      "end": 20.4,
+      "text": "Okay, deal."
+    }
+  ]
+}

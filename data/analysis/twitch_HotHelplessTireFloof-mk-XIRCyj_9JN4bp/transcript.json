@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I"
+    },
+    {
+      "start": 4.6,
+      "end": 9.8,
+      "text": "See that that's how you drive car. Never mind. It's now how you drive. Oh, what the fuck? What?"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "What what"
+    },
+    {
+      "start": 19.3,
+      "end": 22.2,
+      "text": "Okay, I guess I better call this jewelry guy"
+    },
+    {
+      "start": 24.8,
+      "end": 30.3,
+      "text": "Oh, I don't know what happened. I don't know what happened"
+    },
+    {
+      "start": 31.3,
+      "end": 33.8,
+      "text": "Oh my god"
+    }
+  ]
+}

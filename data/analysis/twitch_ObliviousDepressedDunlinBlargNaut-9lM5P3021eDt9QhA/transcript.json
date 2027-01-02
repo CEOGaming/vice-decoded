@@ -1,0 +1,20 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 6.9,
+      "text": "Einfach über die Rampe da."
+    },
+    {
+      "start": 6.9,
+      "end": 11.6,
+      "text": "Geil!"
+    },
+    {
+      "start": 11.6,
+      "end": 13.6,
+      "text": "Nicht ganz so geil!"
+    }
+  ]
+}

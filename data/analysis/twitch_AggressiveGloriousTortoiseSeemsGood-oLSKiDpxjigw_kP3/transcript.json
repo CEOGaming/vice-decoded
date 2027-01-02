@@ -4,37 +4,32 @@
     {
       "start": 0.0,
       "end": 2.0,
-      "text": "Lead us through the darkness!"
+      "text": "Lied uns durch die Schmerz!"
     },
     {
-      "start": 3.0,
+      "start": 2.0,
       "end": 4.0,
-      "text": "Yes!"
+      "text": "Ja!"
     },
     {
-      "start": 7.4,
+      "start": 4.0,
       "end": 8.4,
-      "text": "I feel it!"
+      "text": "Ich fühle es!"
     },
     {
       "start": 8.4,
-      "end": 9.4,
-      "text": "You feel what?"
+      "end": 10.4,
+      "text": "Du fühlst was?"
     },
     {
-      "start": 17.0,
+      "start": 16.0,
       "end": 18.0,
       "text": "Oh Gott, sie guckt das an!"
     },
     {
       "start": 18.0,
-      "end": 19.0,
-      "text": "Sie guckt das an!"
-    },
-    {
-      "start": 19.0,
       "end": 20.0,
-      "text": "Sie guckt das an!"
+      "text": "Sie guckt das an, sie guckt das an!"
     }
   ]
 }

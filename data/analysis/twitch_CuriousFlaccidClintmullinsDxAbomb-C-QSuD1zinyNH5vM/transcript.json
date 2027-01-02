@@ -1,0 +1,40 @@
+{
+  "language": "it",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.1,
+      "text": "ok"
+    },
+    {
+      "start": 2.1,
+      "end": 5.7,
+      "text": "guarda che c'è"
+    },
+    {
+      "start": 5.7,
+      "end": 7.7,
+      "text": "guarda che è proprio il tanzo"
+    },
+    {
+      "start": 7.7,
+      "end": 12.6,
+      "text": "guarda che è proprio il tanzo"
+    },
+    {
+      "start": 28.6,
+      "end": 32.1,
+      "text": "abbaito"
+    },
+    {
+      "start": 32.1,
+      "end": 34.1,
+      "text": "ok"
+    },
+    {
+      "start": 34.1,
+      "end": 36.1,
+      "text": "guarda che è proprio il tanzo"
+    }
+  ]
+}

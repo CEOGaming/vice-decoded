@@ -1,0 +1,50 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.4,
+      "end": 7.4,
+      "text": "The dog shamed me."
+    },
+    {
+      "start": 7.4,
+      "end": 24.3,
+      "text": "Oh my god."
+    },
+    {
+      "start": 24.3,
+      "end": 25.3,
+      "text": "Uh oh."
+    },
+    {
+      "start": 25.3,
+      "end": 26.3,
+      "text": "Oh my god."
+    },
+    {
+      "start": 26.3,
+      "end": 32.3,
+      "text": "The dog."
+    },
+    {
+      "start": 34.3,
+      "end": 38.1,
+      "text": "The dog killed me."
+    },
+    {
+      "start": 38.1,
+      "end": 40.1,
+      "text": "That's a first."
+    },
+    {
+      "start": 40.1,
+      "end": 43.1,
+      "text": "I've not been killed by a dog before."
+    },
+    {
+      "start": 43.1,
+      "end": 45.1,
+      "text": "I am a piece of shit."
+    }
+  ]
+}

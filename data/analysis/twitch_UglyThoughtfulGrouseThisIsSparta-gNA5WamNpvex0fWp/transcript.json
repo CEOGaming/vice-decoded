@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "Oh shit."
+    },
+    {
+      "start": 5.3,
+      "end": 12.7,
+      "text": "Oh my god!"
+    },
+    {
+      "start": 15.7,
+      "end": 19.7,
+      "text": "Damn, does anyone see that? I shouldn't have immediately said that."
+    },
+    {
+      "start": 19.7,
+      "end": 23.7,
+      "text": "Did anyone see that though? I was like hitting the Michael Jackson like on my tippy toes."
+    }
+  ]
+}
