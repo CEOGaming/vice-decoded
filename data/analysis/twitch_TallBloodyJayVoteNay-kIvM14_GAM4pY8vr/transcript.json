@@ -1,0 +1,35 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.6,
+      "end": 4.6,
+      "text": "j'ai déjà oublié de les mettre"
+    },
+    {
+      "start": 4.6,
+      "end": 6.6,
+      "text": "j'ai oublié de les mettre"
+    },
+    {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "c'est entre 22h et minuit"
+    },
+    {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "solo ou coupe ça marche les deux"
+    },
+    {
+      "start": 10.6,
+      "end": 15.5,
+      "text": "ok"
+    },
+    {
+      "start": 15.5,
+      "end": 22.0,
+      "text": "il est midi"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "I'm taking it, we got seven, six, six, six, six, six, six, six, six, six, six, six, six, four, three, two, two, one."
+    },
+    {
+      "start": 5.4,
+      "end": 7.7,
+      "text": "Crap, lost it. We got it! We got it!"
+    },
+    {
+      "start": 8.4,
+      "end": 12.6,
+      "text": "Oh, we didn't get it. We didn't get it. We had nine million, nine million, nine million."
+    },
+    {
+      "start": 13.1,
+      "end": 15.2,
+      "text": "Are we good or no? Are we good, or do I have to retry?"
+    },
+    {
+      "start": 15.7,
+      "end": 18.0,
+      "text": "Nine million, 9.4. We got 9.4."
+    },
+    {
+      "start": 18.9,
+      "end": 20.2,
+      "text": "9.4. We got it or no?"
+    },
+    {
+      "start": 21.9,
+      "end": 24.8,
+      "text": "Yes. Yes, we got it."
+    },
+    {
+      "start": 25.4,
+      "end": 26.6,
+      "text": "No, people are saying we got it, man."
+    },
+    {
+      "start": 27.2,
+      "end": 29.1,
+      "text": "We got the whole thing, bro. We got the whole thing."
+    },
+    {
+      "start": 30.3,
+      "end": 31.3,
+      "text": "You need 10."
+    },
+    {
+      "start": 33.4,
+      "end": 36.2,
+      "text": "How did I, how did I only get 9.4? Oh, I got 10."
+    }
+  ]
+}

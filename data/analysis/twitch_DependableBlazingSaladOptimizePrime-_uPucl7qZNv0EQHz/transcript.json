@@ -1,0 +1,30 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "text": "Sicherheitsanlage deaktiviert, sobald du die Scheiben einschlägst, geht es uns der Alarm los."
+    },
+    {
+      "start": 5.0,
+      "end": 12.2,
+      "text": "Ja, ich geb mir Mühe."
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Ich wollte sie nicht überfahren."
+    },
+    {
+      "start": 22.2,
+      "end": 25.2,
+      "text": "Entschuldigung, Motor beschädigt. Toll, das ist ja wundervoll."
+    },
+    {
+      "start": 25.2,
+      "end": 30.2,
+      "text": "Ich hab den Hund umgefahren, oh mein Gott, bist du bereit? Nein!"
+    }
+  ]
+}
