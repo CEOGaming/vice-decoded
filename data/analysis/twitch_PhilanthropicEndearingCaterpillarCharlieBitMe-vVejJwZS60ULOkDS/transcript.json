@@ -1,0 +1,65 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "Hey, come the fuck down!"
+    },
+    {
+      "start": 1.4,
+      "end": 2.0,
+      "text": "Yo, you're blind!"
+    },
+    {
+      "start": 2.0,
+      "end": 2.5,
+      "text": "I'm still with you!"
+    },
+    {
+      "start": 2.5,
+      "end": 3.0,
+      "text": "What's up there?"
+    },
+    {
+      "start": 3.0,
+      "end": 3.5,
+      "text": "What you doing?"
+    },
+    {
+      "start": 3.5,
+      "end": 5.0,
+      "text": "Hey, relax!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "Stop this shit!"
+    },
+    {
+      "start": 6.0,
+      "end": 6.5,
+      "text": "Yo!"
+    },
+    {
+      "start": 6.5,
+      "end": 8.0,
+      "text": "Move back!"
+    },
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Leave him alone!"
+    },
+    {
+      "start": 10.0,
+      "end": 11.0,
+      "text": "What the fuck?"
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "text": "Get away!"
+    }
+  ]
+}

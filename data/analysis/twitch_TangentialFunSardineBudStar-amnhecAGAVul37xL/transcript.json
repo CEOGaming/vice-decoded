@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Okay"
+    },
+    {
+      "start": 1.3,
+      "end": 7.7,
+      "text": "Anyways, everyone. Thank you very much for hanging out with us. I do appreciate it. I will see you guys"
+    },
+    {
+      "start": 8.4,
+      "end": 10.1,
+      "text": "Monday, okay"
+    },
+    {
+      "start": 10.1,
+      "end": 14.1,
+      "text": "Bye"
+    },
+    {
+      "start": 14.1,
+      "end": 36.0,
+      "text": "Pizza Pizza Pizza Pizza Pizza Pizza Pizza Pizza for a long time"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Das hier ist mal weg, äh, du Mörder!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ich hab doch nichts gemacht!"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Ich bin kein Mörder, nichts gemacht!"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Pali, nein!"
+    },
+    {
+      "start": 8.0,
+      "end": 13.9,
+      "text": "Was?"
+    },
+    {
+      "start": 13.9,
+      "end": 15.9,
+      "text": "Meinst du mich?"
+    },
+    {
+      "start": 15.9,
+      "end": 17.9,
+      "text": "Ey, Baby!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Oh, okay. Okay. Bye. Listen. Can I-"
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Oh."
+    },
+    {
+      "start": 12.1,
+      "end": 13.1,
+      "text": "Yeah, okay."
+    },
+    {
+      "start": 14.1,
+      "end": 15.1,
+      "text": "How many?"
+    },
+    {
+      "start": 15.1,
+      "end": 16.1,
+      "text": "Two hundred."
+    },
+    {
+      "start": 18.1,
+      "end": 19.1,
+      "text": "Oh."
+    }
+  ]
+}

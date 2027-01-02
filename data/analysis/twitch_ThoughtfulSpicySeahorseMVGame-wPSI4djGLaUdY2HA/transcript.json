@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.0,
+      "text": "E o pior é que tem mesmo, mano!"
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "text": "Núcleo!"
+    },
+    {
+      "start": 7.0,
+      "end": 8.1,
+      "text": "Só!"
+    }
+  ]
+}

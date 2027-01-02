@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "Thanks, thanks, thanks for the show."
+    },
+    {
+      "start": 5.2,
+      "end": 7.2,
+      "text": "Why you gotta be a pain in my ass, bro?"
+    },
+    {
+      "start": 7.2,
+      "end": 9.2,
+      "text": "Here it is!"
+    }
+  ]
+}

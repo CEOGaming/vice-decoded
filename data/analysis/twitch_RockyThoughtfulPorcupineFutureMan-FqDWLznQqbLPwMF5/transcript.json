@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.1,
+      "text": "Yeah, I'm gonna need a score."
+    },
+    {
+      "start": 3.1,
+      "end": 5.6,
+      "text": "You're an insane! You're an insane person!"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "language": "tr",
+  "segments": [
+    {
+      "start": 1.3,
+      "end": 3.3,
+      "text": "All units, please be advised."
+    },
+    {
+      "start": 3.3,
+      "end": 6.7,
+      "text": "Get in reports of a robbery with raw oil on 97."
+    },
+    {
+      "start": 6.7,
+      "end": 12.6,
+      "text": "Suspect is medium billed in their 30s."
+    },
+    {
+      "start": 12.6,
+      "end": 13.6,
+      "text": "All right."
+    },
+    {
+      "start": 13.6,
+      "end": 18.0,
+      "text": "If you tank top in the bandana, receiving reports that suspects may be armed."
+    },
+    {
+      "start": 18.0,
+      "end": 19.6,
+      "text": "Stand by for confirmation."
+    }
+  ]
+}

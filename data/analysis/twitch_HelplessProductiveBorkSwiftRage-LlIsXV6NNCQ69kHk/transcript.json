@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.5,
+      "end": 11.0,
+      "text": "Hello? Yeah. Yeah, no, I'm with my friends. No, we're having a party."
+    },
+    {
+      "start": 11.0,
+      "end": 17.7,
+      "text": "Oh, shit!"
+    },
+    {
+      "start": 17.7,
+      "end": 20.2,
+      "text": "Did you just smoke and join or something? I got plenty."
+    },
+    {
+      "start": 20.2,
+      "end": 25.2,
+      "text": "Yo! Did y'all see that? It's fucking Jaws, yo!"
+    },
+    {
+      "start": 26.2,
+      "end": 30.2,
+      "text": "Oh my gosh. Did y'all see that? I know y'all saw-"
+    }
+  ]
+}

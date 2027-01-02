@@ -1,0 +1,45 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 5.3,
+      "text": "Thanks for activating my Google. Hey Google Alexa. How do I get grok fat?"
+    },
+    {
+      "start": 6.3,
+      "end": 8.3,
+      "text": "What?"
+    },
+    {
+      "start": 8.4,
+      "end": 11.4,
+      "text": "Grok! How do I get Jason fat?"
+    },
+    {
+      "start": 12.7,
+      "end": 17.3,
+      "text": "How do I get grok fat? Girl, I don't want to get grok fat. What am I talking about?"
+    },
+    {
+      "start": 20.2,
+      "end": 22.2,
+      "text": "Hey Alexa!"
+    },
+    {
+      "start": 27.8,
+      "end": 31.8,
+      "text": "How do I get grok fat? I meant Jason. I meant Jason GTA."
+    },
+    {
+      "start": 31.8,
+      "end": 34.8,
+      "text": "I want Jason GTA to get nice and plump."
+    },
+    {
+      "start": 35.8,
+      "end": 39.8,
+      "text": "Like, sure. I don't even care anymore. Let's just wear this."
+    }
+  ]
+}

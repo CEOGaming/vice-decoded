@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Yeah, this place could be nice."
+    },
+    {
+      "start": 5.6,
+      "end": 19.1,
+      "text": "It's okay. I'm down."
+    },
+    {
+      "start": 19.1,
+      "end": 23.1,
+      "text": "Bro, I can't with this bitch."
+    },
+    {
+      "start": 23.1,
+      "end": 29.0,
+      "text": "Oh my god, dude."
+    },
+    {
+      "start": 29.0,
+      "end": 32.0,
+      "text": "Where the hell did she fall?"
+    }
+  ]
+}

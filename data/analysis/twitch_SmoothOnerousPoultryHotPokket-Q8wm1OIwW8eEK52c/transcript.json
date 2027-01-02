@@ -1,0 +1,30 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 2.2,
+      "text": "animal de dos patas"
+    },
+    {
+      "start": 2.2,
+      "end": 4.2,
+      "text": "¿Tres que no se pelear?"
+    },
+    {
+      "start": 4.2,
+      "end": 7.9,
+      "text": "soy mamá luchona"
+    },
+    {
+      "start": 7.9,
+      "end": 9.9,
+      "text": "mamá luchona viejo"
+    },
+    {
+      "start": 9.9,
+      "end": 11.9,
+      "text": "buenas"
+    }
+  ]
+}

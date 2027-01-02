@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "text": "Or is this her?"
+    },
+    {
+      "start": 7.1,
+      "end": 16.6,
+      "text": "Yes!"
+    },
+    {
+      "start": 16.6,
+      "end": 18.6,
+      "text": "Floor, you didn't need to punch her a second time."
+    },
+    {
+      "start": 18.6,
+      "end": 23.2,
+      "text": "Oh my gosh."
+    },
+    {
+      "start": 23.2,
+      "end": 25.2,
+      "text": "Oh my gosh."
+    }
+  ]
+}

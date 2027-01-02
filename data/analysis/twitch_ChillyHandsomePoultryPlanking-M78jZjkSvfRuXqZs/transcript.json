@@ -1,0 +1,25 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 6.3,
+      "text": "Que oña, que oña, que pedo guy, ¿como andas, buey?"
+    },
+    {
+      "start": 6.3,
+      "end": 14.4,
+      "text": "Ya, pero te, ¿te llevas conmigo, rudo?"
+    },
+    {
+      "start": 14.4,
+      "end": 20.4,
+      "text": "Pues, sí, güey, ¿por qué? O sea, ¿no se eleve?"
+    },
+    {
+      "start": 20.4,
+      "end": 25.4,
+      "text": "¿Por qué? ¿Por qué la pregunta?"
+    }
+  ]
+}

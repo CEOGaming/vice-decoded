@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.9,
+      "text": "Go! Come inside, Jason!"
+    },
+    {
+      "start": 5.6,
+      "end": 7.6,
+      "text": "Jason! Jason beat his ass, Jason!"
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Jason beat his ass!"
+    }
+  ]
+}

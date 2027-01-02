@@ -1,0 +1,40 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.1,
+      "end": 5.1,
+      "text": "no"
+    },
+    {
+      "start": 5.1,
+      "end": 6.1,
+      "text": "ok"
+    },
+    {
+      "start": 6.1,
+      "end": 8.1,
+      "text": "me temo en la bombita ahí"
+    },
+    {
+      "start": 11.3,
+      "end": 14.9,
+      "text": "ok"
+    },
+    {
+      "start": 14.9,
+      "end": 16.9,
+      "text": "y eso me pido en el rey huevo"
+    },
+    {
+      "start": 19.9,
+      "end": 24.3,
+      "text": "y ahí son, ahí son le gusta forzar clic huevo"
+    },
+    {
+      "start": 24.3,
+      "end": 26.3,
+      "text": "ya me di cuenta que ahí son le gusta forzar"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.7,
+      "end": 7.3,
+      "text": "Where's Jen? Is he at the apartment?"
+    },
+    {
+      "start": 24.5,
+      "end": 30.7,
+      "text": "Okay, Jane bringing the energy in 2027 I see. All right, Jane. Yeah, no for sure."
+    },
+    {
+      "start": 31.1,
+      "end": 41.7,
+      "text": "Really it's insane that that's the first time we've seen him in the new year."
+    },
+    {
+      "start": 43.4,
+      "end": 45.7,
+      "text": "That's what we like to see, Jane!"
+    }
+  ]
+}

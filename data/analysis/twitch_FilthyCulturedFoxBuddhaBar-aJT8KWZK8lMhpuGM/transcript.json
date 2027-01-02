@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 3.2,
+      "end": 19.6,
+      "text": "This shit!"
+    },
+    {
+      "start": 19.6,
+      "end": 20.3,
+      "text": "Oh my God!"
+    },
+    {
+      "start": 20.6,
+      "end": 29.2,
+      "text": "My God, we have to leave."
+    }
+  ]
+}
