@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.1,
+      "text": "You want this, Tessie?"
+    },
+    {
+      "start": 2.1,
+      "end": 3.2,
+      "text": "Tic-tacco, watch on Switch."
+    },
+    {
+      "start": 3.2,
+      "end": 4.2,
+      "text": "I can't do this here."
+    },
+    {
+      "start": 4.2,
+      "end": 5.2,
+      "text": "I can't do this here."
+    },
+    {
+      "start": 5.2,
+      "end": 6.2,
+      "text": "Ah!"
+    }
+  ]
+}

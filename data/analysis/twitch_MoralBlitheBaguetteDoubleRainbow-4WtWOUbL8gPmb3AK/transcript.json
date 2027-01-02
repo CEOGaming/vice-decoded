@@ -1,0 +1,25 @@
+{
+  "language": "pl",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "To może być bardzo szybciej."
+    },
+    {
+      "start": 5.5,
+      "end": 7.0,
+      "text": "Okej, okej, okej."
+    },
+    {
+      "start": 7.0,
+      "end": 8.0,
+      "text": "Mamy ostatni raz."
+    },
+    {
+      "start": 11.5,
+      "end": 12.5,
+      "text": "To jest ten."
+    }
+  ]
+}

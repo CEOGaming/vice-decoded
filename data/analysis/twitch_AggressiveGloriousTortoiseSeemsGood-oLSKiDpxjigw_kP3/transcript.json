@@ -1,0 +1,35 @@
+{
+  "language": "de",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Lied uns durch die Schmerz!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Ja!"
+    },
+    {
+      "start": 4.0,
+      "end": 8.4,
+      "text": "Ich fühle es!"
+    },
+    {
+      "start": 8.4,
+      "end": 10.4,
+      "text": "Du fühlst was?"
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "text": "Oh Gott, sie guckt das an!"
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Sie guckt das an, sie guckt das an!"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "language": "fi",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 2.0,
+      "text": "Rampo!"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "Mä voin pitää huomenna myös siivytä."
+    },
+    {
+      "start": 11.4,
+      "end": 16.4,
+      "text": "Rampo, onko sellaista sukka-jalaa?"
+    },
+    {
+      "start": 16.4,
+      "end": 17.4,
+      "text": "Sukka-juu!"
+    },
+    {
+      "start": 17.4,
+      "end": 19.4,
+      "text": "En tästä et susia ku rakastat niin paljon."
+    },
+    {
+      "start": 19.4,
+      "end": 21.4,
+      "text": "Mä haluen jotain lämmintää semmoinen kurkut."
+    },
+    {
+      "start": 21.4,
+      "end": 23.4,
+      "text": "Mut jos, susia mä rakastan."
+    },
+    {
+      "start": 23.4,
+      "end": 27.4,
+      "text": "Mut se on verdinpi ostaa melkein vaan susia kuin ite ettei haa."
+    },
+    {
+      "start": 27.4,
+      "end": 30.4,
+      "text": "Haluaisin syödä vikymmentä erilaista susia."
+    },
+    {
+      "start": 32.5,
+      "end": 34.5,
+      "text": "Mun synpereen mä voisin taas susia."
+    },
+    {
+      "start": 34.5,
+      "end": 35.5,
+      "text": "Susia!"
+    }
+  ]
+}

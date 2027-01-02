@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "I know I know you know I gotta get out of here, but they're they're tracking me"
+    },
+    {
+      "start": 7.0,
+      "end": 12.7,
+      "text": "You know, I'm the lead agency my phone my car. Where are I? Oh?"
+    },
+    {
+      "start": 16.3,
+      "end": 18.8,
+      "text": "Shit shit. They found me. I gotta go"
+    },
+    {
+      "start": 22.1,
+      "end": 27.2,
+      "text": "You can't even get a drink there's no soda"
+    }
+  ]
+}

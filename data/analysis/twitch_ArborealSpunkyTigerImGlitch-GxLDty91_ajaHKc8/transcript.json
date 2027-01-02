@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "You're from Butch, Australia, down under?"
+    },
+    {
+      "start": 2.0,
+      "end": 6.8,
+      "text": "Well, I thought you didn't want to have breakfast at all, did you?"
+    },
+    {
+      "start": 6.8,
+      "end": 7.6,
+      "text": "No, I want to stop-"
+    }
+  ]
+}

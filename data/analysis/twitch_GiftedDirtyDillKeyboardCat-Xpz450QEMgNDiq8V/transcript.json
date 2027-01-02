@@ -1,0 +1,35 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "text": "I didn't get in trouble."
+    },
+    {
+      "start": 6.4,
+      "end": 7.4,
+      "text": "Wait, how do I land?"
+    },
+    {
+      "start": 7.4,
+      "end": 12.6,
+      "text": "How do I land?"
+    },
+    {
+      "start": 12.6,
+      "end": 13.4,
+      "text": "Skydive!"
+    },
+    {
+      "start": 22.9,
+      "end": 26.5,
+      "text": "I was trying to activate the parachute and it didn't."
+    },
+    {
+      "start": 26.5,
+      "end": 28.1,
+      "text": "I was trying to land it first."
+    }
+  ]
+}

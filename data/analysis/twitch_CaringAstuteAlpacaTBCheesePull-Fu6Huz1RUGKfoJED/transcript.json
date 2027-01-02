@@ -1,0 +1,15 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.9,
+      "end": 14.8,
+      "text": "Push it up, push it up!"
+    },
+    {
+      "start": 14.8,
+      "end": 15.8,
+      "text": "Push it out!"
+    }
+  ]
+}

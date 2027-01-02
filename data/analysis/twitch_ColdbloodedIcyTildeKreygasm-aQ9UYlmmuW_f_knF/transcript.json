@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.0,
+      "end": 9.0,
+      "text": "Look, Kate."
+    },
+    {
+      "start": 14.4,
+      "end": 27.1,
+      "text": "Please don't flip over."
+    },
+    {
+      "start": 27.1,
+      "end": 29.1,
+      "text": "Stop fucking crouching."
+    }
+  ]
+}

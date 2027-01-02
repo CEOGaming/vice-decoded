@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.4,
+      "end": 3.4,
+      "text": "We're still Gucci somehow."
+    },
+    {
+      "start": 3.4,
+      "end": 13.7,
+      "text": "We're somehow still Gucci."
+    },
+    {
+      "start": 13.7,
+      "end": 23.3,
+      "text": "Oh!"
+    }
+  ]
+}

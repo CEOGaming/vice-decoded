@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.1,
+      "end": 20.5,
+      "text": "Genie, we have the whole city on us, Chad."
+    },
+    {
+      "start": 20.5,
+      "end": 22.5,
+      "text": "Oh my God."
+    },
+    {
+      "start": 22.5,
+      "end": 24.5,
+      "text": "Oh my God."
+    },
+    {
+      "start": 24.5,
+      "end": 27.5,
+      "text": "Oh my gosh."
+    }
+  ]
+}

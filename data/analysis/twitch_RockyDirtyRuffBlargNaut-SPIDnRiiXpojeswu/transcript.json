@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 3.2,
+      "end": 5.2,
+      "text": "¿La ha atropellado a alguien? No ha atropellado a nadie."
+    },
+    {
+      "start": 5.2,
+      "end": 15.3,
+      "text": "¿Qué? ¿Cómo ha salido volando esta mujer?"
+    }
+  ]
+}

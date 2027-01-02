@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Bro, these slow ass clore, bro!"
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "text": "Bro, get the fuck off me!"
+    },
+    {
+      "start": 5.0,
+      "end": 6.0,
+      "text": "No!"
+    }
+  ]
+}

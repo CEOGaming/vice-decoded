@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 3.4,
+      "text": "I don't even care how I get to be a boy, you know."
+    },
+    {
+      "start": 3.4,
+      "end": 37.1,
+      "text": "Go for a gas station."
+    },
+    {
+      "start": 37.1,
+      "end": 39.1,
+      "text": "Shit, killing the city, young boy."
+    }
+  ]
+}

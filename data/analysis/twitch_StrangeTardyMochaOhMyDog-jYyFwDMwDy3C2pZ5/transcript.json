@@ -1,0 +1,80 @@
+{
+  "language": "fr",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "Bon les gars, pour l'instant"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "Bonne année"
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Bonne année"
+    },
+    {
+      "start": 10.0,
+      "end": 12.0,
+      "text": "Bon les potons on s'en bat les..."
+    },
+    {
+      "start": 12.0,
+      "end": 17.0,
+      "text": "Ah Francis"
+    },
+    {
+      "start": 17.0,
+      "end": 19.0,
+      "text": "Ouah les gars c'était magnifique"
+    },
+    {
+      "start": 22.8,
+      "end": 24.8,
+      "text": "Non les gars c'était magnifique"
+    },
+    {
+      "start": 26.8,
+      "end": 28.8,
+      "text": "On fait la course"
+    },
+    {
+      "start": 28.8,
+      "end": 30.8,
+      "text": "Oh non"
+    },
+    {
+      "start": 30.8,
+      "end": 32.8,
+      "text": "Oh non là les gars c'est terminé"
+    },
+    {
+      "start": 32.8,
+      "end": 37.2,
+      "text": "On s'en bat"
+    },
+    {
+      "start": 37.2,
+      "end": 41.1,
+      "text": "Les gars c'est terminé"
+    },
+    {
+      "start": 41.1,
+      "end": 45.0,
+      "text": "Il s'est pris"
+    },
+    {
+      "start": 45.0,
+      "end": 49.8,
+      "text": "Ah je viens de prendre la même"
+    },
+    {
+      "start": 49.8,
+      "end": 55.5,
+      "text": "Ah non"
+    }
+  ]
+}

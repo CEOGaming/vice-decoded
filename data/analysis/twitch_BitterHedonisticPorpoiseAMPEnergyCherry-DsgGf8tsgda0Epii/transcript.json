@@ -1,0 +1,50 @@
+{
+  "language": "nl",
+  "segments": [
+    {
+      "start": 6.2,
+      "end": 7.5,
+      "text": "Wat zie je?"
+    },
+    {
+      "start": 7.5,
+      "end": 13.9,
+      "text": "Jezus."
+    },
+    {
+      "start": 13.9,
+      "end": 15.7,
+      "text": "Wat doe jij?"
+    },
+    {
+      "start": 15.7,
+      "end": 22.5,
+      "text": "Ging dit wel goed?"
+    },
+    {
+      "start": 22.5,
+      "end": 28.1,
+      "text": "Ging dit wel goed?"
+    },
+    {
+      "start": 28.1,
+      "end": 30.4,
+      "text": "Was dit de bedoeling?"
+    },
+    {
+      "start": 30.4,
+      "end": 32.8,
+      "text": "Dit was niet de bedoeling. O, shit."
+    },
+    {
+      "start": 32.8,
+      "end": 47.3,
+      "text": "Dat vermoedde niks dikken."
+    },
+    {
+      "start": 47.3,
+      "end": 49.6,
+      "text": "Maar hou maar, zeggen ze dat. Weet je dit zeker?"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "language": "es",
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 4.5,
+      "text": "¡Juja, estás bien! Este juego tiene demasiados polígonos para ti, bro."
+    },
+    {
+      "start": 4.5,
+      "end": 7.3,
+      "text": "¡Abrite el arcanóid o algo del rollo man!"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.8,
+      "end": 6.8,
+      "text": "Um, I don't know where we're supposed to work hours."
+    },
+    {
+      "start": 6.8,
+      "end": 10.8,
+      "text": "Where are the dumb bells and stuff?"
+    },
+    {
+      "start": 10.8,
+      "end": 13.8,
+      "text": "Feliz Navidad is a birthday- I'm not a birthday-"
+    }
+  ]
+}
