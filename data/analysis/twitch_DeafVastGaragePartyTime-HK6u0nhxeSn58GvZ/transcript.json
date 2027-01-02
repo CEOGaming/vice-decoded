@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.9,
+      "text": "All right, cool, I need that."
+    },
+    {
+      "start": 1.9,
+      "end": 4.1,
+      "text": "Whoa, that should stick."
+    },
+    {
+      "start": 4.1,
+      "end": 6.3,
+      "text": "Um, what am I going to?"
+    },
+    {
+      "start": 6.3,
+      "end": 7.9,
+      "text": "I'm going to phonebot."
+    },
+    {
+      "start": 7.9,
+      "end": 9.0,
+      "text": "Oh, what are you doing?"
+    },
+    {
+      "start": 9.0,
+      "end": 9.9,
+      "text": "Bomb-bot!"
+    },
+    {
+      "start": 9.9,
+      "end": 11.1,
+      "text": "Yo, what was on the phone?"
+    },
+    {
+      "start": 11.1,
+      "end": 11.9,
+      "text": "Beat him up!"
+    },
+    {
+      "start": 11.9,
+      "end": 12.7,
+      "text": "Beat him up, Jay."
+    },
+    {
+      "start": 12.7,
+      "end": 14.7,
+      "text": "Nah, I won't step on that bullshit."
+    },
+    {
+      "start": 14.7,
+      "end": 15.9,
+      "text": "Can I both beat him up?"
+    },
+    {
+      "start": 15.9,
+      "end": 16.7,
+      "text": "Can we both beat him up?"
+    },
+    {
+      "start": 16.7,
+      "end": 17.7,
+      "text": "Rush him."
+    },
+    {
+      "start": 17.7,
+      "end": 20.3,
+      "text": "Right, I've got folded rolls on the phone."
+    },
+    {
+      "start": 20.3,
+      "end": 22.0,
+      "text": "I'm trying to check on him."
+    },
+    {
+      "start": 22.0,
+      "end": 22.8,
+      "text": "Andy!"
+    }
+  ]
+}

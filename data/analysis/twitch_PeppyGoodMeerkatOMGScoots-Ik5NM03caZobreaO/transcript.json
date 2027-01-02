@@ -1,0 +1,40 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 10.5,
+      "end": 16.5,
+      "text": "Jason."
+    },
+    {
+      "start": 16.5,
+      "end": 30.2,
+      "text": "Jason!"
+    },
+    {
+      "start": 30.2,
+      "end": 34.2,
+      "text": "I need him to get out of his vehicle and come into my vehicle."
+    },
+    {
+      "start": 34.2,
+      "end": 38.5,
+      "text": "What are they getting to?"
+    },
+    {
+      "start": 38.5,
+      "end": 40.5,
+      "text": "Jason."
+    },
+    {
+      "start": 40.5,
+      "end": 42.5,
+      "text": "Come here."
+    },
+    {
+      "start": 42.5,
+      "end": 44.5,
+      "text": "What the-"
+    }
+  ]
+}

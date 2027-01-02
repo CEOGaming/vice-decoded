@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 3.9,
+      "text": "I love that myself."
+    },
+    {
+      "start": 3.9,
+      "end": 5.9,
+      "text": "Oh, oh, shit!"
+    },
+    {
+      "start": 7.9,
+      "end": 8.9,
+      "text": "Oh my god."
+    },
+    {
+      "start": 8.9,
+      "end": 10.9,
+      "text": "Please, Leigh Ann. Please, Leigh Ann, go ahead."
+    },
+    {
+      "start": 10.9,
+      "end": 20.6,
+      "text": "Oh my god, I'm getting stuck."
+    }
+  ]
+}
