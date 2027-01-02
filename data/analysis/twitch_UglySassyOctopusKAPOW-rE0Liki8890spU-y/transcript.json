@@ -1,0 +1,20 @@
+{
+  "language": "pt",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "A porta é onde está mais suspeito, ó."
+    },
+    {
+      "start": 7.2,
+      "end": 10.2,
+      "text": "É onde está mais suspeito e o cara colocou fogo nele mesmo, cara."
+    },
+    {
+      "start": 22.1,
+      "end": 23.1,
+      "text": "Vocês viram isso?"
+    }
+  ]
+}
